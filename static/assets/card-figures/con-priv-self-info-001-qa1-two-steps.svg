@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t d">
+  <title id="t">住基ネット判決の2段階</title>
+  <desc id="d">1段目：憲法13条から、個人に関する情報をみだりに第三者に開示・公表されない自由がある。住所などの四情報もこの自由の対象。2段目：住基ネットは、四情報の秘匿性が高くない、正当な行政目的の範囲内、漏えいの具体的な危険がない、という理由でこの自由を侵害しないので合憲。秘匿性が高くないことは、守られないという意味ではない。</desc>
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; fill: #1d2a26; }
+    .h { font-size: 22px; font-weight: 800; fill: #183a34; }
+    .b { font-size: 17px; font-weight: 700; }
+    .s { font-size: 14px; fill: #55635d; }
+    .g { font-size: 18px; font-weight: 800; fill: #1f7a4d; }
+    .r { font-size: 15px; font-weight: 800; fill: #b23a2e; }
+  </style>
+  <rect width="640" height="400" fill="#ffffff"/>
+  <text class="h" x="320" y="34" text-anchor="middle">住基ネット判決は2段階（最判平20.3.6）</text>
+
+  <rect x="30" y="54" width="580" height="104" rx="14" fill="#eef7f1" stroke="#7fbf98" stroke-width="2"/>
+  <text class="b" x="50" y="84">1段目　守られる自由はあるか？</text>
+  <text class="g" x="50" y="114">ある：みだりに第三者に開示・公表されない自由</text>
+  <text class="s" x="50" y="140">住所・氏名などの四情報も、この自由の対象（＝カードのAはここ。○）</text>
+
+  <path d="M320 164 L320 182" stroke="#7a8a84" stroke-width="3"/><path d="M310 176 L320 190 L330 176 Z" fill="#7a8a84"/>
+
+  <rect x="30" y="194" width="580" height="134" rx="14" fill="#eef4fb" stroke="#7fa6cc" stroke-width="2"/>
+  <text class="b" x="50" y="224">2段目　住基ネットはその自由を侵害するか？</text>
+  <text class="b" x="50" y="254" style="fill:#2c5a8a">しない → 合憲</text>
+  <text class="s" x="50" y="280">・四情報は秘匿性の高い情報ではない</text>
+  <text class="s" x="50" y="300">・正当な行政目的の範囲内で管理・利用</text>
+  <text class="s" x="50" y="320">・漏えいなどの具体的な危険はない</text>
+
+  <rect x="30" y="342" width="580" height="44" rx="12" fill="#fdf1ef" stroke="#e0a49b" stroke-width="2"/>
+  <text class="r" x="320" y="370" text-anchor="middle">「秘匿性が高くない」≠「憲法で守られない」</text>
+</svg>
