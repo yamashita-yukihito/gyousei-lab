@@ -17,7 +17,7 @@ from pathlib import Path
 
 APP = Path(__file__).resolve().parents[2]
 TOOLS = APP / "static" / "tools"
-VERSION = "20261106-7"
+VERSION = "20261106-8"
 MARKUP = re.compile(r"(\*\*[^*\n]+\*\*|__[^_\n]+__|==[^=\n]+==|!![^!\n]+!!|%%[^%\n]+%%|@@[^@\n]+@@)")
 REF = re.compile(r"^(平成|令和)(元|\d+)年問\d+")
 
@@ -107,6 +107,15 @@ def main(argv: list[str]) -> int:
         errors += check(path.stem, data, links)
         sets.append((path.stem, data))
         print(f"{path.stem}: {len(data.get('questions', []))}問")
+    # quiz2.html・quiz3.html・quiz99.html の「ひとこと」（details/<ページ>-news.json）も同じ基準で見る。
+    # あちらは手書きのページで、記法は **太字** ==黄色== !!赤!! だけを要素にする。
+    for path in sorted((TOOLS / "details").glob("*-news.json")):
+        for qid, news in json.loads(path.read_text(encoding="utf-8")).items():
+            plain = MARKUP.sub(lambda m: m.group(0)[2:-2], news)
+            if not plain.strip() or len(plain) > 40:
+                errors.append(f"{path.name}:{qid} ひとことは装飾を外して40字以内")
+            if any(mark in plain for mark in ("**", "__", "==", "!!", "%%", "@@")) or re.search(r"__|%%|@@", news):
+                errors.append(f"{path.name}:{qid} ひとことの装飾が閉じていないか、使えない記法")
     for err in errors:
         print("NG", err)
     if errors:

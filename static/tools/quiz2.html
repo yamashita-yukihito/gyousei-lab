@@ -34,6 +34,12 @@
         dialog.detail h2 { font-size: 17px; margin: 0 0 8px; }
         dialog.detail p { margin: 0 0 8px; }
         dialog.detail .detail-answer { font-weight: bold; }
+        /* ひとこと（2026-11-06、利用者の依頼。ピンとくる柔らかい一言で、答えが分かってもよい。本文は details/*-news.json） */
+        .news { background: #eef4fb; border-radius: 8px; padding: 5px 10px; margin: 6px 0; font-size: 15px; line-height: 1.7; }
+        .news-label { display: inline-block; color: #2c5a8a; font-size: 11px; font-weight: 700; border: 1px solid currentColor; border-radius: 999px; padding: 0 7px; margin-right: 6px; line-height: 1.5; }
+        .news strong { font-weight: 800; white-space: nowrap; }
+        .news mark { background: linear-gradient(transparent 56%, #ffe487 56%); color: inherit; font-weight: 700; padding: 0 2px; white-space: nowrap; }
+        .news .warn { color: #a33a2c; font-weight: 800; white-space: nowrap; }
         #quiz-container { padding-bottom: 70vh; }
     </style>
 </head>
@@ -150,6 +156,34 @@ function getWeightedRandomQuestion() {
             const top = node.getBoundingClientRect().top + window.scrollY - window.innerHeight * 0.3;
             window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
         }
+        // ひとこと：問題文の下に出す柔らかい一言。**太字** ==黄色== !!赤!! の記法だけを要素にし、HTMLは解釈しない。
+        let NEWS = {};
+        const NEWS_ALIAS = {};
+        const NEWS_TAGS = { "**": ["strong", ""], "==": ["mark", ""], "!!": ["span", "warn"] };
+        function newsNode(id) {
+            const text = NEWS[String(NEWS_ALIAS[id] || id)];
+            if (!text) return null;
+            const p = document.createElement("p");
+            p.className = "news";
+            const label = document.createElement("span");
+            label.className = "news-label";
+            label.textContent = "ひとこと";
+            p.appendChild(label);
+            const pattern = /(\*\*[^*\n]+\*\*|==[^=\n]+==|!![^!\n]+!!)/g;
+            let last = 0;
+            let m;
+            while ((m = pattern.exec(text)) !== null) {
+                p.appendChild(document.createTextNode(text.slice(last, m.index)));
+                const [tag, cls] = NEWS_TAGS[m[0].slice(0, 2)];
+                const node = document.createElement(tag);
+                if (cls) node.className = cls;
+                node.textContent = m[0].slice(2, -2);
+                p.appendChild(node);
+                last = m.index + m[0].length;
+            }
+            p.appendChild(document.createTextNode(text.slice(last)));
+            return p;
+        }
         function showQuestion(forced) {
             const question = forced || getWeightedRandomQuestion();
             const { correctCount, incorrectCount } = getCounts(question.id);
@@ -164,6 +198,8 @@ function getWeightedRandomQuestion() {
                 ${DETAILS[question.id] ? `<button class="detail-btn" onclick="showDetail(${question.id})">詳細</button>` : ""}
                 <p class="result"></p>
             `;
+            const news = newsNode(question.id);
+            if (news) questionDiv.insertBefore(news, questionDiv.querySelector("button"));
             container.appendChild(questionDiv);
             placeNext(questionDiv);
         }
@@ -249,12 +285,11 @@ function getWeightedRandomQuestion() {
             return q || null;
         }
 
-        // 初回の問題表示（詳細を読み終えてから。読めなくてもクイズは動かす）
-        fetch("details/quiz2.json")
-            .then((res) => res.json())
-            .then((data) => { DETAILS = data || {}; })
-            .catch(() => {})
-            .finally(() => showQuestion(questionFromUrl()));
+        // 初回の問題表示（詳細とひとことを読み終えてから。読めなくてもクイズは動かす）
+        Promise.all([
+            fetch("details/quiz2.json").then((res) => res.json()).then((data) => { DETAILS = data || {}; }).catch(() => {}),
+            fetch("details/quiz2-news.json?v=20261106-1").then((res) => res.json()).then((data) => { Object.assign(NEWS, data || {}); }).catch(() => {}),
+        ]).then(() => showQuestion(questionFromUrl()));
     </script>
   <script src="../assets/plain-words.js?v=20261106-3"></script>
 </body>
