@@ -61,6 +61,7 @@
   function addStyle() {
     const style = document.createElement("style");
     style.textContent = [
+      "pw-mark { display: inline; }",
       ".pw-term { text-decoration-line: underline; text-decoration-style: dotted; text-decoration-color: rgba(31,107,90,.8); text-decoration-thickness: 1.5px; text-underline-offset: 3px; cursor: help; }",
       ".pw-term:hover { background: rgba(255,214,102,.35); }",
       // カードの「壊された箇所」（薄い赤の背景）と見分けられるよう、背景は塗らず赤い下線だけにする。
@@ -133,7 +134,9 @@
       // 後ろから包むと、前の位置がずれない。
       chosen.reverse().forEach((hit) => {
         wrapRange(usable, offsets, hit.start, hit.end, () => {
-          const span = document.createElement("span");
+          // span だと、ページ側の「○○ span { display: block }」に巻き込まれて改行される（演習D案の goal-box で起きた）。
+          // 独自のタグにして、ページのCSSから当たらないようにする。
+          const span = document.createElement("pw-mark");
           span.className = className;
           span.dataset.pwIndex = String(hit.index);
           span.tabIndex = 0;
