@@ -45,13 +45,22 @@ class ToolsQuizTest(unittest.TestCase):
 
     def test_quiz2_details_cover_every_question(self) -> None:
         import re
-        page = (ROOT / "static/tools/quiz2.html").read_text(encoding="utf-8")
-        ids = set(re.findall(r"\{\s*id:\s*(\d+),", page))
+        def ids_of(name):
+            page = (ROOT / "static/tools" / name).read_text(encoding="utf-8")
+            return set(re.findall(r"\{\s*id:\s*(\d+),", page))
         details = json.loads((ROOT / "static/tools/details/quiz2.json").read_text(encoding="utf-8"))
-        self.assertEqual(set(details), ids)
+        # quiz3（苦手だけ）は quiz2 と同じ詳細を読む。
+        self.assertEqual(set(details), ids_of("quiz2.html") | ids_of("quiz3.html"))
         for page_name in ("quiz2.html", "quiz3.html"):
             html_text = (ROOT / "static/tools" / page_name).read_text(encoding="utf-8")
             self.assertIn('fetch("details/quiz2.json")', html_text)
+        # quiz99（まとめ問を1件ずつに分けたもの）は自分の詳細を読み、記録のキーを quiz2 と分ける。
+        details99 = json.loads((ROOT / "static/tools/details/quiz99.json").read_text(encoding="utf-8"))
+        self.assertEqual(set(details99), ids_of("quiz99.html"))
+        page99 = (ROOT / "static/tools/quiz99.html").read_text(encoding="utf-8")
+        self.assertIn('fetch("details/quiz99.json")', page99)
+        self.assertNotIn("BBBcorrect_", page99)
+        self.assertFalse(ids_of("quiz2.html") & ids_of("quiz99.html"))
 
 
 if __name__ == "__main__":

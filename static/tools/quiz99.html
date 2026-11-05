@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<!-- quiz2.html の58〜63番（複数の判例をまとめた問）を1つずつに分けたページ（2026-11-05）。記録のキーは Q99。 -->
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="../assets/favicons/lab.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>○×クイズ（まとめ問を分けたもの）</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        .question {
+            margin: 20px 0 20px 40px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            background-color: #f9f9f9;
+        }
+        .answer-true {
+            background-color: #add8e6;
+        }
+        .answer-false {
+            background-color: #7d7d7d;
+        }
+        button {
+            font-size: 20px;
+            padding: 10px 20px;
+            margin: 5px;
+        }
+        /* 詳細（2026-11-05に追加。判例の事案と結論の理由を短く出す。本文は details/quiz99.json） */
+        .detail-btn { font-size: 14px; padding: 6px 12px; margin-left: 12px; }
+        dialog.detail { max-width: min(560px, calc(100vw - 32px)); border: 1px solid #999; border-radius: 10px; padding: 16px; line-height: 1.7; }
+        dialog.detail h2 { font-size: 17px; margin: 0 0 8px; }
+        dialog.detail p { margin: 0 0 8px; }
+        dialog.detail .detail-answer { font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>○×クイズ（まとめ問を分けたもの）</h1>
+    <div id="quiz-container"></div>
+    <dialog class="detail" id="detail-dialog">
+        <h2 id="detail-title"></h2>
+        <div id="detail-body"></div>
+        <button onclick="document.getElementById('detail-dialog').close()">閉じる</button>
+    </dialog>
+    <script>
+        // 問題リスト
+        const questions = [
+            { id: 101, category: "処分性_まとめ", text: "新幹線の工事実施計画の認可（成田新幹線）", answer: "×" },
+            { id: 102, category: "処分性_まとめ", text: "公共施設の管理者の同意を拒否する行為（開発許可の前の同意）", answer: "×" },
+            { id: 103, category: "処分性_まとめ", text: "水道料金を一律に改定する条例の制定", answer: "×" },
+            { id: 104, category: "処分性_まとめ", text: "教育委員会の教育長から学校長に宛てた通達", answer: "×" },
+            { id: 106, category: "処分性_まとめ", text: "都市計画（用途地域の指定・地区計画の決定）", answer: "×" },
+            { id: 107, category: "処分性_まとめ", text: "公務員の採用内定の通知の取消し", answer: "×" },
+            { id: 109, category: "処分性_まとめ", text: "出生届を出していない子の住民票を作らないという区長の応答", answer: "×" },
+            { id: 110, category: "処分性_まとめ", text: "国歌斉唱の職務命令（校長から教員へ）", answer: "×" },
+            { id: 111, category: "処分性_まとめ", text: "供託金の取戻請求を、供託官が却下したこと", answer: "○" },
+            { id: 112, category: "処分性_まとめ", text: "税関長の「輸入禁制品にあたる」という通知", answer: "○" },
+            { id: 113, category: "処分性_まとめ", text: "払いすぎた登録免許税の還付通知の請求を、登記官が拒否したこと", answer: "○" },
+            { id: 114, category: "処分性_まとめ", text: "食品衛生法違反にあたるという検疫所長の通知", answer: "○" },
+            { id: 116, category: "処分性_まとめ", text: "特定の保育所を廃止する条例の制定", answer: "○" },
+            { id: 117, category: "処分性_まとめ", text: "土壌汚染対策法に基づく、有害物質を使う施設が廃止されたという通知", answer: "○" },
+            { id: 118, category: "原告適格_まとめ", text: "病院の開設許可を争う、周辺の医師（医療法人）", answer: "×" },
+            { id: 119, category: "原告適格_まとめ", text: "公有水面の埋立免許を争う、周辺海域の漁民", answer: "×" },
+            { id: 120, category: "原告適格_まとめ", text: "がけ崩れの危険がある土地の開発許可を争う、周辺住民", answer: "○" },
+            { id: 121, category: "原告適格_まとめ", text: "高い建物の総合設計許可を争う、周辺住民", answer: "○" },
+            { id: 122, category: "原告適格_まとめ", text: "場外車券売り場の設置許可を争う、近くの医療施設の開設者", answer: "○" },
+            { id: 123, category: "原告適格_まとめ", text: "産業廃棄物の処分場の設置許可を争う、周辺住民", answer: "○" },
+            { id: 124, category: "原告適格_まとめ", text: "一般廃棄物の処理業の新しい許可を争う、前からの業者", answer: "○" },
+            { id: 125, category: "狭義の訴えの利益_まとめ", text: "非公開決定の文書が、裁判に書証として出された後の非公開決定の取消訴訟", answer: "○" },
+            { id: 126, category: "狭義の訴えの利益_まとめ", text: "営業停止の期間が終わった後でも、処分基準で次の処分が重くなる間の営業停止処分の取消訴訟", answer: "○" },
+            { id: 127, category: "狭義の訴えの利益_まとめ", text: "メーデーの日が過ぎた後の、皇居外苑の使用不許可の取消訴訟", answer: "×" },
+            { id: 128, category: "狭義の訴えの利益_まとめ", text: "出国した後の、再入国不許可の取消訴訟", answer: "×" },
+            { id: 129, category: "狭義の訴えの利益_まとめ", text: "保育の実施期間がすべて終わった後の、保育所廃止条例の取消訴訟", answer: "×" }
+        ];
+
+        // localStorageから正解・不正解回数を取得
+        function getCounts(id) {
+            const correctCount = parseInt(localStorage.getItem(`Q99correct_${id}`) || '0', 10);
+            const incorrectCount = parseInt(localStorage.getItem(`Q99incorrect_${id}`) || '0', 10);
+            return { correctCount, incorrectCount };
+        }
+
+        // 回数の更新
+        function updateCounts(id, isCorrect) {
+            const key = isCorrect ? `Q99correct_${id}` : `Q99incorrect_${id}`;
+            const count = parseInt(localStorage.getItem(key) || '0', 10) + 1;
+            localStorage.setItem(key, count);
+        }
+
+// 加重ランダムで問題を取得
+function getWeightedRandomQuestion() {
+    const weightedQuestions = [];
+    questions.forEach(question => {
+        const { correctCount, incorrectCount } = getCounts(question.id);
+        
+        // 正解数が不正解数より3回以上多い場合は出題リストから除外
+        if (correctCount - incorrectCount >= 3) {
+            return; // この問題をスキップ
+        }
+        
+        const weight = Math.max(1, incorrectCount - correctCount + 3);
+        for (let i = 0; i < weight; i++) {
+            weightedQuestions.push(question);
+        }
+    });
+    return weightedQuestions[Math.floor(Math.random() * weightedQuestions.length)];
+}
+
+        // クイズ表示
+        function showQuestion() {
+            const question = getWeightedRandomQuestion();
+            const { correctCount, incorrectCount } = getCounts(question.id);
+            const container = document.getElementById("quiz-container");
+            const questionDiv = document.createElement("div");
+            questionDiv.classList.add("question");
+            questionDiv.innerHTML = `
+                <strong>[${question.category}] ${question.text}</strong> - 
+                <small>正解: ${correctCount}回 / 不正解: ${incorrectCount}回</small><br>
+                <button onclick="checkAnswer(${question.id}, '${question.answer}', '○', this)">○</button>
+                <button onclick="checkAnswer(${question.id}, '${question.answer}', '×', this)">×</button>
+                ${DETAILS[question.id] ? `<button class="detail-btn" onclick="showDetail(${question.id})">詳細</button>` : ""}
+                <p class="result"></p>
+            `;
+            container.appendChild(questionDiv);
+        }
+
+        // 回答チェック
+        function checkAnswer(id, correctAnswer, userAnswer, button) {
+            const result = button.parentElement.querySelector(".result");
+            const questionDiv = button.parentElement;
+            const isCorrect = userAnswer === correctAnswer;
+            result.textContent = `あなたの答え: ${userAnswer} - ${isCorrect ? "正解！" : "不正解"}`;
+            result.style.color = isCorrect ? "blue" : "red";
+            updateCounts(id, isCorrect);
+
+            if (correctAnswer === "○") {
+                questionDiv.classList.add("answer-true");
+            } else {
+                questionDiv.classList.add("answer-false");
+            }
+
+            // 次の問題を表示
+            showQuestion();
+        }
+
+        // 詳細（判例の事案と、結論の理由）。押すと答えも出る。
+        let DETAILS = {};
+        function showDetail(id) {
+            const q = questions.find((item) => item.id === id);
+            document.getElementById("detail-title").textContent = `[${q.category}] ${q.text}`;
+            const body = document.getElementById("detail-body");
+            body.textContent = "";
+            String(DETAILS[id]).split("\n").forEach((line) => {
+                const p = document.createElement("p");
+                p.textContent = line;
+                body.appendChild(p);
+            });
+            const answer = document.createElement("p");
+            answer.className = "detail-answer";
+            answer.textContent = "この問題の答え：" + q.answer;
+            body.appendChild(answer);
+            document.getElementById("detail-dialog").showModal();
+        }
+
+        // ポップアップの外側（背景）をクリック・タップしても閉じる。中の余白を押したときは閉じない。
+        document.getElementById("detail-dialog").addEventListener("click", (event) => {
+            const dialog = event.currentTarget;
+            const rect = dialog.getBoundingClientRect();
+            const inside = event.clientX >= rect.left && event.clientX <= rect.right && event.clientY >= rect.top && event.clientY <= rect.bottom;
+            if (!inside) dialog.close();
+        });
+
+        // 初回の問題表示（詳細を読み終えてから。読めなくてもクイズは動かす）
+        fetch("details/quiz99.json")
+            .then((res) => res.json())
+            .then((data) => { DETAILS = data || {}; })
+            .catch(() => {})
+            .finally(showQuestion);
+    </script>
+</body>
+</html>
