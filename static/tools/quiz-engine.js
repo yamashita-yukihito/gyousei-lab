@@ -2,6 +2,7 @@
 // 各セットのページは <main id="quiz" data-set="data/xxx.json" data-store="toolsQuiz:xxx:v1"> を置いてこのファイルを読むだけ。
 // 出し方は quiz2.html と同じ：答えたらその場で正誤を出し、次の問題をすぐ下に足す（「次へ」は押さない。数秒で1問のペース）。
 // 間違えた問を多めに出し、正解が不正解より3回多くなった問は出さない（卒業）。
+// URLの ?id= で、最初に出す問を指定できる（各問の左上のIDがそのリンク）。
 // 問に detail があれば「詳細」ボタンを出し、事案と結論の理由をポップアップで見せる。
 // 記録はこの端末の localStorage だけ。サーバーへは何も書かない（学習カードの回答履歴・期日を動かさない）。
 (function () {
@@ -100,9 +101,9 @@
     else dialog.setAttribute("open", "");
   }
 
-  function addQuestion() {
+  function addQuestion(forced) {
     renderStats();
-    const q = pick();
+    const q = forced || pick();
     if (!q) {
       const done = el("div", "qitem");
       done.append(el("p", "quiz-done", "全部卒業しました。"));
@@ -121,7 +122,13 @@
     const c = countOf(q.id);
     const item = el("div", "qitem");
     const head = el("div", "quiz-head");
-    if (q.tag) head.append(el("span", "quiz-tag", q.tag));
+    const idLink = el("a", "quiz-id", q.id);
+    idLink.href = "?id=" + encodeURIComponent(q.id);
+    idLink.title = "この問題だけを最初に出すURL";
+    const left = el("span");
+    left.append(idLink);
+    if (q.tag) left.append(el("span", "quiz-tag", q.tag));
+    head.append(left);
     head.append(el("span", "quiz-count", `正解${c.ok}／不正解${c.ng}`));
     item.append(head, el("p", "quiz-prompt", q.q));
     const choices = q.choices.map((text, index) => ({ text, correct: index === 0 }));
@@ -219,6 +226,15 @@
     addQuestion();
   });
 
+  // URLに ?id=kr-13 のように問のIDを付けると、最初にその問を出す（卒業済みでも出す）。2問目からはふだんどおり。
+  function questionFromUrl() {
+    const id = (new URLSearchParams(location.search).get("id") || "").trim();
+    if (!id) return null;
+    const q = questions.find((item) => String(item.id) === id);
+    if (!q) stream.append(el("p", "quiz-meta", `ID「${id}」の問は見つかりませんでした。ふだんどおり出題します。`));
+    return q || null;
+  }
+
   Promise.all([
     fetch(root.dataset.set).then((res) => res.json()),
     fetch("../simple-rules/exam-links.json").then((res) => res.json()).catch(() => ({})),
@@ -227,7 +243,7 @@
     examLinks = links || {};
     counts = loadCounts();
     renderList();
-    addQuestion();
+    addQuestion(questionFromUrl());
   }).catch((error) => {
     stream.textContent = "問題を読み込めませんでした：" + error;
   });

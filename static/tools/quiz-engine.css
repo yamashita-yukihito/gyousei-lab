@@ -18,6 +18,8 @@ h1 { font-size: 21px; margin: 8px 0 4px; }
 .qitem.is-ok { border-left: 5px solid var(--ok); }
 .qitem.is-ng { border-left: 5px solid var(--ng); }
 .quiz-head { display: flex; justify-content: space-between; gap: 8px; font-size: 12px; color: var(--muted); }
+.quiz-id { color: var(--muted); margin-right: 6px; text-decoration: none; }
+.quiz-id:hover { text-decoration: underline; }
 .quiz-tag { background: var(--bg); border: 1px solid var(--line); border-radius: 999px; padding: 0 8px; }
 .quiz-prompt { font-size: 17px; font-weight: 700; margin: 4px 0 8px; }
 .quiz-choices { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }

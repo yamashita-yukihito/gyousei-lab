@@ -190,6 +190,7 @@ LANから `http://192.168.10.102:8080/services/gyousei-lab/tools/quiz3.html` で
 判例の中身を知りたい問だけに `detail`（事案→理由→だからこの問題は）を書き、「詳細」ボタンのポップアップで出す。全部には付けない。
 利用者の quiz2.html・quiz3.html の「詳細」は `static/tools/details/quiz2.json`（問のIDごと）。
 quiz2.html の58〜63番（複数の判例をまとめた問）は、判例1つずつに分けて `quiz99.html`（詳細は `details/quiz99.json`、記録のキーは `Q99`）へ移した（2026-11-05、利用者の依頼）。カードで憲法の割合が出てくるときも、同じ意味の分け方を書き添える。前の作りかけの二択（`kenpo.html`・`minpo.html`・`gyosei.html`）は中身を移して一覧から外した。
+どの暗記クイズも、URLに `?id=39`（エンジンのセットは `?id=kr-13`）を付けると最初にその問を出す。各問の左上のIDがそのリンク（`quiz.html` は問にIDが無いので対象外）。
 入口は `static/architecture.html` の「engineに載せない、独立した5ページ」に置いた。
 利用者の指示でタブへは並べない。
 

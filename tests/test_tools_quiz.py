@@ -63,5 +63,15 @@ class ToolsQuizTest(unittest.TestCase):
         self.assertFalse(ids_of("quiz2.html") & ids_of("quiz99.html"))
 
 
+    def test_every_page_accepts_id_in_url(self) -> None:
+        # ?id=39 のように問のIDを付けると、最初にその問を出す（2026-11-05、利用者の依頼）。
+        engine = (ROOT / "static/tools/quiz-engine.js").read_text(encoding="utf-8")
+        self.assertIn("addQuestion(questionFromUrl())", engine)
+        for page_name in ("quiz2.html", "quiz3.html", "quiz99.html"):
+            html_text = (ROOT / "static/tools" / page_name).read_text(encoding="utf-8")
+            self.assertIn("showQuestion(questionFromUrl())", html_text)
+            self.assertIn('href="?id=${question.id}"', html_text)
+
+
 if __name__ == "__main__":
     unittest.main()

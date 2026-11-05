@@ -29,6 +29,7 @@
         }
         /* 詳細（2026-11-05に追加。判例の事案と結論の理由を短く出す。本文は details/quiz2.json） */
         .detail-btn { font-size: 14px; padding: 6px 12px; margin-left: 12px; }
+        .qid { font-size: 12px; color: #777; margin-right: 6px; }
         dialog.detail { max-width: min(560px, calc(100vw - 32px)); border: 1px solid #999; border-radius: 10px; padding: 16px; line-height: 1.7; }
         dialog.detail h2 { font-size: 17px; margin: 0 0 8px; }
         dialog.detail p { margin: 0 0 8px; }
@@ -139,14 +140,14 @@ function getWeightedRandomQuestion() {
 }
 
         // クイズ表示
-        function showQuestion() {
-            const question = getWeightedRandomQuestion();
+        function showQuestion(forced) {
+            const question = forced || getWeightedRandomQuestion();
             const { correctCount, incorrectCount } = getCounts(question.id);
             const container = document.getElementById("quiz-container");
             const questionDiv = document.createElement("div");
             questionDiv.classList.add("question");
             questionDiv.innerHTML = `
-                <strong>[${question.category}] ${question.text}</strong> - 
+                <a class="qid" href="?id=${question.id}" title="この問題だけを最初に出すURL">No.${question.id}</a><strong>[${question.category}] ${question.text}</strong> - 
                 <small>正解: ${correctCount}回 / 不正解: ${incorrectCount}回</small><br>
                 <button onclick="checkAnswer(${question.id}, '${question.answer}', '○', this)">○</button>
                 <button onclick="checkAnswer(${question.id}, '${question.answer}', '×', this)">×</button>
@@ -202,12 +203,25 @@ function getWeightedRandomQuestion() {
             if (!inside) dialog.close();
         });
 
+        // URLに ?id=39 のように問のIDを付けると、最初にその問を出す（卒業済みでも出す）。2問目からはふだんどおり。
+        function questionFromUrl() {
+            const id = new URLSearchParams(location.search).get("id");
+            if (!id) return null;
+            const q = questions.find((item) => String(item.id) === id.trim());
+            if (!q) {
+                const note = document.createElement("p");
+                note.textContent = `ID「${id}」の問は見つかりませんでした。ふだんどおり出題します。`;
+                document.getElementById("quiz-container").appendChild(note);
+            }
+            return q || null;
+        }
+
         // 初回の問題表示（詳細を読み終えてから。読めなくてもクイズは動かす）
         fetch("details/quiz2.json")
             .then((res) => res.json())
             .then((data) => { DETAILS = data || {}; })
             .catch(() => {})
-            .finally(showQuestion);
+            .finally(() => showQuestion(questionFromUrl()));
     </script>
 </body>
 </html>
