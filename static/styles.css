@@ -567,8 +567,8 @@ footer { padding: 25px 18px 42px; color: var(--muted); text-align: center; font-
    送らないと押せなかった）。最初は横いっぱいの帯にしたが、本文が隠れて読みにくいと言われたので、帯をやめてボタンだけにした。
    カードの中に置くと本文に重なるので、画面（ウィンドウ）の右下の角に固定し、PCではカードの外の余白に出す。
    答えるまでは回答欄ごと隠れているので出ない。 */
-#study-answer-panel > .question-nav { position: fixed; right: calc(16px + env(safe-area-inset-right)); bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 20; display: block; margin: 0; padding: 0; border-top: 0; background: none; pointer-events: none; }
-#study-answer-panel > .question-nav > #study-next { width: auto; min-height: 0; padding: 8px 16px; border-radius: 999px; font-size: 14px; box-shadow: 0 4px 14px rgba(16, 36, 30, 0.28); pointer-events: auto; }
+#study-answer-panel > .question-nav { position: fixed; right: calc(4px + env(safe-area-inset-right)); bottom: calc(10px + env(safe-area-inset-bottom)); z-index: 20; display: block; margin: 0; padding: 0; border-top: 0; background: none; pointer-events: none; }
+#study-answer-panel > .question-nav > #study-next { width: auto; min-height: 0; padding: 5px 11px; border-radius: 999px; font-size: 12px; line-height: 1.4; box-shadow: 0 4px 14px rgba(16, 36, 30, 0.28); pointer-events: auto; }
 .study-answer-summary { padding: 18px; border: 1px solid #bad5c6; border-radius: 12px; background: var(--green-soft); }
 .study-answer-summary.incorrect-result { border-color: #e2b3ad; background: var(--red-soft); }
 .study-answer-summary:focus { outline: 3px solid rgba(45, 136, 105, .25); outline-offset: 3px; }

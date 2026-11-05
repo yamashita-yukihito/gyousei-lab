@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "20261106-5";
+  const APP_VERSION = "20261106-6";
   const API = "api";
   const PAGE_SIZE = 250;
   const MASTERY_SCORE = 3;
