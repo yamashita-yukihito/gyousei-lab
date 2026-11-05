@@ -1,16 +1,19 @@
 // 暗記クイズの共用エンジン（2026-11-05）。
 // 各セットのページは <main id="quiz" data-set="data/xxx.json" data-store="toolsQuiz:xxx:v1"> を置いてこのファイルを読むだけ。
-// 出し方は quiz2.html と同じ：間違えた問を多めに出し、正解が不正解より3回多くなった問は出さない（卒業）。
+// 出し方は quiz2.html と同じ：答えたらその場で正誤を出し、次の問題をすぐ下に足す（「次へ」は押さない。数秒で1問のペース）。
+// 間違えた問を多めに出し、正解が不正解より3回多くなった問は出さない（卒業）。
+// 問に detail があれば「詳細」ボタンを出し、事案と結論の理由をポップアップで見せる。
 // 記録はこの端末の localStorage だけ。サーバーへは何も書かない（学習カードの回答履歴・期日を動かさない）。
 (function () {
   "use strict";
   const GRADUATE = 3;
+  const KEEP = 40;
   const root = document.getElementById("quiz");
   const STORE = root.dataset.store;
+  const stream = document.getElementById("quiz-stream");
   let questions = [];
   let examLinks = {};
   let counts = {};
-  let current = null;
   let lastId = null;
   let includeGraduated = false;
 
@@ -79,74 +82,96 @@
 
   function renderStats() {
     const done = questions.filter((q) => graduated(q.id)).length;
-    const stats = document.getElementById("quiz-stats");
-    stats.textContent = `全${questions.length}問・卒業${done}問・残り${questions.length - done}問`;
+    document.getElementById("quiz-stats").textContent = `全${questions.length}問・卒業${done}問・残り${questions.length - done}問`;
   }
 
-  function renderQuestion() {
+  function answerText(q) {
+    return q.label ? `${q.choices[0]}（${q.label}）` : q.choices[0];
+  }
+
+  function showDetail(q) {
+    const dialog = document.getElementById("quiz-detail");
+    document.getElementById("quiz-detail-title").textContent = q.q;
+    const body = document.getElementById("quiz-detail-body");
+    body.textContent = "";
+    String(q.detail).split("\n").forEach((line) => body.append(el("p", "", line)));
+    body.append(el("p", "quiz-detail-answer", "答え：" + answerText(q)));
+    if (typeof dialog.showModal === "function") dialog.showModal();
+    else dialog.setAttribute("open", "");
+  }
+
+  function addQuestion() {
     renderStats();
-    const box = document.getElementById("quiz-card");
-    box.textContent = "";
-    current = pick();
-    if (!current) {
-      box.append(el("p", "quiz-done", "全部卒業しました。"));
-      const again = el("button", "quiz-next", "卒業した問も出す");
+    const q = pick();
+    if (!q) {
+      const done = el("div", "qitem");
+      done.append(el("p", "quiz-done", "全部卒業しました。"));
+      const again = el("button", "quiz-again", "卒業した問も出す");
       again.type = "button";
       again.addEventListener("click", () => {
         includeGraduated = true;
-        renderQuestion();
+        done.remove();
+        addQuestion();
       });
-      box.append(again);
+      done.append(again);
+      stream.append(done);
       return;
     }
-    lastId = current.id;
-    const c = countOf(current.id);
+    lastId = q.id;
+    const c = countOf(q.id);
+    const item = el("div", "qitem");
     const head = el("div", "quiz-head");
-    if (current.tag) head.append(el("span", "quiz-tag", current.tag));
-    head.append(el("span", "quiz-count", `正解${c.ok}回／不正解${c.ng}回`));
-    box.append(head, el("p", "quiz-prompt", current.q));
-    const choices = current.choices.map((text, index) => ({ text, correct: index === 0 }));
-    if (!current.fixedOrder && Math.random() < 0.5) choices.reverse();
+    if (q.tag) head.append(el("span", "quiz-tag", q.tag));
+    head.append(el("span", "quiz-count", `正解${c.ok}／不正解${c.ng}`));
+    item.append(head, el("p", "quiz-prompt", q.q));
+    const choices = q.choices.map((text, index) => ({ text, correct: index === 0 }));
+    if (!q.fixedOrder && Math.random() < 0.5) choices.reverse();
     const row = el("div", "quiz-choices");
     choices.forEach((choice, index) => {
       const button = el("button", "quiz-choice", choice.text);
       button.type = "button";
       button.dataset.key = String(index + 1);
-      button.addEventListener("click", () => answer(choice, row, box));
+      button.addEventListener("click", () => answer(q, choice, row, item));
       row.append(button);
     });
-    box.append(row, el("p", "quiz-keys", "キー 1・2 でも答えられます。"));
+    item.append(row);
+    if (q.detail) {
+      const detail = el("button", "quiz-detail-button", "詳細");
+      detail.type = "button";
+      detail.title = "事案と結論の理由（答えも出ます）";
+      detail.addEventListener("click", () => showDetail(q));
+      item.append(detail);
+    }
+    stream.append(item);
+    while (stream.children.length > KEEP) stream.firstElementChild.remove();
+    item.scrollIntoView({ block: "nearest" });
   }
 
-  function answer(choice, row, box) {
+  function answer(q, choice, row, item) {
     if (row.dataset.answered) return;
     row.dataset.answered = "1";
-    const c = countOf(current.id);
+    const c = countOf(q.id);
     if (choice.correct) c.ok += 1; else c.ng += 1;
-    counts[current.id] = c;
+    counts[q.id] = c;
     saveCounts();
+    item.classList.add(choice.correct ? "is-ok" : "is-ng");
     Array.from(row.children).forEach((button) => {
       button.disabled = true;
-      if (button.textContent === current.choices[0]) button.classList.add("is-correct");
+      if (button.textContent === q.choices[0]) button.classList.add("is-correct");
       else if (button.textContent === choice.text) button.classList.add("is-wrong");
     });
-    const result = el("div", "quiz-result " + (choice.correct ? "ok" : "ng"));
-    result.append(el("strong", "", choice.correct ? "正解" : "不正解"), document.createTextNode(`　答え：${current.choices[0]}`));
-    box.append(result);
-    if (current.memo) box.append(el("p", "quiz-memo", current.memo));
+    const result = el("p", "quiz-result");
+    result.append(el("strong", "", choice.correct ? "正解 " : "不正解 "), document.createTextNode(answerText(q)));
+    item.append(result);
+    if (q.memo) item.append(el("p", "quiz-memo", q.memo));
     const meta = el("p", "quiz-meta");
-    if (current.law) meta.append(document.createTextNode(current.law));
-    (current.refs || []).forEach((ref, index) => {
-      meta.append(document.createTextNode(index === 0 ? (current.law ? "　出題：" : "出題：") : "・"));
+    if (q.law) meta.append(document.createTextNode(q.law));
+    (q.refs || []).forEach((ref, index) => {
+      meta.append(document.createTextNode(index === 0 ? (q.law ? "　出題：" : "出題：") : "・"));
       meta.append(refNode(ref));
     });
-    if (meta.childNodes.length) box.append(meta);
-    const next = el("button", "quiz-next", "次へ（Enter）");
-    next.type = "button";
-    next.addEventListener("click", renderQuestion);
-    box.append(next);
-    next.focus();
-    renderStats();
+    if (meta.childNodes.length) item.append(meta);
+    addQuestion();
   }
 
   function renderList() {
@@ -154,21 +179,26 @@
     tbody.textContent = "";
     questions.forEach((q) => {
       const tr = el("tr");
-      tr.append(el("td", "", q.tag || ""), el("td", "", q.q), el("td", "quiz-list-answer", q.choices[0]), el("td", "", q.memo || ""));
+      tr.append(el("td", "", q.tag || ""), el("td", "", q.q), el("td", "quiz-list-answer", answerText(q)), el("td", "", q.memo || ""));
       tbody.append(tr);
     });
   }
 
+  // キー1・2で、いちばん下のまだ答えていない問に答える。
   document.addEventListener("keydown", (event) => {
     if (event.target && /INPUT|TEXTAREA|SELECT/.test(event.target.tagName)) return;
-    const box = document.getElementById("quiz-card");
-    if (event.key === "1" || event.key === "2") {
-      const button = box.querySelector(`.quiz-choice[data-key="${event.key}"]:not(:disabled)`);
-      if (button) button.click();
-    } else if (event.key === "Enter") {
-      const next = box.querySelector(".quiz-next");
-      if (next && document.activeElement !== next) next.click();
-    }
+    if (document.getElementById("quiz-detail").open) return;
+    if (event.key !== "1" && event.key !== "2") return;
+    const rows = stream.querySelectorAll(".quiz-choices:not([data-answered])");
+    const row = rows[rows.length - 1];
+    const button = row && row.querySelector(`.quiz-choice[data-key="${event.key}"]`);
+    if (button) button.click();
+  });
+
+  document.getElementById("quiz-detail-close").addEventListener("click", () => {
+    const dialog = document.getElementById("quiz-detail");
+    if (typeof dialog.close === "function") dialog.close();
+    else dialog.removeAttribute("open");
   });
 
   document.getElementById("quiz-reset").addEventListener("click", () => {
@@ -176,7 +206,8 @@
     counts = {};
     saveCounts();
     includeGraduated = false;
-    renderQuestion();
+    stream.textContent = "";
+    addQuestion();
   });
 
   Promise.all([
@@ -187,8 +218,8 @@
     examLinks = links || {};
     counts = loadCounts();
     renderList();
-    renderQuestion();
+    addQuestion();
   }).catch((error) => {
-    document.getElementById("quiz-card").textContent = "問題を読み込めませんでした：" + error;
+    stream.textContent = "問題を読み込めませんでした：" + error;
   });
 })();

@@ -43,6 +43,16 @@ class ToolsQuizTest(unittest.TestCase):
         self.assertNotIn("method:", engine)
         self.assertNotIn("api/", engine)
 
+    def test_quiz2_details_cover_every_question(self) -> None:
+        import re
+        page = (ROOT / "static/tools/quiz2.html").read_text(encoding="utf-8")
+        ids = set(re.findall(r"\{\s*id:\s*(\d+),", page))
+        details = json.loads((ROOT / "static/tools/details/quiz2.json").read_text(encoding="utf-8"))
+        self.assertEqual(set(details), ids)
+        for page_name in ("quiz2.html", "quiz3.html"):
+            html_text = (ROOT / "static/tools" / page_name).read_text(encoding="utf-8")
+            self.assertIn('fetch("details/quiz2.json")', html_text)
+
 
 if __name__ == "__main__":
     unittest.main()

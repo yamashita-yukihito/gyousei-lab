@@ -5,11 +5,11 @@
   <link rel="icon" type="image/svg+xml" href="../assets/favicons/lab.svg">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>憲法の判例：違憲か合憲か</title>
-  <link rel="stylesheet" href="quiz-engine.css?v=20261105-1">
+  <link rel="stylesheet" href="quiz-engine.css?v=20261105-2">
 </head>
 <body>
 <!-- scripts/tools_quiz/build.py が data/iken.json から書き出す。直接編集しない。 -->
-<main id="quiz" data-set="data/iken.json?v=20261105-1" data-store="toolsQuiz:iken:v1">
+<main id="quiz" data-set="data/iken.json?v=20261105-2" data-store="toolsQuiz:iken:v1">
   <a class="quiz-back" href="./">← 暗記クイズの一覧</a>
   <h1>憲法の判例：違憲か合憲か</h1>
   <p class="quiz-lead">憲法の判例を事案名だけで「違憲」か「合憲」かに分ける。過去問では、違憲の判例を合憲と言い換えた肢（またはその逆）が繰り返し出ている。理由づけ（審査基準）はカードで見るとして、ここでは結論だけを即答する。</p>
@@ -22,8 +22,6 @@
       <li>定数配分が違憲でも選挙は無効にしない（事情判決）。違憲なら配分規定全体が違憲。</li>
     </ul>
   </div>
-  <div class="quiz-bar"><span id="quiz-stats"></span><button type="button" id="quiz-reset">記録をリセット</button></div>
-  <div id="quiz-card" aria-live="polite"></div>
   <details class="quiz-all">
     <summary>答えの一覧（先に読んでから解いてよい）</summary>
     <div class="quiz-table-wrap"><table class="quiz-table">
@@ -31,7 +29,15 @@
       <tbody id="quiz-list"></tbody>
     </table></div>
   </details>
+  <div class="quiz-bar"><span id="quiz-stats"></span><button type="button" id="quiz-reset">記録をリセット</button></div>
+  <p class="quiz-keys">答えるとすぐ下に次の問題が出ます。キー 1・2 でも答えられます。</p>
+  <div id="quiz-stream" aria-live="polite"></div>
+  <dialog id="quiz-detail">
+    <h2 id="quiz-detail-title"></h2>
+    <div id="quiz-detail-body"></div>
+    <button type="button" id="quiz-detail-close">閉じる</button>
+  </dialog>
 </main>
-<script src="quiz-engine.js?v=20261105-1"></script>
+<script src="quiz-engine.js?v=20261105-2"></script>
 </body>
 </html>

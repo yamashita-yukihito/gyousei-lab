@@ -27,11 +27,22 @@
             padding: 10px 20px;
             margin: 5px;
         }
+        /* 詳細（2026-11-05に追加。判例の事案と結論の理由を短く出す。本文は details/quiz2.json） */
+        .detail-btn { font-size: 14px; padding: 6px 12px; margin-left: 12px; }
+        dialog.detail { max-width: min(560px, calc(100vw - 32px)); border: 1px solid #999; border-radius: 10px; padding: 16px; line-height: 1.7; }
+        dialog.detail h2 { font-size: 17px; margin: 0 0 8px; }
+        dialog.detail p { margin: 0 0 8px; }
+        dialog.detail .detail-answer { font-weight: bold; }
     </style>
 </head>
 <body>
     <h1>○×クイズ</h1>
     <div id="quiz-container"></div>
+    <dialog class="detail" id="detail-dialog">
+        <h2 id="detail-title"></h2>
+        <div id="detail-body"></div>
+        <button onclick="document.getElementById('detail-dialog').close()">閉じる</button>
+    </dialog>
     <script>
         // 問題リスト
         const questions = [
@@ -145,6 +156,7 @@ function getWeightedRandomQuestion() {
                 <small>正解: ${correctCount}回 / 不正解: ${incorrectCount}回</small><br>
                 <button onclick="checkAnswer(${question.id}, '${question.answer}', '○', this)">○</button>
                 <button onclick="checkAnswer(${question.id}, '${question.answer}', '×', this)">×</button>
+                ${DETAILS[question.id] ? `<button class="detail-btn" onclick="showDetail(${question.id})">詳細</button>` : ""}
                 <p class="result"></p>
             `;
             container.appendChild(questionDiv);
@@ -169,8 +181,31 @@ function getWeightedRandomQuestion() {
             showQuestion();
         }
 
-        // 初回の問題表示
-        showQuestion();
+        // 詳細（判例の事案と、結論の理由）。押すと答えも出る。
+        let DETAILS = {};
+        function showDetail(id) {
+            const q = questions.find((item) => item.id === id);
+            document.getElementById("detail-title").textContent = `[${q.category}] ${q.text}`;
+            const body = document.getElementById("detail-body");
+            body.textContent = "";
+            String(DETAILS[id]).split("\n").forEach((line) => {
+                const p = document.createElement("p");
+                p.textContent = line;
+                body.appendChild(p);
+            });
+            const answer = document.createElement("p");
+            answer.className = "detail-answer";
+            answer.textContent = "この問題の答え：" + q.answer;
+            body.appendChild(answer);
+            document.getElementById("detail-dialog").showModal();
+        }
+
+        // 初回の問題表示（詳細を読み終えてから。読めなくてもクイズは動かす）
+        fetch("details/quiz2.json")
+            .then((res) => res.json())
+            .then((data) => { DETAILS = data || {}; })
+            .catch(() => {})
+            .finally(showQuestion);
     </script>
 </body>
 </html>

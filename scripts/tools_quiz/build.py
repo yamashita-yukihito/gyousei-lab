@@ -16,7 +16,7 @@ from pathlib import Path
 
 APP = Path(__file__).resolve().parents[2]
 TOOLS = APP / "static" / "tools"
-VERSION = "20261105-1"
+VERSION = "20261105-2"
 REF = re.compile(r"^(平成|令和)(元|\d+)年問\d+")
 
 
@@ -67,8 +67,6 @@ def page(name: str, data: dict) -> str:
 {minimal}
     </ul>
   </div>
-  <div class="quiz-bar"><span id="quiz-stats"></span><button type="button" id="quiz-reset">記録をリセット</button></div>
-  <div id="quiz-card" aria-live="polite"></div>
   <details class="quiz-all">
     <summary>答えの一覧（先に読んでから解いてよい）</summary>
     <div class="quiz-table-wrap"><table class="quiz-table">
@@ -76,6 +74,14 @@ def page(name: str, data: dict) -> str:
       <tbody id="quiz-list"></tbody>
     </table></div>
   </details>
+  <div class="quiz-bar"><span id="quiz-stats"></span><button type="button" id="quiz-reset">記録をリセット</button></div>
+  <p class="quiz-keys">答えるとすぐ下に次の問題が出ます。キー 1・2 でも答えられます。</p>
+  <div id="quiz-stream" aria-live="polite"></div>
+  <dialog id="quiz-detail">
+    <h2 id="quiz-detail-title"></h2>
+    <div id="quiz-detail-body"></div>
+    <button type="button" id="quiz-detail-close">閉じる</button>
+  </dialog>
 </main>
 <script src="quiz-engine.js?v={VERSION}"></script>
 </body>

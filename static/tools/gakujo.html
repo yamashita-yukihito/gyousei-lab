@@ -5,11 +5,11 @@
   <link rel="icon" type="image/svg+xml" href="../assets/favicons/lab.svg">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>講学上の分類</title>
-  <link rel="stylesheet" href="quiz-engine.css?v=20261105-1">
+  <link rel="stylesheet" href="quiz-engine.css?v=20261105-2">
 </head>
 <body>
 <!-- scripts/tools_quiz/build.py が data/gakujo.json から書き出す。直接編集しない。 -->
-<main id="quiz" data-set="data/gakujo.json?v=20261105-1" data-store="toolsQuiz:gakujo:v1">
+<main id="quiz" data-set="data/gakujo.json?v=20261105-2" data-store="toolsQuiz:gakujo:v1">
   <a class="quiz-back" href="./">← 暗記クイズの一覧</a>
   <h1>講学上の分類</h1>
   <p class="quiz-lead">条文や書類の名前ではなく、中身で講学上の名前を当てる。20年で12問出ていて、聞かれるのは附款の名前（期限・条件・負担）、許可か特許か、条文の「取消し」が取消しか撤回か、認可にあたるか、の4つ。素材は運転免許が3回。</p>
@@ -21,8 +21,6 @@
       <li>理由が許可の時点にあれば取消し（さかのぼる）、許可の後に起きたことなら撤回（これから先だけ）。どちらも法律の根拠は要らない。</li>
     </ul>
   </div>
-  <div class="quiz-bar"><span id="quiz-stats"></span><button type="button" id="quiz-reset">記録をリセット</button></div>
-  <div id="quiz-card" aria-live="polite"></div>
   <details class="quiz-all">
     <summary>答えの一覧（先に読んでから解いてよい）</summary>
     <div class="quiz-table-wrap"><table class="quiz-table">
@@ -30,7 +28,15 @@
       <tbody id="quiz-list"></tbody>
     </table></div>
   </details>
+  <div class="quiz-bar"><span id="quiz-stats"></span><button type="button" id="quiz-reset">記録をリセット</button></div>
+  <p class="quiz-keys">答えるとすぐ下に次の問題が出ます。キー 1・2 でも答えられます。</p>
+  <div id="quiz-stream" aria-live="polite"></div>
+  <dialog id="quiz-detail">
+    <h2 id="quiz-detail-title"></h2>
+    <div id="quiz-detail-body"></div>
+    <button type="button" id="quiz-detail-close">閉じる</button>
+  </dialog>
 </main>
-<script src="quiz-engine.js?v=20261105-1"></script>
+<script src="quiz-engine.js?v=20261105-2"></script>
 </body>
 </html>

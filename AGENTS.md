@@ -184,7 +184,11 @@ LANから `http://192.168.10.102:8080/services/gyousei-lab/tools/quiz3.html` で
 問題の正本は `static/tools/data/<セット>.json`（`choices` の1つ目が正解、`refs` は exam-links.json にある問番号だけ）で、
 ページは `scripts/tools_quiz/build.py --write` で書き出す（画面は `quiz-engine.js`・`quiz-engine.css` の1か所だけ）。
 載せるのは20年分の過去問で問われたものだけにし、地方自治法・家族法・商法（問37以外）・一般知識は入れない（§5.2.3）。
-関係するカードの上部には、そのセットへの入口を出す（`static/app.js` の `QUIZ_SET_BY_CARD`）。前の作りかけの二択（`kenpo.html`・`minpo.html`・`gyosei.html`）は中身を移して一覧から外した。
+関係するカードの上部には、そのセットへの入口を出す（`static/app.js` の `QUIZ_SET_BY_CARD`）。
+**画面は quiz2.html と同じく、答えたらすぐ下に次の問題を足す**（2026-11-05に利用者が指示。「次へ」ボタンを置かない。数秒で1問のペースで解く）。
+数字・割合には意味の一言を添える（憲法の割合は選択肢に「3分の2以上（重い決定）」「4分の1以上（少数派の声）」「3分の1以上（会議の最低ライン）」「過半数（ふつうの決定）」、ほかの数字は `label` で答えのあとに出す）。
+判例の中身を知りたい問だけに `detail`（事案→理由→だからこの問題は）を書き、「詳細」ボタンのポップアップで出す。全部には付けない。
+利用者の quiz2.html・quiz3.html の「詳細」は `static/tools/details/quiz2.json`（問のIDごと、全63問）。カードで憲法の割合が出てくるときも、同じ意味の分け方を書き添える。前の作りかけの二択（`kenpo.html`・`minpo.html`・`gyosei.html`）は中身を移して一覧から外した。
 入口は `static/architecture.html` の「engineに載せない、独立した5ページ」に置いた。
 利用者の指示でタブへは並べない。
 

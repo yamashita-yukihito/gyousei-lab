@@ -5,25 +5,24 @@
   <link rel="icon" type="image/svg+xml" href="../assets/favicons/lab.svg">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>憲法の割合・人数</title>
-  <link rel="stylesheet" href="quiz-engine.css?v=20261105-1">
+  <link rel="stylesheet" href="quiz-engine.css?v=20261105-2">
 </head>
 <body>
 <!-- scripts/tools_quiz/build.py が data/kenpo-ratio.json から書き出す。直接編集しない。 -->
-<main id="quiz" data-set="data/kenpo-ratio.json?v=20261105-1" data-store="toolsQuiz:kenpo-ratio:v1">
+<main id="quiz" data-set="data/kenpo-ratio.json?v=20261105-2" data-store="toolsQuiz:kenpo-ratio:v1">
   <a class="quiz-back" href="./">← 暗記クイズの一覧</a>
   <h1>憲法の割合・人数</h1>
   <p class="quiz-lead">国会・内閣・裁判所の割合と人数を、まぎらわしい数字との二択で覚える。過去問で数字そのものを入れ替えた肢は少なく、誤りは「総議員か出席議員か」「誰が求めるか」「そもそも憲法に定めがあるか」に入っている。国会の日数（解散後40日以内の総選挙など）は出ていないので入れていない。</p>
   <div class="quiz-minimal">
     <strong>最低限の考え方</strong>
     <ul>
-      <li>2/3は「追い出す・隠す・覆す・変える」（除名・資格争訟・秘密会・再可決・憲法改正）。</li>
-      <li>総議員の2/3は憲法改正の発議だけ。ほかの2/3はすべて出席議員。</li>
-      <li>1/4と1/5は少数派の声（臨時会の要求・表決の記録）。1/3は会議の最低ライン（定足数）。</li>
+      <li>割合は「意味」で3つに分ける。2/3＝重い決定（追い出す・隠す・覆す・変える）、1/4と1/5＝少数派の声、1/3＝会議の最低ライン。ほかはふつうの決定で過半数。</li>
+      <li>重い決定の2/3：除名・資格争訟（追い出す）、秘密会（隠す）、再可決（覆す）、憲法改正の発議（変える）。</li>
+      <li>総議員の2/3は憲法改正の発議だけ（変えるのがいちばん重い）。ほかの2/3はすべて出席議員。</li>
+      <li>少数派の声：臨時会の要求が1/4、表決を会議録に残させる要求が1/5。緊急集会は内閣が求める。</li>
       <li>「全員一致」は憲法に書いていない。閣議は慣例、裁判官の懲戒免職はそもそも無い。</li>
     </ul>
   </div>
-  <div class="quiz-bar"><span id="quiz-stats"></span><button type="button" id="quiz-reset">記録をリセット</button></div>
-  <div id="quiz-card" aria-live="polite"></div>
   <details class="quiz-all">
     <summary>答えの一覧（先に読んでから解いてよい）</summary>
     <div class="quiz-table-wrap"><table class="quiz-table">
@@ -31,7 +30,15 @@
       <tbody id="quiz-list"></tbody>
     </table></div>
   </details>
+  <div class="quiz-bar"><span id="quiz-stats"></span><button type="button" id="quiz-reset">記録をリセット</button></div>
+  <p class="quiz-keys">答えるとすぐ下に次の問題が出ます。キー 1・2 でも答えられます。</p>
+  <div id="quiz-stream" aria-live="polite"></div>
+  <dialog id="quiz-detail">
+    <h2 id="quiz-detail-title"></h2>
+    <div id="quiz-detail-body"></div>
+    <button type="button" id="quiz-detail-close">閉じる</button>
+  </dialog>
 </main>
-<script src="quiz-engine.js?v=20261105-1"></script>
+<script src="quiz-engine.js?v=20261105-2"></script>
 </body>
 </html>
