@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "20261106-1";
+  const APP_VERSION = "20261106-2";
   const API = "api";
   const PAGE_SIZE = 250;
   const MASTERY_SCORE = 3;
@@ -1478,7 +1478,7 @@
     exists: "△ その制度に数字（期間・人数など）があるか無いかを覚えます。",
     skip: "× 数字ページでは今年は覚えない側に入れた数字です。このカードを解く分だけ押さえます。"
   };
-  let cardHints = { rules: new Map(), cards: {}, kinds: {}, words: [] };
+  let cardHints = { rules: new Map(), cards: {}, kinds: {}, words: [], hitokoto: {} };
 
   function parseSimpleRules(text) {
     const out = new Map();
@@ -1516,9 +1516,10 @@
     Promise.all([
       read("simple-rules/content.md", "text"),
       read("assets/card-hints.json", "json"),
-      read("technique/word-signals.json", "json")
-    ]).then(([rules, hints, signals]) => {
-      const next = { rules: new Map(), cards: {}, kinds: {}, words: [] };
+      read("technique/word-signals.json", "json"),
+      read("assets/card-hitokoto.json", "json")
+    ]).then(([rules, hints, signals, hitokoto]) => {
+      const next = { rules: new Map(), cards: {}, kinds: {}, words: [], hitokoto: (hitokoto && hitokoto.cards) || {} };
       if (rules) next.rules = parseSimpleRules(rules);
       if (hints) {
         next.cards = hints.cards || {};
@@ -1628,6 +1629,13 @@
       && (state.studyAnswered || $("study-show-answer").checked);
     const hint = visible ? cardHints.cards[studyCardId(item)] || {} : {};
     if (item) markStudyBrokenSpot(item, hint.break && hint.break.spot);
+    // ひとこと（assets/card-hitokoto.json、2026-11-06に利用者が依頼）：問題文のすぐ下に、ニュースや身近な場面で
+    // ピンとくる柔らかい一言を出す。答えが分かる文なので、この欄と同じく回答後か「解く前に答えを表示」のときだけ出す。
+    const hitokotoBox = $("study-hitokoto");
+    const hitokoto = visible ? cardHints.hitokoto[studyCardId(item)] : "";
+    hitokotoBox.hidden = !hitokoto;
+    if (hitokoto) hitokotoBox.replaceChildren(make("span", { className: "study-hitokoto-label" }, "ひとこと"), ...richTextNodes(hitokoto));
+    else hitokotoBox.replaceChildren();
     if (!visible) {
       box.hidden = true;
       return;

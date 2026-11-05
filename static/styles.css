@@ -1118,6 +1118,10 @@ footer { padding: 25px 18px 42px; color: var(--muted); text-align: center; font-
 @media (max-width: 640px) { .study-rating-buttons { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 /* カードの出題面に出す「この問題で使える常識・テクニック」 */
+/* ひとこと（2026-11-06）：問題文の下の柔らかい一言。装飾した語は途中で改行しない。 */
+.study-variant p.study-hitokoto { margin: 8px 0 0; padding: 5px 10px; border-radius: 8px; background: #eef4fb; font-size: 0.95em; line-height: 1.75; white-space: normal; }
+.study-hitokoto-label { display: inline-block; margin-right: 6px; padding: 0 7px; border: 1px solid currentColor; border-radius: 999px; color: #2c5a8a; font-size: 11px; font-weight: 700; line-height: 1.5; vertical-align: 1px; }
+.study-hitokoto .mk-strong, .study-hitokoto .mk-mark, .study-hitokoto .mk-warn { white-space: nowrap; }
 .study-hints { margin: 16px 0 0; padding: 13px 15px; border: 1px solid #c9dcd2; border-radius: 12px; background: #f4faf6; }
 .study-hints h3 { margin: 0 0 9px; color: var(--deep); font-size: 14px; font-weight: 900; }
 .study-hints ul { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
