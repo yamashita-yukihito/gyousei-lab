@@ -180,6 +180,11 @@ LANから `http://192.168.10.102:8080/services/gyousei-lab/tools/quiz3.html` で
 2026-11-05に、同じGitHubリポジトリ `yamashita-yukihito/quiz` の「行政書士」フォルダにあった残りのページ（全63問の `quiz2.html`、最初の版 `quiz.html`、
 数字の二択 `kenpo.html`・`minpo.html`・`gyosei.html`）も `static/tools/` へ写し、入口 `tools/index.html` を置いた（利用者の依頼）。
 写したときに変えたのはfaviconの1行だけ。Mac内のクローンは `~/vps-archive/openclaw-workspace/external/quiz/`。
+同じ日に、結論だけを二択で反復するセットを足した（憲法の割合・数字の二択・講学上の分類・行政手続法の義務／努力義務と聴聞／弁明・国家賠償法・憲法の違憲／合憲）。
+問題の正本は `static/tools/data/<セット>.json`（`choices` の1つ目が正解、`refs` は exam-links.json にある問番号だけ）で、
+ページは `scripts/tools_quiz/build.py --write` で書き出す（画面は `quiz-engine.js`・`quiz-engine.css` の1か所だけ）。
+載せるのは20年分の過去問で問われたものだけにし、地方自治法・家族法・商法（問37以外）・一般知識は入れない（§5.2.3）。
+関係するカードの上部には、そのセットへの入口を出す（`static/app.js` の `QUIZ_SET_BY_CARD`）。前の作りかけの二択（`kenpo.html`・`minpo.html`・`gyosei.html`）は中身を移して一覧から外した。
 入口は `static/architecture.html` の「engineに載せない、独立した5ページ」に置いた。
 利用者の指示でタブへは並べない。
 

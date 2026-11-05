@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "20261105-2";
+  const APP_VERSION = "20261105-3";
   const API = "api";
   const PAGE_SIZE = 250;
   const MASTERY_SCORE = 3;
@@ -1698,7 +1698,58 @@
     "gyo-litigation-document-evidence-interest-001"
   ]);
 
+  // 結論だけを二択で反復する暗記クイズのセット（static/tools/data/*.json）と、関係するカード（2026-11-05）。
+  // 回答前に出しても答えは割れない（セットの名前だけを出す）。カード正本とbundleには書かない。
+  const QUIZ_SETS = {
+    "kenpo-ratio": "憲法の割合・人数",
+    numbers: "数字の二択",
+    gakujo: "講学上の分類",
+    tetsuzuki: "行政手続法：義務か努力義務か・聴聞か弁明か",
+    kokubai: "国家賠償法：あたるか・誰が払うか",
+    iken: "憲法の判例：違憲か合憲か"
+  };
+  const QUIZ_SET_BY_CARD = {
+    "con-diet-autonomy-discipline-001": "kenpo-ratio",
+    "gyo-aia-review-period-001": "numbers",
+    "gyo-litigation-filing-period-001": "numbers",
+    "gyo-litigation-no-filing-period-001": "numbers",
+    "min-general-capacity-demand-001": "numbers",
+    "min-general-prescription-life-body-five-years-001": "numbers",
+    "min-property-stolen-goods-recovery-001": "numbers",
+    "min-general-disappearance-declaration-001": "numbers",
+    "gk-koseki-birth-notification-001": "numbers",
+    "gyo-act-incidental-terms-001": "gakujo",
+    "gyo-act-withdrawal-001": "gakujo",
+    "gyo-aps-review-criteria-001": "tetsuzuki",
+    "gyo-aps-disposition-standard-001": "tetsuzuki",
+    "gyo-aps-standard-period-001": "tetsuzuki",
+    "gyo-aps-third-party-hearing-001": "tetsuzuki",
+    "gyo-aps-hearing-classification-001": "tetsuzuki",
+    "gyo-aps-hearing-001": "tetsuzuki",
+    "gyo-aps-hearing-002": "tetsuzuki",
+    "gyo-aps-hearing-exception-001": "tetsuzuki",
+    "gyo-aps-hearing-file-access-001": "tetsuzuki",
+    "gyo-aps-hearing-report-001": "tetsuzuki",
+    "gyo-state-comp-public-official-liability-001": "kokubai",
+    "gyo-state-comp-public-facility-001": "kokubai",
+    "gyo-state-comp-facility-budget-001": "kokubai",
+    "gyo-state-comp-facility-use-related-001": "kokubai",
+    "gyo-state-comp-cost-bearer-001": "kokubai",
+    "gyo-state-comp-fire-liability-001": "kokubai",
+    "con-eq-family-name-001": "iken",
+    "con-due-process-standing-001": "iken",
+    "con-civil-servant-political-act-001": "iken"
+  };
+
   function renderMemorizeOnlyLink(item) {
+    const setName = QUIZ_SET_BY_CARD[studyCardId(item)];
+    if (setName) {
+      return make("a", {
+        className: "badge memorize-only",
+        href: "tools/" + setName + ".html",
+        title: "結論だけを二択で反復する暗記クイズ。記録はこの端末だけに残り、カードの回答履歴には入りません。"
+      }, "暗記クイズ：" + QUIZ_SETS[setName] + " →");
+    }
     if (!MEMORIZE_ONLY_CARD_IDS.has(studyCardId(item))) return null;
     return make("a", {
       className: "badge memorize-only",

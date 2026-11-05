@@ -24,6 +24,20 @@ class MemorizeOnlyLinkTest(unittest.TestCase):
         self.assertIn('href: "tools/"', app)
         self.assertTrue((ROOT / "static" / "tools" / "index.html").exists())
 
+    def test_quiz_set_links_point_to_existing_sets_and_cards(self) -> None:
+        app = (ROOT / "static" / "app.js").read_text(encoding="utf-8")
+        sets = re.search(r"const QUIZ_SETS = \{(.*?)\};", app, re.S).group(1)
+        set_names = set(re.findall(r'"?([a-z-]+)"?:\s*"', sets))
+        mapping = re.search(r"const QUIZ_SET_BY_CARD = \{(.*?)\};", app, re.S).group(1)
+        pairs = re.findall(r'"([^"]+)":\s*"([^"]+)"', mapping)
+        self.assertTrue(pairs)
+        cards = {c["id"] for c in json.loads((ROOT / "content" / "explanation_cards.json").read_text(encoding="utf-8"))["items"]}
+        for card_id, set_name in pairs:
+            self.assertIn(card_id, cards)
+            self.assertIn(set_name, set_names)
+            self.assertTrue((ROOT / "static" / "tools" / f"{set_name}.html").exists(), set_name)
+            self.assertTrue((ROOT / "static" / "tools" / "data" / f"{set_name}.json").exists(), set_name)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -106,7 +106,7 @@
         <article><strong><a href="gyosei-map/">科目別マップ</a></strong><span>科目の全体を1枚の木にした一覧。<a href="minpo-map/">民法</a>・<a href="gyosei-map/">行政法</a>・<a href="kenpo-map/">憲法</a>・<a href="shoho-map/">商法・会社法</a>・<a href="kiso-map/">基礎法学</a>・<a href="chishiki-map/">基礎知識</a>の6枚。「隠して思い出す」で見出しから中身を言えるか確かめる。全項目に優先度（重点／抑えめ／捨て候補）を付け、重点だけに絞れる。全カードがどこかの枝に結ばれ、枝ごとに未習得カードと演習D案の章へ飛べる。画面は gyosei-map/app.js を共用し、内容は各科目の content.md だけに持つ</span></article>
         <article><strong><a href="memorize-map/">暗記と思考の仕分け</a></strong><span>論点を「覚える」と「その場で考える」に分けた箇条書き。内容は content.md だけに持ち、追記はそのファイルを直す。暗記の項目から学習カードへ飛んで解ける</span></article>
         <article><strong><a href="card-video/">カード動画</a></strong><span>学習カードを答えを見せたまま「問題文と○×→やさしい言い換え（B）→理由と覚え方」の順に流す16:9の動画（Cは画面だけ）。全カードを科目→分野の順に26本へ分け、1本が終わると次の回へ進む。VOICEVOX（冥鳴ひまり）の読み上げとスライドから scripts/card_video/ が自動で作り、動画は実行時データ側に置いて nginx の media/card-video/ で配る。見ても回答記録は付かず、迷ったカードはアプリで解く</span></article>
-        <article><strong><a href="tools/">暗記クイズ</a></strong><span>2026年4月に作った暗記用のクイズ一式（元は GitHub の yamashita-yukihito/quiz）。中心は行政事件訴訟法の処分性・原告適格・狭義の訴えの利益で、ここは理解ではなく、どの事案が○でどの事案が×かを判例ごとに覚える方針。全部（quiz2.html、63問）と苦手だけ（quiz3.html）、数字の二択（憲法・民法、作りかけ）。記録はこの端末のlocalStorageだけ</span></article>
+        <article><strong><a href="tools/">暗記クイズ</a></strong><span>2026年4月に作った暗記用のクイズ一式（元は GitHub の yamashita-yukihito/quiz）。中心は行政事件訴訟法の処分性・原告適格・狭義の訴えの利益で、ここは理解ではなく、どの事案が○でどの事案が×かを判例ごとに覚える方針。全部（quiz2.html、63問）と苦手だけ（quiz3.html）。ほかに結論だけを二択で反復する6セット（憲法の割合・数字の二択・講学上の分類・行政手続法・国家賠償法・違憲か合憲か）を data/*.json から scripts/tools_quiz/build.py で書き出し、関係するカードの上部から入口を出す。記録はこの端末のlocalStorageだけ</span></article>
       </div>
     </section>
 
