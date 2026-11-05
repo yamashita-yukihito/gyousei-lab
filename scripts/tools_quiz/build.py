@@ -5,7 +5,7 @@
   /opt/homebrew/bin/python3.12 scripts/tools_quiz/build.py --write  … 検査して static/tools/<セット>.html を書く
 
 問題の正本は data/<セット>.json。choices の1つ目が正解（画面では左右をランダムに入れ替える）。
-news（任意）は問題文の下に出す「ニュースで言うと」の一言（100字以内。ニュースに詳しい人向けの平易な文で、答えが分かってもよい）。
+news（任意）は問題文の下に出す「ニュースで言うと」の一言（40字以内。ニュースに詳しい人がピンとくる短い一言。日付や「衆議院の首相指名」のような重い語を並べない。答えが分かってもよい）。
 refs は「令和4年問6」の形で、simple-rules/exam-links.json にある問番号だけを使う。
 画面の動きは quiz-engine.js / quiz-engine.css の1か所だけに持つ。変えたら VERSION を上げて書き出し直す。
 """
@@ -17,7 +17,7 @@ from pathlib import Path
 
 APP = Path(__file__).resolve().parents[2]
 TOOLS = APP / "static" / "tools"
-VERSION = "20261106-2"
+VERSION = "20261106-3"
 REF = re.compile(r"^(平成|令和)(元|\d+)年問\d+")
 
 
@@ -33,8 +33,8 @@ def check(name: str, data: dict, links: dict) -> list[str]:
             errors.append(f"{name}: id が無いか重複 {qid}")
         seen.add(qid)
         news = q.get("news")
-        if news is not None and (not isinstance(news, str) or not news.strip() or len(news) > 100):
-            errors.append(f"{name}:{qid} news は100字以内の文")
+        if news is not None and (not isinstance(news, str) or not news.strip() or len(news) > 40):
+            errors.append(f"{name}:{qid} news は40字以内の短い一言")
         if not q.get("q") or not q.get("memo"):
             errors.append(f"{name}:{qid} q か memo がない")
         ch = q.get("choices", [])
