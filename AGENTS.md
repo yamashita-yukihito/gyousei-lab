@@ -191,8 +191,8 @@ LANから `http://192.168.10.102:8080/services/gyousei-lab/tools/quiz3.html` で
 利用者の quiz2.html・quiz3.html の「詳細」は `static/tools/details/quiz2.json`（問のIDごと）。
 quiz2.html の58〜63番（複数の判例をまとめた問）は、判例1つずつに分けて `quiz99.html`（詳細は `details/quiz99.json`、記録のキーは `Q99`）へ移した（2026-11-05、利用者の依頼）。カードで憲法の割合が出てくるときも、同じ意味の分け方を書き添える。前の作りかけの二択（`kenpo.html`・`minpo.html`・`gyosei.html`）は中身を移して一覧から外した。
 どの暗記クイズも、URLに `?id=39`（エンジンのセットは `?id=kr-13`）を付けると最初にその問を出す。各問の左上のIDがそのリンク（`quiz.html` は問にIDが無いので対象外）。詳細に「令和3年問19」の形で過去問を書くと、`exam-links.json` から合格道場の問題ページへのリンクになる。
-入口は `static/architecture.html` の「engineに載せない、独立した5ページ」に置いた。
-利用者の指示でタブへは並べない。
+入口は `static/architecture.html` の「engineに載せない、独立した5ページ」と、メイン画面のタブ列のリンク「暗記クイズ」（`tools/`）。
+最初は利用者の指示でタブへ並べなかったが、2026-11-06に利用者の依頼でタブ列へリンクを足した。
 
 この範囲のカードでは、次のようにする。
 
