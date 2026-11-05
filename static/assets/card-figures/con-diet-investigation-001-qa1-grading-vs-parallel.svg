@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" role="img" aria-labelledby="t d">
+  <title id="t">国政調査権と裁判：採点のための調査は不可、別目的の並行調査は可</title>
+  <desc id="d">国会が判決の当否を採点・批判するための調査や、審理中の訴訟指揮を調べることは司法権の独立を害する。立法や行政監督という別の目的で同じ事実を調べる並行調査は許される。法的な拘束力がなくても、事実上の圧力で裁判官は萎縮する。</desc>
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; fill: #1d2a26; }
+    .h { font-size: 23px; font-weight: 800; fill: #183a34; }
+    .who { font-size: 20px; font-weight: 800; }
+    .b { font-size: 17px; font-weight: 700; }
+    .s { font-size: 15px; fill: #55635d; }
+    .ok { font-size: 19px; font-weight: 800; fill: #1f6b45; }
+    .ng { font-size: 19px; font-weight: 800; fill: #b23a2e; }
+  </style>
+  <rect width="640" height="500" fill="#ffffff"/>
+  <text class="h" x="320" y="38" text-anchor="middle">国会は「裁判の採点係」にはなれない</text>
+
+  <rect x="24" y="62" width="150" height="56" rx="12" fill="#eef4fb" stroke="#7fa6cc" stroke-width="2"/>
+  <text class="who" x="99" y="97" text-anchor="middle">国会（議院）</text>
+  <rect x="466" y="62" width="150" height="56" rx="12" fill="#f4f1fa" stroke="#a594c8" stroke-width="2"/>
+  <text class="who" x="541" y="97" text-anchor="middle">裁判所</text>
+  <path d="M182 90 L454 90" stroke="#7a8a84" stroke-width="3"/>
+  <path d="M446 80 L462 90 L446 100 Z" fill="#7a8a84"/>
+  <text class="s" x="318" y="80" text-anchor="middle">同じ事件を調べたい</text>
+
+  <rect x="24" y="138" width="592" height="150" rx="14" fill="#fdf1ef" stroke="#e0a49b" stroke-width="2"/>
+  <text class="ng" x="44" y="170">✕ ダメ：判決を採点するための調査</text>
+  <text class="b" x="44" y="202">・「この量刑は軽すぎる」と批判すること自体が目的</text>
+  <text class="s" x="64" y="226">→ 浦和事件（1949年）。最高裁が抗議した</text>
+  <text class="b" x="44" y="256">・審理中の裁判官の訴訟指揮を調べる</text>
+  <text class="s" x="64" y="278">→ 吹田黙祷事件（1953年）で批判された</text>
+
+  <rect x="24" y="304" width="592" height="114" rx="14" fill="#f2f8f4" stroke="#8fbfa3" stroke-width="2"/>
+  <text class="ok" x="44" y="336">○ OK：別の目的で、同じ事実を調べる（並行調査）</text>
+  <text class="b" x="44" y="368">・法律を直す・役所を監督するために調べる</text>
+  <text class="s" x="64" y="394">→ ロッキード事件や森友問題の証人喚問</text>
+
+  <text class="b" x="320" y="452" text-anchor="middle">命令する力がなくても、名指しの批判は</text>
+  <text class="b" x="320" y="478" text-anchor="middle">裁判官を萎縮させる（＝事実上の圧力）</text>
+</svg>
