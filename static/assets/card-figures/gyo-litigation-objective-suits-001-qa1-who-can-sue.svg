@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" role="img" aria-labelledby="t d">
+  <title id="t">民衆訴訟は誰が起こせるか</title>
+  <desc id="d">民衆訴訟は何人もではなく、法律が決めた資格の人だけが起こせる。住民訴訟は住民監査請求をした住民、選挙無効訴訟は選挙人と候補者、国民審査の無効訴訟は審査人と罷免を可とされた裁判官。取消訴訟は法律上の利益がある者。何人もは情報公開の開示請求の言葉。</desc>
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; fill: #1d2a26; }
+    .h { font-size: 22px; font-weight: 800; fill: #183a34; }
+    .b { font-size: 17px; font-weight: 700; }
+    .s { font-size: 14px; fill: #55635d; }
+    .r { font-size: 17px; font-weight: 800; fill: #b23a2e; }
+  </style>
+  <rect width="640" height="430" fill="#ffffff"/>
+  <text class="h" x="320" y="34" text-anchor="middle">民衆訴訟は「法律が決めた資格の人」だけ（42条）</text>
+
+  <rect x="30" y="54" width="580" height="64" rx="12" fill="#eef4fb" stroke="#7fa6cc" stroke-width="2"/>
+  <text class="b" x="50" y="80">住民訴訟</text>
+  <text class="s" x="50" y="102">地方自治法242条の2</text>
+  <text class="r" x="250" y="80">その自治体の住民</text>
+  <text class="s" x="250" y="102">しかも先に住民監査請求をした人だけ</text>
+
+  <rect x="30" y="128" width="580" height="64" rx="12" fill="#eef4fb" stroke="#7fa6cc" stroke-width="2"/>
+  <text class="b" x="50" y="154">選挙の効力の訴訟</text>
+  <text class="s" x="50" y="176">公職選挙法203条・204条</text>
+  <text class="r" x="250" y="154">選挙人・公職の候補者</text>
+  <text class="s" x="250" y="176">一票の格差の定数訴訟もこれ</text>
+
+  <rect x="30" y="202" width="580" height="64" rx="12" fill="#eef4fb" stroke="#7fa6cc" stroke-width="2"/>
+  <text class="b" x="50" y="228">国民審査の無効訴訟</text>
+  <text class="s" x="50" y="250">最高裁判所裁判官国民審査法36条</text>
+  <text class="r" x="250" y="228">審査人・罷免を可とされた裁判官</text>
+
+  <rect x="30" y="284" width="580" height="56" rx="12" fill="#f6f7f6" stroke="#b9c4bf" stroke-width="2"/>
+  <text class="b" x="50" y="310">くらべる：取消訴訟（主観訴訟）</text>
+  <text class="s" x="50" y="330">自分の「法律上の利益」がある者（9条）</text>
+
+  <rect x="30" y="352" width="580" height="60" rx="12" fill="#fdf1ef" stroke="#e0a49b" stroke-width="2"/>
+  <text class="b" x="50" y="378">「何人も」が出てくるのは別の制度</text>
+  <text class="s" x="50" y="400">情報公開法3条の開示請求（誰でも請求できる）</text>
+</svg>
