@@ -1,6 +1,6 @@
-:root { --bg: #f7f8f6; --card: #ffffff; --ink: #1d2a26; --muted: #5b6763; --line: #d9dfdb; --accent: #1f6b5a; --ok: #1f6b45; --ok-bg: #e6f3ea; --ng: #a33a2c; --ng-bg: #fbeae7; --memo: #fdf7e6; }
+:root { --news: #eef4fb; --news-ink: #2c5a8a; --bg: #f7f8f6; --card: #ffffff; --ink: #1d2a26; --muted: #5b6763; --line: #d9dfdb; --accent: #1f6b5a; --ok: #1f6b45; --ok-bg: #e6f3ea; --ng: #a33a2c; --ng-bg: #fbeae7; --memo: #fdf7e6; }
 @media (prefers-color-scheme: dark) {
-  :root { --bg: #141917; --card: #1c2320; --ink: #e6ece9; --muted: #a2afaa; --line: #33403b; --accent: #7fd1b9; --ok: #8fd6a9; --ok-bg: #1f3329; --ng: #f0a093; --ng-bg: #3a2420; --memo: #2e2a1c; }
+  :root { --bg: #141917; --card: #1c2320; --ink: #e6ece9; --muted: #a2afaa; --line: #33403b; --accent: #7fd1b9; --ok: #8fd6a9; --ok-bg: #1f3329; --ng: #f0a093; --ng-bg: #3a2420; --memo: #2e2a1c; --news: #1b2733; --news-ink: #9cc4ec; }
 }
 body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Hiragino Sans", "Noto Sans JP", sans-serif; line-height: 1.7; }
 main { max-width: 760px; margin: 0 auto; padding: 20px 16px 48px; }
@@ -22,6 +22,8 @@ h1 { font-size: 21px; margin: 8px 0 4px; }
 .quiz-id:hover { text-decoration: underline; }
 .quiz-tag { background: var(--bg); border: 1px solid var(--line); border-radius: 999px; padding: 0 8px; }
 .quiz-prompt { font-size: 17px; font-weight: 700; margin: 4px 0 8px; }
+.quiz-news { background: var(--news); border-radius: 8px; padding: 5px 10px; margin: 0 0 8px; font-size: 14px; }
+.quiz-news-label { display: inline-block; color: var(--news-ink); font-size: 11px; font-weight: 700; border: 1px solid currentColor; border-radius: 999px; padding: 0 7px; margin-right: 6px; line-height: 1.5; }
 .quiz-choices { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .quiz-choice { font: inherit; font-size: 15px; padding: 10px 8px; border-radius: 10px; border: 2px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; }
 .quiz-choice:hover:not(:disabled) { border-color: var(--accent); }

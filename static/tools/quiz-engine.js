@@ -3,6 +3,7 @@
 // 出し方は quiz2.html と同じ：答えたらその場で正誤を出し、次の問題をすぐ下に足す（「次へ」は押さない。数秒で1問のペース）。
 // 間違えた問を多めに出し、正解が不正解より3回多くなった問は出さない（卒業）。
 // URLの ?id= で、最初に出す問を指定できる（各問の左上のIDがそのリンク）。
+// 問に news があれば、問題文のすぐ下に「ニュースで言うと」の一言を出す（2026-11-06、利用者の依頼。ニュースに詳しい人がピンとくる平易な一言で、答えが分かってもよい）。
 // 問に detail があれば「詳細」ボタンを出し、事案と結論の理由をポップアップで見せる。
 // 記録はこの端末の localStorage だけ。サーバーへは何も書かない（学習カードの回答履歴・期日を動かさない）。
 (function () {
@@ -142,6 +143,11 @@
     head.append(left);
     head.append(el("span", "quiz-count", `正解${c.ok}／不正解${c.ng}`));
     item.append(head, el("p", "quiz-prompt", q.q));
+    if (q.news) {
+      const news = el("p", "quiz-news");
+      news.append(el("span", "quiz-news-label", "ニュースで言うと"), document.createTextNode(q.news));
+      item.append(news);
+    }
     const choices = q.choices.map((text, index) => ({ text, correct: index === 0 }));
     if (!q.fixedOrder && Math.random() < 0.5) choices.reverse();
     const row = el("div", "quiz-choices");
