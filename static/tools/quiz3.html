@@ -147,6 +147,14 @@ function getWeightedRandomQuestion() {
             document.getElementById("detail-dialog").showModal();
         }
 
+        // ポップアップの外側（背景）をクリック・タップしても閉じる。中の余白を押したときは閉じない。
+        document.getElementById("detail-dialog").addEventListener("click", (event) => {
+            const dialog = event.currentTarget;
+            const rect = dialog.getBoundingClientRect();
+            const inside = event.clientX >= rect.left && event.clientX <= rect.right && event.clientY >= rect.top && event.clientY <= rect.bottom;
+            if (!inside) dialog.close();
+        });
+
         // 初回の問題表示（詳細を読み終えてから。読めなくてもクイズは動かす）
         fetch("details/quiz2.json")
             .then((res) => res.json())

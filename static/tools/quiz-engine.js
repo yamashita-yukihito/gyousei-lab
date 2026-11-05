@@ -201,6 +201,15 @@
     else dialog.removeAttribute("open");
   });
 
+  // ポップアップの外側（背景）をクリック・タップしても閉じる（2026-11-05）。
+  // 中の余白を押したときは閉じないよう、ダイアログの枠の外かどうかで判定する。
+  document.getElementById("quiz-detail").addEventListener("click", (event) => {
+    const dialog = event.currentTarget;
+    const rect = dialog.getBoundingClientRect();
+    const inside = event.clientX >= rect.left && event.clientX <= rect.right && event.clientY >= rect.top && event.clientY <= rect.bottom;
+    if (!inside && typeof dialog.close === "function") dialog.close();
+  });
+
   document.getElementById("quiz-reset").addEventListener("click", () => {
     if (!window.confirm("このセットの正解・不正解の回数を消します。よいですか？")) return;
     counts = {};
