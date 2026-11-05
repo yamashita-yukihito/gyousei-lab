@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 630" role="img" aria-labelledby="t d">
+  <title id="t">違法なら無効で間違える過去問</title>
+  <desc id="d">違法なら無効と考えると間違える過去問の5つの型。①「違法な契約は無効」？：随意契約の制限に違反した契約（平成24年問9○・平成29年問24×）無許可の肉屋との売買（平成30年問9×・令和5年問9○）→正しくは私法上の契約は原則有効、取引の相手を守るため、（最判昭62.5.19・最判昭35.3.18）。②「ルール違反の処分は無効」？：処分基準に反する処分（令和6年問9×）負担に違反した許可（令和7年問10×）議会が承認しない専決処分（令和7年問23×）→正しくは処分基準違反は違法でも取消しどまり、負担違反は撤回の理由になるだけ、不承認でも専決処分の効力は残る。③「前提が崩れたら無効」？：解職の投票が後で無効になったとき、それまでに後任の長がした処分（令和5年問8イ○）→正しくは当然には無効にならない、相手方や住民の信頼を守る。④「違法は後から直らない」？：瑕疵の治癒（令和7年問8肢5×）違法行為の転換（令和5年問8ア×）→正しくは後の事情で治ることも、別の処分、として扱うこともある、※理由の提示の不備は裁決で治らない、（令和5年問8オ○）。⑤「無効なら何でもできる」？：取消訴訟は出せない（平成30年問10×）審査請求に期間なし（同×）執行停止できない（令和4年問19×）無効確認訴訟でしか言えない（平成19年問18×）→正しくは期間内なら取消訴訟も出せる、審査請求は3か月の期間がある、執行停止は準用される（38条3項）、民事訴訟の中でも主張できる。逆向きに、課税処分は明白でなくても無効になりうる。違法なら初めから無効が正しいのは委任命令。</desc>
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; fill: #1d2a26; }
+    .h { font-size: 19px; font-weight: 800; fill: #183a34; }
+    .b { font-size: 14px; font-weight: 800; fill: #183a34; }
+    .t { font-size: 13px; }
+    .s { font-size: 12px; fill: #3c4a45; }
+    .sub { font-size: 13px; font-weight: 800; fill: #a33a2c; }
+    .ok { font-size: 12px; fill: #1f5b3f; }
+  </style>
+
+  <rect x="0" y="0" width="720" height="630" fill="#ffffff"/>
+  <text class="h" x="20" y="34">「違法なら無効」で間違える過去問の5つの型</text>
+  <text class="b" x="30" y="80">ひっかけの型</text>
+  <text class="b" x="200" y="80">過去問（肢の正誤）</text>
+  <text class="b" x="480" y="80">正しくは</text>
+  <rect x="20" y="96" width="680" height="90" rx="8" fill="#fdf1ef" stroke="#d2d6d2"/>
+  <text class="sub" x="30" y="120">①「違法な契約は</text>
+  <text class="sub" x="30" y="138">　無効」？</text>
+  <text class="s" x="200" y="120">随意契約の制限に違反した契約</text>
+  <text class="s" x="200" y="138">（平成24年問9○・平成29年問24×）</text>
+  <text class="s" x="200" y="156">無許可の肉屋との売買</text>
+  <text class="s" x="200" y="174">（平成30年問9×・令和5年問9○）</text>
+  <text class="ok" x="480" y="120">私法上の契約は原則有効</text>
+  <text class="ok" x="480" y="138">取引の相手を守るため</text>
+  <text class="ok" x="480" y="156">（最判昭62.5.19・最判昭35.3.18）</text>
+  <rect x="20" y="194" width="680" height="72" rx="8" fill="#f3f1fb" stroke="#d2d6d2"/>
+  <text class="sub" x="30" y="218">②「ルール違反の</text>
+  <text class="sub" x="30" y="236">　処分は無効」？</text>
+  <text class="s" x="200" y="218">処分基準に反する処分（令和6年問9×）</text>
+  <text class="s" x="200" y="236">負担に違反した許可（令和7年問10×）</text>
+  <text class="s" x="200" y="254">議会が承認しない専決処分（令和7年問23×）</text>
+  <text class="ok" x="480" y="218">基準違反は違法でも取消しどまり</text>
+  <text class="ok" x="480" y="236">負担違反は撤回の理由になるだけ</text>
+  <text class="ok" x="480" y="254">不承認でも専決処分の効力は残る</text>
+  <rect x="20" y="274" width="680" height="72" rx="8" fill="#eaf2fb" stroke="#d2d6d2"/>
+  <text class="sub" x="30" y="298">③「前提が崩れたら</text>
+  <text class="sub" x="30" y="316">　無効」？</text>
+  <text class="s" x="200" y="298">解職の投票が後で無効になったとき、</text>
+  <text class="s" x="200" y="316">それまでに後任の長がした処分</text>
+  <text class="s" x="200" y="334">（令和5年問8イ○）</text>
+  <text class="ok" x="480" y="298">当然には無効にならない</text>
+  <text class="ok" x="480" y="316">相手方や住民の信頼を守る</text>
+  <rect x="20" y="354" width="680" height="90" rx="8" fill="#fdf7e6" stroke="#d2d6d2"/>
+  <text class="sub" x="30" y="378">④「違法は後から</text>
+  <text class="sub" x="30" y="396">　直らない」？</text>
+  <text class="s" x="200" y="378">瑕疵の治癒（令和7年問8肢5×）</text>
+  <text class="s" x="200" y="396">違法行為の転換（令和5年問8ア×）</text>
+  <text class="ok" x="480" y="378">後の事情で治ることも、別の処分</text>
+  <text class="ok" x="480" y="396">として扱うこともある</text>
+  <text class="ok" x="480" y="414">※理由の提示の不備は裁決で治らない</text>
+  <text class="ok" x="480" y="432">（令和5年問8オ○）</text>
+  <rect x="20" y="452" width="680" height="90" rx="8" fill="#eef6f1" stroke="#d2d6d2"/>
+  <text class="sub" x="30" y="476">⑤「無効なら</text>
+  <text class="sub" x="30" y="494">　何でもできる」？</text>
+  <text class="s" x="200" y="476">取消訴訟は出せない（平成30年問10×）</text>
+  <text class="s" x="200" y="494">審査請求に期間なし（同×）</text>
+  <text class="s" x="200" y="512">執行停止できない（令和4年問19×）</text>
+  <text class="s" x="200" y="530">無効確認訴訟だけ（平成19年問18×）</text>
+  <text class="ok" x="480" y="476">期間内なら取消訴訟も出せる</text>
+  <text class="ok" x="480" y="494">審査請求は3か月の期間がある</text>
+  <text class="ok" x="480" y="512">執行停止は準用される（38条3項）</text>
+  <text class="ok" x="480" y="530">民事訴訟の中でも主張できる</text>
+  <rect x="20" y="550" width="680" height="64" rx="8" fill="#f6f6f4" stroke="#c9ccc8"/>
+  <text class="b" x="34" y="574">逆向きのひっかけも出る</text>
+  <text class="s" x="34" y="594">「明白でなければ必ず有効」も×：課税処分は明白でなくても無効になりうる（令和2年問9肢3×、最判昭48.4.26）</text>
+  <text class="s" x="34" y="610">「違法なら初めから無効」が正しいのは委任命令のほう（令和6年問9肢3は、取消しまで有効として×）</text>
+</svg>
