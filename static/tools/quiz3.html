@@ -34,6 +34,7 @@
         dialog.detail h2 { font-size: 17px; margin: 0 0 8px; }
         dialog.detail p { margin: 0 0 8px; }
         dialog.detail .detail-answer { font-weight: bold; }
+        #quiz-container { padding-bottom: 70vh; }
     </style>
 </head>
 <body>
@@ -93,6 +94,15 @@ function getWeightedRandomQuestion() {
 }
 
         // クイズ表示
+        // 答えて次の問が足されたら、その問を画面の上から3割くらいの所まで送る。下に余白を置いて、
+        // 最後の問でも上へ寄せられるようにする（2026-11-06、利用者の依頼。問がずっと画面の下の端に出て読みにくかった）。
+        let shownCount = 0;
+        function placeNext(node) {
+            shownCount += 1;
+            if (shownCount < 2) return;
+            const top = node.getBoundingClientRect().top + window.scrollY - window.innerHeight * 0.3;
+            window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+        }
         function showQuestion(forced) {
             const question = forced || getWeightedRandomQuestion();
             const { correctCount, incorrectCount } = getCounts(question.id);
@@ -108,6 +118,7 @@ function getWeightedRandomQuestion() {
                 <p class="result"></p>
             `;
             container.appendChild(questionDiv);
+            placeNext(questionDiv);
         }
 
         // 回答チェック

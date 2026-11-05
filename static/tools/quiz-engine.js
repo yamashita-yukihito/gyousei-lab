@@ -168,7 +168,12 @@
     }
     stream.append(item);
     while (stream.children.length > KEEP) stream.firstElementChild.remove();
-    item.scrollIntoView({ block: "nearest" });
+    // 答えて足された問は、画面の上から3割くらいの所まで送る（下の端に出続けると読みにくい。2026-11-06、利用者の依頼）。
+    // 最後の問でも上へ寄せられるよう、CSSで #quiz-stream の下に余白を置いている。最初の1問は動かさない。
+    if (stream.children.length > 1) {
+      const top = item.getBoundingClientRect().top + window.scrollY - window.innerHeight * 0.3;
+      window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+    }
   }
 
   function answer(q, choice, row, item) {
