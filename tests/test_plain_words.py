@@ -1,6 +1,6 @@
 """読みのたすけ（static/assets/plain-words.js・plain-words.json）の検査（2026-11-06）。
 
-- 難しい語（terms）は回答前から出す。語の意味だけを書き、○×の手がかり（「誤り」「正しい」など）は書かない。
+- 難しい語（terms）は回答前から出す。利用者は答えを先に表示して解くので、言い換えに答えの手がかりが入ってもよい（2026-11-06）。
 - 過去問で狙われる言い回し（patterns）は回答後だけ出す。各ページが回答済みの目印 data-pw-answered を付ける。
 - 共通JSは1本。ラボ全体（カード・演習D案・マップ・常識・テクニック・暗記クイズほか）が読む。
 """
@@ -42,11 +42,6 @@ class PlainWordsTest(unittest.TestCase):
                     self.assertNotIn(word, words_in_kind, (kind, word))
                     words_in_kind.add(word)
             seen[kind] = str(len(words_in_kind))
-
-    def test_terms_do_not_give_away_answers(self) -> None:
-        # 語の言い換えは回答前に出るので、○×や正誤の言葉を入れない。
-        for entry in DICT["terms"]:
-            self.assertIsNone(re.search(r"[○×]|誤り|正しい|ひっかけ|入れ替え", entry["plain"]), entry["w"])
 
     def test_every_page_loads_the_script_once(self) -> None:
         for page in PAGES:
