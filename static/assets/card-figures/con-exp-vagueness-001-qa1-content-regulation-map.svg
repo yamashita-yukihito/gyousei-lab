@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" role="img" aria-labelledby="t d">
+  <title id="t">表現規制の分け方と審査の厳しさ</title>
+  <desc id="d">表現規制は、メッセージを理由にする内容規制と、メッセージに関係しない内容中立規制に分かれる。内容規制は原則として厳格に審査するが、営利的表現や人種的憎悪をあおる表現のような価値の低い表現は、通常の内容規制より緩やかに審査されるという考え方がある。内容中立規制も内容規制より緩やかに審査される。</desc>
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; fill: #1d2a26; }
+    .h { font-size: 22px; font-weight: 800; fill: #183a34; }
+    .b { font-size: 17px; font-weight: 700; }
+    .s { font-size: 14px; fill: #55635d; }
+    .r { font-size: 15px; font-weight: 800; fill: #b23a2e; }
+    .u { font-size: 15px; font-weight: 800; fill: #2c5a8a; }
+  </style>
+  <rect width="640" height="430" fill="#ffffff"/>
+  <text class="h" x="320" y="34" text-anchor="middle">表現規制の分け方（令和2年問4の肢1〜3）</text>
+
+  <rect x="20" y="54" width="340" height="300" rx="14" fill="#fdf9f3" stroke="#d9c49b" stroke-width="2"/>
+  <text class="b" x="40" y="82">内容規制（メッセージが理由）</text>
+
+  <rect x="36" y="96" width="308" height="104" rx="12" fill="#fdf1ef" stroke="#e0a49b" stroke-width="2"/>
+  <text class="b" x="50" y="122">ふつうの内容規制（肢1）</text>
+  <text class="s" x="50" y="146">政府転覆の煽動文書の禁止</text>
+  <text class="s" x="50" y="166">国家機密の公表の禁止</text>
+  <text class="r" x="50" y="190">→ 原則、厳格に審査</text>
+
+  <rect x="36" y="212" width="308" height="128" rx="12" fill="#fff8e6" stroke="#e3c46b" stroke-width="2"/>
+  <text class="b" x="50" y="238">価値の低い表現（肢2・○）</text>
+  <text class="s" x="50" y="262">営利的表現（広告）</text>
+  <text class="s" x="50" y="282">人種的憎悪をあおる表現</text>
+  <text class="s" x="50" y="302">（わいせつ・名誉毀損も同じ枠）</text>
+  <text class="u" x="50" y="328">→ ふつうの内容規制より緩やか</text>
+
+  <rect x="374" y="54" width="246" height="300" rx="14" fill="#eef4fb" stroke="#7fa6cc" stroke-width="2"/>
+  <text class="b" x="390" y="82">内容中立規制（肢3）</text>
+  <text class="s" x="390" y="106">メッセージと関係なく</text>
+  <text class="s" x="390" y="126">時・場所・方法を規制</text>
+  <text class="s" x="390" y="166">学校近くの騒音の制限</text>
+  <text class="s" x="390" y="186">一定の選挙運動の制限</text>
+  <text class="u" x="390" y="226">→ 内容規制より緩やか</text>
+
+  <rect x="20" y="368" width="600" height="46" rx="12" fill="#f6f7f6" stroke="#b9c4bf" stroke-width="2"/>
+  <text class="b" x="320" y="397" text-anchor="middle">「何を言ったか」で縛るほど厳しく見る。例外が低価値表現</text>
+</svg>
