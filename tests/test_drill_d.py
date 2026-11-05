@@ -67,6 +67,14 @@ class DrillDPagesTest(unittest.TestCase):
         self.assertIn("button.addEventListener('click', goHome)", app)
         self.assertNotIn("addEventListener('click', renderHome)", app)
 
+    def test_memorize_only_chapter_hides_reasons(self) -> None:
+        # §5.1：処分性・原告適格・訴えの利益は判例の結論を覚えるだけ。理由の欄を画面に出さない（2026-11-05）。
+        app = (STATIC / "minpo-d" / "app.js").read_text(encoding="utf-8")
+        self.assertIn("if (!chapter.memorizeOnly) {", app)
+        data = json.loads((STATIC / "gyosei-d" / "chapters.json").read_text(encoding="utf-8"))
+        flagged = [c["id"] for c in data["chapters"] if c.get("memorizeOnly")]
+        self.assertEqual(flagged, ["suit-gate"])
+
     def test_chapters_follow_the_d_rules(self) -> None:
         cards = {
             c["id"]

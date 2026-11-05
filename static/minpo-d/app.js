@@ -541,17 +541,21 @@ function renderExplanation(chapter, question, reading, answered) {
   });
   box.appendChild(flow);
 
-  const reasons = el('div', 'reason-grid');
-  const protectedSide = el('article');
-  protectedSide.append(el('h3', '', '誰を守る？'), rich('p', '', aliasText(`${ex.protectWho}。${ex.why}`, chapter)));
-  const opposite = el('article');
-  opposite.append(el('h3', '', '反対の結論だと何が困る？'), rich('p', '', aliasText(ex.ifOpposite, chapter)));
-  reasons.append(protectedSide, opposite);
-  box.appendChild(reasons);
+  // 暗記で通す章（memorizeOnly。処分性・原告適格・訴えの利益）では、理由の欄を出さない。
+  // AGENTS.md §5.1：この範囲は判例の結論を事案ごとに覚えるだけにする（2026-11-05、利用者の依頼）。
+  if (!chapter.memorizeOnly) {
+    const reasons = el('div', 'reason-grid');
+    const protectedSide = el('article');
+    protectedSide.append(el('h3', '', '誰を守る？'), rich('p', '', aliasText(`${ex.protectWho}。${ex.why}`, chapter)));
+    const opposite = el('article');
+    opposite.append(el('h3', '', '反対の結論だと何が困る？'), rich('p', '', aliasText(ex.ifOpposite, chapter)));
+    reasons.append(protectedSide, opposite);
+    box.appendChild(reasons);
 
-  const sense = el('section', 'sense-box');
-  sense.append(el('h3', '', '法律家の常識へ補正'), rich('p', '', aliasText(ex.legalSense, chapter)));
-  box.appendChild(sense);
+    const sense = el('section', 'sense-box');
+    sense.append(el('h3', '', '法律家の常識へ補正'), rich('p', '', aliasText(ex.legalSense, chapter)));
+    box.appendChild(sense);
+  }
   box.appendChild(renderDiagramFigure(chapter, question, true));
 
   const deep = el('details', 'deep-details');
