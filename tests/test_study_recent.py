@@ -1,7 +1,7 @@
 """学習画面の絞り込み「最近解いたカード」の決まりを固定する（2026-11-06に利用者が依頼）。
 
 寝る前に、その日に解いたカードを見直すためのもの。直近◯時間（既定24、数字で変えられる）に
-1回でも回答したカードを、習得済み・「絶対覚えた」も含めて出す。
+1回でも回答したカードを出す。卒業済みを外すかは出題範囲で選ぶ。
 """
 import re
 import unittest
@@ -25,11 +25,13 @@ class StudyRecentTest(unittest.TestCase):
         body = body[:body.index("}")]
         self.assertIn("lastAnsweredAt", body)
 
-    def test_scope_does_not_hide_graduated_cards(self):
-        # その日に解いたものを全部見直すので、出題範囲（おまかせ）で習得済みを外さない。
+    def test_scope_still_applies(self):
+        # 出題範囲と重ねる（2026-11-06に利用者が依頼）。おまかせなら卒業済みを外し、全問題なら全部出す。
         body = APP[APP.index("function studyScopePool"):]
-        self.assertLess(body.index("if (studyRecentOn()) return cards;"), body.index("const scope"))
-        self.assertIn("weakness || picked || studyRecentOn()", APP)
+        body = body[:body.index("\n  }\n")]
+        self.assertNotIn("studyRecentOn", body)
+        self.assertIn("weakness || picked;", APP)
+        self.assertIn("disabled = studyEasyOn() || studyRecentOn();", APP)
 
     def test_mode_off_on_reload_but_hours_remembered(self):
         self.assertLess(APP.index('$("study-recent").value = "off";'), APP.index('$("study-recent").addEventListener'))

@@ -28,7 +28,10 @@ class EasyReadTest(unittest.TestCase):
         self.assertLess(APP.index('$("study-easy").value = "off";'), APP.index('$("study-easy").addEventListener'))
 
     def test_not_combined_with_today_queue(self):
-        self.assertIn("""querySelector('option[value="today"]').disabled = on""", APP)
+        # 「最近解いたカード」と共通の関数で「今日の学習」を選べなくする（2026-11-06）。
+        self.assertIn("""querySelector('option[value="today"]').disabled = studyEasyOn() || studyRecentOn();""", APP)
+        body = APP[APP.index("function syncStudyEasyControls"):]
+        self.assertIn("syncTodayScopeOption();", body[:body.index("\n  }\n")])
 
     def test_related_card_link_clears_the_filter(self):
         body = APP[APP.index("function openRelatedStudyCard"):]

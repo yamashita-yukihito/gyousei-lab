@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "20261106-9";
+  const APP_VERSION = "20261106-10";
   const API = "api";
   const PAGE_SIZE = 250;
   const MASTERY_SCORE = 3;
@@ -776,7 +776,7 @@
     const weakness = isWeaknessStudyView();
     const rapid = isRapidStudyView();
     const picked = isPickedStudyView();
-    $("study-scope").disabled = weakness || picked || studyRecentOn();
+    $("study-scope").disabled = weakness || picked;
     $("study-set-field").hidden = !rapid;
     $("study-key-hint").hidden = !rapid;
     $("panel-study").classList.toggle("rapid-view", rapid);
@@ -987,7 +987,7 @@
   // このモードの間は選べないようにし、選んでいたら「おまかせ」へ移す（回答は同じように期日へ反映される）。
   function syncStudyEasyControls() {
     const on = studyEasyOn();
-    $("study-scope").querySelector('option[value="today"]').disabled = on;
+    syncTodayScopeOption();
     if (on && $("study-scope").value === "today") {
       $("study-scope").value = "review";
       $("study-pace-row").hidden = true;
@@ -1002,8 +1002,9 @@
 
   // 「最近解いたカード」（2026-11-06に利用者が依頼）。寝る前に、その日に解いたカードをもう一度回すため。
   // 直近◯時間（既定24、数字で変えられる）に1回でも回答したカードだけを出す。「答えを見る」だけのカードは回答の記録が無いので入らない。
-  // 時刻は回答の記録の lastAnsweredAt（未送信の回答も含む）。その日に解いたものを全部見直すので、
-  // 習得済み・「絶対覚えた」も外さず、出題範囲（おまかせ／全問題など）は使わない。
+  // 時刻は回答の記録の lastAnsweredAt（未送信の回答も含む）。
+  // 出題範囲とは重ねる（2026-11-06に利用者が依頼）：おまかせ＝卒業済みを外す、全問題＝全部、卒業済みだけ＝卒業済みだけ。
+  // 「今日の学習」はサーバーが組んだ並びなので併用しない。
   const STUDY_RECENT_HOURS_KEY = "gyousei-lab:studyRecentHours";
   const STUDY_RECENT_DEFAULT_HOURS = 24;
   const STUDY_RECENT_MAX_HOURS = 720;
@@ -1052,21 +1053,26 @@
 
   function syncStudyRecentControls() {
     if (!studyRecentOn()) {
-      $("study-recent-summary").textContent = "直近◯時間に1回でも回答したカードを、習得済みも含めて全部出します。寝る前の見直し用です。";
+      $("study-recent-summary").textContent = "直近◯時間に1回でも回答したカードだけを出します。卒業済みを外すかは出題範囲で選びます。寝る前の見直し用です。";
       return;
     }
     const since = studyRecentSince();
     const total = state.studyDecks.filter((item) => cardAnsweredSince(item, since)).length;
-    $("study-recent-summary").textContent = "全科目で" + total + "枚が該当します。出題範囲は使わず、習得済み・絶対覚えたも出します。";
+    $("study-recent-summary").textContent = "全科目で" + total + "枚が該当します。卒業済みも出すなら出題範囲を「全問題を出す」に。「今日の学習」とは併用できません。";
+  }
+
+  // 「今日の学習」は「集中が切れた時」「最近解いたカード」のどちらとも併用しない。
+  function syncTodayScopeOption() {
+    $("study-scope").querySelector('option[value="today"]').disabled = studyEasyOn() || studyRecentOn();
   }
 
   function onStudyRecentChanged() {
-    // 「今日の学習」はサーバーが組んだ並びなので併用しない。選んでいたら「おまかせ」へ戻しておく
-    // （このモードの間は出題範囲を使わないので、戻した値は解除したあとにだけ効く）。
+    // 「今日の学習」はサーバーが組んだ並びなので併用しない。選んでいたら「おまかせ」へ戻す。
     if (studyRecentOn() && $("study-scope").value === "today") {
       $("study-scope").value = "review";
       $("study-pace-row").hidden = true;
     }
+    syncTodayScopeOption();
     syncStudyRecentControls();
     updateStudyViewControls();
     reloadStudyAfterFilterChange();
@@ -1227,9 +1233,13 @@
       return;
     }
     if (studyRecentOn()) {
-      $("study-scope-summary").textContent =
-        studyRecentLabel() + "に解いたカード " + cards.length + "問（習得済み " + cards.filter(isStudyMastered).length
-        + "・絶対覚えた " + cards.filter(isStudyCertain).length + " も含む）";
+      const recentScope = $("study-scope").value;
+      const recentTarget = studyScopePool(cards).length;
+      const graduatedCount = cards.filter(isStudyGraduated).length;
+      $("study-scope-summary").textContent = studyRecentLabel() + "に解いたカード " + cards.length + "問のうち、"
+        + (recentScope === "all" ? "全部の " + recentTarget + "問を出します（卒業済み " + graduatedCount + " も含む）"
+          : recentScope === "graduated" ? "卒業済みの " + recentTarget + "問を出します"
+          : "卒業済み " + graduatedCount + " を外した " + recentTarget + "問を出します");
       return;
     }
     const scope = $("study-scope").value;
@@ -1296,8 +1306,15 @@
     if (studyRecentOn()) {
       const since = studyRecentSince();
       const any = state.studyDecks.some((item) => cardAnsweredSince(item, since));
-      $("study-empty-title").textContent = studyRecentLabel() + "に解いたカードがありません";
-      $("study-empty-message").textContent = any
+      const recentScope = $("study-scope").value;
+      $("study-empty-title").textContent = cards.length
+        ? studyRecentLabel() + "に解いたカードは、いまの出題範囲から外れています"
+        : studyRecentLabel() + "に解いたカードがありません";
+      $("study-empty-message").textContent = cards.length
+        ? (recentScope === "graduated"
+          ? "この" + cards.length + "枚に卒業済みのカードはありません。出題範囲を「おまかせ」か「全問題を出す」にしてください。"
+          : "この" + cards.length + "枚はすべて卒業済み（習得済みか「絶対覚えた」）です。もう一度解くなら、出題範囲を「全問題を出す」にしてください。")
+        : any
         ? "ほかの絞り込み（科目・分野・種類・頻出度・集中が切れた時・検索語）と重なって0枚です。絞り込みを広げてください。"
         : "この時間内に回答したカードがありません。時間の数字を大きくするか、このモードをやめてください（「答えを見る」だけのカードは回答に数えません）。";
     } else if (studyEasyOn()) {
@@ -2790,8 +2807,6 @@
   }
 
   function studyScopePool(cards) {
-    // 「最近解いたカード」はその日に解いたものを全部見直すので、出題範囲で外さない。
-    if (studyRecentOn()) return cards;
     const scope = $("study-scope").value;
     if (scope === "graduated") return cards.filter(isStudyGraduated);
     // 利用者の明示仕様: 「全問題」は文字どおり全カード。名称から誤解して、
