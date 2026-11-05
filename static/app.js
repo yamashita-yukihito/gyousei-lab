@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "20261106-6";
+  const APP_VERSION = "20261106-9";
   const API = "api";
   const PAGE_SIZE = 250;
   const MASTERY_SCORE = 3;
@@ -541,6 +541,21 @@
       syncStudyEasyControls();
       refreshStudyPool();
     });
+    // 「最近解いたカード」も再読み込みで必ず「使わない」へ戻す（黙って絞り続けない）。時間だけは端末に覚える。
+    $("study-recent").value = "off";
+    $("study-recent-hours").value = String(storedStudyRecentHours());
+    $("study-recent").addEventListener("change", onStudyRecentChanged);
+    $("study-recent-hours").addEventListener("input", () => {
+      const hours = studyRecentHours();
+      if (hours === null) return;
+      try { localStorage.setItem(STUDY_RECENT_HOURS_KEY, String(hours)); } catch (_) {}
+      syncStudyRecentControls();
+      if (studyRecentOn()) refreshStudyPool();
+    });
+    $("study-clear-recent").addEventListener("click", () => {
+      $("study-recent").value = "off";
+      onStudyRecentChanged();
+    });
     $("study-kind").addEventListener("change", () => {
       try { localStorage.setItem(STUDY_KIND_KEY, $("study-kind").value); } catch (_) {}
       if ($("study-scope").value === "today") {
@@ -761,7 +776,7 @@
     const weakness = isWeaknessStudyView();
     const rapid = isRapidStudyView();
     const picked = isPickedStudyView();
-    $("study-scope").disabled = weakness || picked;
+    $("study-scope").disabled = weakness || picked || studyRecentOn();
     $("study-set-field").hidden = !rapid;
     $("study-key-hint").hidden = !rapid;
     $("panel-study").classList.toggle("rapid-view", rapid);
@@ -893,6 +908,7 @@
     const topic = $("study-topic").value;
     const kind = $("study-kind").value;
     const words = studySearchWords();
+    const recentSince = studyRecentSince();
     return state.studyDecks.filter((item) =>
       (subject === "all" || item.subjectId === subject) &&
       (topic === "all" || item.topic === topic) &&
@@ -903,6 +919,7 @@
       // 頻出度は「このラベル以上」で絞る。時間が足りない時に上位から固めるため。
       matchesStudyFrequency(item) &&
       matchesStudyEasy(item) &&
+      matchesStudyRecent(item, recentSince) &&
       matchesStudySearch(item, words)
     );
   }
@@ -981,6 +998,78 @@
     }
     const total = state.studyDecks.filter(isEasyFocusCard).length;
     $("study-easy-summary").textContent = "全科目で" + total + "枚が該当します。「今日の学習」とは併用できません。";
+  }
+
+  // 「最近解いたカード」（2026-11-06に利用者が依頼）。寝る前に、その日に解いたカードをもう一度回すため。
+  // 直近◯時間（既定24、数字で変えられる）に1回でも回答したカードだけを出す。「答えを見る」だけのカードは回答の記録が無いので入らない。
+  // 時刻は回答の記録の lastAnsweredAt（未送信の回答も含む）。その日に解いたものを全部見直すので、
+  // 習得済み・「絶対覚えた」も外さず、出題範囲（おまかせ／全問題など）は使わない。
+  const STUDY_RECENT_HOURS_KEY = "gyousei-lab:studyRecentHours";
+  const STUDY_RECENT_DEFAULT_HOURS = 24;
+  const STUDY_RECENT_MAX_HOURS = 720;
+
+  function studyRecentOn() {
+    return $("study-recent").value === "on";
+  }
+
+  function normalizeStudyRecentHours(value) {
+    const hours = Number(value);
+    if (!Number.isFinite(hours) || hours <= 0) return null;
+    return Math.min(STUDY_RECENT_MAX_HOURS, hours);
+  }
+
+  function storedStudyRecentHours() {
+    let saved = null;
+    try { saved = localStorage.getItem(STUDY_RECENT_HOURS_KEY); } catch (_) {}
+    return normalizeStudyRecentHours(saved) || STUDY_RECENT_DEFAULT_HOURS;
+  }
+
+  function studyRecentHours() {
+    return normalizeStudyRecentHours($("study-recent-hours").value);
+  }
+
+  // 絞り込みの起点（この時刻より後に回答したカード）。使わないときは null。
+  // 時間の欄が空や0のあいだは、最後に覚えた値（なければ24）で数える。
+  function studyRecentSince() {
+    if (!studyRecentOn()) return null;
+    const hours = studyRecentHours() || storedStudyRecentHours();
+    return Date.now() - hours * 3600 * 1000;
+  }
+
+  function cardAnsweredSince(item, since) {
+    const at = Date.parse(getCardProgress(studyCardId(item)).lastAnsweredAt || "");
+    return Number.isFinite(at) && at >= since;
+  }
+
+  function matchesStudyRecent(item, since) {
+    return since === null || cardAnsweredSince(item, since);
+  }
+
+  function studyRecentLabel() {
+    const hours = studyRecentHours() || storedStudyRecentHours();
+    return "直近" + hours + "時間";
+  }
+
+  function syncStudyRecentControls() {
+    if (!studyRecentOn()) {
+      $("study-recent-summary").textContent = "直近◯時間に1回でも回答したカードを、習得済みも含めて全部出します。寝る前の見直し用です。";
+      return;
+    }
+    const since = studyRecentSince();
+    const total = state.studyDecks.filter((item) => cardAnsweredSince(item, since)).length;
+    $("study-recent-summary").textContent = "全科目で" + total + "枚が該当します。出題範囲は使わず、習得済み・絶対覚えたも出します。";
+  }
+
+  function onStudyRecentChanged() {
+    // 「今日の学習」はサーバーが組んだ並びなので併用しない。選んでいたら「おまかせ」へ戻しておく
+    // （このモードの間は出題範囲を使わないので、戻した値は解除したあとにだけ効く）。
+    if (studyRecentOn() && $("study-scope").value === "today") {
+      $("study-scope").value = "review";
+      $("study-pace-row").hidden = true;
+    }
+    syncStudyRecentControls();
+    updateStudyViewControls();
+    reloadStudyAfterFilterChange();
   }
 
   function matchesStudyFrequency(item) {
@@ -1137,6 +1226,12 @@
         "復習対象 " + targets.length + "問 / 苦手 " + weak + "・要観察 " + watch;
       return;
     }
+    if (studyRecentOn()) {
+      $("study-scope-summary").textContent =
+        studyRecentLabel() + "に解いたカード " + cards.length + "問（習得済み " + cards.filter(isStudyMastered).length
+        + "・絶対覚えた " + cards.filter(isStudyCertain).length + " も含む）";
+      return;
+    }
     const scope = $("study-scope").value;
     if (scope === "today") {
       if (state.todayQueueError) {
@@ -1197,7 +1292,15 @@
     $("study-clear-search").hidden = !searching;
     $("study-clear-frequency").hidden = studyFrequencyFloor() < 0;
     $("study-clear-easy").hidden = !studyEasyOn();
-    if (studyEasyOn()) {
+    $("study-clear-recent").hidden = !studyRecentOn();
+    if (studyRecentOn()) {
+      const since = studyRecentSince();
+      const any = state.studyDecks.some((item) => cardAnsweredSince(item, since));
+      $("study-empty-title").textContent = studyRecentLabel() + "に解いたカードがありません";
+      $("study-empty-message").textContent = any
+        ? "ほかの絞り込み（科目・分野・種類・頻出度・集中が切れた時・検索語）と重なって0枚です。絞り込みを広げてください。"
+        : "この時間内に回答したカードがありません。時間の数字を大きくするか、このモードをやめてください（「答えを見る」だけのカードは回答に数えません）。";
+    } else if (studyEasyOn()) {
       // 全部習得した場合と、ほかの絞り込みと重なって0枚になった場合をまとめて案内する。
       $("study-empty-title").textContent = "読みやすい重点カードが残っていません";
       $("study-empty-message").textContent = cards.length
@@ -2312,6 +2415,8 @@
     $("study-scope").value = "all";
     $("study-easy").value = "off";
     syncStudyEasyControls();
+    $("study-recent").value = "off";
+    syncStudyRecentControls();
     // 頻出度の絞り込みも外す。外さないと、⑥で結んだ先が「重要論点」だったときに
     // 母集団から落ち、indexOf が -1 になって開けない。
     $("study-frequency-level").value = "all";
@@ -2685,6 +2790,8 @@
   }
 
   function studyScopePool(cards) {
+    // 「最近解いたカード」はその日に解いたものを全部見直すので、出題範囲で外さない。
+    if (studyRecentOn()) return cards;
     const scope = $("study-scope").value;
     if (scope === "graduated") return cards.filter(isStudyGraduated);
     // 利用者の明示仕様: 「全問題」は文字どおり全カード。名称から誤解して、

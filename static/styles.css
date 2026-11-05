@@ -503,6 +503,11 @@ footer { padding: 25px 18px 42px; color: var(--muted); text-align: center; font-
 .study-controls label > span, .study-history > span { color: var(--muted); font-size: 11px; font-weight: 800; }
 .study-controls label > small, .study-history > small { color: var(--muted); font-size: 11px; line-height: 1.45; }
 .study-controls select:disabled { cursor: not-allowed; opacity: .62; }
+/* 「最近解いたカード」：1行目に使う／使わない、2行目に時間の数字（PCの欄は狭いので分ける）。見出しの span の書式（灰色・太字）は当てない */
+.study-controls label > span.study-recent-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; color: inherit; font-size: inherit; font-weight: inherit; }
+.study-recent-row select { flex: 1 0 100%; min-width: 0; }
+.study-recent-row input { width: 3.6em; flex: 0 0 auto; min-height: 43px; padding: 8px; border: 1px solid #bcc9c1; border-radius: 8px; background: #fff; color: var(--ink); }
+.study-recent-row em { font-style: normal; font-size: 12px; white-space: nowrap; }
 .study-history { padding: 5px 10px; border-left: 3px solid #91b9a5; }
 .study-history strong { color: var(--deep); font-size: 15px; }
 .study-storage.saved { color: var(--green); }
