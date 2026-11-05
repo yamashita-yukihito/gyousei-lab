@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" role="img" aria-labelledby="t d">
+  <title id="t">民法も行政法も、無効と取り消せるの2本立て</title>
+  <desc id="d">民法は公序良俗違反などが無効、錯誤・詐欺・強迫・制限行為能力が取り消せる行為。行政法は重大かつ明白な瑕疵が無効、ふつうの違法が取り消せる処分。どちらも、取り消せるものは取り消すまで有効で、取り消すと初めにさかのぼって効力を失う。</desc>
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; fill: #1d2a26; }
+    .h { font-size: 22px; font-weight: 800; fill: #183a34; }
+    .c { font-size: 18px; font-weight: 800; }
+    .b { font-size: 15px; font-weight: 700; }
+    .s { font-size: 14px; fill: #55635d; }
+    .r { font-size: 15px; font-weight: 800; fill: #b23a2e; }
+    .u { font-size: 15px; font-weight: 800; fill: #2c5a8a; }
+  </style>
+  <rect width="640" height="500" fill="#ffffff"/>
+  <text class="h" x="320" y="34" text-anchor="middle">民法も行政法も「無効」と「取り消せる」の2本立て</text>
+
+  <text class="c" x="250" y="72" text-anchor="middle">民法</text>
+  <text class="c" x="490" y="72" text-anchor="middle">行政法</text>
+
+  <!-- 無効の行 -->
+  <rect x="20" y="86" width="110" height="160" rx="12" fill="#fdf1ef" stroke="#e0a49b" stroke-width="2"/>
+  <text class="c" x="75" y="150" text-anchor="middle" style="fill:#b23a2e">無効</text>
+  <text class="s" x="75" y="174" text-anchor="middle">初めから</text>
+  <text class="s" x="75" y="194" text-anchor="middle">効力なし</text>
+  <rect x="140" y="86" width="220" height="160" rx="12" fill="#ffffff" stroke="#e0a49b" stroke-width="2"/>
+  <text class="b" x="154" y="114">公序良俗違反（90条）</text>
+  <text class="b" x="154" y="138">通謀虚偽表示（94条）</text>
+  <text class="b" x="154" y="162">意思能力なし（3条の2）</text>
+  <text class="s" x="154" y="196">条文が「無効」と書く</text>
+  <text class="s" x="154" y="220">期間の制限なし</text>
+  <rect x="370" y="86" width="250" height="160" rx="12" fill="#ffffff" stroke="#e0a49b" stroke-width="2"/>
+  <text class="b" x="384" y="114">重大かつ明白な違法</text>
+  <text class="s" x="384" y="138">（人違いの課税など）</text>
+  <text class="s" x="384" y="234">争うなら無効等確認訴訟</text>
+  <text class="s" x="384" y="166">条文はなく判例が決める</text>
+  <text class="s" x="384" y="188">（最判昭36.3.7）</text>
+  <text class="s" x="384" y="212">期間の制限なし</text>
+
+  <!-- 取り消せるの行 -->
+  <rect x="20" y="258" width="110" height="180" rx="12" fill="#eef4fb" stroke="#7fa6cc" stroke-width="2"/>
+  <text class="c" x="75" y="324" text-anchor="middle" style="fill:#2c5a8a">取り消せる</text>
+  <text class="s" x="75" y="348" text-anchor="middle">取り消す</text>
+  <text class="s" x="75" y="368" text-anchor="middle">までは有効</text>
+  <rect x="140" y="258" width="220" height="180" rx="12" fill="#ffffff" stroke="#7fa6cc" stroke-width="2"/>
+  <text class="b" x="154" y="286">錯誤・詐欺・強迫</text>
+  <text class="b" x="154" y="310">制限行為能力</text>
+  <text class="s" x="154" y="342">当事者が相手に「取り消す」</text>
+  <text class="s" x="154" y="366">と言えば足りる</text>
+  <text class="s" x="154" y="390">5年・20年（126条）</text>
+  <text class="u" x="154" y="420">→ 初めから無効とみなす</text>
+  <rect x="370" y="258" width="250" height="180" rx="12" fill="#ffffff" stroke="#7fa6cc" stroke-width="2"/>
+  <text class="b" x="384" y="286">ふつうの違法</text>
+  <text class="s" x="384" y="310">（税額の計算ミスなど）</text>
+  <text class="s" x="384" y="342">行政庁か裁判所が取り消す</text>
+  <text class="s" x="384" y="366">（取消訴訟・審査請求）</text>
+  <text class="s" x="384" y="390">取消訴訟は6か月・1年</text>
+  <text class="u" x="384" y="420">→ 原則、処分の時へ遡って失効</text>
+
+  <text class="r" x="320" y="474" text-anchor="middle">取り消した後の結果は同じ。行政法は結果を「無効」と呼ばないだけ</text>
+</svg>
