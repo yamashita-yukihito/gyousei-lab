@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 470" role="img" aria-labelledby="t d">
+  <title id="t">違憲と違法の関係と、定数訴訟でどちらが何に付くか</title>
+  <desc id="d">違法は法に反すること全般で、違憲は一番上の法である憲法に反すること。違憲は違法の一種。定数訴訟では、定数配分規定が憲法14条に反して違憲とされ、その規定で行った選挙が違法と宣言される。</desc>
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; fill: #1d2a26; }
+    .h { font-size: 22px; font-weight: 800; fill: #183a34; }
+    .b { font-size: 17px; font-weight: 700; }
+    .s { font-size: 14px; fill: #55635d; }
+    .big { font-size: 20px; font-weight: 800; }
+  </style>
+  <rect width="640" height="470" fill="#ffffff"/>
+  <text class="h" x="320" y="34" text-anchor="middle">違憲は「違法」の一種（いちばん上の法に反する）</text>
+
+  <rect x="30" y="54" width="270" height="190" rx="18" fill="#eef4fb" stroke="#7fa6cc" stroke-width="2"/>
+  <text class="big" x="165" y="84" text-anchor="middle">違法</text>
+  <text class="s" x="165" y="106" text-anchor="middle">法（憲法・法律・条例…）に反する</text>
+  <rect x="70" y="124" width="190" height="100" rx="14" fill="#fdf1ef" stroke="#e0a49b" stroke-width="2"/>
+  <text class="big" x="165" y="160" text-anchor="middle" style="fill:#b23a2e">違憲</text>
+  <text class="s" x="165" y="184" text-anchor="middle">憲法に反する</text>
+  <text class="s" x="165" y="206" text-anchor="middle">（違法の中でいちばん重い）</text>
+
+  <text class="b" x="330" y="84">法のピラミッド</text>
+  <path d="M470 100 L380 236 L560 236 Z" fill="#f6f7f6" stroke="#b9c4bf" stroke-width="2"/>
+  <text class="b" x="470" y="150" text-anchor="middle">憲法</text>
+  <line x1="436" y1="168" x2="504" y2="168" stroke="#b9c4bf" stroke-width="2"/>
+  <text class="s" x="470" y="194" text-anchor="middle">法律</text>
+  <line x1="410" y1="206" x2="530" y2="206" stroke="#b9c4bf" stroke-width="2"/>
+  <text class="s" x="470" y="226" text-anchor="middle">政令・条例…</text>
+
+  <text class="h" x="320" y="290" text-anchor="middle">定数訴訟では、付く相手が違う</text>
+  <rect x="30" y="306" width="580" height="62" rx="12" fill="#fdf1ef" stroke="#e0a49b" stroke-width="2"/>
+  <text class="b" x="50" y="333">定数配分の規定（法律）</text>
+  <text class="b" x="330" y="333" style="fill:#b23a2e">→ 憲法14条に反する＝違憲</text>
+  <text class="s" x="50" y="356">判決の「理由」で言う</text>
+  <path d="M320 372 L320 390" stroke="#7a8a84" stroke-width="3"/><path d="M310 384 L320 398 L330 384 Z" fill="#7a8a84"/>
+  <rect x="30" y="400" width="580" height="62" rx="12" fill="#eef4fb" stroke="#7fa6cc" stroke-width="2"/>
+  <text class="b" x="50" y="427">その規定で行った選挙</text>
+  <text class="b" x="330" y="427" style="fill:#2c5a8a">→ 違法（でも無効にはしない）</text>
+  <text class="s" x="50" y="450">判決の「主文」で言う</text>
+</svg>
