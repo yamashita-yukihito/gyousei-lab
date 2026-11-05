@@ -565,8 +565,9 @@ footer { padding: 25px 18px 42px; color: var(--muted); text-align: center; font-
 .study-answer-panel { margin-top: 18px; }
 /* 答えた後の「次の問題へ」は、小さいボタンにして画面の右下に浮かべておく（2026-11-06、利用者の依頼。解説が長く、いちばん下まで
    送らないと押せなかった）。最初は横いっぱいの帯にしたが、本文が隠れて読みにくいと言われたので、帯をやめてボタンだけにした。
-   帯の部分はクリックを素通しし（pointer-events: none）、ボタンの左側の本文はふつうに読める・押せる。下まで読むとふだんの位置に収まる。 */
-#study-answer-panel > .question-nav { position: sticky; bottom: calc(14px + env(safe-area-inset-bottom)); z-index: 5; display: flex; justify-content: flex-end; margin-top: 24px; padding: 0; border-top: 0; background: none; pointer-events: none; }
+   カードの中に置くと本文に重なるので、画面（ウィンドウ）の右下の角に固定し、PCではカードの外の余白に出す。
+   答えるまでは回答欄ごと隠れているので出ない。 */
+#study-answer-panel > .question-nav { position: fixed; right: calc(16px + env(safe-area-inset-right)); bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 20; display: block; margin: 0; padding: 0; border-top: 0; background: none; pointer-events: none; }
 #study-answer-panel > .question-nav > #study-next { width: auto; min-height: 0; padding: 8px 16px; border-radius: 999px; font-size: 14px; box-shadow: 0 4px 14px rgba(16, 36, 30, 0.28); pointer-events: auto; }
 .study-answer-summary { padding: 18px; border: 1px solid #bad5c6; border-radius: 12px; background: var(--green-soft); }
 .study-answer-summary.incorrect-result { border-color: #e2b3ad; background: var(--red-soft); }
