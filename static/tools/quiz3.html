@@ -129,6 +129,28 @@ function getWeightedRandomQuestion() {
             showQuestion();
         }
 
+        // 詳細の中の「令和3年問19」などを、合格道場の問題ページへのリンクにする（exam-links.json から引く）。
+        let EXAM_LINKS = {};
+        fetch("../simple-rules/exam-links.json").then((res) => res.json()).then((data) => { EXAM_LINKS = data || {}; }).catch(() => {});
+        function appendWithExamLinks(parent, text) {
+            const pattern = /(平成|令和)(元|\d+)年問(\d+)/g;
+            let last = 0;
+            let m;
+            while ((m = pattern.exec(text)) !== null) {
+                const url = EXAM_LINKS[m[0]];
+                if (!url) continue;
+                parent.appendChild(document.createTextNode(text.slice(last, m.index)));
+                const a = document.createElement("a");
+                a.href = url;
+                a.target = "_blank";
+                a.rel = "noreferrer";
+                a.textContent = m[0];
+                parent.appendChild(a);
+                last = m.index + m[0].length;
+            }
+            parent.appendChild(document.createTextNode(text.slice(last)));
+        }
+
         // 詳細（判例の事案と、結論の理由）。押すと答えも出る。
         let DETAILS = {};
         function showDetail(id) {
@@ -138,7 +160,7 @@ function getWeightedRandomQuestion() {
             body.textContent = "";
             String(DETAILS[id]).split("\n").forEach((line) => {
                 const p = document.createElement("p");
-                p.textContent = line;
+                appendWithExamLinks(p, line);
                 body.appendChild(p);
             });
             const answer = document.createElement("p");

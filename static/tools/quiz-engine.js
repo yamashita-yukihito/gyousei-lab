@@ -95,7 +95,18 @@
     document.getElementById("quiz-detail-title").textContent = q.q;
     const body = document.getElementById("quiz-detail-body");
     body.textContent = "";
-    String(q.detail).split("\n").forEach((line) => body.append(el("p", "", line)));
+    String(q.detail).split("\n").forEach((line) => {
+      // 「令和3年問19」などを合格道場の問題ページへのリンクにする。
+      const p = el("p");
+      let last = 0;
+      for (const m of line.matchAll(/(平成|令和)(元|\d+)年問(\d+)/g)) {
+        if (!examLinks[m[0]]) continue;
+        p.append(document.createTextNode(line.slice(last, m.index)), refNode(m[0]));
+        last = m.index + m[0].length;
+      }
+      p.append(document.createTextNode(line.slice(last)));
+      body.append(p);
+    });
     body.append(el("p", "quiz-detail-answer", "答え：" + answerText(q)));
     if (typeof dialog.showModal === "function") dialog.showModal();
     else dialog.setAttribute("open", "");

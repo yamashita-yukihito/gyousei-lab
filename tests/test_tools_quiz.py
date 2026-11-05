@@ -72,6 +72,22 @@ class ToolsQuizTest(unittest.TestCase):
             self.assertIn("showQuestion(questionFromUrl())", html_text)
             self.assertIn('href="?id=${question.id}"', html_text)
 
+    def test_details_link_past_exams(self) -> None:
+        # 詳細に書いた「令和3年問19」などは、合格道場の問題ページへのリンクになる（2026-11-05、利用者の依頼）。
+        engine = (ROOT / "static/tools/quiz-engine.js").read_text(encoding="utf-8")
+        self.assertIn("(平成|令和)(元|\\d+)年問(\\d+)", engine)
+        for page_name in ("quiz2.html", "quiz3.html", "quiz99.html"):
+            html_text = (ROOT / "static/tools" / page_name).read_text(encoding="utf-8")
+            self.assertIn("appendWithExamLinks(p, line)", html_text)
+            self.assertIn('fetch("../simple-rules/exam-links.json")', html_text)
+        # 詳細に書いた過去問の番号は、どれもリンク先がある（無いと素の文字のまま出る）。
+        import re
+        for name in ("quiz2.json", "quiz99.json"):
+            details = json.loads((ROOT / "static/tools/details" / name).read_text(encoding="utf-8"))
+            for text in details.values():
+                for m in re.finditer(r"(平成|令和)(元|\d+)年問(\d+)", text):
+                    self.assertIn(m.group(0), self.links, (name, m.group(0)))
+
 
 if __name__ == "__main__":
     unittest.main()
