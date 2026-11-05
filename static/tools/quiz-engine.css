@@ -24,6 +24,15 @@ h1 { font-size: 21px; margin: 8px 0 4px; }
 .quiz-prompt { font-size: 17px; font-weight: 700; margin: 4px 0 8px; }
 .quiz-news { background: var(--news); border-radius: 8px; padding: 5px 10px; margin: 0 0 8px; font-size: 14px; }
 .quiz-news-label { display: inline-block; color: var(--news-ink); font-size: 11px; font-weight: 700; border: 1px solid currentColor; border-radius: 999px; padding: 0 7px; margin-right: 6px; line-height: 1.5; }
+/* ひとことの装飾は短い語だけなので、語の途中で改行しない。 */
+.quiz-news .mk-strong, .quiz-news .mk-mark, .quiz-news .mk-warn, .quiz-news .mk-key { white-space: nowrap; }
+.mk-strong { font-weight: 800; }
+.mk-mark { padding: 0 2px; background: linear-gradient(transparent 56%, #ffe487 56%); color: inherit; font-weight: 700; }
+.mk-warn { color: var(--ng); font-weight: 800; }
+.mk-key { padding: 0 5px; border-radius: 5px; background: var(--news); color: var(--news-ink); font-weight: 800; }
+.mk-underline { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.mk-quiet { color: var(--muted); font-size: .94em; }
+@media (prefers-color-scheme: dark) { .mk-mark { background: linear-gradient(transparent 56%, #6b5a1c 56%); } }
 .quiz-choices { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .quiz-choice { font: inherit; font-size: 15px; padding: 10px 8px; border-radius: 10px; border: 2px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; }
 .quiz-choice:hover:not(:disabled) { border-color: var(--accent); }
