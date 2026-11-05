@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 450" role="img" aria-labelledby="t d">
+  <title id="t">民法の取消し・行政法の取消し・行政法の撤回の効力の向き</title>
+  <desc id="d">民法の取消しは初めから無効とみなされる（121条）。行政法の取消しも原則として処分の時にさかのぼって効力を失う。違うのは撤回で、後から生じた事情を理由に将来に向かってだけ効力を失わせる。</desc>
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; fill: #1d2a26; }
+    .h { font-size: 22px; font-weight: 800; fill: #183a34; }
+    .b { font-size: 17px; font-weight: 700; }
+    .s { font-size: 14px; fill: #55635d; }
+    .r { font-size: 15px; font-weight: 800; fill: #b23a2e; }
+    .u { font-size: 15px; font-weight: 800; fill: #2c5a8a; }
+  </style>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#b23a2e"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#2c5a8a"/></marker>
+  </defs>
+  <rect width="640" height="450" fill="#ffffff"/>
+  <text class="h" x="320" y="34" text-anchor="middle">「取消し」はどちらも遡る。違うのは「撤回」</text>
+
+  <text class="s" x="250" y="66" text-anchor="middle">行為・処分の時</text>
+  <text class="s" x="440" y="66" text-anchor="middle">取消し・撤回の時</text>
+
+  <!-- 民法 -->
+  <rect x="20" y="78" width="600" height="96" rx="12" fill="#fdf1ef" stroke="#e0a49b" stroke-width="2"/>
+  <text class="b" x="34" y="106">民法の取消し</text>
+  <text class="s" x="34" y="128">121条</text>
+  <text class="s" x="34" y="148">理由は初めからの傷</text>
+  <line x1="250" y1="122" x2="600" y2="122" stroke="#b9c4bf" stroke-width="3"/>
+  <circle cx="250" cy="122" r="6" fill="#55635d"/><circle cx="440" cy="122" r="6" fill="#55635d"/>
+  <path d="M440 110 L258 110" stroke="#b23a2e" stroke-width="3" fill="none" marker-end="url(#ar)"/>
+  <text class="r" x="345" y="94" text-anchor="middle">初めから無効とみなす</text>
+  <text class="s" x="250" y="160">（錯誤・詐欺・強迫・制限行為能力）</text>
+
+  <!-- 行政法 取消し -->
+  <rect x="20" y="184" width="600" height="96" rx="12" fill="#fdf1ef" stroke="#e0a49b" stroke-width="2"/>
+  <text class="b" x="34" y="212">行政法の取消し</text>
+  <text class="s" x="34" y="234">職権取消し・争訟取消し</text>
+  <text class="s" x="34" y="254">理由は処分時の違法</text>
+  <line x1="250" y1="228" x2="600" y2="228" stroke="#b9c4bf" stroke-width="3"/>
+  <circle cx="250" cy="228" r="6" fill="#55635d"/><circle cx="440" cy="228" r="6" fill="#55635d"/>
+  <path d="M440 216 L258 216" stroke="#b23a2e" stroke-width="3" fill="none" marker-end="url(#ar)"/>
+  <text class="r" x="345" y="200" text-anchor="middle">原則、処分の時へ遡る</text>
+  <text class="s" x="250" y="266">（もらう処分は将来だけにすることも）</text>
+
+  <!-- 行政法 撤回 -->
+  <rect x="20" y="290" width="600" height="96" rx="12" fill="#eef4fb" stroke="#7fa6cc" stroke-width="2"/>
+  <text class="b" x="34" y="318">行政法の撤回</text>
+  <text class="s" x="34" y="340">民法に同じ道具はない</text>
+  <text class="s" x="34" y="360">理由はあとからの事情</text>
+  <line x1="250" y1="334" x2="600" y2="334" stroke="#b9c4bf" stroke-width="3"/>
+  <circle cx="250" cy="334" r="6" fill="#55635d"/><circle cx="440" cy="334" r="6" fill="#55635d"/>
+  <path d="M440 322 L600 322" stroke="#2c5a8a" stroke-width="3" fill="none" marker-end="url(#ab)"/>
+  <text class="u" x="520" y="306" text-anchor="middle">将来だけ</text>
+  <text class="s" x="250" y="372">（それまでの効力は残る）</text>
+
+  <text class="b" x="320" y="420" text-anchor="middle">見分けの鍵：傷が「初めから」か「あとから」か</text>
+</svg>
