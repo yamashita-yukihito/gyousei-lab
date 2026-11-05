@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicons/lab.svg">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>憲法の割合・人数</title>
+  <link rel="stylesheet" href="quiz-engine.css?v=20261105-1">
+</head>
+<body>
+<!-- scripts/tools_quiz/build.py が data/kenpo-ratio.json から書き出す。直接編集しない。 -->
+<main id="quiz" data-set="data/kenpo-ratio.json?v=20261105-1" data-store="toolsQuiz:kenpo-ratio:v1">
+  <a class="quiz-back" href="./">← 暗記クイズの一覧</a>
+  <h1>憲法の割合・人数</h1>
+  <p class="quiz-lead">国会・内閣・裁判所の割合と人数を、まぎらわしい数字との二択で覚える。過去問で数字そのものを入れ替えた肢は少なく、誤りは「総議員か出席議員か」「誰が求めるか」「そもそも憲法に定めがあるか」に入っている。国会の日数（解散後40日以内の総選挙など）は出ていないので入れていない。</p>
+  <div class="quiz-minimal">
+    <strong>最低限の考え方</strong>
+    <ul>
+      <li>2/3は「追い出す・隠す・覆す・変える」（除名・資格争訟・秘密会・再可決・憲法改正）。</li>
+      <li>総議員の2/3は憲法改正の発議だけ。ほかの2/3はすべて出席議員。</li>
+      <li>1/4と1/5は少数派の声（臨時会の要求・表決の記録）。1/3は会議の最低ライン（定足数）。</li>
+      <li>「全員一致」は憲法に書いていない。閣議は慣例、裁判官の懲戒免職はそもそも無い。</li>
+    </ul>
+  </div>
+  <div class="quiz-bar"><span id="quiz-stats"></span><button type="button" id="quiz-reset">記録をリセット</button></div>
+  <div id="quiz-card" aria-live="polite"></div>
+  <details class="quiz-all">
+    <summary>答えの一覧（先に読んでから解いてよい）</summary>
+    <div class="quiz-table-wrap"><table class="quiz-table">
+      <thead><tr><th>分類</th><th>問</th><th>答え</th><th>覚え方</th></tr></thead>
+      <tbody id="quiz-list"></tbody>
+    </table></div>
+  </details>
+</main>
+<script src="quiz-engine.js?v=20261105-1"></script>
+</body>
+</html>
