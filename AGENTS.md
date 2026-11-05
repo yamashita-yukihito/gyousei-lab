@@ -177,6 +177,9 @@
 この範囲は**理解ではなく暗記**で通す。対象の一覧は `static/tools/quiz3.html` の `questions` 配列で、
 LANから `http://192.168.10.102:8080/services/gyousei-lab/tools/quiz3.html` で開ける
 （このアプリとは別の、○×だけを反復する単独ページ。回答回数はブラウザのlocalStorageに持つ）。
+2026-11-05に、同じGitHubリポジトリ `yamashita-yukihito/quiz` の「行政書士」フォルダにあった残りのページ（全63問の `quiz2.html`、最初の版 `quiz.html`、
+数字の二択 `kenpo.html`・`minpo.html`・`gyosei.html`）も `static/tools/` へ写し、入口 `tools/index.html` を置いた（利用者の依頼）。
+写したときに変えたのはfaviconの1行だけ。Mac内のクローンは `~/vps-archive/openclaw-workspace/external/quiz/`。
 入口は `static/architecture.html` の「engineに載せない、独立した5ページ」に置いた。
 利用者の指示でタブへは並べない。
 

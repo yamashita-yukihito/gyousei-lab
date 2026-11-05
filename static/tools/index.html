@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicons/lab.svg">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>暗記クイズ</title>
+  <style>
+    :root { --bg: #f7f8f6; --card: #ffffff; --ink: #1d2a26; --muted: #5b6763; --line: #d9dfdb; --accent: #1f6b5a; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #141917; --card: #1c2320; --ink: #e6ece9; --muted: #a2afaa; --line: #33403b; --accent: #7fd1b9; } }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Hiragino Sans", "Noto Sans JP", sans-serif; line-height: 1.7; }
+    main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+    h1 { font-size: 22px; margin: 0 0 6px; }
+    p.lead { color: var(--muted); margin: 0 0 20px; font-size: 14px; }
+    h2 { font-size: 16px; margin: 24px 0 8px; }
+    a.item { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin: 8px 0; color: var(--ink); text-decoration: none; }
+    a.item:hover { border-color: var(--accent); }
+    a.item strong { color: var(--accent); }
+    a.item span { display: block; color: var(--muted); font-size: 13px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>暗記クイズ（2026年4月に作ったもの）</h1>
+  <p class="lead">理解ではなく、結論だけを覚えて済ませる範囲の反復用。元は GitHub の yamashita-yukihito/quiz の「行政書士」フォルダ。記録はこの端末のブラウザ（localStorage）だけに残り、学習カードの回答履歴には入りません。</p>
+
+  <h2>行政事件訴訟法：処分性・原告適格・狭義の訴えの利益（○×）</h2>
+  <a class="item" href="quiz2.html"><strong>全部（63問）</strong><span>判例の事案名だけを見て、処分性・原告適格・訴えの利益が「ある（○）」か「ない（×）」かを答える。正解・不正解の回数を数え、間違えた問を多めに出し、3回分多く正解した問は出さなくなる。</span></a>
+  <a class="item" href="quiz3.html"><strong>苦手だけ（10問）</strong><span>全部の中から間違えやすかった問を抜き出したもの。数え方は全部と同じ。</span></a>
+  <a class="item" href="quiz.html"><strong>最初の版（55問）</strong><span>回数を数えず、ランダムに出し続けるだけの版。</span></a>
+
+  <h2>数字の二択（作りかけ）</h2>
+  <p class="lead">正しい数字とまぎらわしい数字から選ぶ。回答後に解説が出る。画面下の「問題管理」で、この端末のブラウザに問題を足したり直したりできる。</p>
+  <a class="item" href="kenpo.html"><strong>憲法の統治（3問）</strong><span>除名の2/3、臨時会の1/4、解散後40日・30日のように、正しい数字とまぎらわしい数字の二択。</span></a>
+  <a class="item" href="minpo.html"><strong>民法（1問）</strong><span>普通失踪7年・特別失踪1年。</span></a>
+  <a class="item" href="gyosei.html"><strong>行政法（1問・中身は仮）</strong><span>画面の題名は「憲法」のままで、問題も仮置きのまま止まっている。</span></a>
+</main>
+</body>
+</html>
