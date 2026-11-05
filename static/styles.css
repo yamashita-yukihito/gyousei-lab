@@ -265,6 +265,7 @@ select:focus, input:focus, textarea:focus, button:focus-visible, a:focus-visible
 .badge.kind-review { background: var(--blue-soft); color: #2d6285; }
 /* 科目別マップの優先度（重点・抑えめ・捨て候補）。色は static/gyosei-map/map.css の .prio とそろえる */
 .badge.prio { text-decoration: none; }
+.badge.memorize-only { border: 1px solid #b9cfe6; background: #eaf2fb; color: #1f4f86; text-decoration: none; white-space: normal; }
 .badge.prio-focus { background: #1f5fa8; color: #fff; }
 .badge.prio-light { border: 1px solid #c9b27a; background: var(--amber-soft); color: var(--amber); }
 .badge.prio-skip { border: 1px solid #cfd6d2; background: #eef1ef; color: #59645f; }

@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "20261105-1";
+  const APP_VERSION = "20261105-2";
   const API = "api";
   const PAGE_SIZE = 250;
   const MASTERY_SCORE = 3;
@@ -1685,6 +1685,28 @@
     box.hidden = !list.children.length;
   }
 
+  // AGENTS.md §5.1：処分性・原告適格・狭義の訴えの利益は、理解せず判例の○×を暗記で通す範囲。
+  // このカードが出たら、解説を読み込まずに済むよう暗記クイズ（tools/）への入口を上部に出す（2026-11-05、利用者の依頼）。
+  // カード正本とbundleには書かない（編集者向けの方針をカードの本文へ入れない、§5.1）。
+  const MEMORIZE_ONLY_CARD_IDS = new Set([
+    "gyo-litigation-nursery-ordinance-001",
+    "gyo-litigation-land-readjustment-plan-001",
+    "gyo-litigation-zoning-001",
+    "gyo-litigation-medical-recommendation-001",
+    "gyo-litigation-standing-001",
+    "gyo-litigation-interest-after-effect-001",
+    "gyo-litigation-document-evidence-interest-001"
+  ]);
+
+  function renderMemorizeOnlyLink(item) {
+    if (!MEMORIZE_ONLY_CARD_IDS.has(studyCardId(item))) return null;
+    return make("a", {
+      className: "badge memorize-only",
+      href: "tools/",
+      title: "処分性・原告適格・訴えの利益は、理由を理解せず判例の○×だけを覚える範囲です。解説は結論の行だけ読み、数は暗記クイズでこなします。"
+    }, "暗記で通す範囲：解説は結論だけ・判例○×クイズへ →");
+  }
+
   function renderStudyPriority(item) {
     const entry = cardPriority.get(studyCardId(item));
     if (!entry) return null;
@@ -1845,6 +1867,8 @@
     renderBadges($("study-badges"), labels);
     const priority = renderStudyPriority(item);
     if (priority) $("study-badges").prepend(priority);
+    const memorizeOnly = renderMemorizeOnlyLink(item);
+    if (memorizeOnly) $("study-badges").append(memorizeOnly);
     const kind = state.studyCurrentKind;
     if (kind && kind.cardId === studyCardId(item)) {
       $("study-badges").prepend(make("span", { className: "badge card-kind " + kind.className }, kind.label));
