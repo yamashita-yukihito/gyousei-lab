@@ -409,6 +409,8 @@ function renderQuestionCard(chapter, question, index, options = {}) {
     card.appendChild(row);
   }
 
+  // 読みのたすけ（assets/plain-words.js）の「型の印」は、回答した後か、答えから読む周回だけ出す。
+  if (reading || answered) card.dataset.pwAnswered = '1';
   if (reading || answered) card.appendChild(renderExplanation(chapter, question, reading, answered));
   if (!reading) card.appendChild(renderNavigation(chapter, question, Boolean(answered)));
   // 「答えから読む」では飛ばしてよい問を畳む。中身は消さず、開けば全部読める。

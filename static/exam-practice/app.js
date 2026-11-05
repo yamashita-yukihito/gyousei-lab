@@ -620,6 +620,8 @@
     const showFirst = $("show-answer").checked;
     const visible = showFirst || Boolean(answeredNow);
     const card = make("article", { className: "q-card" });
+    // 読みのたすけ（assets/plain-words.js）の「型の印」は、答えを表示しているときか回答した後だけ出す。
+    if (visible) card.dataset.pwAnswered = "1";
 
     const meta = make("div", { className: "q-meta" });
     meta.append(make("a", { className: "q-exam", href: entry.url, target: "_blank", rel: "noopener" }, entry.exam));

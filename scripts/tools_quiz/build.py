@@ -16,7 +16,7 @@ from pathlib import Path
 
 APP = Path(__file__).resolve().parents[2]
 TOOLS = APP / "static" / "tools"
-VERSION = "20261105-5"
+VERSION = "20261106-1"
 REF = re.compile(r"^(平成|令和)(元|\d+)年問\d+")
 
 
@@ -84,6 +84,7 @@ def page(name: str, data: dict) -> str:
   </dialog>
 </main>
 <script src="quiz-engine.js?v={VERSION}"></script>
+<script src="../assets/plain-words.js?v=20261106-1"></script>
 </body>
 </html>
 """

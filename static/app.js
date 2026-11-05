@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "20261105-3";
+  const APP_VERSION = "20261106-1";
   const API = "api";
   const PAGE_SIZE = 250;
   const MASTERY_SCORE = 3;
@@ -1328,6 +1328,8 @@
     const item = state.studyCurrent;
     const show = Boolean(item) && !state.studyAnswered && $("study-show-answer").checked;
     $("study-answer-preview").hidden = !show;
+    // 読みのたすけ（assets/plain-words.js）の「型の印」は、回答した後か、答えを先に表示しているときだけ出す。
+    $("study-card").toggleAttribute("data-pw-answered", Boolean(item) && (state.studyAnswered || $("study-show-answer").checked));
     if (show) $("study-answer-preview-label").textContent = studyTruthLabel(Boolean(item.correct));
     document.querySelectorAll("[data-study-answer]").forEach((button) => {
       button.classList.toggle("answer-hint", show && (button.dataset.studyAnswer === "true") === Boolean(item.correct));
