@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 470" width="780" height="470" font-family="Hiragino Sans, 'Hiragino Kaku Gothic ProN', sans-serif">
+  <rect width="780" height="470" fill="#ffffff"/>
+  <text x="390" y="32" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">審査請求はどこへ？（行政不服審査法4条）</text>
+  <rect x="250" y="50" width="280" height="44" rx="10" fill="#f3f7f4" stroke="#4c5a54" stroke-width="2"/>
+  <text x="390" y="78" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">処分をした行政庁（処分庁）</text>
+  <line x1="390" y1="94" x2="390" y2="118" stroke="#4c5a54" stroke-width="2"/>
+  <line x1="170" y1="118" x2="610" y2="118" stroke="#4c5a54" stroke-width="2"/>
+  <line x1="170" y1="118" x2="170" y2="138" stroke="#4c5a54" stroke-width="2"/>
+  <line x1="610" y1="118" x2="610" y2="138" stroke="#4c5a54" stroke-width="2"/>
+  <rect x="24" y="138" width="292" height="150" rx="12" fill="#eef5ff" stroke="#3b6fb6" stroke-width="2"/>
+  <text x="170" y="164" text-anchor="middle" font-size="15" font-weight="bold" fill="#244e86">上がいない／大臣・庁の長</text>
+  <text x="40" y="194" font-size="14" fill="#222">例：県知事（自治事務）・市長</text>
+  <text x="40" y="218" font-size="14" fill="#222">例：消費者庁長官・大臣</text>
+  <text x="170" y="262" text-anchor="middle" font-size="17" font-weight="bold" fill="#244e86">→ 処分庁そのものへ</text>
+  <rect x="464" y="138" width="292" height="150" rx="12" fill="#eef8f1" stroke="#2f6b50" stroke-width="2"/>
+  <text x="610" y="164" text-anchor="middle" font-size="15" font-weight="bold" fill="#2f6b50">上級行政庁がいる</text>
+  <text x="480" y="194" font-size="14" fill="#222">例：地方整備局長の上に国土交通大臣</text>
+  <text x="480" y="218" font-size="14" fill="#222">直近の上ではなく、いちばん上</text>
+  <text x="610" y="262" text-anchor="middle" font-size="17" font-weight="bold" fill="#2f6b50">→ 最上級行政庁へ</text>
+  <rect x="24" y="306" width="732" height="148" rx="12" fill="#fff4e5" stroke="#c0392b" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="390" y="332" text-anchor="middle" font-size="16" font-weight="bold" fill="#a12d20">ひっかけで出るところ</text>
+  <text x="44" y="362" font-size="14" fill="#222">✕ 行政不服審査会・情報公開審査会へ審査請求 → 審査会は審査庁が意見を聞く先（諮問先）</text>
+  <text x="44" y="390" font-size="14" fill="#222">✕ 取消訴訟の被告は知事 → 訴訟は県・国（行政主体）が被告。審査請求は知事（行政庁）</text>
+  <text x="44" y="418" font-size="14" fill="#222">○ 出し先が処分庁と違っても、処分庁を経由して出せる（21条）</text>
+  <text x="44" y="444" font-size="14" fill="#222">○ 教示がない・間違っていても、出した人は救われる（22条・83条）</text>
+</svg>
