@@ -32,6 +32,11 @@
     .bubble { padding: 6px 12px; border: 1px solid var(--line); border-radius: 4px 14px 14px 14px; background: #fff; }
     .line-note { display: block; color: var(--muted); font-size: 12.5px; font-weight: 700; }
     .narration { margin: 0; padding: 2px 4px; color: #3d4a44; font-size: 14px; }
+    .hints { display: grid; gap: 4px; margin-top: 6px; }
+    .hint { display: flex; align-items: baseline; gap: 6px; margin: 0; padding: 4px 10px; border-radius: 8px; background: #eef2ef; color: #33413b; font-size: 13.5px; font-weight: 700; line-height: 1.6; }
+    .hint .num { flex: none; width: 19px; height: 19px; font-size: 11.5px; }
+    .hint.p1 { background: #fde8e8; } .hint.p2 { background: #e3effa; } .hint.p3 { background: #e6f4e8; } .hint.p4 { background: #f3e8fa; }
+    .narration-row .hints { margin: 2px 0 0 4px; }
     .asks { margin: 0; padding-left: 22px; }
     .answer { margin-top: 4px; }
     .answer-line { margin: 0; padding: 12px 14px; border: 2px solid var(--deep); border-radius: 10px; background: #fff; font-size: 17px; font-weight: 700; line-height: 2.1; }
@@ -79,6 +84,7 @@
       <ul>
         <li>1問2〜3分で、問題→聞かれていること→回答例→ポイントの順に読みます。解いたり書き写したりはしません。</li>
         <li>回答例の色付きの部分が、採点で見られそうな要素です。番号は下の「ポイントごとに」と対応しています。</li>
+        <li>「どんな話？」の中の<b>← ここが〜</b>は、答えに結びつく箇所です。同じ番号・同じ色の要素につながります。</li>
         <li>各ポイントの<b>迷いどころ</b>は、試験で選びそうになる間違いの候補です。<b>部分点ねらい</b>は、思い出せないときにこう書けば少しは点が付くかもしれない、という書き方です。</li>
         <li>目標は3問で20〜30点です。満点は狙いません。白紙だけは避けます。</li>
       </ul>
@@ -94,7 +100,7 @@
     <p class="page-foot">問題文は原文を写さず、やさしい言葉で短く言い換えています。回答例・ポイント・アドバイスはこのラボで独自に書いたものです。条文は2026年4月1日時点。年度・問番号は合格道場の問題ページへのリンクです。いまは令和7年度・令和6年度の6問を載せています。</p>
   </main>
   <script src="../assets/text-marks.js?v=20261101-4"></script>
-  <script src="app.js?v=20261106-3"></script>
+  <script src="app.js?v=20261106-4"></script>
   <script src="../assets/plain-words.js?v=20261106-3"></script>
 </body>
 </html>

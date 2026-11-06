@@ -41,7 +41,10 @@ class WrittenPatternsTest(unittest.TestCase):
             self.assertTrue(any(line.get("who") for line in q["story"]), q["id"])
             for line in q["story"]:
                 self.assertTrue(line["text"].strip(), q["id"])
-                self.assertLessEqual(set(line), {"who", "text", "note"}, q["id"])
+                self.assertLessEqual(set(line), {"who", "text", "note", "hints"}, q["id"])
+            # 答えの要素は、どれも問題の中の「← ここが〜」から1回以上たどれること（2026-11-06）。
+            hinted = {h["point"] for line in q["story"] for h in line.get("hints", []) if "point" in h}
+            self.assertEqual(hinted, set(range(1, len(q["points"]) + 1)), q["id"])
             self.assertTrue(q["asks"], q["id"])
             used = sorted({part["point"] for part in q["answer"] if "point" in part})
             self.assertEqual(used, list(range(1, len(q["points"]) + 1)), q["id"])
@@ -75,6 +78,7 @@ class WrittenPatternsTest(unittest.TestCase):
     def test_markup_is_closed(self) -> None:
         for q in DATA["questions"]:
             texts = [q["advice"], *q["asks"], *(line["text"] for line in q["story"])]
+            texts += [h["text"] for line in q["story"] for h in line.get("hints", [])]
             texts += [p[k] for p in q["points"] for k in ("confuse", "partial")]
             for text in texts:
                 rest = MARKUP.sub("", text)

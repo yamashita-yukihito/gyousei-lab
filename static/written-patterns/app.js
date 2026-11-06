@@ -56,12 +56,22 @@
 
   // 問題はセリフで見せる（2026-11-06に利用者が依頼。認知の負荷を下げるため）。
   // who があればセリフ、無ければ地の文。話す人ごとに色を変え、同じ人は同じ色にする。
+  // 答えに結びつく箇所には「← ここが〜」を付ける（2026-11-06に利用者が依頼）。
+  // point があれば回答例・ポイントと同じ色と番号にする。
+  function renderHints(line) {
+    if (!line.hints || !line.hints.length) return null;
+    return make("div", { className: "hints" }, line.hints.map((hint) => make("p", { className: "hint" + (hint.point ? " p" + hint.point : "") }, [
+      hint.point ? make("span", { className: "num p" + hint.point, text: String(hint.point) }) : null,
+      rich("span", "", "← " + hint.text)
+    ])));
+  }
+
   function renderStory(story) {
     const colors = new Map();
     const box = make("div", { className: "story" });
     story.forEach((line) => {
       if (!line.who) {
-        box.appendChild(rich("p", "narration", line.text));
+        box.appendChild(make("div", { className: "narration-row" }, [rich("p", "narration", line.text), renderHints(line)]));
         return;
       }
       if (!colors.has(line.who)) colors.set(line.who, colors.size % 4);
@@ -69,7 +79,8 @@
         make("span", { className: "who c" + colors.get(line.who), text: line.who }),
         make("div", { className: "bubble" }, [
           rich("span", "", "「" + line.text + "」"),
-          line.note ? make("span", { className: "line-note", text: "→ " + line.note }) : null
+          line.note ? make("span", { className: "line-note", text: "→ " + line.note }) : null,
+          renderHints(line)
         ])
       ]);
       box.appendChild(row);
