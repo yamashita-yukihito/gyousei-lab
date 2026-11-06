@@ -35,7 +35,13 @@ class WrittenPatternsTest(unittest.TestCase):
             self.assertNotIn(q["id"], ids)
             ids.add(q["id"])
             self.assertIn(q["number"], (44, 45, 46), q["id"])
-            self.assertTrue(q["plain"].strip() and q["pattern"].strip() and q["advice"].strip(), q["id"])
+            self.assertTrue(q["pattern"].strip() and q["advice"].strip(), q["id"])
+            # 問題はセリフ（who あり）と地の文（who なし）の並び。セリフを最低1つ入れる。
+            self.assertTrue(q["story"], q["id"])
+            self.assertTrue(any(line.get("who") for line in q["story"]), q["id"])
+            for line in q["story"]:
+                self.assertTrue(line["text"].strip(), q["id"])
+                self.assertLessEqual(set(line), {"who", "text", "note"}, q["id"])
             self.assertTrue(q["asks"], q["id"])
             used = sorted({part["point"] for part in q["answer"] if "point" in part})
             self.assertEqual(used, list(range(1, len(q["points"]) + 1)), q["id"])
@@ -62,13 +68,13 @@ class WrittenPatternsTest(unittest.TestCase):
             source[(raw["examYear"], raw["questionNumber"])] = raw.get("questionText", "")
         for q in DATA["questions"]:
             original = source.get((exam_year(q["era"]), q["number"]), "")
-            plain = MARKUP.sub(r"\2", q["plain"])
+            plain = MARKUP.sub(r"\2", "".join(line["text"] for line in q["story"]))
             for start in range(0, max(0, len(plain) - 30)):
                 self.assertNotIn(plain[start:start + 30], original, q["id"])
 
     def test_markup_is_closed(self) -> None:
         for q in DATA["questions"]:
-            texts = [q["plain"], q["advice"], *q["asks"]]
+            texts = [q["advice"], *q["asks"], *(line["text"] for line in q["story"])]
             texts += [p[k] for p in q["points"] for k in ("confuse", "partial")]
             for text in texts:
                 rest = MARKUP.sub("", text)

@@ -54,6 +54,29 @@
     ]);
   }
 
+  // 問題はセリフで見せる（2026-11-06に利用者が依頼。認知の負荷を下げるため）。
+  // who があればセリフ、無ければ地の文。話す人ごとに色を変え、同じ人は同じ色にする。
+  function renderStory(story) {
+    const colors = new Map();
+    const box = make("div", { className: "story" });
+    story.forEach((line) => {
+      if (!line.who) {
+        box.appendChild(rich("p", "narration", line.text));
+        return;
+      }
+      if (!colors.has(line.who)) colors.set(line.who, colors.size % 4);
+      const row = make("div", { className: "line" }, [
+        make("span", { className: "who c" + colors.get(line.who), text: line.who }),
+        make("div", { className: "bubble" }, [
+          rich("span", "", "「" + line.text + "」"),
+          line.note ? make("span", { className: "line-note", text: "→ " + line.note }) : null
+        ])
+      ]);
+      box.appendChild(row);
+    });
+    return box;
+  }
+
   function renderPoint(point, index) {
     const n = index + 1;
     return make("li", { className: "point p" + n }, [
@@ -79,8 +102,8 @@
     const cards = (question.cardIds || []).filter((id) => cardSet === null || cardSet.has(id));
     return make("article", { className: "question", id: question.id, "data-pw-answered": "1" }, [
       head,
-      make("p", { className: "label", text: "問題（やさしく言い換え）" }),
-      rich("p", "plain", question.plain),
+      make("p", { className: "label", text: "どんな話？" }),
+      renderStory(question.story),
       make("p", { className: "label", text: "聞かれていること（" + question.asks.length + "つ）" }),
       asks,
       renderAnswer(question),

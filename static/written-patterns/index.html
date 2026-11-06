@@ -25,7 +25,13 @@
     .pattern { padding: 0 9px; border-radius: 999px; background: var(--amber-soft); color: var(--amber); font-size: 12.5px; font-weight: 800; }
     .exam-link { margin-left: auto; font-size: 13px; font-weight: 700; }
     .label { margin: 12px 0 2px; color: var(--muted); font-size: 12.5px; font-weight: 800; }
-    .plain { margin: 0; }
+    .story { display: grid; gap: 8px; margin-top: 4px; padding: 12px; border-radius: 12px; background: #f3f7f4; }
+    .line { display: grid; grid-template-columns: max-content minmax(0, 1fr); align-items: start; gap: 8px; }
+    .who { padding: 3px 9px; border-radius: 999px; color: #fff; font-size: 12.5px; font-weight: 800; white-space: nowrap; }
+    .who.c0 { background: #2d6285; } .who.c1 { background: #8a4fb6; } .who.c2 { background: #a1450f; } .who.c3 { background: #2f8a4c; }
+    .bubble { padding: 6px 12px; border: 1px solid var(--line); border-radius: 4px 14px 14px 14px; background: #fff; }
+    .line-note { display: block; color: var(--muted); font-size: 12.5px; font-weight: 700; }
+    .narration { margin: 0; padding: 2px 4px; color: #3d4a44; font-size: 14px; }
     .asks { margin: 0; padding-left: 22px; }
     .answer { margin-top: 4px; }
     .answer-line { margin: 0; padding: 12px 14px; border: 2px solid var(--deep); border-radius: 10px; background: #fff; font-size: 17px; font-weight: 700; line-height: 2.1; }
@@ -52,6 +58,8 @@
       .box, .question { padding: 14px 14px 12px; }
       .answer-line { font-size: 16px; }
       .exam-link { margin-left: 0; }
+      .line { grid-template-columns: minmax(0, 1fr); gap: 3px; }
+      .who { justify-self: start; }
     }
   </style>
 </head>
@@ -86,7 +94,7 @@
     <p class="page-foot">問題文は原文を写さず、やさしい言葉で短く言い換えています。回答例・ポイント・アドバイスはこのラボで独自に書いたものです。条文は2026年4月1日時点。年度・問番号は合格道場の問題ページへのリンクです。いまは令和7年度の3問だけを載せています。</p>
   </main>
   <script src="../assets/text-marks.js?v=20261101-4"></script>
-  <script src="app.js?v=20261106-2"></script>
+  <script src="app.js?v=20261106-3"></script>
   <script src="../assets/plain-words.js?v=20261106-3"></script>
 </body>
 </html>
