@@ -1,0 +1,127 @@
+// 記述の型を読む（2026-11-06）。questions.json を読んで描くだけで、サーバーへは何も書かない。
+// 問題文・回答例・ポイントの正本は questions.json。過去問リンクは ../simple-rules/exam-links.json から引く。
+(function () {
+  "use strict";
+  const $ = (id) => document.getElementById(id);
+
+  function make(tag, attrs, children) {
+    const node = document.createElement(tag);
+    Object.entries(attrs || {}).forEach(([key, value]) => {
+      if (key === "className") node.className = value;
+      else if (key === "text") node.textContent = value;
+      else node.setAttribute(key, value);
+    });
+    (children || []).forEach((child) => {
+      if (child == null) return;
+      node.appendChild(typeof child === "string" ? document.createTextNode(child) : child);
+    });
+    return node;
+  }
+
+  async function getJson(url) {
+    const response = await fetch(url, { cache: "no-cache" });
+    if (!response.ok) throw new Error(url + " " + response.status);
+    return response.json();
+  }
+
+  function answerText(question) {
+    return question.answer.map((part) => part.text).join("");
+  }
+
+  function renderAnswer(question) {
+    const line = make("p", { className: "answer-line" });
+    question.answer.forEach((part) => {
+      if (part.point) {
+        line.appendChild(make("span", { className: "seg p" + part.point, title: "ポイント" + part.point }, [
+          make("sup", { text: String(part.point) }), part.text
+        ]));
+      } else {
+        line.appendChild(document.createTextNode(part.text));
+      }
+    });
+    return make("div", { className: "answer" }, [
+      make("p", { className: "label", text: "回答例（" + answerText(question).length + "字）" }),
+      line
+    ]);
+  }
+
+  function renderPoint(point, index) {
+    const n = index + 1;
+    return make("li", { className: "point p" + n }, [
+      make("p", { className: "point-head" }, [
+        make("span", { className: "num p" + n, text: String(n) }),
+        make("b", { text: point.label }),
+        make("span", { className: "write", text: "→ " + point.write })
+      ]),
+      make("p", { className: "row" }, [make("span", { className: "tag confuse", text: "迷いどころ" }), point.confuse]),
+      make("p", { className: "row" }, [make("span", { className: "tag partial", text: "部分点ねらい" }), point.partial])
+    ]);
+  }
+
+  function renderQuestion(question, links, cardSet) {
+    const key = question.era + "問" + question.number;
+    const head = make("div", { className: "q-head" }, [
+      make("span", { className: "q-num", text: key }),
+      make("span", { className: "subject s-" + (question.subject === "行政法" ? "gyosei" : "minpo"), text: question.subject }),
+      make("span", { className: "pattern", text: "型：" + question.pattern }),
+      links[key] ? make("a", { className: "exam-link", href: links[key], target: "_blank", rel: "noopener noreferrer", text: "過去問を開く ↗" }) : null
+    ]);
+    const asks = make("ol", { className: "asks" }, question.asks.map((ask) => make("li", { text: ask })));
+    const cards = (question.cardIds || []).filter((id) => cardSet === null || cardSet.has(id));
+    return make("article", { className: "question", id: question.id, "data-pw-answered": "1" }, [
+      head,
+      make("p", { className: "label", text: "問題（やさしく言い換え）" }),
+      make("p", { className: "plain", text: question.plain }),
+      make("p", { className: "label", text: "聞かれていること（" + question.asks.length + "つ）" }),
+      asks,
+      renderAnswer(question),
+      make("p", { className: "label", text: "ポイントごとに" }),
+      make("ol", { className: "points" }, question.points.map(renderPoint)),
+      make("div", { className: "advice" }, [make("b", { text: "この問題のアドバイス：" }), question.advice]),
+      cards.length ? make("p", { className: "cards" }, [
+        "関連カード：",
+        ...cards.map((id) => make("a", { href: "../?cardId=" + encodeURIComponent(id) + "#study", text: id }))
+      ]) : null
+    ]);
+  }
+
+  function renderPatterns(questions) {
+    const groups = new Map();
+    questions.forEach((q) => {
+      if (!groups.has(q.pattern)) groups.set(q.pattern, []);
+      groups.get(q.pattern).push(q);
+    });
+    const list = make("ul", { className: "pattern-list" });
+    groups.forEach((items, pattern) => {
+      list.appendChild(make("li", {}, [
+        make("b", { text: pattern }), "（" + items.length + "問）：",
+        ...items.flatMap((q, i) => [i ? "、" : "", make("a", { href: "#" + q.id, text: q.era + "問" + q.number })])
+      ]));
+    });
+    return list;
+  }
+
+  async function main() {
+    const status = $("status");
+    try {
+      const [data, links] = await Promise.all([
+        getJson("questions.json"),
+        getJson("../simple-rules/exam-links.json").catch(() => ({}))
+      ]);
+      // カードIDが実在するかは tests/test_written_patterns.py が見ている（重いカードAPIは読まない）。
+      const cardSet = null;
+      const questions = data.questions || [];
+      $("pattern-summary").replaceChildren(renderPatterns(questions));
+      $("questions").replaceChildren(...questions.map((q) => renderQuestion(q, links, cardSet)));
+      status.textContent = "";
+      if (location.hash) {
+        const target = document.getElementById(location.hash.slice(1));
+        if (target) target.scrollIntoView();
+      }
+    } catch (error) {
+      status.textContent = "読み込めませんでした（" + error.message + "）。再読み込みしてください。";
+    }
+  }
+
+  main();
+})();
