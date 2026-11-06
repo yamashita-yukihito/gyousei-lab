@@ -87,6 +87,18 @@ class WrittenPatternsTest(unittest.TestCase):
                 for token in ("**", "__", "==", "!!", "%%", "@@"):
                     self.assertNotIn(token, rest, (q["id"], text[:30]))
 
+    def test_exam_references_resolve(self) -> None:
+        # 本文の「令和3年問45」は、ページ内の問か合格道場の問題ページへのリンクになる（2026-11-07）。
+        ids = {q["id"] for q in DATA["questions"]}
+        ref = re.compile(r"(平成|令和)(元|\d+)年問(\d+)")
+        found = 0
+        for text in re.findall(r'"([^"]*)"', (PAGE / "questions.json").read_text(encoding="utf-8")):
+            for era, year, number in ref.findall(text):
+                found += 1
+                page_id = ("r" if era == "令和" else "h") + ("1" if year == "元" else year) + "-" + number
+                self.assertTrue(page_id in ids or f"{era}{year}年問{number}" in LINKS, (era, year, number))
+        self.assertGreater(found, 30)
+
     def test_page_loads_scripts(self) -> None:
         html = (PAGE / "index.html").read_text(encoding="utf-8")
         self.assertEqual(html.count("app.js?v="), 1)

@@ -20,10 +20,37 @@
 
   // 文字装飾はカードと同じ記法（**太字** ==黄== !!赤!! __下線__ %%だれ%% @@根拠@@）。
   // 共通の text-marks.js が無いときは記法を外して素の文字で出す。
+  // 本文の「令和3年問45」「平成18年問44」は、このページにある問ならページ内へ、無ければ合格道場の問題ページへのリンクにする
+  // （2026-11-07に利用者が依頼）。リンクの外側だけに文字装飾をかける。
+  const REF = /(平成|令和)(元|\d+)年問(\d+)/g;
+  let pageIds = new Set();
+  let examLinks = {};
+
+  function refId(era, year, number) {
+    return (era === "令和" ? "r" : "h") + (year === "元" ? "1" : year) + "-" + number;
+  }
+
+  function appendMarked(node, value) {
+    if (!value) return;
+    if (window.TextMarks) window.TextMarks.append(node, value);
+    else node.appendChild(document.createTextNode(String(value).replace(/(\*\*|__|==|!!|%%|@@)(.+?)\1/g, "$2")));
+  }
+
   function rich(tag, className, value) {
     const node = make(tag, { className });
-    if (window.TextMarks) window.TextMarks.append(node, value);
-    else node.textContent = String(value).replace(/(\*\*|__|==|!!|%%|@@)(.+?)\1/g, "$2");
+    const text = String(value == null ? "" : value);
+    let last = 0;
+    for (const match of text.matchAll(REF)) {
+      const id = refId(match[1], match[2], match[3]);
+      const href = pageIds.has(id) ? "#" + id : examLinks[match[0]];
+      if (!href) continue;
+      appendMarked(node, text.slice(last, match.index));
+      const link = make("a", { className: "ref", href, text: match[0] });
+      if (!href.startsWith("#")) { link.target = "_blank"; link.rel = "noopener noreferrer"; }
+      node.appendChild(link);
+      last = match.index + match[0].length;
+    }
+    appendMarked(node, text.slice(last));
     return node;
   }
 
@@ -155,8 +182,12 @@
       // カードIDが実在するかは tests/test_written_patterns.py が見ている（重いカードAPIは読まない）。
       const cardSet = null;
       const questions = data.questions || [];
+      pageIds = new Set(questions.map((q) => q.id));
+      examLinks = links || {};
       $("pattern-summary").replaceChildren(renderPatterns(questions));
       $("trends").replaceChildren(make("ul", {}, (data.trends || []).map((t) => rich("li", "", t))));
+      // 傾向の欄は年と回数の数字が多く、「条件・期間」の下線がうるさいので外す（2026-11-07に利用者が依頼）。
+      $("trends").querySelectorAll(".mk-underline").forEach((el) => el.replaceWith(document.createTextNode(el.textContent)));
       if (window.TextMarks) $("legend").replaceChildren(window.TextMarks.legend());
       $("questions").replaceChildren(...questions.map((q) => renderQuestion(q, links, cardSet)));
       status.textContent = "";
