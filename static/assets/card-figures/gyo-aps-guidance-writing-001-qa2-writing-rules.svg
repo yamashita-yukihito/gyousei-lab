@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 786" role="img" aria-labelledby="t d">
+  <title id="t">書面のルールの整理（行政手続法・行政不服審査法）</title>
+  <desc id="d">申請を断る処分の理由：書面で処分するなら理由も書面。処分と同時に理由を示す（義務）（手続8条）；不利益処分の理由：書面で処分するなら理由も書面。処分と同時。差し迫った必要があれば処分の後でよい（手続14条）；聴聞の通知：必ず書面。聴聞の日まで相当な期間をおいて（手続15条）；聴聞での意見：口頭が基本（陳述書を出してもよい）。期日に出て口で述べる（手続20条・21条）；聴聞の資料：当事者が求めたら見せる（閲覧）。第三者の利益を害するなど正当な理由がなければ拒めない（手続18条）；弁明の機会の通知：必ず書面。弁明書の提出期限まで相当な期間（手続30条）；弁明：書面（弁明書）が基本。行政庁が認めたときだけ口頭。資料の閲覧の権利はない（手続29条・31条）；行政指導そのもの：口頭でよい。趣旨・内容・責任者ははっきり示す（書面でなくてよい）（手続35条1項）；口頭の行政指導：相手方が求めたら書面を渡す（義務）。行政上特別の支障があれば渡さなくてよい（手続35条3項）；求められても書面が要らない指導：不要。その場で終わる行為を求める指導／すでに文書で知らせた内容と同じ（手続35条4項）；審査請求をする：書面が基本。法律・条例が口頭でよいと定めていれば口頭（審査19条）；教示（不服申立ての案内）：書面で処分するなら書面で教示。求められたら教示。書面を求められたら書面で（義務）（審査82条）；審査請求での口頭意見陳述：審査請求人が申し立てたら機会を与える。申立てが無ければ書面だけで審理してよい（困難な場合は除く）（審査31条）</desc>
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; fill: #1d2a26; }
+    .h { font-size: 20px; font-weight: 800; fill: #183a34; }
+    .th { font-size: 14px; font-weight: 800; fill: #ffffff; }
+    .s { font-size: 13.5px; font-weight: 800; }
+    .c { font-size: 13px; }
+    .law { font-size: 12.5px; fill: #55635d; }
+    .tag { font-size: 11.5px; font-weight: 800; fill: #ffffff; }
+    .note { font-size: 13px; fill: #55635d; }
+    .key { font-size: 13.5px; font-weight: 800; fill: #b3261e; }
+  </style>
+  <rect x="0" y="0" width="860" height="786" fill="#f7faf8"/>
+  <text class="h" x="16" y="34">書面のルール：どこが「必ず書面」で、どこが「求めたら」か</text>
+  <text class="note" x="16" y="56">赤い枠＝相手から求められて初めて義務が生まれるもの。手続＝行政手続法、審査＝行政不服審査法。</text>
+  <rect x="16" y="66" width="192" height="26" rx="5" fill="#183a34"/><text class="th" x="26" y="84">場面</text>
+  <rect x="212" y="66" width="210" height="26" rx="5" fill="#183a34"/><text class="th" x="222" y="84">書面は？</text>
+  <rect x="426" y="66" width="300" height="26" rx="5" fill="#183a34"/><text class="th" x="436" y="84">いつ・条件</text>
+  <rect x="730" y="66" width="114" height="26" rx="5" fill="#183a34"/><text class="th" x="740" y="84">条文</text>
+  <rect x="16" y="96" width="828" height="42" rx="5" fill="#eef2f0"/>
+  <text class="s" x="26" y="122.0" style="fill:#3b5a50">申請を断る処分の理由</text>
+  <text class="c" x="218" y="114.0">書面で処分するなら</text>
+  <text class="c" x="218" y="130.0">理由も書面</text>
+  <text class="c" x="432" y="122.0">処分と同時に理由を示す（義務）</text>
+  <text class="law" x="736" y="122.0">手続8条</text>
+  <rect x="16" y="142" width="828" height="42" rx="5" fill="#eef2f0"/>
+  <text class="s" x="26" y="168.0" style="fill:#3b5a50">不利益処分の理由</text>
+  <text class="c" x="218" y="160.0">書面で処分するなら</text>
+  <text class="c" x="218" y="176.0">理由も書面</text>
+  <text class="c" x="432" y="160.0">処分と同時。差し迫った必要が</text>
+  <text class="c" x="432" y="176.0">あれば処分の後でよい</text>
+  <text class="law" x="736" y="168.0">手続14条</text>
+  <rect x="16" y="188" width="828" height="42" rx="5" fill="#e3ecf6"/>
+  <text class="s" x="26" y="214.0" style="fill:#1e4e8c">聴聞の通知</text>
+  <text class="c" x="218" y="214.0">必ず書面</text>
+  <text class="c" x="432" y="214.0">聴聞の日まで相当な期間をおいて</text>
+  <text class="law" x="736" y="214.0">手続15条</text>
+  <rect x="16" y="234" width="828" height="42" rx="5" fill="#e3ecf6"/>
+  <text class="s" x="26" y="260.0" style="fill:#1e4e8c">聴聞での意見</text>
+  <text class="c" x="218" y="252.0">口頭が基本</text>
+  <text class="c" x="218" y="268.0">（陳述書を出してもよい）</text>
+  <text class="c" x="432" y="260.0">期日に出て口で述べる</text>
+  <text class="law" x="736" y="260.0">手続20条・21条</text>
+  <rect x="16" y="280" width="828" height="42" rx="5" fill="#e3ecf6"/>
+  <rect x="17" y="281" width="826" height="40" rx="5" fill="none" stroke="#b3261e" stroke-width="2"/>
+  <text class="s" x="26" y="306.0" style="fill:#1e4e8c">聴聞の資料</text>
+  <text class="key" x="218" y="298.0">当事者が求めたら</text>
+  <text class="key" x="218" y="314.0">見せる（閲覧）</text>
+  <text class="c" x="432" y="298.0">第三者の利益を害するなど正当な</text>
+  <text class="c" x="432" y="314.0">理由がなければ拒めない</text>
+  <text class="law" x="736" y="306.0">手続18条</text>
+  <rect x="16" y="326" width="828" height="42" rx="5" fill="#e6f2e8"/>
+  <text class="s" x="26" y="352.0" style="fill:#2c6b3a">弁明の機会の通知</text>
+  <text class="c" x="218" y="352.0">必ず書面</text>
+  <text class="c" x="432" y="352.0">弁明書の提出期限まで相当な期間</text>
+  <text class="law" x="736" y="352.0">手続30条</text>
+  <rect x="16" y="372" width="828" height="42" rx="5" fill="#e6f2e8"/>
+  <text class="s" x="26" y="398.0" style="fill:#2c6b3a">弁明</text>
+  <text class="c" x="218" y="398.0">書面（弁明書）が基本</text>
+  <text class="c" x="432" y="390.0">行政庁が認めたときだけ口頭。</text>
+  <text class="c" x="432" y="406.0">資料の閲覧の権利はない</text>
+  <text class="law" x="736" y="398.0">手続29条・31条</text>
+  <rect x="16" y="418" width="828" height="42" rx="5" fill="#fdeee0"/>
+  <text class="s" x="26" y="444.0" style="fill:#a0521a">行政指導そのもの</text>
+  <text class="c" x="218" y="444.0">口頭でよい</text>
+  <text class="c" x="432" y="436.0">趣旨・内容・責任者は</text>
+  <text class="c" x="432" y="452.0">はっきり示す（書面でなくてよい）</text>
+  <text class="law" x="736" y="444.0">手続35条1項</text>
+  <rect x="16" y="464" width="828" height="42" rx="5" fill="#fdeee0"/>
+  <rect x="17" y="465" width="826" height="40" rx="5" fill="none" stroke="#b3261e" stroke-width="2"/>
+  <text class="s" x="26" y="490.0" style="fill:#a0521a">口頭の行政指導</text>
+  <text class="key" x="218" y="482.0">相手方が求めたら</text>
+  <text class="key" x="218" y="498.0">書面を渡す（義務）</text>
+  <text class="c" x="432" y="482.0">行政上特別の支障があれば</text>
+  <text class="c" x="432" y="498.0">渡さなくてよい</text>
+  <text class="law" x="736" y="490.0">手続35条3項</text>
+  <rect x="16" y="510" width="828" height="42" rx="5" fill="#fdeee0"/>
+  <text class="s" x="26" y="528.0" style="fill:#a0521a">求められても</text>
+  <text class="s" x="26" y="544.0" style="fill:#a0521a">書面が要らない指導</text>
+  <text class="c" x="218" y="536.0">不要</text>
+  <text class="c" x="432" y="528.0">その場で終わる行為を求める指導／</text>
+  <text class="c" x="432" y="544.0">すでに文書で知らせた内容と同じ</text>
+  <text class="law" x="736" y="536.0">手続35条4項</text>
+  <rect x="16" y="556" width="828" height="42" rx="5" fill="#f1eaf6"/>
+  <text class="s" x="26" y="582.0" style="fill:#5d3a86">審査請求をする</text>
+  <text class="c" x="218" y="582.0">書面が基本</text>
+  <text class="c" x="432" y="574.0">法律・条例が口頭でよいと</text>
+  <text class="c" x="432" y="590.0">定めていれば口頭</text>
+  <text class="law" x="736" y="582.0">審査19条</text>
+  <rect x="16" y="602" width="828" height="42" rx="5" fill="#f1eaf6"/>
+  <rect x="17" y="603" width="826" height="40" rx="5" fill="none" stroke="#b3261e" stroke-width="2"/>
+  <text class="s" x="26" y="628.0" style="fill:#5d3a86">教示（不服申立ての案内）</text>
+  <text class="key" x="218" y="620.0">書面で処分するなら</text>
+  <text class="key" x="218" y="636.0">書面で教示</text>
+  <text class="c" x="432" y="620.0">求められたら教示。書面を</text>
+  <text class="c" x="432" y="636.0">求められたら書面で（義務）</text>
+  <text class="law" x="736" y="628.0">審査82条</text>
+  <rect x="16" y="648" width="828" height="42" rx="5" fill="#f1eaf6"/>
+  <rect x="17" y="649" width="826" height="40" rx="5" fill="none" stroke="#b3261e" stroke-width="2"/>
+  <text class="s" x="26" y="674.0" style="fill:#5d3a86">審査請求での口頭意見陳述</text>
+  <text class="key" x="218" y="666.0">審査請求人が</text>
+  <text class="key" x="218" y="682.0">申し立てたら機会を与える</text>
+  <text class="c" x="432" y="666.0">申立てが無ければ書面だけで</text>
+  <text class="c" x="432" y="682.0">審理してよい（困難な場合は除く）</text>
+  <text class="law" x="736" y="674.0">審査31条</text>
+  <text class="key" x="16" y="716">聴聞＝通知は書面・意見は口で・資料は求めたら見られる</text>
+  <text class="key" x="16" y="738">弁明＝通知も意見も書面・資料の閲覧なし</text>
+  <text class="key" x="16" y="760">「求められたら書面」は行政指導（35条3項）と教示（82条3項）の2つ</text>
+</svg>
