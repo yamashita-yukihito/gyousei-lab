@@ -17,6 +17,7 @@ PAGES = [
     "simple-rules",
     "legal-doctrines",
     "technique",
+    "written-patterns",
 ]
 
 CHECK = r"""

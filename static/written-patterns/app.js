@@ -18,6 +18,15 @@
     return node;
   }
 
+  // 文字装飾はカードと同じ記法（**太字** ==黄== !!赤!! __下線__ %%だれ%% @@根拠@@）。
+  // 共通の text-marks.js が無いときは記法を外して素の文字で出す。
+  function rich(tag, className, value) {
+    const node = make(tag, { className });
+    if (window.TextMarks) window.TextMarks.append(node, value);
+    else node.textContent = String(value).replace(/(\*\*|__|==|!!|%%|@@)(.+?)\1/g, "$2");
+    return node;
+  }
+
   async function getJson(url) {
     const response = await fetch(url, { cache: "no-cache" });
     if (!response.ok) throw new Error(url + " " + response.status);
@@ -53,8 +62,8 @@
         make("b", { text: point.label }),
         make("span", { className: "write", text: "→ " + point.write })
       ]),
-      make("p", { className: "row" }, [make("span", { className: "tag confuse", text: "迷いどころ" }), point.confuse]),
-      make("p", { className: "row" }, [make("span", { className: "tag partial", text: "部分点ねらい" }), point.partial])
+      make("p", { className: "row" }, [make("span", { className: "tag confuse", text: "迷いどころ" }), rich("span", "", point.confuse)]),
+      make("p", { className: "row" }, [make("span", { className: "tag partial", text: "部分点ねらい" }), rich("span", "", point.partial)])
     ]);
   }
 
@@ -66,18 +75,18 @@
       make("span", { className: "pattern", text: "型：" + question.pattern }),
       links[key] ? make("a", { className: "exam-link", href: links[key], target: "_blank", rel: "noopener noreferrer", text: "過去問を開く ↗" }) : null
     ]);
-    const asks = make("ol", { className: "asks" }, question.asks.map((ask) => make("li", { text: ask })));
+    const asks = make("ol", { className: "asks" }, question.asks.map((ask) => rich("li", "", ask)));
     const cards = (question.cardIds || []).filter((id) => cardSet === null || cardSet.has(id));
     return make("article", { className: "question", id: question.id, "data-pw-answered": "1" }, [
       head,
       make("p", { className: "label", text: "問題（やさしく言い換え）" }),
-      make("p", { className: "plain", text: question.plain }),
+      rich("p", "plain", question.plain),
       make("p", { className: "label", text: "聞かれていること（" + question.asks.length + "つ）" }),
       asks,
       renderAnswer(question),
       make("p", { className: "label", text: "ポイントごとに" }),
       make("ol", { className: "points" }, question.points.map(renderPoint)),
-      make("div", { className: "advice" }, [make("b", { text: "この問題のアドバイス：" }), question.advice]),
+      make("div", { className: "advice" }, [make("b", { text: "この問題のアドバイス：" }), rich("span", "", question.advice)]),
       cards.length ? make("p", { className: "cards" }, [
         "関連カード：",
         ...cards.map((id) => make("a", { href: "../?cardId=" + encodeURIComponent(id) + "#study", text: id }))
@@ -112,6 +121,7 @@
       const cardSet = null;
       const questions = data.questions || [];
       $("pattern-summary").replaceChildren(renderPatterns(questions));
+      if (window.TextMarks) $("legend").replaceChildren(window.TextMarks.legend());
       $("questions").replaceChildren(...questions.map((q) => renderQuestion(q, links, cardSet)));
       status.textContent = "";
       if (location.hash) {

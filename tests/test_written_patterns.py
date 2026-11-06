@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import unittest
 from pathlib import Path
 
@@ -18,6 +19,7 @@ DATA = json.loads((PAGE / "questions.json").read_text(encoding="utf-8"))
 LINKS = json.loads((ROOT / "static/simple-rules/exam-links.json").read_text(encoding="utf-8"))
 CARDS = {c["id"] for c in json.loads((ROOT / "content/explanation_cards.json").read_text(encoding="utf-8"))["items"]}
 ERA_BASE = {"平成": 1988, "令和": 2018}
+MARKUP = re.compile(r"(\*\*|__|==|!!|%%|@@)(.+?)\1")
 DATA_ROOT = Path(os.environ.get("GYOUSEI_DATA_ROOT", Path.home() / ".local/share/yuki-services/gyousei-lab/authoring"))
 
 
@@ -60,9 +62,18 @@ class WrittenPatternsTest(unittest.TestCase):
             source[(raw["examYear"], raw["questionNumber"])] = raw.get("questionText", "")
         for q in DATA["questions"]:
             original = source.get((exam_year(q["era"]), q["number"]), "")
-            plain = q["plain"]
+            plain = MARKUP.sub(r"\2", q["plain"])
             for start in range(0, max(0, len(plain) - 30)):
                 self.assertNotIn(plain[start:start + 30], original, q["id"])
+
+    def test_markup_is_closed(self) -> None:
+        for q in DATA["questions"]:
+            texts = [q["plain"], q["advice"], *q["asks"]]
+            texts += [p[k] for p in q["points"] for k in ("confuse", "partial")]
+            for text in texts:
+                rest = MARKUP.sub("", text)
+                for token in ("**", "__", "==", "!!", "%%", "@@"):
+                    self.assertNotIn(token, rest, (q["id"], text[:30]))
 
     def test_page_loads_scripts(self) -> None:
         html = (PAGE / "index.html").read_text(encoding="utf-8")
