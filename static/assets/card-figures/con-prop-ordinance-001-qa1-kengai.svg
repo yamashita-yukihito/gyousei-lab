@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="Hiragino Sans, 'Hiragino Kaku Gothic ProN', sans-serif">
+  <rect width="760" height="420" fill="#ffffff"/>
+  <text x="380" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">「我慢させる」と「最初から圏外」は別の話</text>
+  <rect x="24" y="60" width="440" height="330" rx="18" fill="#eef5ff" stroke="#3b6fb6" stroke-width="2.5"/>
+  <text x="244" y="90" text-anchor="middle" font-size="17" font-weight="bold" fill="#244e86">財産権として守られる範囲（圏内）</text>
+  <text x="44" y="128" font-size="15" fill="#222">例：川の近くでの砂利採取（もともと適法な商売）</text>
+  <text x="44" y="158" font-size="15" fill="#222">→ 公共の福祉のために制限できる（我慢させる）</text>
+  <text x="44" y="188" font-size="15" fill="#222">→ 制限が合理的かを審査する</text>
+  <text x="44" y="218" font-size="15" fill="#222">→ 特別の犠牲なら補償の余地（29条3項）</text>
+  <text x="44" y="256" font-size="14" fill="#555">河川附近地制限令事件（最大判昭43.11.27）</text>
+  <text x="44" y="300" font-size="15" font-weight="bold" fill="#244e86">「多少は侵害してよい」が</text>
+  <text x="44" y="324" font-size="15" font-weight="bold" fill="#244e86">当てはまるのは、こちら側</text>
+  <rect x="488" y="60" width="248" height="330" rx="18" fill="#fff4e5" stroke="#c0392b" stroke-width="2.5" stroke-dasharray="8 5"/>
+  <text x="612" y="90" text-anchor="middle" font-size="17" font-weight="bold" fill="#a12d20">圏外（保障の外）</text>
+  <text x="504" y="128" font-size="15" fill="#222">決壊を招く</text>
+  <text x="504" y="152" font-size="15" fill="#222">ため池の堤とうの使用</text>
+  <text x="504" y="190" font-size="15" fill="#222">→ 全面禁止してよい</text>
+  <text x="504" y="220" font-size="15" fill="#222">→ 条例で処罰してよい</text>
+  <text x="504" y="250" font-size="15" fill="#222">→ 補償は要らない</text>
+  <text x="504" y="288" font-size="14" fill="#555">奈良県ため池条例事件</text>
+  <text x="504" y="310" font-size="14" fill="#555">（最大判昭38.6.26）</text>
+  <text x="504" y="350" font-size="15" font-weight="bold" fill="#a12d20">侵害したのではなく</text>
+  <text x="504" y="374" font-size="15" font-weight="bold" fill="#a12d20">最初から権利がない</text>
+</svg>
