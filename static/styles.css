@@ -981,6 +981,26 @@ footer { padding: 25px 18px 42px; color: var(--muted); text-align: center; font-
 /* カードID表示 */
 .card-id-line { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin: 0 0 12px; }
 .card-id-line > span { color: var(--muted); font-size: 10px; font-weight: 800; letter-spacing: 0.05em; }
+/* 「カードID」の文字＝IDをコピーするボタン。IDの方は ?cardId= へのリンク */
+.card-id-line .card-id-copy {
+  padding: 2px 4px;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  color: var(--muted);
+  font: inherit;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  cursor: copy;
+  text-decoration: underline dotted;
+  text-underline-offset: 3px;
+}
+.card-id-line .card-id-copy:hover { background: #eef3f0; color: #4c5a54; }
+.card-id-line .card-id-copy.copied { color: #2f6b50; text-decoration: none; }
+.card-id-line .card-id-link { text-decoration: none; }
+.card-id-line .card-id-link[href] code { color: #2f6b50; text-decoration: underline; text-underline-offset: 2px; }
+.card-id-line .card-id-link[href]:hover code { background: #e3f0e8; }
 .card-id-line code {
   padding: 2px 8px;
   border: 1px solid var(--line);

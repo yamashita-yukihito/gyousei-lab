@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "20261106-10";
+  const APP_VERSION = "20261106-11";
   const API = "api";
   const PAGE_SIZE = 250;
   const MASTERY_SCORE = 3;
@@ -106,6 +106,7 @@
   async function init() {
     bindTabs();
     bindCardTools();
+    bindCardIdCopy();
     bindStudyEvents();
     bindQuizEvents();
     bindWrittenEvents();
@@ -1400,7 +1401,7 @@
     $("study-save-status").className = "save-status";
     $("study-feedback").textContent = "";
     $("study-subtopic").textContent = item.subtopic || "";
-    $("study-card-id").textContent = studyCardId(item);
+    setCardIdLink("study", studyCardId(item));
     renderSourceLinks($("study-source-links"), item);
     renderStudyMarkControls(item);
     state.studyLastAttemptId = null;
@@ -3066,6 +3067,52 @@
 
   function studyCardId(item) { return String(item && (item.cardId || item.id) || ""); }
 
+  // カードIDの表示。IDは ?cardId= の入口（requestedStudyCardId）へのリンクにし、
+  // 左の「カードID」の文字を押すとIDだけをクリップボードへ写す（2026-11-06に利用者が依頼）。
+  function setCardIdLink(prefix, cardId) {
+    $(prefix + "-card-id").textContent = cardId;
+    const link = $(prefix + "-card-id-link");
+    if (cardId) link.href = "./?cardId=" + encodeURIComponent(cardId) + "#study";
+    else link.removeAttribute("href");
+  }
+
+  // LANのhttpは安全なコンテキストではないので navigator.clipboard が無い。そのときは
+  // 画面外のtextareaを選んで execCommand("copy") で写す。
+  async function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      try { await navigator.clipboard.writeText(text); return true; } catch (_) { /* 下の方法へ */ }
+    }
+    const area = document.createElement("textarea");
+    area.value = text;
+    area.setAttribute("readonly", "");
+    area.style.position = "fixed";
+    area.style.top = "-1000px";
+    area.style.opacity = "0";
+    document.body.appendChild(area);
+    area.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (_) { ok = false; }
+    area.remove();
+    return ok;
+  }
+
+  function bindCardIdCopy() {
+    document.querySelectorAll("[data-copy-card-id]").forEach((button) => {
+      button.addEventListener("click", async () => {
+        const cardId = $(button.dataset.copyCardId).textContent.trim();
+        if (!cardId) return;
+        const ok = await copyText(cardId);
+        button.textContent = ok ? "コピーしました" : "コピーできませんでした";
+        button.classList.toggle("copied", ok);
+        clearTimeout(button._copyTimer);
+        button._copyTimer = setTimeout(() => {
+          button.textContent = "カードID";
+          button.classList.remove("copied");
+        }, 1500);
+      });
+    });
+  }
+
   // ---- カードの編集・書き出し・取り込み ------------------------------------
   // 保存はAPIが正本を書き換えてbundleを作り直す。検証はサーバー側（card_edit.py）が
   // 正本なので、ここでは形の整形だけを行い、通らなかった理由はそのまま画面へ出す。
@@ -3954,7 +4001,7 @@
     const deep = explanations.deepDive || {};
     $("editorial-position").textContent = (state.cardIndex + 1) + " / " + state.cards.length;
     $("editorial-subtopic").textContent = card.subtopic || "";
-    $("editorial-card-id").textContent = String(card.cardId || card.id || "");
+    setCardIdLink("editorial", String(card.cardId || card.id || ""));
     renderSourceLinks($("editorial-source-links"), card);
     renderBadges($("editorial-badges"), [card.category, card.topic].filter(Boolean));
     setRichText($("editorial-a"), variants.a || "");
