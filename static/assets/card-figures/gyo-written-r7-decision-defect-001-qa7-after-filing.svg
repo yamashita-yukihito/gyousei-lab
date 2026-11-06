@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 500" width="780" height="500" font-family="Hiragino Sans, 'Hiragino Kaku Gothic ProN', sans-serif">
+  <defs><marker id="arr-r7q7" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4c5a54"/></marker></defs>
+  <rect width="780" height="500" fill="#ffffff"/>
+  <text x="390" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">裁決の取消しで勝ったあと、どうなる？</text>
+  <rect x="30" y="50" width="220" height="70" rx="10" fill="#eef5ff" stroke="#3b6fb6" stroke-width="2"/>
+  <text x="140" y="78" text-anchor="middle" font-size="15" font-weight="bold" fill="#244e86">① 裁決の取消判決</text>
+  <text x="140" y="102" text-anchor="middle" font-size="13" fill="#222">棄却裁決が初めから消える</text>
+  <line x1="250" y1="85" x2="290" y2="85" stroke="#4c5a54" stroke-width="2" marker-end="url(#arr-r7q7)"/>
+  <rect x="295" y="50" width="220" height="70" rx="10" fill="#f3f7f4" stroke="#4c5a54" stroke-width="2"/>
+  <text x="405" y="78" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">② 審査会がやり直す</text>
+  <text x="405" y="102" text-anchor="middle" font-size="13" fill="#222">Xは出し直さない（33条2項）</text>
+  <line x1="515" y1="85" x2="555" y2="85" stroke="#4c5a54" stroke-width="2" marker-end="url(#arr-r7q7)"/>
+  <rect x="560" y="50" width="190" height="70" rx="10" fill="#f3f7f4" stroke="#4c5a54" stroke-width="2"/>
+  <text x="655" y="78" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">③ 新しい裁決</text>
+  <text x="655" y="102" text-anchor="middle" font-size="13" fill="#222">認容 か 棄却</text>
+  <line x1="655" y1="120" x2="655" y2="150" stroke="#4c5a54" stroke-width="2" marker-end="url(#arr-r7q7)"/>
+  <rect x="300" y="154" width="450" height="96" rx="12" fill="#fff4e5" stroke="#c0392b" stroke-width="2"/>
+  <text x="525" y="180" text-anchor="middle" font-size="15" font-weight="bold" fill="#a12d20">今度はミスのない棄却だったら</text>
+  <text x="316" y="208" font-size="14" fill="#222">✕ 裁決をもう一度訴える → 裁決固有の瑕疵がないので勝てない</text>
+  <text x="316" y="234" font-size="14" fill="#222">○ 元の拒否処分の取消訴訟（＋義務付け）で中身を争う</text>
+  <text x="30" y="292" font-size="17" font-weight="bold" fill="#2f6b50">いちばん安全なのは、最初から2つをまとめて起こすこと</text>
+  <rect x="30" y="306" width="720" height="176" rx="12" fill="#eef8f1" stroke="#2f6b50" stroke-width="2"/>
+  <text x="46" y="334" font-size="14" fill="#222">・1つの訴状に「処分の取消し」と「裁決の取消し」の2つの請求を並べられる（関連請求の併合、16条）</text>
+  <text x="46" y="362" font-size="14" fill="#222">・別々に起こしても、同じ裁判所へ集めて一緒に審理してもらえる（13条の移送）</text>
+  <text x="46" y="390" font-size="14" fill="#222">・裁決の訴えの途中で処分の訴えを足すと、期限は裁決の訴えの時で数える（20条）</text>
+  <text x="46" y="424" font-size="14" font-weight="bold" fill="#222">処分の取消しで勝つ → 処分が消え、それを支えた裁決を取り消す利益もなくなる</text>
+  <text x="46" y="450" font-size="14" fill="#222">　→ 裁決の訴えは訴えの利益なしで却下（目的は達成済み）。逆は×：裁決で勝っても処分は残る</text>
+</svg>
