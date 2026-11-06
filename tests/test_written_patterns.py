@@ -80,6 +80,7 @@ class WrittenPatternsTest(unittest.TestCase):
             texts = [q["advice"], *q["asks"], *(line["text"] for line in q["story"])]
             texts += [h["text"] for line in q["story"] for h in line.get("hints", [])]
             texts += [q["lawNote"]] if q.get("lawNote") else []
+            texts += DATA.get("trends", [])
             texts += [p[k] for p in q["points"] for k in ("confuse", "partial")]
             for text in texts:
                 rest = MARKUP.sub("", text)

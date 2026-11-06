@@ -156,6 +156,7 @@
       const cardSet = null;
       const questions = data.questions || [];
       $("pattern-summary").replaceChildren(renderPatterns(questions));
+      $("trends").replaceChildren(make("ul", {}, (data.trends || []).map((t) => rich("li", "", t))));
       if (window.TextMarks) $("legend").replaceChildren(window.TextMarks.legend());
       $("questions").replaceChildren(...questions.map((q) => renderQuestion(q, links, cardSet)));
       status.textContent = "";
