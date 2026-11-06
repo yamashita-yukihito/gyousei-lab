@@ -113,6 +113,7 @@
     const cards = (question.cardIds || []).filter((id) => cardSet === null || cardSet.has(id));
     return make("article", { className: "question", id: question.id, "data-pw-answered": "1" }, [
       head,
+      question.lawNote ? rich("p", "law-note", "⚖ 法改正：" + question.lawNote) : null,
       make("p", { className: "label", text: "どんな話？" }),
       renderStory(question.story),
       make("p", { className: "label", text: "聞かれていること（" + question.asks.length + "つ）" }),
