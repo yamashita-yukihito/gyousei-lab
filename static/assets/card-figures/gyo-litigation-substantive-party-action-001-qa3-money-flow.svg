@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 520" role="img" aria-labelledby="t d">
+  <title id="t">お金を求める訴えが形式的当事者訴訟か実質的当事者訴訟かの見分け方</title>
+  <desc id="d">お金を払えと求める訴えでも、決め手はお金かどうかではない。金額を決めた処分（裁決）が間にあるか。ある場合：その金額に不満で、法律が当事者どうしで争えと定めている（収用委員会の補償額）なら形式的当事者訴訟（4条前段、土地収用法133条）。処分そのものを消したいなら抗告訴訟。処分で額が決まったのに払われないなら実質的当事者訴訟。間に処分が無い場合：法律や憲法から直接お金をもらう権利がある（公務員の給与、法律に規定の無い損失補償を憲法29条3項で直接請求）なら実質的当事者訴訟（4条後段）。</desc>
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; fill: #1d2a26; }
+    .h { font-size: 20px; font-weight: 800; fill: #183a34; }
+    .b { font-size: 15.5px; font-weight: 800; }
+    .w { font-size: 15.5px; font-weight: 800; fill: #ffffff; }
+    .c { font-size: 13.5px; }
+    .law { font-size: 12.5px; fill: #4a5a55; }
+    .yn { font-size: 14px; font-weight: 800; fill: #6b4a00; }
+  </style>
+  <defs>
+    <marker id="qa3-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7a75"/></marker>
+  </defs>
+  <rect width="860" height="520" fill="#ffffff"/>
+  <text class="h" x="430" y="34" text-anchor="middle">「お金を払え」の訴え：決め手はお金ではなく、間に「審判の決定」があるか</text>
+
+  <rect x="250" y="54" width="360" height="56" rx="10" fill="#fbf6ec" stroke="#a8791f" stroke-width="2"/>
+  <text class="b" x="430" y="78" text-anchor="middle">金額を決めた処分（裁決）が</text>
+  <text class="b" x="430" y="99" text-anchor="middle">間にあるか？</text>
+
+  <line x1="330" y1="110" x2="215" y2="150" stroke="#6b7a75" stroke-width="2" marker-end="url(#qa3-arrow)"/>
+  <text class="yn" x="248" y="134" text-anchor="middle">ある</text>
+  <line x1="530" y1="110" x2="645" y2="150" stroke="#6b7a75" stroke-width="2" marker-end="url(#qa3-arrow)"/>
+  <text class="yn" x="612" y="134" text-anchor="middle">無い</text>
+
+  <!-- ある側 -->
+  <rect x="20" y="154" width="400" height="62" rx="10" fill="#f6f6f4" stroke="#6b7a75" stroke-width="1.5"/>
+  <text class="b" x="220" y="180" text-anchor="middle">例：収用委員会が「補償金1000万円」と裁決</text>
+  <text class="c" x="220" y="203" text-anchor="middle">何に不満か、で3つに分かれる</text>
+
+  <rect x="20" y="232" width="400" height="84" rx="10" fill="#2f5d8a"/>
+  <text class="w" x="36" y="258">決めた金額に不満 → 形式的当事者訴訟</text>
+  <text class="c" x="36" y="282" fill="#ffffff">法律が「土地所有者と起業者で争え」と定める</text>
+  <text class="c" x="36" y="304" fill="#ffffff">中身は裁決への不服（土地収用法133条）</text>
+
+  <rect x="20" y="326" width="400" height="62" rx="10" fill="#ffffff" stroke="#a8791f" stroke-width="2"/>
+  <text class="b" x="36" y="352">処分そのものを消したい → 抗告訴訟</text>
+  <text class="c" x="36" y="375">収用そのもの・年金の不支給決定など</text>
+
+  <rect x="20" y="398" width="400" height="62" rx="10" fill="#ffffff" stroke="#2e7d4f" stroke-width="2"/>
+  <text class="b" x="36" y="424">額は決まったのに払われない → 実質的</text>
+  <text class="c" x="36" y="447">年金の裁定の後の未払いなど（処分には文句なし）</text>
+
+  <!-- 無い側 -->
+  <rect x="440" y="154" width="400" height="62" rx="10" fill="#f6f6f4" stroke="#6b7a75" stroke-width="1.5"/>
+  <text class="b" x="640" y="180" text-anchor="middle">法律・憲法から直接、権利が生まれている</text>
+  <text class="c" x="640" y="203" text-anchor="middle">審判役がいない。消す相手も無い</text>
+
+  <rect x="440" y="232" width="400" height="228" rx="10" fill="#2e7d4f"/>
+  <text class="w" x="456" y="258">→ 実質的当事者訴訟（4条後段）</text>
+  <text class="c" x="456" y="288" fill="#ffffff">・公務員の未払い給与</text>
+  <text class="c" x="456" y="310" fill="#ffffff">（額は法律・条例で決まっている）</text>
+  <text class="c" x="456" y="338" fill="#ffffff">・法律に補償の規定が無い損失補償</text>
+  <text class="c" x="456" y="360" fill="#ffffff">（憲法29条3項で直接請求。河川附近地制限令事件）</text>
+  <text class="c" x="456" y="388" fill="#ffffff">・国籍・選挙権の確認（お金でなくてもよい）</text>
+  <text class="c" x="456" y="422" fill="#ffffff">「給付」は4条後段の「その他の公法上の</text>
+  <text class="c" x="456" y="444" fill="#ffffff">法律関係に関する訴訟」に入る</text>
+
+  <text class="law" x="430" y="496" text-anchor="middle">同じ「損失補償」でも、収用委員会の裁決の額を争えば形式的、規定が無く憲法から直接請求すれば実質的</text>
+</svg>
