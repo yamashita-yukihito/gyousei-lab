@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 540" role="img" aria-labelledby="t d">
+  <title id="t">内閣総理大臣の異議の流れと、強い力にかけたブレーキ</title>
+  <desc id="d">流れ：住民などが取消訴訟を起こし、裁判所が執行停止を決める。内閣総理大臣が理由を付けて異議を述べると、裁判所は理由の当否を審査できず、執行停止をできない・取り消す（行政事件訴訟法27条4項）。異議は決定の前でも後でも述べられる。総理は次の常会で国会に報告する（承認ではない）。止められるのは仮の救済だけで、本案の判決（処分を取り消すかどうか）は裁判所が決める。ブレーキ：理由を付ける（27条2項）、公共の福祉に重大な影響を及ぼすおそれの事情を示す（27条3項）、やむをえない場合でなければ述べてはならない（27条6項）、国会への報告（27条6項）。批判：司法権の独立・三権分立に反する、被告側の行政が自分に不利な決定を消せる、裁判を受ける権利。擁護：執行停止はもともと行政的な作用で法律が裁判所に与えた権限、総理は国会に責任を負う、本案の勝ち負けは奪わない。治安・外交など公益を最終的に背負うのは内閣。</desc>
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; fill: #1d2a26; }
+    .h { font-size: 20px; font-weight: 800; fill: #183a34; }
+    .b { font-size: 15px; font-weight: 800; }
+    .w { font-size: 15px; font-weight: 800; fill: #ffffff; }
+    .c { font-size: 13.5px; }
+    .wc { font-size: 13.5px; fill: #ffffff; }
+    .law { font-size: 12.5px; fill: #4a5a55; }
+    .red { font-size: 13.5px; font-weight: 800; fill: #b3261e; }
+  </style>
+  <defs>
+    <marker id="qa1p-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7a75"/></marker>
+  </defs>
+  <rect width="860" height="540" fill="#ffffff"/>
+  <text class="h" x="430" y="34" text-anchor="middle">総理の異議：止められるのは「仮の救済」だけ。強い力にはブレーキ4つ</text>
+
+  <!-- 流れ -->
+  <rect x="20" y="56" width="190" height="78" rx="10" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/>
+  <text class="b" x="115" y="84" text-anchor="middle">裁判所</text>
+  <text class="c" x="115" y="108" text-anchor="middle">執行停止を決める</text>
+  <text class="law" x="115" y="126" text-anchor="middle">（25条2項）</text>
+
+  <line x1="212" y1="95" x2="246" y2="95" stroke="#6b7a75" stroke-width="2" marker-end="url(#qa1p-arrow)"/>
+
+  <rect x="250" y="56" width="200" height="78" rx="10" fill="#b3261e"/>
+  <text class="w" x="350" y="84" text-anchor="middle">内閣総理大臣の異議</text>
+  <text class="wc" x="350" y="108" text-anchor="middle">決定の前でも後でも</text>
+  <text class="wc" x="350" y="126" text-anchor="middle">（27条1項）</text>
+
+  <line x1="452" y1="95" x2="486" y2="95" stroke="#6b7a75" stroke-width="2" marker-end="url(#qa1p-arrow)"/>
+
+  <rect x="490" y="56" width="350" height="78" rx="10" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/>
+  <text class="b" x="665" y="84" text-anchor="middle">理由の当否は審査できない</text>
+  <text class="c" x="665" y="108" text-anchor="middle">執行停止できない・必ず取り消す（27条4項）</text>
+  <text class="law" x="665" y="126" text-anchor="middle">仮の義務付け・仮の差止めにも準用（37条の5第4項）</text>
+
+  <rect x="20" y="146" width="820" height="40" rx="10" fill="#e9efe9" stroke="#2e7d4f" stroke-width="2"/>
+  <text class="b" x="430" y="172" text-anchor="middle">本案（処分を取り消すかどうか）の判決は、裁判所が決める。異議で奪えるのは「判決までの時間」だけ</text>
+
+  <!-- ブレーキ -->
+  <rect x="20" y="200" width="820" height="118" rx="10" fill="#fbf6ec" stroke="#a8791f" stroke-width="2"/>
+  <text class="b" x="36" y="226">ブレーキ4つ</text>
+  <text class="c" x="36" y="252">① 理由を付ける（27条2項）　② 公共の福祉に重大な影響を及ぼすおそれの事情を示す（27条3項）</text>
+  <text class="c" x="36" y="278">③ やむをえない場合でなければ述べてはならない（27条6項）</text>
+  <text class="c" x="36" y="304">④ 次の常会で国会に報告（27条6項）<tspan class="red">　※承認ではなく報告。国会が否決する仕組みは無い</tspan></text>
+
+  <!-- 批判と擁護 -->
+  <rect x="20" y="332" width="405" height="186" rx="10" fill="#b3261e"/>
+  <text class="w" x="36" y="360">批判（違憲ではないか）</text>
+  <text class="wc" x="36" y="388">・裁判所の判断を行政がひっくり返す</text>
+  <text class="wc" x="52" y="410">（司法権の独立・三権分立）</text>
+  <text class="wc" x="36" y="436">・被告側の行政が、自分に不利な</text>
+  <text class="wc" x="52" y="458">決定を自分で消せる</text>
+  <text class="wc" x="36" y="484">・裁判を受ける権利（憲法32条）が</text>
+  <text class="wc" x="52" y="506">中身の無いものになる</text>
+
+  <rect x="435" y="332" width="405" height="186" rx="10" fill="#2f5d8a"/>
+  <text class="w" x="451" y="360">擁護（合憲だという説明）</text>
+  <text class="wc" x="451" y="388">・執行停止はもともと行政的な作用で、</text>
+  <text class="wc" x="467" y="410">法律が裁判所に与えた権限にすぎない</text>
+  <text class="wc" x="451" y="436">・総理は国会に責任を負う（議院内閣制）</text>
+  <text class="wc" x="451" y="462">・本案の勝ち負けは奪わない</text>
+  <text class="wc" x="451" y="488">・治安・外交など公益を最終的に</text>
+  <text class="wc" x="467" y="510">背負うのは内閣</text>
+</svg>
