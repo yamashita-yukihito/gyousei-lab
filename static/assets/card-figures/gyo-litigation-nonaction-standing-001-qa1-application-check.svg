@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" role="img" aria-labelledby="t d">
+  <title id="t">法令に基づく申請かどうかの見分け方</title>
+  <desc id="d">2つの質問で見分ける。1：法律・条例が「申請できる」「許可を受けなければならない」と定めているか。2：行政庁に「認める・認めない」を返す義務（諾否の応答義務）があるか。両方はいなら法令に基づく申請で、返事が無ければ不作為の違法確認の訴え（行政事件訴訟法3条5項・37条）と不作為の審査請求（行政不服審査法3条）が使える。例：飲食店の営業許可、建築確認、生活保護、情報公開請求（条例でもよい）、パスポート。どちらかがいいえなら法令に基づかない申請で、不作為の違法確認は使えない。例：市の要綱による補助金（市長が内部で決めたルールで議会を通っていない）、信号を付けてほしいという要望・陳情、違法建築の是正命令の求め（行政手続法36条の3。法律にあるが応答義務が無い。非申請型義務付け訴訟へ）。</desc>
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; fill: #1d2a26; }
+    .h { font-size: 20px; font-weight: 800; fill: #183a34; }
+    .b { font-size: 15px; font-weight: 800; }
+    .w { font-size: 16px; font-weight: 800; fill: #ffffff; }
+    .c { font-size: 13.5px; }
+    .wc { font-size: 13.5px; fill: #ffffff; }
+    .yn { font-size: 14px; font-weight: 800; fill: #6b4a00; }
+    .law { font-size: 12.5px; fill: #4a5a55; }
+  </style>
+  <defs>
+    <marker id="qa1n-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7a75"/></marker>
+  </defs>
+  <rect width="860" height="560" fill="#ffffff"/>
+  <text class="h" x="430" y="34" text-anchor="middle">「法令に基づく申請」かどうかは2つの質問で見分ける</text>
+
+  <rect x="20" y="54" width="400" height="62" rx="10" fill="#fbf6ec" stroke="#a8791f" stroke-width="2"/>
+  <text class="b" x="36" y="80">① 法律・条例に「申請できる」</text>
+  <text class="b" x="36" y="103">「許可を受けなければならない」とある？</text>
+  <rect x="440" y="54" width="400" height="62" rx="10" fill="#fbf6ec" stroke="#a8791f" stroke-width="2"/>
+  <text class="b" x="456" y="80">② 役所に「認める・認めない」を</text>
+  <text class="b" x="456" y="103">返す義務（諾否の応答義務）がある？</text>
+  <line x1="422" y1="85" x2="436" y2="85" stroke="#6b7a75" stroke-width="2" marker-end="url(#qa1n-arrow)"/>
+
+  <text class="yn" x="232" y="146">両方「はい」</text>
+  <line x1="220" y1="120" x2="220" y2="160" stroke="#6b7a75" stroke-width="2" marker-end="url(#qa1n-arrow)"/>
+  <text class="yn" x="652" y="146">どちらか「いいえ」</text>
+  <line x1="640" y1="120" x2="640" y2="160" stroke="#6b7a75" stroke-width="2" marker-end="url(#qa1n-arrow)"/>
+
+  <!-- 基づく -->
+  <rect x="20" y="164" width="400" height="300" rx="10" fill="#2e7d4f"/>
+  <text class="w" x="36" y="192">法令に基づく申請</text>
+  <text class="wc" x="36" y="218">返事が無ければ使える：</text>
+  <text class="wc" x="36" y="240">・不作為の違法確認の訴え（3条5項・37条）</text>
+  <text class="wc" x="36" y="262">・不作為の審査請求（行政不服審査法3条）</text>
+  <text class="wc" x="36" y="296">例：</text>
+  <text class="wc" x="36" y="320">・飲食店の営業許可（食品衛生法）</text>
+  <text class="wc" x="36" y="344">・建築確認（建築基準法）</text>
+  <text class="wc" x="36" y="368">・生活保護の申請（生活保護法）</text>
+  <text class="wc" x="36" y="392">・情報公開の請求（法律でも条例でもよい）</text>
+  <text class="wc" x="36" y="416">・パスポートの申請（旅券法）</text>
+  <text class="wc" x="36" y="448">「法令」には条例も入る</text>
+
+  <!-- 基づかない -->
+  <rect x="440" y="164" width="400" height="300" rx="10" fill="#b3261e"/>
+  <text class="w" x="456" y="192">法令に基づかない申請（お願い）</text>
+  <text class="wc" x="456" y="218">不作為の違法確認は使えない</text>
+  <text class="wc" x="456" y="252">例：</text>
+  <text class="wc" x="456" y="276">・市の要綱による補助金</text>
+  <text class="wc" x="472" y="298">（市長が内部で決めたルール。議会を通らない）</text>
+  <text class="wc" x="456" y="326">・「信号を付けてほしい」という要望・陳情</text>
+  <text class="wc" x="456" y="354">・違法建築に是正命令を出してという求め</text>
+  <text class="wc" x="472" y="376">（行政手続法36条の3。法律にあるが、</text>
+  <text class="wc" x="472" y="398">応答義務が無い → ①はい・②いいえ）</text>
+  <text class="wc" x="456" y="430">→ 処分を求めるなら非申請型義務付け訴訟</text>
+  <text class="wc" x="472" y="452">（重大な損害などの要件が要る）</text>
+
+  <rect x="20" y="478" width="820" height="66" rx="10" fill="#e9efe9" stroke="#2e7d4f" stroke-width="2"/>
+  <text class="b" x="36" y="504">なぜ：返事をしないことが「違法」になるのは、法令が役所に返事の義務を課しているときだけ</text>
+  <text class="c" x="36" y="530">要綱は議会を通らない役所の内規なので、市民に「返事をもらう権利」を与えられない</text>
+</svg>
