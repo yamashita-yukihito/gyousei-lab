@@ -293,7 +293,7 @@ function getWeightedRandomQuestion() {
         // 初回の問題表示（詳細とひとことを読み終えてから。読めなくてもクイズは動かす）
         Promise.all([
             fetch("details/quiz2.json").then((res) => res.json()).then((data) => { DETAILS = data || {}; }).catch(() => {}),
-            fetch("details/quiz2-news.json?v=20261106-1").then((res) => res.json()).then((data) => { Object.assign(NEWS, data || {}); }).catch(() => {}),
+            fetch("details/quiz2-news.json?v=20261108-1").then((res) => res.json()).then((data) => { Object.assign(NEWS, data || {}); }).catch(() => {}),
         ]).then(() => showQuestion(questionFromUrl()));
     </script>
   <script src="../assets/plain-words.js?v=20261106-4"></script>

@@ -81,7 +81,9 @@
             { id: 126, category: "狭義の訴えの利益", text: "営業停止_期間経過後も!!処分基準で加重あり!!", answer: "○" },
             { id: 127, category: "狭義の訴えの利益", text: "!!メーデー!!経過後の皇居外苑の使用不許可", answer: "×" },
             { id: 128, category: "狭義の訴えの利益", text: "!!出国後!!の再入国不許可", answer: "×" },
-            { id: 129, category: "狭義の訴えの利益", text: "!!保育期間満了後!!の保育所廃止条例", answer: "×" }
+            { id: 129, category: "狭義の訴えの利益", text: "!!保育期間満了後!!の保育所廃止条例", answer: "×" },
+            { id: 130, category: "狭義の訴えの利益", text: "免許停止_期間経過後も!!違反点数が残っている!!", answer: "○" },
+            { id: 131, category: "狭義の訴えの利益", text: "免許停止_期間経過後、!!名誉・信用!!の回復のため", answer: "×" }
         ];
 
         // localStorageから正解・不正解回数を取得
@@ -263,7 +265,7 @@ function getWeightedRandomQuestion() {
         // 初回の問題表示（詳細とひとことを読み終えてから。読めなくてもクイズは動かす）
         Promise.all([
             fetch("details/quiz99.json").then((res) => res.json()).then((data) => { DETAILS = data || {}; }).catch(() => {}),
-            fetch("details/quiz99-news.json?v=20261106-1").then((res) => res.json()).then((data) => { Object.assign(NEWS, data || {}); }).catch(() => {}),
+            fetch("details/quiz99-news.json?v=20261108-1").then((res) => res.json()).then((data) => { Object.assign(NEWS, data || {}); }).catch(() => {}),
         ]).then(() => showQuestion(questionFromUrl()));
     </script>
   <script src="../assets/plain-words.js?v=20261106-4"></script>
