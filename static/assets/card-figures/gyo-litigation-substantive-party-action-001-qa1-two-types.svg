@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" role="img" aria-labelledby="t d">
+  <title id="t">抗告訴訟・形式的当事者訴訟・実質的当事者訴訟の違い</title>
+  <desc id="d">形式的当事者訴訟：収用委員会が補償金1000万円と裁決。補償額だけに不満なら、審判役の収用委員会を被告にせず、土地所有者と起業者が直接争う（行政事件訴訟法4条前段、土地収用法133条）。中身は処分への不服で、形だけ当事者どうし。実質的当事者訴訟：処分はどこにも無い。在外日本人が国を被告に、投票できる地位にあることの確認を求める（4条後段）。中身そのものが公法上の権利関係。比較：抗告訴訟は処分を消してと求め、被告は処分庁が所属する国・公共団体。</desc>
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; fill: #1d2a26; }
+    .h { font-size: 20px; font-weight: 800; fill: #183a34; }
+    .ph { font-size: 17px; font-weight: 800; fill: #ffffff; }
+    .b { font-size: 15px; font-weight: 800; }
+    .c { font-size: 13.5px; }
+    .law { font-size: 12.5px; fill: #4a5a55; }
+    .red { font-size: 14px; font-weight: 800; fill: #b3261e; }
+    .note { font-size: 14px; font-weight: 800; fill: #183a34; }
+  </style>
+  <defs>
+    <marker id="qa1-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/></marker>
+    <marker id="qa1-arrow-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7a75"/></marker>
+  </defs>
+  <rect width="860" height="560" fill="#ffffff"/>
+  <text class="h" x="430" y="34" text-anchor="middle">当事者訴訟＝審判役ではなく、権利を持つ本人どうしが争う</text>
+
+  <!-- 形式的 -->
+  <rect x="20" y="54" width="400" height="380" rx="12" fill="#f3f7fb" stroke="#2f5d8a" stroke-width="2"/>
+  <rect x="20" y="54" width="400" height="40" rx="12" fill="#2f5d8a"/>
+  <rect x="20" y="80" width="400" height="14" fill="#2f5d8a"/>
+  <text class="ph" x="220" y="81" text-anchor="middle">形式的当事者訴訟（4条前段）</text>
+
+  <rect x="120" y="112" width="200" height="62" rx="8" fill="#ffffff" stroke="#6b7a75" stroke-width="1.5"/>
+  <text class="b" x="220" y="137" text-anchor="middle">収用委員会（審判役）</text>
+  <text class="c" x="220" y="160" text-anchor="middle">裁決「補償金は1000万円」</text>
+
+  <line x1="160" y1="174" x2="105" y2="262" stroke="#6b7a75" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#qa1-arrow-g)"/>
+  <line x1="280" y1="174" x2="335" y2="262" stroke="#6b7a75" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#qa1-arrow-g)"/>
+  <text class="red" x="220" y="214" text-anchor="middle">× 被告にしない</text>
+
+  <rect x="36" y="266" width="140" height="62" rx="8" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/>
+  <text class="b" x="106" y="292" text-anchor="middle">土地所有者</text>
+  <text class="c" x="106" y="314" text-anchor="middle">「安すぎる」</text>
+  <rect x="264" y="266" width="140" height="62" rx="8" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/>
+  <text class="b" x="334" y="292" text-anchor="middle">起業者（県など）</text>
+  <text class="c" x="334" y="314" text-anchor="middle">「高すぎる」</text>
+  <line x1="180" y1="297" x2="260" y2="297" stroke="#b3261e" stroke-width="3" marker-start="url(#qa1-arrow)" marker-end="url(#qa1-arrow)"/>
+  <text class="red" x="220" y="352" text-anchor="middle">補償額だけを直接争う</text>
+
+  <text class="note" x="220" y="384" text-anchor="middle">中身は「裁決（処分）への不服」</text>
+  <text class="note" x="220" y="406" text-anchor="middle">形だけ当事者どうし → だから「形式的」</text>
+  <text class="law" x="220" y="426" text-anchor="middle">土地収用法133条／裁判所は収用委員会へ通知（39条）</text>
+
+  <!-- 実質的 -->
+  <rect x="440" y="54" width="400" height="380" rx="12" fill="#f4f9f3" stroke="#2e7d4f" stroke-width="2"/>
+  <rect x="440" y="54" width="400" height="40" rx="12" fill="#2e7d4f"/>
+  <rect x="440" y="80" width="400" height="14" fill="#2e7d4f"/>
+  <text class="ph" x="640" y="81" text-anchor="middle">実質的当事者訴訟（4条後段）</text>
+
+  <rect x="540" y="112" width="200" height="62" rx="8" fill="#ffffff" stroke="#6b7a75" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text class="b" x="640" y="137" text-anchor="middle" fill="#6b7a75">処分はどこにも無い</text>
+  <text class="c" x="640" y="160" text-anchor="middle" fill="#6b7a75">（消す相手が無い）</text>
+
+  <rect x="456" y="266" width="140" height="62" rx="8" fill="#ffffff" stroke="#2e7d4f" stroke-width="2"/>
+  <text class="b" x="526" y="292" text-anchor="middle">在外日本人</text>
+  <text class="c" x="526" y="314" text-anchor="middle">（原告）</text>
+  <rect x="684" y="266" width="140" height="62" rx="8" fill="#ffffff" stroke="#2e7d4f" stroke-width="2"/>
+  <text class="b" x="754" y="292" text-anchor="middle">国</text>
+  <text class="c" x="754" y="314" text-anchor="middle">（被告）</text>
+  <line x1="600" y1="297" x2="678" y2="297" stroke="#b3261e" stroke-width="3" marker-end="url(#qa1-arrow)"/>
+  <text class="red" x="640" y="352" text-anchor="middle">「投票できる地位にある」と確認</text>
+
+  <text class="note" x="640" y="384" text-anchor="middle">中身そのものが公法上の権利関係</text>
+  <text class="note" x="640" y="406" text-anchor="middle">→ だから「実質的」</text>
+  <text class="law" x="640" y="426" text-anchor="middle">国籍の確認・未払い給与・損失補償の請求も同じ</text>
+
+  <!-- 抗告訴訟との比較 -->
+  <rect x="20" y="450" width="820" height="92" rx="12" fill="#fbf6ec" stroke="#a8791f" stroke-width="2"/>
+  <text class="b" x="40" y="480">くらべる：抗告訴訟（3条）＝「その処分を消して」と判定そのものに文句を言う</text>
+  <text class="c" x="40" y="506">被告は処分庁が所属する国・県（11条）。収用されること自体に不満なら、こちら（被告は収用委員会が所属する県）。</text>
+  <text class="c" x="40" y="530">国家賠償は民事訴訟。国や県が被告でも、全部が当事者訴訟になるわけではない。</text>
+</svg>
