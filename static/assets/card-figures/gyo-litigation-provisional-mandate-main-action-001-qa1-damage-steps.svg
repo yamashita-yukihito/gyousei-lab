@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" role="img" aria-labelledby="t d">
+  <title id="t">損害の要件の3段：裁判所が行政に踏み込むほど重くなる</title>
+  <desc id="d">1段目「損害」：無効等確認訴訟（36条）。2段目「重大な損害」：執行停止（25条2項。出た処分を一時止めるだけ）、差止め訴訟（37条の4。処分の前に止める本番の裁判）、非申請型義務付け訴訟（37条の2。申請権が無いのに処分させる本番の裁判）、行政不服審査法の義務的執行停止（25条4項）。3段目「償うことのできない損害」：仮の義務付け・仮の差止め（37条の5。本番の判決を待たず、仮の判断で行政に動け・動くなと命じる。結論の先取り）。損害の要件が無いもの：取消訴訟・申請型義務付け訴訟（申請権がある）。</desc>
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; fill: #1d2a26; }
+    .h { font-size: 20px; font-weight: 800; fill: #183a34; }
+    .w { font-size: 17px; font-weight: 800; fill: #ffffff; }
+    .wc { font-size: 13.5px; fill: #ffffff; }
+    .b { font-size: 14.5px; font-weight: 800; }
+    .c { font-size: 13.5px; }
+    .law { font-size: 12.5px; fill: #4a5a55; }
+    .ax { font-size: 14px; font-weight: 800; fill: #b3261e; }
+  </style>
+  <defs>
+    <marker id="qa1d-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/></marker>
+  </defs>
+  <rect width="860" height="560" fill="#ffffff"/>
+  <text class="h" x="430" y="34" text-anchor="middle">損害の要件は3段：裁判所が行政に踏み込むほど重くなる</text>
+
+  <!-- 3段目 -->
+  <rect x="440" y="62" width="400" height="140" rx="10" fill="#b3261e"/>
+  <text class="w" x="456" y="90">償うことのできない損害</text>
+  <text class="wc" x="456" y="116">仮の義務付け・仮の差止め（37条の5）</text>
+  <text class="wc" x="456" y="140">本番の判決を待たず、仮の判断で</text>
+  <text class="wc" x="456" y="162">「処分しろ」「するな」と命じる＝結論の先取り</text>
+  <text class="wc" x="456" y="186">＋本案に理由があるとみえること（積極要件）</text>
+
+  <!-- 2段目 -->
+  <rect x="230" y="216" width="610" height="190" rx="10" fill="#2f5d8a"/>
+  <text class="w" x="246" y="244">重大な損害</text>
+  <text class="wc" x="246" y="272">・執行停止（25条2項）：もう出た処分を一時止めるだけ（時計を止める）</text>
+  <text class="wc" x="246" y="298">・差止め訴訟（37条の4）：処分の前に止める。ただし本番の裁判</text>
+  <text class="wc" x="246" y="324">・非申請型義務付け訴訟（37条の2）：申請権が無いのに処分させる。本番の裁判</text>
+  <text class="wc" x="246" y="350">・行政不服審査法の執行停止を「しなければならない」場面（25条4項）</text>
+  <text class="wc" x="246" y="382">差止め・非申請型は＋他に適当な方法が無いこと（補充性）</text>
+
+  <!-- 1段目 -->
+  <rect x="230" y="420" width="610" height="62" rx="10" fill="#e9efe9" stroke="#2e7d4f" stroke-width="2"/>
+  <text class="b" x="246" y="446">損害（ただの損害）：無効等確認訴訟（36条）</text>
+  <text class="c" x="246" y="469">「続く処分で損害を受けるおそれのある者」＝だれが訴えられるかの話</text>
+
+  <!-- 要件なし -->
+  <rect x="20" y="420" width="200" height="62" rx="10" fill="#ffffff" stroke="#6b7a75" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text class="b" x="34" y="445">要件なし</text>
+  <text class="c" x="34" y="468">取消訴訟・申請型義務付け</text>
+
+  <line x1="60" y1="404" x2="60" y2="72" stroke="#b3261e" stroke-width="3" marker-end="url(#qa1d-arrow)"/>
+  <text class="ax" x="78" y="210">裁判所の</text>
+  <text class="ax" x="78" y="232">踏み込みが</text>
+  <text class="ax" x="78" y="254">深いほど</text>
+  <text class="ax" x="78" y="276">要件が重い</text>
+
+  <text class="law" x="430" y="512" text-anchor="middle">「仮の」が付く2つだけが「償うことのできない」。執行停止は仮の救済でも「重大な損害」</text>
+  <text class="law" x="430" y="534" text-anchor="middle">（行政事件訴訟法。2004年改正で執行停止は「回復の困難な損害」から緩和され、差止め・義務付け・仮の救済が新設）</text>
+</svg>
