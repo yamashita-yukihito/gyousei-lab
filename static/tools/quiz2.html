@@ -35,6 +35,7 @@
         dialog.detail p { margin: 0 0 8px; }
         dialog.detail .detail-answer { font-weight: bold; }
         /* ひとこと（2026-11-06、利用者の依頼。ピンとくる柔らかい一言で、答えが分かってもよい。本文は details/*-news.json） */
+        .kw { color: #d0021b; font-weight: 800; } /* 判別のキーワード（2026-11-07、利用者の依頼） */
         .news { background: #eef4fb; border-radius: 8px; padding: 5px 10px; margin: 6px 0; font-size: 15px; line-height: 1.7; }
         .news-label { display: inline-block; color: #2c5a8a; font-size: 11px; font-weight: 700; border: 1px solid currentColor; border-radius: 999px; padding: 0 7px; margin-right: 6px; line-height: 1.5; }
         .news strong { font-weight: 800; white-space: nowrap; }
@@ -54,63 +55,63 @@
     <script>
         // 問題リスト
         const questions = [
-            { id: 1, category: "処分性_私法上", text: "供託官", answer: "○" },
-            { id: 2, category: "処分性_私法上", text: "労災", answer: "○" },
-            { id: 3, category: "処分性_私法上", text: "普通財産の払下げ", answer: "×" },
-            { id: 4, category: "処分性_私法上", text: "ごみ焼却場", answer: "×" },
-            { id: 5, category: "処分性_私法上", text: "農地法に基づく農地売払", answer: "×" },
-            { id: 6, category: "処分性_私法上", text: "公営福祉施設の民間移管", answer: "×" },
-            { id: 7, category: "処分性_内部的行為", text: "建築許可に関する消防長の同意", answer: "×" },
-            { id: 8, category: "処分性_内部的行為", text: "通達は処分性を（墓地・埋葬の通達）", answer: "×" },
-            { id: 9, category: "処分性_内部的行為", text: "校長の職務命令", answer: "×" },
-            { id: 10, category: "処分性_規範定立行為", text: "2項道路", answer: "○" },
-            { id: 11, category: "処分性_規範定立行為", text: "保育所を廃止する条例の制定①処分性は？②訴えの利益なし", answer: "○" },
-            { id: 12, category: "処分性_規範定立行為", text: "簡易水道事業給水条例の制定", answer: "×" },
-            { id: 13, category: "処分性_中間的行為", text: "土地改良", answer: "○" },
-            { id: 14, category: "処分性_中間的行為", text: "第二種市街地再開発事業計画", answer: "○" },
-            { id: 15, category: "処分性_中間的行為", text: "土地区画整理事業の事業計画決定", answer: "○" },
-            { id: 16, category: "処分性_中間的行為", text: "都市計画の用途地域の指定", answer: "×" },
-            { id: 17, category: "処分性_中間的行為", text: "都市計画法による地区計画", answer: "×" },
-            { id: 18, category: "処分性_事実行為", text: "輸入禁制品の通知", answer: "○" },
-            { id: 19, category: "処分性_事実行為", text: "病院開設中止勧告", answer: "○" },
-            { id: 20, category: "処分性_事実行為", text: "税務署長の納税告知", answer: "○" },
-            { id: 21, category: "処分性_事実行為", text: "登記機関のする還付請求の拒否通知", answer: "○" },
-            { id: 22, category: "処分性_事実行為", text: "海難原因解明の裁決", answer: "×" },
-            { id: 23, category: "処分性_事実行為", text: "道交法の反則金の通告", answer: "×" },
-            { id: 24, category: "処分性_事実行為", text: "公共施設管理者の同意を拒否する行為", answer: "×" },
-            { id: 25, category: "処分性_事実行為", text: "住民票に世帯主と続柄を記載する行為", answer: "×" },
-            { id: 26, category: "原告適格", text: "一般廃棄物（浄化槽の汚泥など）処理業の新規許可を争う既存業者", answer: "○" },
-            { id: 27, category: "原告適格", text: "公衆浴場の許可の取り消しを求める既存業者_無効確認", answer: "○" },
-            { id: 28, category: "原告適格", text: "保安林指定解除の取り消しを求める周辺住人①処分性あり②原告適格あり③訴えの利益はなしになった", answer: "○" },
-            { id: 29, category: "原告適格", text: "航空運送事業免許の取り消しを求める飛行場周辺住民", answer: "○" },
-            { id: 30, category: "原告適格", text: "都市計画事業認可の取り消しを求める周辺住民", answer: "○" },
-            { id: 31, category: "原告適格", text: "原子炉の設置許可を争う周辺住民", answer: "○" },
-            { id: 32, category: "原告適格", text: "場外車券発売施設の設置許可の取り消しを求める、区域内の医療施設開設者", answer: "○" },
-            { id: 33, category: "原告適格", text: "質屋営業の許可の取り消しを求める既存業者", answer: "×" },
-            { id: 34, category: "原告適格", text: "史跡指定解除処分の取り消しを求める学術研究者", answer: "×" },
-            { id: 35, category: "原告適格", text: "鉄道の特急料金認可の取り消しを求める利用者", answer: "×" },
-            { id: 36, category: "原告適格", text: "風俗営業許可の取り消しを求める周辺住民", answer: "×" },
-            { id: 37, category: "原告適格", text: "町名の変更を争う周辺住民", answer: "×" },
-            { id: 38, category: "原告適格", text: "農地転用許可を争う隣地の所有者", answer: "×" },
-            { id: 39, category: "原告適格", text: "景表法に基づく不服申立人適格_主婦連ジュース不当表示事件", answer: "×" },
-            { id: 40, category: "原告適格", text: "場外車券発売施設の設置許可の取り消しを求める、区域内の周辺住民や医療施設の利用者や医療以外の事業者", answer: "×" },
-            { id: 41, category: "原告適格", text: "場外車券発売施設の設置許可の取り消しを求める、事業者（医療以外）", answer: "×" },
-            { id: 42, category: "狭義の訴えの利益", text: "運転免許停止処分", answer: "×" },
-            { id: 43, category: "狭義の訴えの利益", text: "都市計画_市街化区域", answer: "×" },
-            { id: 44, category: "狭義の訴えの利益", text: "生活保護の変更", answer: "×" },
-            { id: 45, category: "狭義の訴えの利益", text: "工事が完了した場合の建築確認（建築確認の取消訴訟で安全認定の違法は主張できる）", answer: "×" },
-            { id: 46, category: "狭義の訴えの利益", text: "土地収用における明け渡し裁決", answer: "×" },
-            { id: 47, category: "狭義の訴えの利益", text: "保安林指定の解除処分①処分性あり②原告適格はあった③訴えの利益なし", answer: "×" },
-            { id: 48, category: "狭義の訴えの利益", text: "保育所廃止条例の制定①処分性あり②訴えの利益は？(保育の実施期間がすべて満了)", answer: "×" },
-            { id: 49, category: "狭義の訴えの利益", text: "衆議院議員選挙", answer: "×" },
-            { id: 50, category: "狭義の訴えの利益", text: "運転免許取り消し", answer: "○" },
-            { id: 51, category: "狭義の訴えの利益", text: "都市計画_市街化調整区域", answer: "○" },
-            { id: 52, category: "狭義の訴えの利益", text: "公務員の免職（給料請求できるから意味ある）", answer: "○" },
-            { id: 53, category: "狭義の訴えの利益", text: "土地改良事業の施工認可処分", answer: "○" },
-            { id: 54, category: "狭義の訴えの利益", text: "公文書の非公開決定", answer: "○" },
-            { id: 55, category: "狭義の訴えの利益", text: "優良運転者の記載がない", answer: "○" },
-            { id: 56, category: "処分性_規範？", text: "公立小学校を廃止する条例（当該条例は一般的規範を定めるにすぎないもの）", answer: "×" },
-            { id: 57, category: "処分性_", text: "土壌汚染対策上の施設廃止通知", answer: "○" }
+            { id: 1, category: "処分性_私法上", text: "!!供託官!!", answer: "○" },
+            { id: 2, category: "処分性_私法上", text: "!!労災!!", answer: "○" },
+            { id: 3, category: "処分性_私法上", text: "!!普通財産!!の払下げ", answer: "×" },
+            { id: 4, category: "処分性_私法上", text: "!!ごみ焼却場!!", answer: "×" },
+            { id: 5, category: "処分性_私法上", text: "!!農地法!!に基づく農地売払", answer: "×" },
+            { id: 6, category: "処分性_私法上", text: "!!公営福祉施設!!の民間移管", answer: "×" },
+            { id: 7, category: "処分性_内部的行為", text: "建築許可に関する!!消防長の同意!!", answer: "×" },
+            { id: 8, category: "処分性_内部的行為", text: "!!通達!!は処分性を（墓地・埋葬の通達）", answer: "×" },
+            { id: 9, category: "処分性_内部的行為", text: "!!校長の職務命令!!", answer: "×" },
+            { id: 10, category: "処分性_規範定立行為", text: "!!2項道路!!", answer: "○" },
+            { id: 11, category: "処分性_規範定立行為", text: "!!保育所!!を廃止する条例の制定①処分性は？②訴えの利益なし", answer: "○" },
+            { id: 12, category: "処分性_規範定立行為", text: "!!簡易水道!!事業給水条例の制定", answer: "×" },
+            { id: 13, category: "処分性_中間的行為", text: "!!土地改良!!", answer: "○" },
+            { id: 14, category: "処分性_中間的行為", text: "!!第二種!!市街地再開発事業計画", answer: "○" },
+            { id: 15, category: "処分性_中間的行為", text: "!!土地区画整理!!事業の事業計画決定", answer: "○" },
+            { id: 16, category: "処分性_中間的行為", text: "都市計画の!!用途地域!!の指定", answer: "×" },
+            { id: 17, category: "処分性_中間的行為", text: "都市計画法による!!地区計画!!", answer: "×" },
+            { id: 18, category: "処分性_事実行為", text: "!!輸入禁制品!!の通知", answer: "○" },
+            { id: 19, category: "処分性_事実行為", text: "!!病院開設中止勧告!!", answer: "○" },
+            { id: 20, category: "処分性_事実行為", text: "税務署長の!!納税告知!!", answer: "○" },
+            { id: 21, category: "処分性_事実行為", text: "登記機関のする!!還付請求の拒否通知!!", answer: "○" },
+            { id: 22, category: "処分性_事実行為", text: "!!海難原因解明!!の裁決", answer: "×" },
+            { id: 23, category: "処分性_事実行為", text: "道交法の!!反則金!!の通告", answer: "×" },
+            { id: 24, category: "処分性_事実行為", text: "!!公共施設管理者の同意!!を拒否する行為", answer: "×" },
+            { id: 25, category: "処分性_事実行為", text: "!!住民票!!に世帯主と続柄を記載する行為", answer: "×" },
+            { id: 26, category: "原告適格", text: "一般廃棄物（!!浄化槽!!の汚泥など）処理業の新規許可を争う既存業者", answer: "○" },
+            { id: 27, category: "原告適格", text: "!!公衆浴場!!の許可の取り消しを求める既存業者_無効確認", answer: "○" },
+            { id: 28, category: "原告適格", text: "!!保安林!!指定解除の取り消しを求める周辺住人①処分性あり②原告適格あり③訴えの利益はなしになった", answer: "○" },
+            { id: 29, category: "原告適格", text: "!!航空運送事業!!免許の取り消しを求める飛行場周辺住民", answer: "○" },
+            { id: 30, category: "原告適格", text: "!!都市計画事業認可!!の取り消しを求める周辺住民", answer: "○" },
+            { id: 31, category: "原告適格", text: "!!原子炉!!の設置許可を争う周辺住民", answer: "○" },
+            { id: 32, category: "原告適格", text: "場外車券発売施設の設置許可の取り消しを求める、区域内の!!医療施設開設者!!", answer: "○" },
+            { id: 33, category: "原告適格", text: "!!質屋!!営業の許可の取り消しを求める既存業者", answer: "×" },
+            { id: 34, category: "原告適格", text: "!!史跡!!指定解除処分の取り消しを求める学術研究者", answer: "×" },
+            { id: 35, category: "原告適格", text: "鉄道の!!特急料金!!認可の取り消しを求める利用者", answer: "×" },
+            { id: 36, category: "原告適格", text: "!!風俗営業!!許可の取り消しを求める周辺住民", answer: "×" },
+            { id: 37, category: "原告適格", text: "!!町名!!の変更を争う周辺住民", answer: "×" },
+            { id: 38, category: "原告適格", text: "!!農地転用!!許可を争う隣地の所有者", answer: "×" },
+            { id: 39, category: "原告適格", text: "景表法に基づく不服申立人適格_!!主婦連!!ジュース不当表示事件", answer: "×" },
+            { id: 40, category: "原告適格", text: "場外車券発売施設の設置許可の取り消しを求める、区域内の!!周辺住民や医療施設の利用者!!や医療以外の事業者", answer: "×" },
+            { id: 41, category: "原告適格", text: "場外車券発売施設の設置許可の取り消しを求める、!!事業者（医療以外）!!", answer: "×" },
+            { id: 42, category: "狭義の訴えの利益", text: "!!運転免許停止!!処分", answer: "×" },
+            { id: 43, category: "狭義の訴えの利益", text: "都市計画_!!市街化区域!!", answer: "×" },
+            { id: 44, category: "狭義の訴えの利益", text: "!!生活保護!!の変更", answer: "×" },
+            { id: 45, category: "狭義の訴えの利益", text: "!!工事が完了した場合の建築確認!!（建築確認の取消訴訟で安全認定の違法は主張できる）", answer: "×" },
+            { id: 46, category: "狭義の訴えの利益", text: "土地収用における!!明け渡し裁決!!", answer: "×" },
+            { id: 47, category: "狭義の訴えの利益", text: "!!保安林!!指定の解除処分①処分性あり②原告適格はあった③訴えの利益なし", answer: "×" },
+            { id: 48, category: "狭義の訴えの利益", text: "!!保育所廃止条例!!の制定①処分性あり②訴えの利益は？(保育の実施期間がすべて満了)", answer: "×" },
+            { id: 49, category: "狭義の訴えの利益", text: "!!衆議院議員選挙!!", answer: "×" },
+            { id: 50, category: "狭義の訴えの利益", text: "!!運転免許取り消し!!", answer: "○" },
+            { id: 51, category: "狭義の訴えの利益", text: "都市計画_!!市街化調整区域!!", answer: "○" },
+            { id: 52, category: "狭義の訴えの利益", text: "!!公務員の免職!!（給料請求できるから意味ある）", answer: "○" },
+            { id: 53, category: "狭義の訴えの利益", text: "!!土地改良!!事業の施工認可処分", answer: "○" },
+            { id: 54, category: "狭義の訴えの利益", text: "!!公文書の非公開!!決定", answer: "○" },
+            { id: 55, category: "狭義の訴えの利益", text: "!!優良運転者!!の記載がない", answer: "○" },
+            { id: 56, category: "処分性_規範？", text: "!!公立小学校!!を廃止する条例（当該条例は一般的規範を定めるにすぎないもの）", answer: "×" },
+            { id: 57, category: "処分性_", text: "!!土壌汚染!!対策上の施設廃止通知", answer: "○" }
         ];
 
         // localStorageから正解・不正解回数を取得
@@ -184,6 +185,10 @@ function getWeightedRandomQuestion() {
             p.appendChild(document.createTextNode(text.slice(last)));
             return p;
         }
+        // 本文の !!語!! を赤いキーワードにする（2026-11-07、利用者の依頼。判別は赤い語だけ見る）
+        function esc(s) { return s.replace(/[&<>"]/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c])); }
+        function kwHtml(text) { return esc(text).replace(/!!(.+?)!!/g, '<span class="kw">$1</span>'); }
+        function plainText(text) { return text.replace(/!!(.+?)!!/g, "$1"); }
         function showQuestion(forced) {
             const question = forced || getWeightedRandomQuestion();
             const { correctCount, incorrectCount } = getCounts(question.id);
@@ -191,7 +196,7 @@ function getWeightedRandomQuestion() {
             const questionDiv = document.createElement("div");
             questionDiv.classList.add("question");
             questionDiv.innerHTML = `
-                <a class="qid" href="?id=${question.id}" title="この問題だけを最初に出すURL">No.${question.id}</a><strong>[${question.category}] ${question.text}</strong> - 
+                <a class="qid" href="?id=${question.id}" title="この問題だけを最初に出すURL">No.${question.id}</a><strong>[${question.category}] ${kwHtml(question.text)}</strong> - 
                 <small>正解: ${correctCount}回 / 不正解: ${incorrectCount}回</small><br>
                 <button onclick="checkAnswer(${question.id}, '${question.answer}', '○', this)">○</button>
                 <button onclick="checkAnswer(${question.id}, '${question.answer}', '×', this)">×</button>
@@ -249,7 +254,7 @@ function getWeightedRandomQuestion() {
         let DETAILS = {};
         function showDetail(id) {
             const q = questions.find((item) => item.id === id);
-            document.getElementById("detail-title").textContent = `[${q.category}] ${q.text}`;
+            document.getElementById("detail-title").textContent = `[${q.category}] ${plainText(q.text)}`;
             const body = document.getElementById("detail-body");
             body.textContent = "";
             String(DETAILS[id]).split("\n").forEach((line) => {

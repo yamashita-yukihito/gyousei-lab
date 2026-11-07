@@ -36,6 +36,7 @@
         dialog.detail p { margin: 0 0 8px; }
         dialog.detail .detail-answer { font-weight: bold; }
         /* ひとこと（2026-11-06、利用者の依頼。ピンとくる柔らかい一言で、答えが分かってもよい。本文は details/*-news.json） */
+        .kw { color: #d0021b; font-weight: 800; } /* 判別のキーワード（2026-11-07、利用者の依頼） */
         .news { background: #eef4fb; border-radius: 8px; padding: 5px 10px; margin: 6px 0; font-size: 15px; line-height: 1.7; }
         .news-label { display: inline-block; color: #2c5a8a; font-size: 11px; font-weight: 700; border: 1px solid currentColor; border-radius: 999px; padding: 0 7px; margin-right: 6px; line-height: 1.5; }
         .news strong { font-weight: 800; white-space: nowrap; }
@@ -55,32 +56,32 @@
     <script>
         // 問題リスト
         const questions = [
-            { id: 101, category: "処分性", text: "新幹線の工事実施計画の認可", answer: "×" },
-            { id: 102, category: "処分性", text: "公共施設管理者の同意の拒否", answer: "×" },
-            { id: 103, category: "処分性", text: "水道料金を改定する条例", answer: "×" },
-            { id: 104, category: "処分性", text: "教育長から校長への通達", answer: "×" },
-            { id: 106, category: "処分性", text: "用途地域の指定・地区計画", answer: "×" },
-            { id: 107, category: "処分性", text: "公務員の採用内定通知", answer: "×" },
-            { id: 109, category: "処分性", text: "出生届のない子の住民票不記載", answer: "×" },
-            { id: 110, category: "処分性", text: "国歌斉唱の職務命令", answer: "×" },
-            { id: 111, category: "処分性", text: "供託金取戻請求の却下", answer: "○" },
-            { id: 112, category: "処分性", text: "税関長の輸入禁制品の通知", answer: "○" },
-            { id: 113, category: "処分性", text: "登記官の還付通知の拒否", answer: "○" },
-            { id: 114, category: "処分性", text: "検疫所長の食品衛生法違反の通知", answer: "○" },
-            { id: 116, category: "処分性", text: "特定の保育所の廃止条例", answer: "○" },
-            { id: 117, category: "処分性", text: "土壌汚染対策法の通知", answer: "○" },
-            { id: 118, category: "原告適格", text: "病院開設許可_周辺の医師", answer: "×" },
-            { id: 119, category: "原告適格", text: "埋立免許_周辺海域の漁民", answer: "×" },
-            { id: 120, category: "原告適格", text: "がけ地の開発許可_周辺住民", answer: "○" },
-            { id: 121, category: "原告適格", text: "総合設計許可_周辺住民", answer: "○" },
-            { id: 122, category: "原告適格", text: "場外車券_近くの医療施設の開設者", answer: "○" },
-            { id: 123, category: "原告適格", text: "産廃処分場の許可_周辺住民", answer: "○" },
-            { id: 124, category: "原告適格", text: "一般廃棄物処理業の許可_既存業者", answer: "○" },
-            { id: 125, category: "狭義の訴えの利益", text: "非公開決定_文書を書証で提出した後", answer: "○" },
-            { id: 126, category: "狭義の訴えの利益", text: "営業停止_期間経過後も処分基準で加重あり", answer: "○" },
-            { id: 127, category: "狭義の訴えの利益", text: "メーデー経過後の皇居外苑の使用不許可", answer: "×" },
-            { id: 128, category: "狭義の訴えの利益", text: "出国後の再入国不許可", answer: "×" },
-            { id: 129, category: "狭義の訴えの利益", text: "保育期間満了後の保育所廃止条例", answer: "×" }
+            { id: 101, category: "処分性", text: "!!新幹線!!の工事実施計画の認可", answer: "×" },
+            { id: 102, category: "処分性", text: "!!公共施設管理者の同意!!の拒否", answer: "×" },
+            { id: 103, category: "処分性", text: "!!水道料金!!を改定する条例", answer: "×" },
+            { id: 104, category: "処分性", text: "教育長から校長への!!通達!!", answer: "×" },
+            { id: 106, category: "処分性", text: "!!用途地域の指定・地区計画!!", answer: "×" },
+            { id: 107, category: "処分性", text: "公務員の!!採用内定!!通知", answer: "×" },
+            { id: 109, category: "処分性", text: "出生届のない子の!!住民票不記載!!", answer: "×" },
+            { id: 110, category: "処分性", text: "!!国歌斉唱!!の職務命令", answer: "×" },
+            { id: 111, category: "処分性", text: "!!供託金!!取戻請求の却下", answer: "○" },
+            { id: 112, category: "処分性", text: "税関長の!!輸入禁制品!!の通知", answer: "○" },
+            { id: 113, category: "処分性", text: "登記官の!!還付通知!!の拒否", answer: "○" },
+            { id: 114, category: "処分性", text: "!!検疫所長!!の食品衛生法違反の通知", answer: "○" },
+            { id: 116, category: "処分性", text: "!!特定の保育所!!の廃止条例", answer: "○" },
+            { id: 117, category: "処分性", text: "!!土壌汚染!!対策法の通知", answer: "○" },
+            { id: 118, category: "原告適格", text: "病院開設許可_!!周辺の医師!!", answer: "×" },
+            { id: 119, category: "原告適格", text: "埋立免許_周辺海域の!!漁民!!", answer: "×" },
+            { id: 120, category: "原告適格", text: "!!がけ地!!の開発許可_周辺住民", answer: "○" },
+            { id: 121, category: "原告適格", text: "!!総合設計!!許可_周辺住民", answer: "○" },
+            { id: 122, category: "原告適格", text: "場外車券_近くの!!医療施設の開設者!!", answer: "○" },
+            { id: 123, category: "原告適格", text: "!!産廃処分場!!の許可_周辺住民", answer: "○" },
+            { id: 124, category: "原告適格", text: "!!一般廃棄物!!処理業の許可_既存業者", answer: "○" },
+            { id: 125, category: "狭義の訴えの利益", text: "非公開決定_文書を!!書証で提出した後!!", answer: "○" },
+            { id: 126, category: "狭義の訴えの利益", text: "営業停止_期間経過後も!!処分基準で加重あり!!", answer: "○" },
+            { id: 127, category: "狭義の訴えの利益", text: "!!メーデー!!経過後の皇居外苑の使用不許可", answer: "×" },
+            { id: 128, category: "狭義の訴えの利益", text: "!!出国後!!の再入国不許可", answer: "×" },
+            { id: 129, category: "狭義の訴えの利益", text: "!!保育期間満了後!!の保育所廃止条例", answer: "×" }
         ];
 
         // localStorageから正解・不正解回数を取得
@@ -154,6 +155,10 @@ function getWeightedRandomQuestion() {
             p.appendChild(document.createTextNode(text.slice(last)));
             return p;
         }
+        // 本文の !!語!! を赤いキーワードにする（2026-11-07、利用者の依頼。判別は赤い語だけ見る）
+        function esc(s) { return s.replace(/[&<>"]/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c])); }
+        function kwHtml(text) { return esc(text).replace(/!!(.+?)!!/g, '<span class="kw">$1</span>'); }
+        function plainText(text) { return text.replace(/!!(.+?)!!/g, "$1"); }
         function showQuestion(forced) {
             const question = forced || getWeightedRandomQuestion();
             const { correctCount, incorrectCount } = getCounts(question.id);
@@ -161,7 +166,7 @@ function getWeightedRandomQuestion() {
             const questionDiv = document.createElement("div");
             questionDiv.classList.add("question");
             questionDiv.innerHTML = `
-                <a class="qid" href="?id=${question.id}" title="この問題だけを最初に出すURL">No.${question.id}</a><strong>[${question.category}] ${question.text}</strong> - 
+                <a class="qid" href="?id=${question.id}" title="この問題だけを最初に出すURL">No.${question.id}</a><strong>[${question.category}] ${kwHtml(question.text)}</strong> - 
                 <small>正解: ${correctCount}回 / 不正解: ${incorrectCount}回</small><br>
                 <button onclick="checkAnswer(${question.id}, '${question.answer}', '○', this)">○</button>
                 <button onclick="checkAnswer(${question.id}, '${question.answer}', '×', this)">×</button>
@@ -219,7 +224,7 @@ function getWeightedRandomQuestion() {
         let DETAILS = {};
         function showDetail(id) {
             const q = questions.find((item) => item.id === id);
-            document.getElementById("detail-title").textContent = `[${q.category}] ${q.text}`;
+            document.getElementById("detail-title").textContent = `[${q.category}] ${plainText(q.text)}`;
             const body = document.getElementById("detail-body");
             body.textContent = "";
             String(DETAILS[id]).split("\n").forEach((line) => {
