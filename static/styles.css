@@ -590,7 +590,13 @@ footer { padding: 25px 18px 42px; color: var(--muted); text-align: center; font-
 .study-figures { display: grid; gap: 12px; margin-top: 12px; }
 .study-figure { margin: 0; }
 .study-figure a { display: block; }
-.study-figure img { display: block; width: 100%; max-width: 560px; height: auto; margin: 0 auto; border: 1px solid var(--line); border-radius: 11px; background: #fff; }
+.study-figure img { display: block; width: 100%; max-width: 1200px; height: auto; margin: 0 auto; border: 1px solid var(--line); border-radius: 11px; background: #fff; cursor: zoom-in; }
+.figure-zoom { width: min(96vw, 1600px); max-width: 96vw; max-height: 94vh; padding: 12px; border: 0; border-radius: 12px; background: #fff; cursor: zoom-out; }
+.figure-zoom::backdrop { background: rgba(10, 20, 18, .72); }
+.figure-zoom img { display: block; width: 100%; height: auto; max-height: calc(94vh - 64px); object-fit: contain; }
+@media (max-width: 700px) { .figure-zoom { overflow: auto; padding: 8px; } .figure-zoom img { width: 760px; max-width: none; max-height: none; } }
+.figure-zoom-close { display: block; margin: 0 0 8px auto; padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; background: #fff; font: inherit; font-size: 13px; cursor: pointer; }
+a.past-exam-ref { color: inherit; text-decoration: underline; text-decoration-color: var(--green, #2f8f63); text-underline-offset: 2px; }
 .study-figure figcaption { margin-top: 6px; color: var(--muted); font-size: 12px; text-align: center; }
 .study-accuracy-grid { margin-top: 11px; }
 .study-accuracy-grid strong { color: var(--deep); font-size: 24px; }

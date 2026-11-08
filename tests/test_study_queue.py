@@ -295,9 +295,11 @@ class StudyQueueTest(unittest.TestCase):
         self.assertGreaterEqual(rounds, 3, "受験日まで3回以上は戻ってくるはず")
 
     def test_days_until_exam_shrinks_and_never_reaches_zero(self) -> None:
-        far = self.study_queue.days_until_exam(datetime(2026, 8, 5, tzinfo=timezone.utc))
-        near = self.study_queue.days_until_exam(datetime(2026, 11, 1, tzinfo=timezone.utc))
-        after = self.study_queue.days_until_exam(datetime(2026, 12, 1, tzinfo=timezone.utc))
+        # 受験日は年ごとに切り替える（2026-11-09に令和9年度へ）。日付を書き写さず EXAM_AT から測る。
+        exam = self.study_queue.EXAM_AT
+        far = self.study_queue.days_until_exam(exam - timedelta(days=95))
+        near = self.study_queue.days_until_exam(exam - timedelta(days=7))
+        after = self.study_queue.days_until_exam(exam + timedelta(days=23))
         self.assertEqual(far, 95)
         self.assertEqual(near, 7)
         self.assertEqual(after, self.study_queue.MIN_MAXIMUM_INTERVAL)

@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "20261109-1";
+  const APP_VERSION = "20261109-3";
   const API = "api";
   const PAGE_SIZE = 250;
   const MASTERY_SCORE = 3;
@@ -1600,6 +1600,44 @@
     skip: "× 数字ページでは今年は覚えない側に入れた数字です。このカードを解く分だけ押さえます。"
   };
   let cardHints = { rules: new Map(), cards: {}, kinds: {}, words: [], hitokoto: {} };
+  // 本文の「平成20年問14」を合格道場の問題ページへ結ぶ（2026-11-09に利用者が依頼）。
+  // 表は simple-rules/exam-links.json（20年分）。表に無い問（令和8年度など）は文字のまま。
+  let pastExamLinks = {};
+  const PAST_EXAM_REF = /(平成(?:元|\d+)年|令和(?:元|\d+)年)度?問(\d+)/g;
+  function pastExamNodes(text) {
+    const source = String(text);
+    const nodes = [];
+    let last = 0;
+    let match;
+    PAST_EXAM_REF.lastIndex = 0;
+    while ((match = PAST_EXAM_REF.exec(source)) !== null) {
+      const url = pastExamLinks[match[1] + "問" + match[2]];
+      if (!url || !PAST_EXAM_URL.test(url)) continue;
+      if (match.index > last) nodes.push(document.createTextNode(source.slice(last, match.index)));
+      nodes.push(make("a", { href: url, target: "_blank", rel: "noopener noreferrer", className: "past-exam-ref" }, match[0]));
+      last = match.index + match[0].length;
+    }
+    if (!nodes.length) return [document.createTextNode(source)];
+    if (last < source.length) nodes.push(document.createTextNode(source.slice(last)));
+    return nodes;
+  }
+  // 表を読み込む前に描いた本文にも、あとからリンクを付ける。リンク・ボタン・入力欄の中は触らない。
+  function linkifyPastExams(root) {
+    if (!root || !Object.keys(pastExamLinks).length) return;
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+      acceptNode: (node) => {
+        if (node.parentElement && node.parentElement.closest("a, button, textarea, input, select, script, style")) return NodeFilter.FILTER_REJECT;
+        PAST_EXAM_REF.lastIndex = 0;
+        return PAST_EXAM_REF.test(node.nodeValue) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP;
+      }
+    });
+    const targets = [];
+    while (walker.nextNode()) targets.push(walker.currentNode);
+    targets.forEach((node) => {
+      const nodes = pastExamNodes(node.nodeValue);
+      if (nodes.length > 1) node.replaceWith(...nodes);
+    });
+  }
 
   function parseSimpleRules(text) {
     const out = new Map();
@@ -1638,8 +1676,23 @@
       read("simple-rules/content.md", "text"),
       read("assets/card-hints.json", "json"),
       read("technique/word-signals.json", "json"),
-      read("assets/card-hitokoto.json", "json")
-    ]).then(([rules, hints, signals, hitokoto]) => {
+      read("assets/card-hitokoto.json", "json"),
+      read("simple-rules/exam-links.json", "json")
+    ]).then(([rules, hints, signals, hitokoto, examLinks]) => {
+      if (examLinks && typeof examLinks === "object") {
+        pastExamLinks = examLinks;
+        const panel = $("panel-study");
+        linkifyPastExams(panel);
+        // ⑥・⑦など richTextNodes を通らない欄にも、描き直すたびに付ける
+        if (panel && window.MutationObserver) {
+          let queued = false;
+          new MutationObserver(() => {
+            if (queued) return;
+            queued = true;
+            requestAnimationFrame(() => { queued = false; linkifyPastExams(panel); });
+          }).observe(panel, { childList: true, subtree: true });
+        }
+      }
       const next = { rules: new Map(), cards: {}, kinds: {}, words: [], hitokoto: (hitokoto && hitokoto.cards) || {} };
       if (rules) next.rules = parseSimpleRules(rules);
       if (hints) {
@@ -2224,6 +2277,32 @@
   // srcはbundle側でも同じ形に限っているが、画面側でも確かめてから <img> に載せる。
   const CARD_FIGURE_SRC = /^assets\/card-figures\/[A-Za-z0-9][A-Za-z0-9._-]*\.(?:png|svg|webp)$/;
   const PAST_EXAM_URL = /^https:\/\/www\.pro\.goukakudojyo\.com\/worksheet2\/w_main(?:nendo|arch)\.php\?queID=\d+$/;
+
+  // 図をクリックすると、その場で画面いっぱいに拡大する（2026-11-09に利用者が依頼）。
+  // 閉じるのは、もう一度クリック・Esc・閉じるボタン。新しいタブで開く既存のリンクは残す（Ctrl/⌘クリック）。
+  function openFigureZoom(src, alt) {
+    let dialog = $("figure-zoom");
+    if (!dialog) {
+      dialog = make("dialog", { id: "figure-zoom", className: "figure-zoom" });
+      const close = make("button", { type: "button", className: "figure-zoom-close" }, "閉じる ×");
+      const img = make("img", { alt: "" });
+      dialog.append(close, img);
+      dialog.addEventListener("click", () => dialog.close());
+      document.body.appendChild(dialog);
+    }
+    const img = dialog.querySelector("img");
+    img.src = src;
+    img.alt = alt || "";
+    dialog.showModal();
+  }
+  document.addEventListener("click", (event) => {
+    const link = event.target.closest && event.target.closest(".study-figure a");
+    if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.button !== 0) return;
+    const img = link.querySelector("img");
+    if (!img) return;
+    event.preventDefault();
+    openFigureZoom(img.getAttribute("src"), img.getAttribute("alt"));
+  });
 
   function renderStudyFigures(item) {
     const nodes = (Array.isArray(item.figures) ? item.figures : [])
@@ -4663,13 +4742,15 @@
     let match;
     MARKUP_PATTERN.lastIndex = 0;
     while ((match = MARKUP_PATTERN.exec(source)) !== null) {
-      if (match.index > lastIndex) nodes.push(document.createTextNode(source.slice(lastIndex, match.index)));
+      if (match.index > lastIndex) nodes.push(...pastExamNodes(source.slice(lastIndex, match.index)));
       const token = match[0];
       const rule = MARKUP_TAGS[token.slice(0, 2)];
-      nodes.push(make(rule.tag, { className: rule.className }, token.slice(2, -2)));
+      const element = make(rule.tag, { className: rule.className });
+      element.replaceChildren(...pastExamNodes(token.slice(2, -2)));
+      nodes.push(element);
       lastIndex = match.index + token.length;
     }
-    if (lastIndex < source.length) nodes.push(document.createTextNode(source.slice(lastIndex)));
+    if (lastIndex < source.length) nodes.push(...pastExamNodes(source.slice(lastIndex)));
     return nodes;
   }
 
