@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" type="image/svg+xml" href="assets/favicons/lab.svg">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183a34">
+  <title>知識レベルの分析 | 行政書士 過去問ラボ</title>
+  <link rel="stylesheet" href="architecture.css?v=20260807-1">
+  <style>
+    .goal-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px;
+      max-width: 820px; margin-top: 20px; border: 1px solid rgba(255,255,255,.18);
+      border-radius: 12px; background: rgba(255,255,255,.18); overflow: hidden; }
+    .goal-strip div { padding: 12px 14px; background: rgba(0,0,0,.18); }
+    .goal-strip span { display: block; font-size: 11px; opacity: .78; }
+    .goal-strip strong { display: block; margin-top: 3px; font-size: 18px; }
+    .table-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); }
+    .score-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .score-table th, .score-table td { padding: 8px 11px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    .score-table thead th { background: var(--green-soft); font-size: 12px; white-space: nowrap; }
+    .score-table td.num, .score-table th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .score-table td.c { text-align: center; white-space: nowrap; }
+    .lv { display: inline-block; min-width: 2.4em; padding: 1px 7px; border-radius: 999px; font-weight: 900; text-align: center; }
+    .lv.a { background: #dff1e6; color: #17603f; }
+    .lv.b { background: var(--blue-soft); color: var(--blue); }
+    .lv.c { background: var(--amber-soft); color: var(--amber); }
+    .lv.d { background: #fbe1e1; color: #9b2c2c; }
+    .memo { font-size: 13px; color: var(--muted); }
+    .memo b { color: var(--ink); }
+    .note-card { padding: 16px 19px; border: 1px solid var(--line); border-left: 4px solid var(--amber);
+      border-radius: 12px; background: #fffdf6; }
+    .note-card.ok { border-left-color: var(--green); background: var(--green-soft); }
+    .note-card.warn { border-left-color: #9b2c2c; background: #fdeaea; }
+    .note-card.blue { border-left-color: var(--blue); background: var(--blue-soft); }
+    .note-card h3 { margin: 0 0 6px; font-size: 15px; }
+    .note-card p, .note-card li { margin: 0; font-size: 14px; }
+    .note-card p + p { margin-top: 6px; }
+    .note-card ul, .note-card ol { margin: 4px 0 0; padding-left: 1.3em; }
+    .note-card li + li { margin-top: 4px; }
+    .grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .stack > * + * { margin-top: 12px; }
+    .add { padding: 16px 19px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); }
+    .add + .add { margin-top: 12px; }
+    .add h3 { margin: 0 0 4px; font-size: 16px; color: var(--deep); }
+    .add h3 .pri { font-size: 12px; padding: 1px 8px; border-radius: 999px; margin-right: 6px; vertical-align: 2px; }
+    .pri.p1 { background: #fbe1e1; color: #9b2c2c; }
+    .pri.p2 { background: var(--amber-soft); color: var(--amber); }
+    .pri.p3 { background: var(--blue-soft); color: var(--blue); }
+    .add p { margin: 0 0 6px; font-size: 14px; }
+    .add ul { margin: 0; padding-left: 1.2em; font-size: 14px; }
+    .add li + li { margin-top: 2px; }
+    @media (max-width: 820px) {
+      .goal-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .grid2 { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">本文へ移動</a>
+  <header class="architecture-hero">
+    <div class="hero-inner">
+      <nav><a href="index.html">← 過去問ラボへ戻る</a><a href="exam-result-2026.html">令和8年度の結果</a><a href="plan-2027.html">2027年の計画</a><span>2026-11-08 時点</span></nav>
+      <p class="eyebrow">KNOWLEDGE LEVEL</p>
+      <h1>いまの知識レベル（2026年11月8日）</h1>
+      <p class="lead">学習カードの回答記録と、カードの⑨質問ノートを読み合わせて、分野ごとの知識の深さを見たページです。<strong>質問して深掘りした分野は本番でも取れ、質問もせずカードも浅い分野は落としている</strong>、というのがいちばん大きな発見でした。</p>
+      <div class="goal-strip">
+        <div><span>カード</span><strong>314枚</strong></div>
+        <div><span>1回以上解いたカード</span><strong>192枚（61%）</strong></div>
+        <div><span>回答した回数</span><strong>536回</strong></div>
+        <div><span>⑨で質問した数</span><strong>135件・68枚</strong></div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="kicker">OVERVIEW</p>
+        <h2>全体の傾向</h2>
+      </div>
+      <div class="grid2">
+        <div class="note-card ok">
+          <h3>① 質問した分野は、本番で取れている</h3>
+          <p>質問の多い順に、行政事件訴訟法28件・物権と担保19件・行政手続法17件・債権15件・民法総則13件です。このうち行政手続法は3/3、民法総則は2/2、行政事件訴訟法は2/3に加えて記述の問44が満点級でした。</p>
+          <p>質問の中身は、「なぜそうなるのか」「そのあとどういう流れになるのか」「制度のルーツは」「ほかの法律と比べると」がほとんどです。暗記ではなく<strong>仕組みから納得して覚える</strong>やり方で、これが点になっています。</p>
+        </div>
+        <div class="note-card warn">
+          <h3>② 質問が0件の分野は、落としている</h3>
+          <p>質問が0件だったのは、地方自治法（0/3）・家族法（0/1）・会社法（1/4。見ずに塗った当たり）・基礎法学です。国家賠償は質問1件で1/2、行政不服審査法は試験直前の4件だけで2/3でした。</p>
+          <p>例外は<strong>憲法の人権</strong>です。カード17枚を全部解いて正答率93%、質問も8件あるのに、本番は0/3でした。これは理解が浅いのではなく、<strong>カードの範囲が狭すぎる</strong>ためと見ています（下の「カードを足すなら」）。</p>
+        </div>
+        <div class="note-card">
+          <h3>③ ほとんどが試験直前の勉強だった</h3>
+          <p>536回の回答のうち276回（51%）が、11月5〜8日の4日間です。⑨の質問も、135件のうち約9割が10月31日からの9日間でした。7〜8月に解いたのは89回だけです。</p>
+          <p>そのため、<strong>81枚は1回しか解いておらず</strong>、間隔をあけて思い出す効果（今日の学習の仕組み）がほとんど働いていません。直前に入れた分は本番で役に立ちましたが、来年まで残っているかは分かりません。</p>
+        </div>
+        <div class="note-card">
+          <h3>④ 手つかずの頻出カードが25枚ある</h3>
+          <p>「最頻出」「頻出」のカードのうち、1回も解いていないものが25枚あります。内訳は、国家賠償4・行政不服審査法6・行政法総論5・地方自治法5・会社法5です。</p>
+          <p>中には、20年で19問出ている「公権力の行使に含まれる非権力的行政作用」（国家賠償）や、12問出ている「処分についての審査請求期間」もあります。<strong>カードはあったのに、そこまで手が回らなかった</strong>状態です。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="kicker">BY FIELD</p>
+        <h2>分野ごとの知識レベル</h2>
+        <p>レベルは、◎ 仕組みから理解している、○ カードで一通り押さえている、△ 一部だけ深い・穴が大きい、× ほぼ手つかず、の4段階です。数字はカードの回答記録（2026年7月〜11月8日）から出しています。本番の結果は速報での採点で、分野の分け方は一部が推定です。</p>
+      </div>
+      <div class="table-scroll">
+        <table class="score-table">
+          <thead><tr><th>分野</th><th class="c">レベル</th><th class="num">解いた/カード</th><th class="num">回答（正答率）</th><th class="num">質問</th><th class="c">本番</th><th>見立て</th></tr></thead>
+          <tbody id="level-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="kicker">ADVICE</p>
+        <h2>来年へのアドバイス</h2>
+        <p>時間の配り方は<a href="plan-2027.html">2027年の81時間計画</a>のとおりです。ここでは、記録から見えた「やり方」の直しどころを書きます。</p>
+      </div>
+      <div class="stack">
+        <div class="note-card ok">
+          <h3>1. 今年の勝ちパターンを、全部の分野でやる</h3>
+          <p>「カードを解く → 引っかかったらそのカードIDで質問する → 場面と理由で納得する → ⑨に残る」。この流れで深掘りした分野が、本番で取れていました。来年は、<strong>今年質問が0件だった分野（国家賠償・行政不服審査法の後半・行政法総論の強制執行と裁量・債権の未着手分・家族法・会社法の設立）で、1枚につき1回は「なぜ？」を聞く</strong>つもりで進めてください。質問の時間は、計画の各分野の時間に入れて数えます。</p>
+        </div>
+        <div class="note-card ok">
+          <h3>2. カードは春から少しずつ、毎日回す</h3>
+          <p>今年は回答の半分が試験前の4日間に集中していました。直前の詰め込みは効きますが、それは忘れる前に本番が来たからです。来年は、計画のA期（12〜5月）から「今日の学習」を<strong>1日5〜10分</strong>だけ回してください。間隔をあけて何度か思い出したカードは、直前期に回したときの戻りが速くなります。この時間は、計画のA・B期の時間の中に入っています。</p>
+        </div>
+        <div class="note-card">
+          <h3>3. まず手つかずの頻出カード25枚から</h3>
+          <p>カードを足す前に、今あるカードで1回も解いていない頻出25枚を片づけるのがいちばん安上がりです。とくに国家賠償の「公権力の行使」（20年で19問）と「取消判決と国家賠償請求」（10問）、行政不服審査法の「審査請求期間」（12問）、行政法総論の「即時強制」（11問）です。A期の最初の数週間で済みます。</p>
+        </div>
+        <div class="note-card">
+          <h3>4. 何度も間違えるカードは、比較で覚え直す</h3>
+          <p>何度も間違えているのは次の4枚です。
+            <br>・「聴聞と弁明」（32回中12回の誤り）
+            <br>・制限行為能力者の相手方の催告（16回中4回）
+            <br>・処分の撤回（8回中3回）
+            <br>・訴えの利益（7回中3回、最後も誤り）
+          </p>
+          <p>どれも「似たものとの違い」で間違えています。前の3枚は質問して比較表まで作っているので、来年はその表を先に見てから解くと速いです。訴えの利益は判例の結論なので、暗記クイズで○×を反復します。</p>
+        </div>
+        <div class="note-card warn">
+          <h3>5. 憲法の人権は、カードを増やしてから肢別過去問へ</h3>
+          <p>今あるカードを全部覚えても、人権の3問は取れませんでした。判例の数が多い分野なので、カードを20枚ほど足し（下のメモ）、そのうえで計画のB期に肢別過去問で「カードの外にある判例」を拾ってください。カードを作るのは私の作業なので、あなたの81時間には入りません。<strong>A期の始め（2027年1〜2月）までに、人権・債権・行政法総論のカードを先に足しておく</strong>のが段取りとして良いと思います。</p>
+        </div>
+        <div class="note-card blue">
+          <h3>6. 民法の記述は「条文の名前」で書く練習を</h3>
+          <p>今年の問45（種類物の特定）と問46（併存的債務引受）は、どちらも専用のカードが無い論点でした（併存的債務引受は、連帯債務の質問ノートで少し触れただけ）。問46は「連帯債務」と書きかけて「共同債務」にしています。記述は、要件と効果を<strong>条文の言葉のまま</strong>書けるかで点が決まります。債権のカードを足すときに、記述で問われる語（特定・危険の移転・併存的債務引受・債権者の承諾など）を正解の言葉として入れます。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="kicker">CARDS TO ADD</p>
+        <h2>カードを足すなら（作業メモ）</h2>
+        <p>今のカードは314枚です。下は、記録と本番の結果から見た「足りない所」の候補で、枚数はおおよその目安です。<strong>作る前に、20年分の過去問で2回以上出ていることと、今のカードと重ならないことを確かめます</strong>（AGENTS.md §5.3）。作るときは、Aを過去問の肢の原文にし、頻出度の監査・ひとこと・科目別マップ・カード動画の回へも同じ作業で足します。</p>
+      </div>
+
+      <div class="add">
+        <h3><span class="pri p1">優先1</span>憲法・人権　＋約20枚</h3>
+        <p>いま17枚。本番0/3の原因はカードの範囲の狭さ。判例の結論と、判例どうしの取り違えを狙う肢が中心。</p>
+        <ul>
+          <li>法人・外国人の人権（八幡製鉄・南九州税理士会・群馬司法書士会、マクリーン）。今の「享有主体性」1枚で足りているかを先に確かめる</li>
+          <li>平等（非嫡出子の相続分・国籍法・再婚禁止期間・尊属殺）。今の「判断枠組み」1枚と分ける</li>
+          <li>思想・良心の自由（謝罪広告・君が代の起立斉唱）</li>
+          <li>信教の自由と政教分離の判例を個別に（剣道受講拒否・津地鎮祭・愛媛玉串料・空知太神社・孔子廟）</li>
+          <li>表現の自由の判例を個別に（博多駅・外務省秘密漏えい・泉佐野市民会館・ビラ配り・戸別訪問の禁止・営利広告）</li>
+          <li>幸福追求権（京都府学連の肖像・前科照会・ノンフィクション「逆転」）</li>
+          <li>経済的自由の判例を個別に（小売市場・薬事法・森林法・酒類販売免許）</li>
+          <li>人身の自由と刑事手続（川崎民商・成田新法）、労働基本権（全農林）、国家賠償請求権（郵便法）</li>
+        </ul>
+      </div>
+
+      <div class="add">
+        <h3><span class="pri p1">優先1</span>民法・債権　＋約15枚</h3>
+        <p>いま23枚（半分は未着手）。本番2/4、記述2問がどちらもカードの無い論点だった。</p>
+        <ul>
+          <li><strong>種類債権の特定（401条2項）と危険の移転（567条）</strong>：令和8年度問45</li>
+          <li><strong>債務引受（併存的・免責的、470〜472条）</strong>：令和8年度問46</li>
+          <li>債務不履行の損害賠償の範囲（416条）と履行遅滞になる時期（412条）、受領遅滞</li>
+          <li>第三者の弁済（474条）、受領権者としての外観を有する者への弁済（478条）、弁済による代位</li>
+          <li>詐害行為取消権（要件・効果・転得者）、債権譲渡の対抗要件（467条）</li>
+          <li>危険負担（536条）、手付（557条）、委任の解除（651条）、消費貸借</li>
+          <li>不法行為：過失相殺（722条2項）、監督義務者の責任（714条）、共同不法行為（719条）、損害賠償請求権の消滅時効（724条）</li>
+        </ul>
+      </div>
+
+      <div class="add">
+        <h3><span class="pri p1">優先1</span>行政法総論　＋約10枚</h3>
+        <p>いま18枚（11枚が未着手）。本番0/3。行政行為の瑕疵と撤回は質問で深掘り済みなので、その外側を足す。</p>
+        <ul>
+          <li>行政行為の効力（公定力・不可争力・不可変更力・執行力）と違法性の承継</li>
+          <li>講学上の行政行為の分類（許可・特許・認可・確認・下命）</li>
+          <li>行政上の強制執行の全体（代執行の要件と手続・直接強制・強制徴収）。今の執行罰・即時強制・秩序罰のカードとつなげる</li>
+          <li>行政調査（川崎民商・税務調査）</li>
+          <li>行政計画と処分性（行政事件訴訟法のカードと重ならないように）</li>
+          <li>権限の委任・代理・専決</li>
+          <li>行政裁量の判例を個別に（マクリーン・神戸税関・伊方原発・呉市の学校施設使用・剣道受講拒否）</li>
+        </ul>
+      </div>
+
+      <div class="add">
+        <h3><span class="pri p2">優先2</span>国家賠償・損失補償　＋約5枚</h3>
+        <p>いま11枚（9枚が未着手）。まず今のカードを解くのが先。足すのは次の所だけ。</p>
+        <ul>
+          <li>立法行為・立法不作為と国家賠償（在外日本人選挙権）</li>
+          <li>国家賠償法6条の相互保証</li>
+          <li>損失補償：「正当な補償」の意味（農地改革・土地収用）、憲法29条3項に直接もとづく請求（河川附近地制限令）、消防活動による損失</li>
+        </ul>
+      </div>
+
+      <div class="add">
+        <h3><span class="pri p2">優先2</span>憲法・統治　＋約8枚</h3>
+        <p>いま11枚。数字ものは暗記クイズにもあるので、カードは結論の取り違えを狙う所にする。</p>
+        <ul>
+          <li>衆議院の優越と両院協議会、会期と緊急集会</li>
+          <li>違憲審査制（付随的審査・違憲判決の効力）、最高裁判所裁判官の国民審査</li>
+          <li>天皇の国事行為と内閣の助言と承認</li>
+          <li>憲法上の地方自治（地方自治の本旨・条例制定権の範囲）。地方自治法の勉強にもつながる</li>
+        </ul>
+      </div>
+
+      <div class="add">
+        <h3><span class="pri p2">優先2</span>行政不服審査法　＋約3枚、家族法　＋約5枚</h3>
+        <ul>
+          <li>行政不服審査法：執行停止の要件（必要的執行停止）、審理手続での物件の閲覧・写しの交付、裁決の拘束力。ただし今の20枚のうち9枚が未着手なので、そちらが先</li>
+          <li>家族法（頻出だけ）：婚姻の取消しと離婚、嫡出の推定（2024年改正後）、親権、相続の承認と放棄（熟慮期間）。遺留分は、出題の片方が記述式で、⑤に出せないため今は作れていない（AGENTS.md §5.3）</li>
+        </ul>
+      </div>
+
+      <div class="add">
+        <h3><span class="pri p3">優先3</span>基礎知識の法令　＋約6枚、会社法の設立　＋約2枚</h3>
+        <ul>
+          <li>基礎知識：戸籍の届出の種類、住民基本台帳の写しの交付、行政書士法人と登録、サイバーセキュリティ基本法、不正アクセス禁止法、電子署名法。本番は法令6問中3問だったので、ここで1問上げる。法改正は2027年4月1日時点で確かめる</li>
+          <li>会社法：設立の無効の訴え、設立時取締役の選任と調査。今の設立のカード5枚はすべて未着手なので、そちらが先</li>
+        </ul>
+      </div>
+
+      <div class="add">
+        <h3><span class="pri p3">足さない</span>地方自治法・基礎法学・一般知識</h3>
+        <ul>
+          <li>地方自治法：今の14枚が全部未着手で、狙いの1/3にはこれで足りる。直接請求・住民監査請求と住民訴訟・条例・議会と長がそろっている</li>
+          <li>基礎法学・政治経済時事：勉強しない方針なので作らない</li>
+          <li>多肢選択：○×のカードには向かない。作るなら、憲法と行政法の判例の要旨から言葉を抜いた穴埋めの暗記クイズのセット</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="kicker">SOURCE</p>
+        <h2>この分析の材料</h2>
+        <p>カードの回答記録（本番の記録を読み取り専用で集計。2026年7月18日〜11月8日の536回）、質問ノート（135件）、頻出度の監査データ（20年分の過去問とカードの対応）、令和8年度の速報での採点です。カード以外の勉強（肢別過去問集・テキスト・暗記クイズ・演習D案）は記録がこの端末のブラウザにしかないか、記録が無いので入っていません。</p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+  (() => {
+    // [分野, レベル(a/b/c/d), 解いた, カード, 回答, 正解, 質問, 本番, 見立て]
+    const ROWS = [
+      ["行政事件訴訟法", "a", 33, 33, 87, 81, 28, "2/3・記述満点級", "質問がいちばん多い（13枚に28件）。裁決固有の瑕疵、被告と審査請求の宛先、第三者効、当事者訴訟、仮の救済まで仕組みで理解している。弱いのは判例の結論もの（訴えの利益は7回中3回誤り）"],
+      ["行政手続法", "a", 29, 29, 99, 83, 17, "3/3", "全カードを解いて質問17件。聴聞と弁明は32回解いて12回誤ったが、比較表まで作って本番は満点"],
+      ["民法 総則", "a", 11, 14, 71, 62, 13, "2/2", "時効の援用・無権代理と相続・制限行為能力者の催告を、理由まで掘り下げている。20時間かけた成果がそのまま出た"],
+      ["商法", "a", 12, 12, 28, 27, 8, "1/1", "全カードを解き、匿名組合のルーツや民法との違いまで質問している"],
+      ["民法 物権・担保物権", "b", 10, 18, 36, 32, 19, "1/2", "二重譲渡と背信的悪意者、取得時効と登記は深い（質問19件）。担保物権と占有は浅い"],
+      ["憲法 統治", "b", 11, 11, 20, 19, 8, "1/2", "全カードを解いた。衆議院の解散と統治行為で迷っている。カードの数が少ない"],
+      ["基礎知識 法令", "b", 24, 32, 36, 35, 1, "3/6", "解いたカードはほぼ正解だが、半分は1回だけ。質問は1件"],
+      ["憲法 人権", "c", 17, 17, 43, 40, 8, "0/3", "<b>カードは全部解いて正答率93%なのに本番0/3</b>。理解の深さではなく、カードの範囲が狭い"],
+      ["民法 債権", "c", 12, 23, 31, 31, 15, "2/4・記述2問低い", "質問した所（債権者代位・譲渡制限・保証・連帯債務・使用者責任）は深い。半分のカードが未着手で、記述の2問は専用のカードが無い論点"],
+      ["行政不服審査法", "c", 11, 20, 18, 18, 4, "2/3", "前半（審査請求人・再調査・審理員）は解いた。最頻出の審査請求期間など6枚の頻出カードが未着手"],
+      ["行政法総論", "c", 7, 18, 39, 35, 10, "0/3", "行政行為の無効・撤回・附款は質問で深い。強制執行・裁量・通達・行政契約は未着手"],
+      ["国家賠償・損失補償", "d", 2, 11, 5, 5, 1, "1/2", "11枚中2枚だけ。20年で19問出た「公権力の行使」を含む頻出4枚が未着手"],
+      ["民法 家族法", "d", 4, 14, 10, 6, 0, "0/1", "質問0件。相続は正答率が低い（9回中5回）"],
+      ["地方自治法", "d", 0, 14, 0, 0, 0, "0/3", "未着手（捨てる方針どおり）"],
+      ["会社法", "d", 2, 16, 2, 2, 0, "1/4", "設立の頻出5枚が未着手。本番の1問は見ずに塗った当たり"],
+      ["基礎法学", "d", 2, 12, 2, 2, 0, "1/2", "勉強しない方針どおり"],
+      ["基礎知識 情報通信", "d", 0, 8, 0, 0, 0, "—", "未着手"]
+    ];
+    const LV = { a: "◎", b: "○", c: "△", d: "×" };
+    document.getElementById("level-body").innerHTML = ROWS.map(([name, lv, tried, cards, att, ok, qa, exam, note]) =>
+      `<tr><td>${name}</td><td class="c"><span class="lv ${lv}">${LV[lv]}</span></td>` +
+      `<td class="num">${tried}/${cards}</td><td class="num">${att}${att ? `（${Math.round(ok / att * 100)}%）` : ""}</td>` +
+      `<td class="num">${qa}</td><td class="c">${exam}</td><td class="memo">${note}</td></tr>`
+    ).join("");
+  })();
+  </script>
+</body>
+</html>
