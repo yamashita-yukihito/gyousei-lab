@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicons/lab.svg">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183a34">
+  <title>令和8年度 1問ずつの分析 | 行政書士 過去問ラボ</title>
+  <link rel="stylesheet" href="../architecture.css?v=20260807-1">
+  <style>
+    .table-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); }
+    .score-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .score-table th, .score-table td { padding: 8px 11px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    .score-table thead th { background: var(--green-soft); font-size: 12px; white-space: nowrap; }
+    .score-table td.c { text-align: center; white-space: nowrap; }
+    .mark { display: inline-block; min-width: 2.2em; padding: 1px 6px; border-radius: 999px; font-weight: 900; font-size: 13px; text-align: center; }
+    .mark.ok { background: #dff1e6; color: #17603f; }
+    .mark.ng { background: #fbe1e1; color: #9b2c2c; }
+    .note-card { padding: 16px 19px; border: 1px solid var(--line); border-left: 4px solid var(--amber); border-radius: 12px; background: #fffdf6; }
+    .note-card p, .note-card li { margin: 0; font-size: 14px; }
+    .note-card ul { margin: 4px 0 0; padding-left: 1.2em; }
+    .q { margin-top: 22px; padding: 18px 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--paper); }
+    .q > h2 { margin: 0 0 4px; font-size: 20px; color: var(--deep); }
+    .q .sub { margin: 0 0 12px; color: var(--muted); font-size: 13px; }
+    .q h3 { margin: 18px 0 6px; font-size: 15px; color: var(--deep); border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+    .q p, .q li { font-size: 14px; line-height: 1.75; }
+    .q ul { margin: 4px 0; padding-left: 1.2em; }
+    .facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 8px 0 4px; }
+    .facts div { padding: 8px 10px; border-radius: 10px; background: #f4f7f5; }
+    .facts span { display: block; font-size: 11px; color: var(--muted); }
+    .facts strong { font-size: 15px; }
+    .level { display: inline-block; margin-right: 6px; padding: 1px 8px; border-radius: 999px; background: var(--green-soft); color: var(--deep); font-weight: 800; font-size: 13px; }
+    details.ocr { margin-top: 10px; padding: 10px 14px; border: 1px dashed var(--line); border-radius: 10px; background: #fbfcfb; }
+    details.ocr summary { cursor: pointer; font-weight: 800; font-size: 14px; }
+    .ocr .body { white-space: pre-wrap; font-size: 14px; line-height: 1.8; }
+    .ocr .choices { margin: 8px 0 0; padding: 0; list-style: none; }
+    .ocr .hand { color: var(--muted); font-size: 13px; }
+    .ocr img { display: block; max-width: 100%; max-height: 520px; margin-top: 10px; border: 1px solid var(--line); border-radius: 8px; }
+    .blank-table td:first-child { white-space: nowrap; font-weight: 800; }
+    .act { display: inline-block; margin-right: 6px; padding: 0 7px; border-radius: 6px; font-size: 12px; font-weight: 800; }
+    .act.done { background: #dff1e6; color: #17603f; }
+    .act.memo { background: var(--amber-soft); color: var(--amber); }
+    .muted { color: var(--muted); font-size: 13px; }
+    @media (max-width: 820px) { .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } .q { padding: 14px 14px; } }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">本文へ移動</a>
+  <header class="architecture-hero">
+    <div class="hero-inner">
+      <nav><a href="../index.html">← 過去問ラボへ戻る</a><a href="../exam-result-2026.html">令和8年度の結果</a><a href="../level-2026.html">知識レベルの分析</a><a href="../plan-2027.html">2027年の計画</a><span>2026-11-09 から記録</span></nav>
+      <p class="eyebrow">EXAM ANALYSIS 2026</p>
+      <h1>令和8年度 本試験を1問ずつ分析</h1>
+      <p class="lead">問1から順に、なぜ間違えたか、カードだけで解けたか、ラボ全体なら解けたか、作問者の意図、同じ問番号の過去問との比較を書きます。分析しながら見つけたラボの直しとカード追加の候補は、いちばん下の「作業メモ」に集めます。</p>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section">
+      <div class="section-heading"><p class="kicker">CONDITIONS</p><h2>前提</h2></div>
+      <div class="note-card"><ul id="conditions"></ul>
+        <p class="muted" style="margin-top:8px">問題文の書き起こしとスクショは、LAN内でだけ見られます（公開リポジトリには入れていません）。正解は2026-11-08の解答速報です。</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading"><p class="kicker">OVERVIEW</p><h2>分析済みの問題</h2></div>
+      <div class="table-scroll">
+        <table class="score-table">
+          <thead><tr><th>問</th><th>結果</th><th>分野・論点</th><th>間違えた原因</th><th>カードだけで</th><th>ラボ全体で</th></tr></thead>
+          <tbody id="overview"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" id="questions"></section>
+
+    <section class="section">
+      <div class="section-heading"><p class="kicker">TODO</p><h2>作業メモ（ラボの直し・カード追加の候補）</h2>
+        <p>「済」はその場で直したもの、「メモ」は後でまとめてやるものです。</p></div>
+      <div class="table-scroll">
+        <table class="score-table">
+          <thead><tr><th>問</th><th>状態</th><th>種類</th><th>内容</th></tr></thead>
+          <tbody id="todo"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    let LINKS = {};
+    let CARD_IDS = new Set();
+    // 本文中の「令和7年問1」を合格道場へ、カードIDを学習画面へ結ぶ。
+    function rich(text) {
+      let h = esc(text);
+      h = h.replace(/(平成\d+年|令和(?:元|\d+)年)問(\d+)/g, (m) => LINKS[m] ? `<a href="${esc(LINKS[m])}" target="_blank" rel="noopener">${m}</a>` : m);
+      h = h.replace(/\b((?:gyo|min|con|com|leg|gk)-[a-z0-9-]+-\d{3})\b/g, (m) => `<a href="../?cardIds=${m}&from=analysis#study">${m}</a>`);
+      return h;
+    }
+    const markOf = r => r === '○' ? '<span class="mark ok">○</span>' : '<span class="mark ng">×</span>';
+
+    function renderQuestion(q, tr) {
+      const ocr = tr ? `
+        <details class="ocr" open><summary>問題文の書き起こし（読み取りの確認用）</summary>
+          <p>${esc(tr.stem)}</p>
+          <div class="body">${esc(tr.body)}</div>
+          <ul class="choices">${tr.choices.map(c => `<li>${esc(c)}</li>`).join('')}</ul>
+          <p class="hand">書き込み：${esc(tr.handwriting)}</p>
+          ${tr.screenshots.map(s => `<a href="private/${esc(s)}" target="_blank"><img src="private/${esc(s)}" alt="問${q.q}の問題用紙のスクショ" loading="lazy"></a>`).join('')}
+        </details>` : '<p class="muted">（書き起こしはLAN内のページでだけ表示されます）</p>';
+      const ps = q.pastSameNumber;
+      return `
+      <article class="q" id="q${q.q}">
+        <h2>問${q.q}　${markOf(q.result)}　${esc(q.subject)}</h2>
+        <p class="sub">${esc(q.topic)}／${esc(q.format)}</p>
+        <div class="facts">
+          <div><span>自分の答え</span><strong>${esc(q.mine)}</strong></div>
+          <div><span>正解（速報）</span><strong>${esc(q.correct)}</strong></div>
+          <div><span>当日の手応え</span><strong>${esc(q.feel)}</strong></div>
+          <div><span>原因</span><strong>${esc(q.cause)}</strong></div>
+        </div>
+        ${ocr}
+        <h3>1. なぜ間違えたか</h3><ul>${q.why.map(x => `<li>${rich(x)}</li>`).join('')}</ul>
+        ${q.blanks ? `<h3>空欄ごとの決め手</h3><div class="table-scroll"><table class="score-table blank-table"><tbody>${q.blanks.map(b => `<tr><td>${esc(b.blank)}＝${esc(b.answer)}</td><td>${rich(b.key)}</td></tr>`).join('')}</tbody></table></div>` : ''}
+        ${q.choices ? `<h3>肢ごとの判定</h3><div class="table-scroll"><table class="score-table blank-table"><tbody>${q.choices.map(b => `<tr><td>${esc(b.no)}　${esc(b.mark)}</td><td>${rich(b.key)}</td></tr>`).join('')}</tbody></table></div>` : ''}
+        <h3>2. カードの知識だけで解けるか</h3><p><span class="level">${esc(q.cardOnly.level)}</span>${rich(q.cardOnly.text)}</p>
+        <h3>3. ラボ全体の知識で解けるか</h3><p><span class="level">${esc(q.labWide.level)}</span>${rich(q.labWide.text)}</p>
+        <h3>4. 作問者の意図</h3><ul>${q.intent.map(x => `<li>${rich(x)}</li>`).join('')}</ul>
+        <h3>5. 同じ問番号の過去問との比較</h3><ul>
+          <li><b>直近</b>：${rich(ps.recent)}</li><li><b>傾向</b>：${rich(ps.trend)}</li>
+          ${ps.related ? `<li><b>関連</b>：${rich(ps.related)}</li>` : ''}${ps.answers ? `<li><b>正解の番号</b>：${rich(ps.answers)}</li>` : ''}</ul>
+        <h3>6. 体調の影響</h3><p>${rich(q.health)}</p>
+        <h3>7. 直したもの・メモ</h3><ul>${q.actions.map(a => `<li><span class="act ${a.status}">${a.status === 'done' ? '済' : 'メモ'}</span>${esc(a.kind)}：${rich(a.text)}</li>`).join('')}</ul>
+      </article>`;
+    }
+
+    (async () => {
+      const [data, links, tr] = await Promise.all([
+        fetch('analysis.json', {cache: 'no-store'}).then(r => r.json()),
+        fetch('../simple-rules/exam-links.json').then(r => r.ok ? r.json() : {}).catch(() => ({})),
+        fetch('private/transcripts.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : null).catch(() => null),
+      ]);
+      LINKS = links;
+      document.getElementById('conditions').innerHTML = data.conditions.map(c => `<li>${esc(c)}</li>`).join('');
+      document.getElementById('overview').innerHTML = data.questions.map(q => `
+        <tr><td><a href="#q${q.q}">問${q.q}</a></td><td class="c">${markOf(q.result)}</td><td>${esc(q.subject)}<br><span class="muted">${esc(q.topic)}</span></td>
+        <td>${esc(q.cause)}</td><td>${esc(q.cardOnly.level)}</td><td>${esc(q.labWide.level)}</td></tr>`).join('');
+      document.getElementById('questions').innerHTML = data.questions.map(q => renderQuestion(q, tr && tr.questions[String(q.q)])).join('');
+      document.getElementById('todo').innerHTML = data.questions.flatMap(q => q.actions.map(a => `
+        <tr><td><a href="#q${q.q}">問${q.q}</a></td><td class="c"><span class="act ${a.status}">${a.status === 'done' ? '済' : 'メモ'}</span></td><td>${esc(a.kind)}</td><td>${rich(a.text)}</td></tr>`)).join('');
+    })();
+  </script>
+</body>
+</html>

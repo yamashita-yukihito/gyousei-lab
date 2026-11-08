@@ -14,3 +14,6 @@ gyousei-production.json
 
 # 別AIから受け取った配布ZIP。中身は static/ とtests/ へ展開済みなので追跡しない
 *.zip
+
+# 令和8年度の問題文の書き起こしとスクショ。正本は ~/.local/share/yuki-services/gyousei-lab/exam-2026/analysis/（公開リポジトリに問題文を入れない）
+static/exam-analysis-2026/private
