@@ -92,8 +92,19 @@
     let LINKS = {};
     let CARD_IDS = new Set();
     // 本文中の「令和7年問1」を合格道場へ、カードIDを学習画面へ結ぶ。
+    // ラボ内のページ名をリンクにする（長い名前から先に当てる）。
+    const PAGES = [
+      ['問番号ごとの出題傾向', '../question-slots/'], ['絞り込みテクニック', '../technique/'], ['法律家の常識', '../simple-rules/'],
+      ['法理・法原則', '../legal-doctrines/'], ['演習D案（基礎法学）', '../kiso-d/'], ['記述の型を読む', '../written-patterns/'],
+      ['暗記クイズ', '../tools/'], ['数字の覚え方', '../numbers/'], ['暗記と思考の仕分け', '../memorize-map/'],
+    ];
     function rich(text) {
       let h = esc(text);
+      const used = new Set();
+      h = h.replace(new RegExp(PAGES.map(p => p[0].replace(/[()（）]/g, '\\$&')).join('|'), 'g'), (m) => {
+        if (used.has(m)) return m; used.add(m);
+        return `<a href="${PAGES.find(p => p[0] === m)[1]}">${m}</a>`;
+      });
       h = h.replace(/(平成\d+年|令和(?:元|\d+)年)問(\d+)/g, (m) => LINKS[m] ? `<a href="${esc(LINKS[m])}" target="_blank" rel="noopener">${m}</a>` : m);
       h = h.replace(/\b((?:gyo|min|con|com|leg|gk)-[a-z0-9-]+-\d{3})\b/g, (m) => `<a href="../?cardIds=${m}&from=analysis#study">${m}</a>`);
       return h;
@@ -131,7 +142,7 @@
           <li><b>直近</b>：${rich(ps.recent)}</li><li><b>傾向</b>：${rich(ps.trend)}</li>
           ${ps.related ? `<li><b>関連</b>：${rich(ps.related)}</li>` : ''}${ps.answers ? `<li><b>正解の番号</b>：${rich(ps.answers)}</li>` : ''}</ul>
         <h3>6. 体調の影響</h3><p>${rich(q.health)}</p>
-        <h3>7. 直したもの・メモ</h3><ul>${q.actions.map(a => `<li><span class="act ${a.status}">${a.status === 'done' ? '済' : 'メモ'}</span>${esc(a.kind)}：${rich(a.text)}</li>`).join('')}</ul>
+        <h3>7. 直したもの・メモ</h3><ul>${q.actions.map(a => `<li><span class="act ${a.status}">${a.status === 'done' ? '済' : 'メモ'}</span>${esc(a.kind)}：${rich(a.text)}${a.href ? ` <a href="${esc(a.href)}">→ 直した箇所を開く</a>` : ''}</li>`).join('')}</ul>
       </article>`;
     }
 
@@ -148,7 +159,7 @@
         <td>${esc(q.cause)}</td><td>${esc(q.cardOnly.level)}</td><td>${esc(q.labWide.level)}</td></tr>`).join('');
       document.getElementById('questions').innerHTML = data.questions.map(q => renderQuestion(q, tr && tr.questions[String(q.q)])).join('');
       document.getElementById('todo').innerHTML = data.questions.flatMap(q => q.actions.map(a => `
-        <tr><td><a href="#q${q.q}">問${q.q}</a></td><td class="c"><span class="act ${a.status}">${a.status === 'done' ? '済' : 'メモ'}</span></td><td>${esc(a.kind)}</td><td>${rich(a.text)}</td></tr>`)).join('');
+        <tr><td><a href="#q${q.q}">問${q.q}</a></td><td class="c"><span class="act ${a.status}">${a.status === 'done' ? '済' : 'メモ'}</span></td><td>${esc(a.kind)}</td><td>${rich(a.text)}${a.href ? ` <a href="${esc(a.href)}">→ 直した箇所を開く</a>` : ''}</td></tr>`)).join('');
     })();
   </script>
 </body>
