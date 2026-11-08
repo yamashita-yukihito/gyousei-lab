@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" font-family="Hiragino Sans, 'Noto Sans JP', sans-serif">
+  <rect width="760" height="520" fill="#ffffff"/>
+  <text x="380" y="30" text-anchor="middle" font-size="19" font-weight="800" fill="#183a34">施設の中で新聞を読む自由は、どこまで制限できるか</text>
+  <text x="380" y="52" text-anchor="middle" font-size="12.5" fill="#555">よど号ハイジャック新聞記事抹消事件（最大判昭和58年6月22日）の4段</text>
+
+  <!-- 左：4段 -->
+  <rect x="16" y="68" width="460" height="82" rx="12" fill="#eef7f1" stroke="#2f8f63" stroke-width="2"/>
+  <text x="34" y="94" font-size="15" font-weight="800" fill="#17603f">① 読む自由は憲法上保障される</text>
+  <text x="34" y="116" font-size="12.5" fill="#333">19条（思想・良心）・21条（表現）の趣旨から、</text>
+  <text x="34" y="136" font-size="12.5" fill="#333">その派生原理として当然に導かれる</text>
+
+  <path d="M246 152 L246 166" stroke="#183a34" stroke-width="2.5"/>
+  <path d="M239 162 L246 172 L253 162 Z" fill="#183a34"/>
+
+  <rect x="16" y="174" width="460" height="82" rx="12" fill="#fff7e0" stroke="#b7791f" stroke-width="2"/>
+  <text x="34" y="200" font-size="15" font-weight="800" fill="#7a4d0b">② 制限してよいかは「較量」で決める</text>
+  <text x="34" y="222" font-size="12.5" fill="#333">制限が必要な程度 ↔ 自由の内容・性質、</text>
+  <text x="34" y="242" font-size="12.5" fill="#333">具体的な制限の態様・程度をくらべる</text>
+
+  <path d="M246 258 L246 272" stroke="#183a34" stroke-width="2.5"/>
+  <path d="M239 268 L246 278 L253 268 Z" fill="#183a34"/>
+
+  <rect x="16" y="280" width="460" height="100" rx="12" fill="#fdf3f0" stroke="#c2563f" stroke-width="3"/>
+  <text x="34" y="306" font-size="15" font-weight="800" fill="#9b2c2c">③ 制限できるのは「相当の蓋然性」があるとき</text>
+  <text x="34" y="328" font-size="12.5" fill="#333">規律・秩序の維持に放置できない程度の障害が</text>
+  <text x="34" y="348" font-size="12.5" fill="#333">生ずる相当の蓋然性があり、しかも制限は</text>
+  <text x="34" y="368" font-size="12.5" fill="#333">必要かつ合理的な範囲にとどまること</text>
+
+  <path d="M246 382 L246 396" stroke="#183a34" stroke-width="2.5"/>
+  <path d="M239 392 L246 402 L253 392 Z" fill="#183a34"/>
+
+  <rect x="16" y="404" width="460" height="82" rx="12" fill="#f4f1fb" stroke="#5b4a9b" stroke-width="2"/>
+  <text x="34" y="430" font-size="15" font-weight="800" fill="#3f3275">④ 当てはめは施設の長の判断を尊重</text>
+  <text x="34" y="452" font-size="12.5" fill="#333">長の認定に合理的な根拠があり、必要とした判断に</text>
+  <text x="34" y="472" font-size="12.5" fill="#333">合理性があれば、裁判所は適法と認める</text>
+
+  <!-- 右：ひっかけ -->
+  <rect x="492" y="68" width="252" height="418" rx="12" fill="#f7f7f5" stroke="#8a8f8c"/>
+  <text x="618" y="94" text-anchor="middle" font-size="14.5" font-weight="800" fill="#222">過去問のひっかけ（全部×）</text>
+
+  <rect x="506" y="108" width="224" height="96" rx="9" fill="#ffffff" stroke="#c53030"/>
+  <text x="618" y="130" text-anchor="middle" font-size="12.5" font-weight="800" fill="#9b2c2c">①を消す</text>
+  <text x="618" y="152" text-anchor="middle" font-size="12" fill="#333">在監者には読む自由は</text>
+  <text x="618" y="170" text-anchor="middle" font-size="12" fill="#333">憲法上保障されない</text>
+  <text x="618" y="192" text-anchor="middle" font-size="11.5" fill="#666">平成18年問6肢2</text>
+
+  <rect x="506" y="216" width="224" height="118" rx="9" fill="#ffffff" stroke="#c53030"/>
+  <text x="618" y="238" text-anchor="middle" font-size="12.5" font-weight="800" fill="#9b2c2c">③の基準をすり替える</text>
+  <text x="618" y="260" text-anchor="middle" font-size="12" fill="#333">「合理的根拠を欠くことが</text>
+  <text x="618" y="278" text-anchor="middle" font-size="12" fill="#333">明白な場合を除き許される」</text>
+  <text x="618" y="298" text-anchor="middle" font-size="11.5" fill="#666">＝経済規制の「明白」の基準に近い</text>
+  <text x="618" y="320" text-anchor="middle" font-size="11.5" fill="#666">令和8年度問3肢4</text>
+
+  <rect x="506" y="346" width="224" height="126" rx="9" fill="#ffffff" stroke="#c53030"/>
+  <text x="618" y="368" text-anchor="middle" font-size="12.5" font-weight="800" fill="#9b2c2c">別の判例の言い回しを借りる</text>
+  <text x="618" y="390" text-anchor="middle" font-size="12" fill="#333">「間接的、付随的な制約に</text>
+  <text x="618" y="408" text-anchor="middle" font-size="12" fill="#333">すぎない」</text>
+  <text x="618" y="428" text-anchor="middle" font-size="11.5" fill="#666">＝戸別訪問・猿払などの言い方</text>
+  <text x="618" y="450" text-anchor="middle" font-size="11.5" fill="#666">令和5年問3肢エ</text>
+
+  <text x="380" y="508" text-anchor="middle" font-size="13" font-weight="800" fill="#183a34">キーワードは「相当の蓋然性」と「必要かつ合理的」。この論点で「明白」が出たら疑う</text>
+</svg>
