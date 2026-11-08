@@ -507,7 +507,7 @@
       "id": "lf-01",
       "group": "基礎法学",
       "title": "基礎法学 第1回　基礎法学",
-      "description": "基礎法学の12枚。",
+      "description": "基礎法学の13枚。",
       "cardIds": [
         "leg-law-effect-001",
         "leg-general-special-001",
@@ -520,7 +520,8 @@
         "leg-lay-judge-001",
         "leg-procedure-principle-001",
         "leg-corporation-type-001",
-        "leg-law-form-structure-001"
+        "leg-law-form-structure-001",
+        "leg-meiji-admin-court-001"
       ]
     },
     {

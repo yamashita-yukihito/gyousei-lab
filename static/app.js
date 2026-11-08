@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "20261106-11";
+  const APP_VERSION = "20261109-1";
   const API = "api";
   const PAGE_SIZE = 250;
   const MASTERY_SCORE = 3;
@@ -2313,6 +2313,8 @@
       const url = ref.sourceUrl || evidence.sourceUrl;
       if (safeUrl(url)) meta.appendChild(make("a", { href: url, target: "_blank", rel: "noopener noreferrer" }, "出典を見る ↗"));
       article.appendChild(meta);
+      // カードを作った側の「ひとこと」（この肢がカードとどう関係するか）。回答後の⑤にだけ出る
+      if (ref.note) article.appendChild(make("p", { className: "study-related-note" }, "ひとこと：" + ref.note));
       nodes.push(article);
     });
     $("study-related-list").replaceChildren(...(nodes.length ? nodes : [make("p", {}, "関連する実際の肢を編集中です。")]));

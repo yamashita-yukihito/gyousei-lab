@@ -826,16 +826,22 @@ def _project_explanation_card(value: Any, index: int) -> dict[str, Any]:
     ):
         related_context = f"{context}.relatedPastQuestions[{related_index}]"
         related = _object(related_value, related_context)
-        projected["relatedPastQuestions"].append(
-            {
-                "choiceId": _text(
-                    related.get("choiceId"), f"{related_context}.choiceId"
-                ),
-                "relation": _text(
-                    related.get("relation"), f"{related_context}.relation"
-                ),
-            }
-        )
+        projected_related: dict[str, Any] = {
+            "choiceId": _text(
+                related.get("choiceId"), f"{related_context}.choiceId"
+            ),
+            "relation": _text(
+                related.get("relation"), f"{related_context}.relation"
+            ),
+        }
+        # ⑤の肢ごとの「ひとこと」（このカードとどう関係するか）。2026-11-09に利用者が依頼。
+        # 同じ肢でもカードによって関係が違うので、肢の記録ではなくカード側に持つ。素の文字列。
+        if "note" in related:
+            note = _text(related.get("note"), f"{related_context}.note")
+            if len(note) > 200:
+                raise ProductionBundleError(f"{related_context}.note is longer than 200 characters")
+            projected_related["note"] = note
+        projected["relatedPastQuestions"].append(projected_related)
     for comparison_index, comparison_value in enumerate(
         _array(card.get("crossFieldComparisons", []), f"{context}.crossFieldComparisons")
     ):

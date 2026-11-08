@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" font-family="Hiragino Sans, 'Noto Sans JP', sans-serif">
+  <rect width="760" height="470" fill="#ffffff"/>
+  <text x="380" y="30" text-anchor="middle" font-size="20" font-weight="800" fill="#183a34">役所の処分に不服があるとき、どこで裁かれるか</text>
+
+  <!-- 戦前 -->
+  <rect x="16" y="50" width="356" height="404" rx="14" fill="#fdf3f0" stroke="#c2563f" stroke-width="2"/>
+  <text x="194" y="80" text-anchor="middle" font-size="17" font-weight="800" fill="#9b2c2c">戦前（大日本帝国憲法）</text>
+
+  <rect x="32" y="96" width="160" height="150" rx="10" fill="#ffffff" stroke="#8a8f8c"/>
+  <text x="112" y="120" text-anchor="middle" font-size="15" font-weight="800" fill="#222">司法裁判所</text>
+  <text x="112" y="142" text-anchor="middle" font-size="12.5" fill="#444">民事・刑事だけ</text>
+  <text x="112" y="166" text-anchor="middle" font-size="12.5" fill="#444">大審院</text>
+  <text x="112" y="184" text-anchor="middle" font-size="12.5" fill="#444">控訴院</text>
+  <text x="112" y="202" text-anchor="middle" font-size="12.5" fill="#444">地方裁判所</text>
+  <text x="112" y="220" text-anchor="middle" font-size="12.5" fill="#444">区裁判所</text>
+
+  <rect x="202" y="96" width="156" height="150" rx="10" fill="#fff7e0" stroke="#b7791f" stroke-width="2"/>
+  <text x="280" y="120" text-anchor="middle" font-size="15" font-weight="800" fill="#7a4d0b">行政裁判所</text>
+  <text x="280" y="144" text-anchor="middle" font-size="12.5" fill="#444">役所相手の訴えだけ</text>
+  <text x="280" y="166" text-anchor="middle" font-size="12.5" fill="#444">東京に1か所</text>
+  <text x="280" y="186" text-anchor="middle" font-size="12.5" fill="#444">1回で終わり（上訴なし）</text>
+  <text x="280" y="206" text-anchor="middle" font-size="12.5" fill="#444">訴えられるのは</text>
+  <text x="280" y="224" text-anchor="middle" font-size="12.5" fill="#444">法律が並べた事柄だけ</text>
+
+  <rect x="32" y="262" width="326" height="74" rx="10" fill="#ffffff" stroke="#9b2c2c" stroke-dasharray="5 4"/>
+  <text x="195" y="288" text-anchor="middle" font-size="14" font-weight="800" fill="#9b2c2c">司法省（行政の役所）</text>
+  <text x="195" y="310" text-anchor="middle" font-size="12.5" fill="#444">裁判所を監督し、判事・検事の人事を握る</text>
+  <text x="195" y="327" text-anchor="middle" font-size="12" fill="#666">（判事の身分保障の規定は58条にあった）</text>
+
+  <text x="194" y="372" text-anchor="middle" font-size="13" fill="#333">61条：行政裁判所の事件は</text>
+  <text x="194" y="392" text-anchor="middle" font-size="13" fill="#333">司法裁判所では受け付けない</text>
+  <text x="194" y="428" text-anchor="middle" font-size="13.5" font-weight="800" fill="#9b2c2c">大陸法型（ドイツ・フランスに学んだ）</text>
+
+  <!-- 矢印 -->
+  <path d="M376 250 L398 250" stroke="#183a34" stroke-width="3"/>
+  <path d="M396 242 L408 250 L396 258 Z" fill="#183a34"/>
+
+  <!-- 戦後 -->
+  <rect x="412" y="50" width="332" height="404" rx="14" fill="#eef7f1" stroke="#2f8f63" stroke-width="2"/>
+  <text x="578" y="80" text-anchor="middle" font-size="17" font-weight="800" fill="#17603f">戦後（日本国憲法）</text>
+
+  <rect x="430" y="96" width="296" height="150" rx="10" fill="#ffffff" stroke="#8a8f8c"/>
+  <text x="578" y="120" text-anchor="middle" font-size="15" font-weight="800" fill="#222">ふつうの裁判所に一本化</text>
+  <text x="578" y="142" text-anchor="middle" font-size="12.5" fill="#444">民事・刑事・行政事件のすべて</text>
+  <text x="578" y="166" text-anchor="middle" font-size="12.5" fill="#444">最高裁判所</text>
+  <text x="578" y="184" text-anchor="middle" font-size="12.5" fill="#444">高等裁判所</text>
+  <text x="578" y="202" text-anchor="middle" font-size="12.5" fill="#444">地方裁判所（取消訴訟など）</text>
+  <text x="578" y="226" text-anchor="middle" font-size="12.5" font-weight="800" fill="#17603f">行政裁判所は廃止</text>
+
+  <rect x="430" y="262" width="296" height="74" rx="10" fill="#ffffff" stroke="#2f8f63" stroke-dasharray="5 4"/>
+  <text x="578" y="288" text-anchor="middle" font-size="14" font-weight="800" fill="#17603f">裁判官の人事</text>
+  <text x="578" y="310" text-anchor="middle" font-size="12.5" fill="#444">最高裁が名簿を作り、内閣が任命（80条）</text>
+  <text x="578" y="327" text-anchor="middle" font-size="12" fill="#666">懲戒は行政機関ができない（78条）</text>
+
+  <text x="578" y="364" text-anchor="middle" font-size="13" fill="#333">76条2項：特別裁判所は置けない</text>
+  <text x="578" y="384" text-anchor="middle" font-size="13" fill="#333">行政機関は「終審として」裁判できない</text>
+  <text x="578" y="404" text-anchor="middle" font-size="12" fill="#666">（前審の審査請求などはできる：裁判所法3条2項）</text>
+  <text x="578" y="436" text-anchor="middle" font-size="13.5" font-weight="800" fill="#17603f">英米法型に切り替えた</text>
+</svg>
