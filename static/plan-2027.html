@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" type="image/svg+xml" href="assets/favicons/lab.svg">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183a34">
+  <title>2027年の81時間計画 | 行政書士 過去問ラボ</title>
+  <link rel="stylesheet" href="architecture.css?v=20260807-1">
+  <style>
+    .goal-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px;
+      max-width: 820px; margin-top: 20px; border: 1px solid rgba(255,255,255,.18);
+      border-radius: 12px; background: rgba(255,255,255,.18); overflow: hidden; }
+    .goal-strip div { padding: 12px 14px; background: rgba(0,0,0,.18); }
+    .goal-strip span { display: block; font-size: 11px; opacity: .78; }
+    .goal-strip strong { display: block; margin-top: 3px; font-size: 18px; }
+    .table-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); }
+    .score-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .score-table th, .score-table td { padding: 8px 11px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    .score-table thead th { background: var(--green-soft); font-size: 12px; white-space: nowrap; }
+    .score-table td.num, .score-table th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .score-table td.zero { color: #b8c2bd; }
+    .score-table td.hot { background: #fff3d6; font-weight: 800; }
+    .score-table tr.group td { background: #f4f7f5; font-weight: 800; color: var(--deep); }
+    .score-table tfoot td { border-top: 2px solid var(--deep); font-weight: 900; }
+    .memo { font-size: 13px; color: var(--muted); }
+    .note-card { padding: 16px 19px; border: 1px solid var(--line); border-left: 4px solid var(--amber);
+      border-radius: 12px; background: #fffdf6; }
+    .note-card.ok { border-left-color: var(--green); background: var(--green-soft); }
+    .note-card.warn { border-left-color: #9b2c2c; background: #fdeaea; }
+    .note-card.blue { border-left-color: var(--blue); background: var(--blue-soft); }
+    .note-card h3 { margin: 0 0 6px; font-size: 15px; }
+    .note-card p, .note-card li { margin: 0; font-size: 14px; }
+    .note-card ul { margin: 4px 0 0; padding-left: 1.2em; }
+    .note-card li + li { margin-top: 3px; }
+    .grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .phases { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    .phase { padding: 15px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); }
+    .phase .when { font-size: 12px; color: var(--muted); }
+    .phase h3 { margin: 2px 0 4px; font-size: 16px; color: var(--deep); }
+    .phase .hours { font-size: 22px; font-weight: 900; }
+    .phase .pace { font-size: 12px; color: var(--muted); }
+    .phase p { margin: 6px 0 0; font-size: 13px; }
+    .phase.d { border-color: var(--amber); background: #fffaf0; }
+    .subject { padding: 16px 19px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); }
+    .subject + .subject { margin-top: 12px; }
+    .subject h3 { margin: 0 0 6px; font-size: 17px; color: var(--deep); }
+    .subject h3 small { font-size: 13px; color: var(--muted); font-weight: 600; }
+    .subject dl { margin: 0; display: grid; grid-template-columns: 11em 1fr; gap: 8px 14px; font-size: 14px; }
+    .subject dt { font-weight: 800; }
+    .subject dd { margin: 0; }
+    .subject dd .memo { display: block; }
+    @media (max-width: 820px) {
+      .goal-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .phases, .grid2 { grid-template-columns: 1fr; }
+      .subject dl { grid-template-columns: 1fr; gap: 2px; }
+      .subject dd { margin-bottom: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">本文へ移動</a>
+  <header class="architecture-hero">
+    <div class="hero-inner">
+      <nav><a href="index.html">← 過去問ラボへ戻る</a><a href="exam-result-2026.html">令和8年度の結果</a><span>2026-11-08 作成</span></nav>
+      <p class="eyebrow">PLAN 2027</p>
+      <h1>81時間で、通算300時間の合格へ</h1>
+      <p class="lead">令和8年度までの約219時間に81時間を足して、通算300時間で令和9年度の合格を狙う計画です。<strong>理解が要る分野は早めに、暗記で取る分野は直前に</strong>置きます。今年、行政手続3法を最後の2日（約7時間）のカードで7/9取れた結果を、そのまま設計に使っています。</p>
+      <div class="goal-strip">
+        <div><span>来年の勉強時間</span><strong>81時間</strong></div>
+        <div><span>通算</span><strong>300時間</strong></div>
+        <div><span>試験日（見込み）</span><strong>2027年11月14日</strong></div>
+        <div><span>狙い（記述抜き）</span><strong>164〜198点</strong></div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="kicker">PRINCIPLES</p>
+        <h2>配り方の考え方</h2>
+        <p>試験日は例年どおり11月の第2日曜と見込んでいます。正式な日程は7月ごろの公示で確かめてください。</p>
+      </div>
+      <div class="grid2">
+        <div class="note-card ok">
+          <h3>① 理解ものは早く、暗記ものは直前に</h3>
+          <p>民法の債権や行政法総論・行政事件訴訟法の仕組みは、一度わかると半年たっても崩れにくいので春に置きます。数字・判例の結論・3法の比較のような暗記ものは、早くやっても忘れます。今年の3法のように、直前にカードで一気に入れるほうが効きます。</p>
+        </div>
+        <div class="note-card ok">
+          <h3>② 1時間あたりの点が大きい所へ</h3>
+          <p>今年0〜2/3だった所（行政法総論・憲法人権・国家賠償・行政不服審査法・行政事件訴訟法・民法債権）は、少しの時間で1問ずつ上がります。今年3/3や2/2だった所（行政手続法・民法総則）は、維持するだけの時間にします。</p>
+        </div>
+        <div class="note-card">
+          <h3>③ 範囲が無限の所には使わない</h3>
+          <p>基礎法学・政治経済時事は0時間です。政治経済時事は、0時間の年でも44〜48点を取れています。会社法は設立だけ、地方自治法は頻出だけにします。</p>
+        </div>
+        <div class="note-card warn">
+          <h3>④ 体調の対策も計画に入れる</h3>
+          <p>今年は知識より先に体調で点が削られました。冬のうちに受診して相談し、秋に会場模試を1回受けて、知らない人だらけの教室で3時間座る練習をします（下の表の「通し演習・会場模試」）。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="kicker">PHASES</p>
+        <h2>1年を4つに分ける</h2>
+        <p>2026年11〜12月は休みと受診にあてて、勉強は数えません（令和8年度の問題の見直し1時間だけ、問題が公開されたらやります）。</p>
+      </div>
+      <div class="phases">
+        <div class="phase"><span class="when">2026年12月〜2027年5月（約22週）</span><h3>A 土台づくり</h3><span class="hours">18時間</span><span class="pace">週50分ほど</span>
+          <p>理解ものを先に。民法の債権・行政法総論・行政事件訴訟法の仕組み・憲法人権の考え方。</p></div>
+        <div class="phase"><span class="when">2027年6月〜8月（約13週）</span><h3>B 穴さがし</h3><span class="hours">19時間</span><span class="pace">週1時間半ほど</span>
+          <p>肢別過去問で、分野ごとに「取れない肢」を見つけてカードへ戻る。</p></div>
+        <div class="phase"><span class="when">2027年9月〜10月17日（約7週）</span><h3>C 書く・最低限・慣れる</h3><span class="hours">14時間</span><span class="pace">週2時間ほど</span>
+          <p>記述の型、地方自治法と会社法の最低限、基礎知識の法令（法改正を反映）、会場模試。</p></div>
+        <div class="phase d"><span class="when">2027年10月18日〜11月13日（約4週）</span><h3>D 直前期</h3><span class="hours">30時間</span><span class="pace">週7〜8時間（1日1時間ほど）</span>
+          <p>暗記ものをカードで一気に入れる。新しい論点には手を出さない。通し演習を1回。</p></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="kicker">ALLOCATION</p>
+        <h2>分野ごとの時間（いつ・何時間）</h2>
+        <p>単位は時間。色の付いたマスが、その分野にいちばん時間をかける時期です。右端は今年の結果と来年の狙い。</p>
+      </div>
+      <div class="table-scroll">
+        <table class="score-table">
+          <thead><tr><th>分野</th><th class="num">A<br>12〜5月</th><th class="num">B<br>6〜8月</th><th class="num">C<br>9〜10月中旬</th><th class="num">D<br>直前4週</th><th class="num">合計</th><th>今年→狙い</th></tr></thead>
+          <tbody id="alloc-body"></tbody>
+          <tfoot id="alloc-foot"></tfoot>
+        </table>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="kicker">TIMING</p>
+        <h2>早い段階でやること・直前期にやること</h2>
+      </div>
+      <div class="grid2">
+        <div class="note-card blue">
+          <h3>早い段階（A・B）でやる</h3>
+          <ul>
+            <li><strong>民法の債権</strong>：債務不履行と解除、債権者代位・詐害行為取消、連帯債務・保証・債務引受、相殺。売買（契約不適合）・賃貸借・請負、不法行為。仕組みがわかれば記述も書ける。</li>
+            <li><strong>行政法総論</strong>：行政行為の効力（公定力・不可争力）、取消しと撤回、行政上の強制執行（代執行・執行罰・直接強制・強制徴収）、行政契約・行政計画・行政調査。</li>
+            <li><strong>行政事件訴訟法の仕組み</strong>：訴訟の種類の選び方（取消・無効確認・不作為の違法確認・義務付け・差止め・当事者訴訟）と、原告適格・訴えの利益。記述でいちばん出やすい。</li>
+            <li><strong>憲法人権の考え方</strong>：どんな権利を、どの物差しで審査するか。判例の結論そのものは直前に回す。</li>
+            <li><strong>肢別過去問</strong>は、知識が入ってから解くほうが「どこが穴か」がわかるので、6〜8月に置く。</li>
+          </ul>
+        </div>
+        <div class="note-card">
+          <h3>直前期（D）にやる</h3>
+          <ul>
+            <li><strong>行政手続法・行政不服審査法・行政事件訴訟法のカード</strong>を全部回す（今年と同じやり方。期日の来たカードを毎日）。</li>
+            <li><strong>憲法</strong>：判例の結論（暗記クイズの違憲／合憲）と、統治の条文・割合の数字。</li>
+            <li><strong>数字・期間・比較表</strong>：数字の覚え方ページ、3法の比較。</li>
+            <li><strong>記述の型の読み返し</strong>：書く練習はCで済ませ、Dでは回答例を読むだけ。</li>
+            <li><strong>通し演習1回</strong>（10月末〜11月頭、本番と同じ13時開始で3時間）。時間配分と体調の確認。</li>
+            <li><strong>やらないこと</strong>：新しい参考書・新しい分野・肢別過去問の1周目。直前に増やすと不安が大きくなる。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="kicker">METHOD</p>
+        <h2>科目ごとの勉強のしかた</h2>
+        <p>道具はこのラボにあるもの（学習カード・演習D案・記述の型・暗記クイズ・科目別マップ・通し演習）と、手元の肢別過去問集です。</p>
+      </div>
+
+      <div class="subject">
+        <h3>行政法 <small>33時間・19問＋多肢2問＋記述1問。いちばん点を稼ぐ科目</small></h3>
+        <dl>
+          <dt>行政手続法 4h</dt><dd>今年3/3。維持。Bで肢別を1時間、Dでカード3時間。<span class="memo">聴聞と弁明、申請と届出、行政指導、処分基準と審査基準の義務と努力義務の区別。</span></dd>
+          <dt>行政不服審査法 6h</dt><dd>2/3→3/3。Aで審理員・裁決の流れを1時間、Bで肢別2時間、Dでカード3時間。<span class="memo">審査請求の期間、執行停止、再調査の請求、教示。</span></dd>
+          <dt>行政事件訴訟法 8h</dt><dd>2/3→3/3、記述の本命。Aで訴訟の種類の選び方と要件を3時間（演習D案の行政事件訴訟法の章）、Bで肢別2時間、Dでカード3時間。<span class="memo">処分性・原告適格・訴えの利益は判例の結論を暗記クイズで。</span></dd>
+          <dt>行政法総論 6h</dt><dd>0/3→1〜2/3。Aで仕組みを3時間（科目別マップ→演習D案）、Bで肢別2時間、Dで1時間。<span class="memo">今年40分しかやっていない分野なので、伸びしろがいちばん大きい。</span></dd>
+          <dt>国家賠償・損失補償 4h</dt><dd>1/2→2/2。Aで1時間、Bで肢別2時間、Dで1時間。<span class="memo">1条の要件（公務員・職務を行うについて・違法・故意過失）、2条の設置管理の瑕疵、求償、判例。損失補償は「正当な補償」と憲法29条3項。</span></dd>
+          <dt>地方自治法 3h</dt><dd>0/3→1/3。Cで2時間、Dで1時間。頻出だけ：直接請求（署名の数と請求先）、住民監査請求と住民訴訟、条例と規則、議会と長（再議・不信任・専決処分）。<span class="memo">住民訴訟は行政事件訴訟法の民衆訴訟、条例は憲法の条例制定権とつながるので、ほかの分野の得点にもなる。</span></dd>
+          <dt>行政法の記述 2h</dt><dd>Cで2時間。記述の型ページの行政法の問題を読み、40字で書いてみる。<span class="memo">今年の問44は満点級。型は身についているので、量は少なくてよい。</span></dd>
+        </dl>
+      </div>
+
+      <div class="subject">
+        <h3>民法 <small>22時間・9問＋記述2問</small></h3>
+        <dl>
+          <dt>総則 2h</dt><dd>今年2/2。維持。BとDに1時間ずつ、カードの復習だけ。</dd>
+          <dt>物権 3h</dt><dd>今年1/2。来年も1/2で十分。A・B・Dに1時間ずつ。<span class="memo">対抗要件（177条・178条）と、抵当権の基本だけ。</span></dd>
+          <dt>債権 10h</dt><dd>2/4→3/4。好きな分野で、記述にも出る。Aで5時間（演習D案の民法の債権の章で仕組み）、Bで肢別3時間、Dで2時間。</dd>
+          <dt>家族法 2h</dt><dd>頻出だけ。BとDに1時間ずつ。<span class="memo">相続の順位と割合、遺言の方式、離婚・親権の基本。改正があれば今の法律で。</span></dd>
+          <dt>民法の記述 5h</dt><dd>Cで4時間、Dで1時間。<strong>要件と効果を、条文の名前つきで書く練習</strong>。記述の型ページの民法の問題を、回答例を見ずに40字で書き、答え合わせする。<span class="memo">今年の問46は「連帯債務」と書きかけて「共同債務」にした。簡単すぎると思っても、条文の言葉をそのまま書く。</span></dd>
+        </dl>
+      </div>
+
+      <div class="subject">
+        <h3>憲法 <small>12時間・5問＋多肢1問</small></h3>
+        <dl>
+          <dt>人権 7h</dt><dd>0/3→1〜2/3。Aで2時間（どの権利をどう審査するか）、Bで肢別3時間、Dで2時間（判例の結論を暗記クイズで）。</dd>
+          <dt>統治 4h</dt><dd>1/2→1〜2/2。AとBに1時間ずつ、Dで2時間。国会・内閣・裁判所・財政の条文と、割合の数字。<span class="memo">条文の数字は直前に入れたほうが残る。</span></dd>
+          <dt>多肢選択の言い回し 1h</dt><dd>Dで1時間。憲法と行政法の有名判例の要旨を、言葉のまま読む。<span class="memo">多肢選択は知識＋日本語。今年は8/8取れているので、読み慣れておけば足りる。</span></dd>
+        </dl>
+      </div>
+
+      <div class="subject">
+        <h3>商法・会社法 <small>3時間・5問</small></h3>
+        <dl>
+          <dt>商法 1h</dt><dd>今年1/1。Dで1時間、カードだけ。</dd>
+          <dt>会社法の設立 2h</dt><dd>1/4→1〜2/4。CとDに1時間ずつ。発起設立と募集設立、変態設立事項、仮装払込み。ほかの3問は形で解く（絞り込みテクニックの「捨てる3分野」）。</dd>
+        </dl>
+      </div>
+
+      <div class="subject">
+        <h3>基礎知識 <small>4時間・14問</small></h3>
+        <dl>
+          <dt>法令 4h</dt><dd>9/14→11〜14/14。CとDに2時間ずつ。行政書士法・個人情報保護法・戸籍法と住民基本台帳法・サイバーセキュリティと情報通信の用語を、各1時間ほど。<span class="memo">法改正は4月1日時点の法律で出るので、夏以降にやる。</span></dd>
+          <dt>政治・経済・時事 0h</dt><dd>ふだんどおりニュースを見るだけ。0時間の年でも44〜48点。</dd>
+        </dl>
+      </div>
+
+      <div class="subject">
+        <h3>通し演習・会場模試・体調 <small>6時間</small></h3>
+        <dl>
+          <dt>会場模試 3h</dt><dd>9〜10月に予備校の会場模試を1回。点数より、<strong>教室で3時間座っても大丈夫か</strong>を確かめるのが目的。医師と相談した薬があれば、ここで一度試す。</dd>
+          <dt>通し演習 3h</dt><dd>10月末〜11月頭に、通し演習ページで1年分。13時開始・3時間で、時間配分（商法は1問1分、文章理解を後回しにしない）を確かめる。</dd>
+          <dt>受診（時間に数えない）</dt><dd>2026年11〜12月のうちに。試験中に動悸・吐き気・尿意が出て、教室を出ると治まったことを、そのまま話す。</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="kicker">CHECK</p>
+        <h2>途中で見直す日</h2>
+      </div>
+      <div class="note-card">
+        <ul>
+          <li><strong>5月末（Aの終わり）</strong>：債権・行政法総論・行政事件訴訟法の仕組みを、人に説明できるか。できなければBの肢別を1週遅らせる。</li>
+          <li><strong>8月末（Bの終わり）</strong>：肢別の正答率を分野ごとに見て、7割に届かない分野へDの時間を1〜2時間寄せる。</li>
+          <li><strong>10月中旬（会場模試のあと）</strong>：体調と時間配分のふり返り。直前期の30時間の配り方を決め直す。</li>
+          <li>81時間を超えそうなら、削るのは物権・家族法・地方自治法の順。行政法の3法と民法の債権は削らない。</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <script>
+  (() => {
+    // [分野, A, B, C, D, 今年→狙い]。group 行は文字列だけ
+    const ROWS = [
+      "行政法",
+      ["行政手続法", 0, 1, 0, 3, "3/3 → 3/3"],
+      ["行政不服審査法", 1, 2, 0, 3, "2/3 → 3/3"],
+      ["行政事件訴訟法", 3, 2, 0, 3, "2/3 → 3/3"],
+      ["行政法総論", 3, 2, 0, 1, "0/3 → 1〜2/3"],
+      ["国家賠償・損失補償", 1, 2, 0, 1, "1/2 → 2/2"],
+      ["地方自治法（頻出だけ）", 0, 0, 2, 1, "0/3 → 1/3"],
+      ["行政法の記述", 0, 0, 2, 0, "問44 満点級 → 維持"],
+      "民法",
+      ["総則", 0, 1, 0, 1, "2/2 → 2/2"],
+      ["物権", 1, 1, 0, 1, "1/2 → 1/2"],
+      ["債権（契約・不法行為を含む）", 5, 3, 0, 2, "2/4 → 3/4"],
+      ["家族法（頻出だけ）", 0, 1, 0, 1, "0/1 → 0〜1/1"],
+      ["民法の記述", 0, 0, 4, 1, "問45・46 低い → 部分点を取る"],
+      "憲法",
+      ["人権", 2, 3, 0, 2, "0/3 → 1〜2/3"],
+      ["統治", 1, 1, 0, 2, "1/2 → 1〜2/2"],
+      ["多肢選択の言い回し", 0, 0, 0, 1, "8/12 → 10〜11/12"],
+      "商法・会社法",
+      ["商法", 0, 0, 0, 1, "1/1 → 1/1"],
+      ["会社法の設立", 0, 0, 1, 1, "1/4 → 1〜2/4"],
+      "基礎知識",
+      ["法令（行政書士法・個人情報・戸籍・情報）", 0, 0, 2, 2, "9/14 → 11〜14/14"],
+      ["政治・経済・時事", 0, 0, 0, 0, "ニュースだけ"],
+      "その他",
+      ["令和8年度の問題の見直し", 1, 0, 0, 0, "問題公開後"],
+      ["通し演習・会場模試", 0, 0, 3, 3, "体調と時間配分"]
+    ];
+    const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+    const tot = [0, 0, 0, 0];
+    const html = [];
+    let groupStart = -1, groupSum = 0;
+    for (const r of ROWS) {
+      if (typeof r === "string") {
+        html.push(`<tr class="group"><td colspan="7">${esc(r)}<span class="group-sum"></span></td></tr>`);
+        continue;
+      }
+      const [name, ...rest] = r;
+      const hours = rest.slice(0, 4);
+      const sum = hours.reduce((a, b) => a + b, 0);
+      const max = Math.max(...hours);
+      hours.forEach((h, i) => { tot[i] += h; });
+      html.push(`<tr><td>${esc(name)}</td>` +
+        hours.map((h) => `<td class="num${h === 0 ? " zero" : h === max ? " hot" : ""}">${h}</td>`).join("") +
+        `<td class="num"><strong>${sum}</strong></td><td class="memo">${esc(rest[4])}</td></tr>`);
+    }
+    document.getElementById("alloc-body").innerHTML = html.join("");
+    // 科目ごとの小計を見出し行に書く
+    const groups = document.querySelectorAll("#alloc-body tr.group");
+    groups.forEach((g) => {
+      let s = 0, n = g.nextElementSibling;
+      while (n && !n.classList.contains("group")) { s += Number(n.children[5].textContent); n = n.nextElementSibling; }
+      g.querySelector(".group-sum").textContent = `　${s}時間`;
+    });
+    const all = tot.reduce((a, b) => a + b, 0);
+    document.getElementById("alloc-foot").innerHTML =
+      `<tr><td>合計</td>${tot.map((t) => `<td class="num">${t}</td>`).join("")}<td class="num">${all}</td><td>これまでの約219時間と合わせて${219 + all}時間</td></tr>`;
+  })();
+  </script>
+</body>
+</html>

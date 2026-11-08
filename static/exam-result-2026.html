@@ -63,7 +63,7 @@
   <a class="skip-link" href="#main-content">本文へ移動</a>
   <header class="architecture-hero">
     <div class="hero-inner">
-      <nav><a href="index.html">← 過去問ラボへ戻る</a><a href="score-plan.html">得点設計</a><span>2026-11-08 記録</span></nav>
+      <nav><a href="index.html">← 過去問ラボへ戻る</a><a href="plan-2027.html">2027年の81時間計画</a><span>2026-11-08 記録</span></nav>
       <p class="eyebrow">EXAM RESULT 2026</p>
       <h1>令和8年度 本試験の結果（速報で自己採点）</h1>
       <p class="lead">2026年11月8日に受けた本試験の、自分の解答と予備校の解答速報を突き合わせたページです。どの問題が取れて、どれが取れなかったかを1問ずつ並べています。<strong>開始30分ごろから体調を崩し、残り約30分で途中退席</strong>した回なので、体調の影響を受けた問題には印を付けています。</p>
@@ -128,7 +128,7 @@
       <div class="section-heading">
         <p class="kicker">HISTORY</p>
         <h2>これまでの勉強時間</h2>
-        <p>本人の申告をもとにした、受験年ごとのおおよその時間（単位は時間）と、基礎知識の得点（56点満点、令和5年度までは「一般知識等」）です。2026年の基礎知識の法令は聞いていないので「—」にしています。</p>
+        <p>本人の申告をもとにした、受験年ごとのおおよその時間（単位は時間）と、基礎知識の得点（56点満点、令和5年度までは「一般知識等」）です。</p>
       </div>
       <div class="table-scroll">
         <table class="score-table">
@@ -138,7 +138,7 @@
             <tr><td>2023年</td><td class="num">5</td><td class="num">15</td><td class="num">10</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">18</td><td class="num">48</td><td class="num">56<span class="guess">（満点）</span></td></tr>
             <tr><td>2024年</td><td class="num">10</td><td class="num">20</td><td class="num">20</td><td class="num">5</td><td class="num">4</td><td class="num">1<span class="guess">（個人情報）</span></td><td class="num">0</td><td class="num">60</td><td class="num">48</td></tr>
             <tr><td>2025年</td><td class="num">1</td><td class="num">10</td><td class="num">3</td><td class="num">0</td><td class="num">0</td><td class="num">1<span class="guess">（行政書士法）</span></td><td class="num">0</td><td class="num">15</td><td class="num">44</td></tr>
-            <tr><td>2026年</td><td class="num">5</td><td class="num">10</td><td class="num">27</td><td class="num">0</td><td class="num">2</td><td class="num">—</td><td class="num">0</td><td class="num">44</td><td class="num">36<span class="guess">（体調万全なら40）</span></td></tr>
+            <tr><td>2026年</td><td class="num">5</td><td class="num">10</td><td class="num">27</td><td class="num">0</td><td class="num">2</td><td class="num">0</td><td class="num">0</td><td class="num">44</td><td class="num">36<span class="guess">（体調万全なら40）</span></td></tr>
           </tbody>
           <tfoot>
             <tr><td>5年の合計</td><td class="num">41</td><td class="num">65</td><td class="num">70</td><td class="num">10</td><td class="num">10</td><td class="num">3</td><td class="num">20</td><td class="num">約219時間</td><td></td></tr>
@@ -338,7 +338,7 @@
     // 科目別
     document.getElementById("summary-body").innerHTML = SUMMARY.map(([name, ok, pt, , hours, note]) =>
       `<tr><td>${esc(name)}</td><td class="num">${esc(ok)}</td><td class="num">${esc(pt)}</td><td>${esc(hours)}</td><td class="memo">${esc(note)}</td></tr>`
-    ).join("") + `<tr><td>基礎知識</td><td class="num">9 / 14</td><td class="num">36 / 56</td><td>—</td><td class="memo">足切り24点は通過。体調がよければ10〜11問。来年は諸法令を各1時間ほどで1問上積み</td></tr>`;
+    ).join("") + `<tr><td>基礎知識</td><td class="num">9 / 14</td><td class="num">36 / 56</td><td>0時間</td><td class="memo">足切り24点は通過。体調がよければ10〜11問。来年は諸法令を各1時間ほどで1問上積み</td></tr>`;
 
     // 分野ごとの狙い
     document.getElementById("target-body").innerHTML = TARGETS.map(([name, now, [lo, hi, n], note]) =>
