@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" font-family="Hiragino Sans, 'Noto Sans JP', sans-serif">
+  <rect width="760" height="540" fill="#ffffff"/>
+  <text x="380" y="30" text-anchor="middle" font-size="19" font-weight="800" fill="#183a34">外国人の人権マップ（最高裁判例の結論）</text>
+  <text x="380" y="52" text-anchor="middle" font-size="12.5" fill="#555">出発点：権利の性質上、日本国民だけを対象とするものを除き、外国人にも保障が及ぶ（マクリーン事件）</text>
+
+  <!-- 列1 及ぶ -->
+  <rect x="16" y="68" width="236" height="408" rx="12" fill="#eef7f1" stroke="#2f8f63" stroke-width="2"/>
+  <text x="134" y="96" text-anchor="middle" font-size="16" font-weight="800" fill="#17603f">保障が及ぶ</text>
+  <text x="134" y="116" text-anchor="middle" font-size="12" fill="#555">（限界つきのものもある）</text>
+  <rect x="30" y="130" width="208" height="96" rx="9" fill="#ffffff" stroke="#9cc9b0"/>
+  <text x="134" y="154" text-anchor="middle" font-size="13.5" font-weight="800" fill="#222">政治活動の自由</text>
+  <text x="134" y="176" text-anchor="middle" font-size="12" fill="#444">国の政治的な決定に</text>
+  <text x="134" y="194" text-anchor="middle" font-size="12" fill="#444">影響するものを除き及ぶ</text>
+  <text x="134" y="215" text-anchor="middle" font-size="11.5" fill="#666">マクリーン 昭53.10.4</text>
+  <rect x="30" y="238" width="208" height="96" rx="9" fill="#ffffff" stroke="#9cc9b0"/>
+  <text x="134" y="262" text-anchor="middle" font-size="13.5" font-weight="800" fill="#222">指紋を押させられない自由</text>
+  <text x="134" y="284" text-anchor="middle" font-size="12" fill="#444">13条で外国人にも及ぶ</text>
+  <text x="134" y="302" text-anchor="middle" font-size="12" fill="#444">（当時の制度は合憲）</text>
+  <text x="134" y="323" text-anchor="middle" font-size="11.5" fill="#666">最判平7.12.15</text>
+  <rect x="30" y="346" width="208" height="116" rx="9" fill="#ffffff" stroke="#9cc9b0"/>
+  <text x="134" y="370" text-anchor="middle" font-size="13.5" font-weight="800" fill="#222">「国民」と書いた条文でも</text>
+  <text x="134" y="392" text-anchor="middle" font-size="12" fill="#444">主語の言葉ではなく</text>
+  <text x="134" y="410" text-anchor="middle" font-size="12" fill="#444">権利の性質で決める</text>
+  <text x="134" y="440" text-anchor="middle" font-size="11.5" fill="#666">（平成18年問6肢1は×）</text>
+
+  <!-- 列2 及ばない -->
+  <rect x="262" y="68" width="236" height="408" rx="12" fill="#fdf3f0" stroke="#c2563f" stroke-width="2"/>
+  <text x="380" y="96" text-anchor="middle" font-size="16" font-weight="800" fill="#9b2c2c">憲法上の保障なし</text>
+  <text x="380" y="116" text-anchor="middle" font-size="12" fill="#555">（国の構成員かどうかに直結）</text>
+  <rect x="276" y="130" width="208" height="96" rx="9" fill="#ffffff" stroke="#e3a596"/>
+  <text x="380" y="154" text-anchor="middle" font-size="13.5" font-weight="800" fill="#222">入国の自由</text>
+  <text x="380" y="176" text-anchor="middle" font-size="12" fill="#444">誰を入れるかは</text>
+  <text x="380" y="194" text-anchor="middle" font-size="12" fill="#444">国が決める</text>
+  <text x="380" y="215" text-anchor="middle" font-size="11.5" fill="#666">マクリーン 昭53.10.4</text>
+  <rect x="276" y="238" width="208" height="96" rx="9" fill="#ffffff" stroke="#e3a596"/>
+  <text x="380" y="262" text-anchor="middle" font-size="13.5" font-weight="800" fill="#222">再入国の自由</text>
+  <text x="380" y="284" text-anchor="middle" font-size="12" fill="#444">海外旅行から戻る自由も</text>
+  <text x="380" y="302" text-anchor="middle" font-size="12" fill="#444">保障されない</text>
+  <text x="380" y="323" text-anchor="middle" font-size="11.5" fill="#666">森川キャサリーン 平4.11.16</text>
+  <rect x="276" y="346" width="208" height="116" rx="9" fill="#ffffff" stroke="#e3a596"/>
+  <text x="380" y="370" text-anchor="middle" font-size="13.5" font-weight="800" fill="#222">選挙権</text>
+  <text x="380" y="392" text-anchor="middle" font-size="12" fill="#444">国政：保障なし（平5.2.26）</text>
+  <text x="380" y="410" text-anchor="middle" font-size="12" fill="#444">地方：保障なし。ただし</text>
+  <text x="380" y="428" text-anchor="middle" font-size="12" fill="#444">法律で与えるのは禁止されない</text>
+  <text x="380" y="448" text-anchor="middle" font-size="11.5" fill="#666">最判平7.2.28</text>
+
+  <!-- 列3 国会・行政しだい -->
+  <rect x="508" y="68" width="236" height="408" rx="12" fill="#fff7e0" stroke="#b7791f" stroke-width="3"/>
+  <text x="626" y="96" text-anchor="middle" font-size="16" font-weight="800" fill="#7a4d0b">国会・行政の判断に任せる</text>
+  <text x="626" y="116" text-anchor="middle" font-size="12" fill="#555">（区別しても違憲ではない）</text>
+  <rect x="522" y="130" width="208" height="96" rx="9" fill="#ffffff" stroke="#b7791f" stroke-width="2"/>
+  <text x="626" y="154" text-anchor="middle" font-size="13.5" font-weight="800" fill="#7a4d0b">社会保障</text>
+  <text x="626" y="176" text-anchor="middle" font-size="12" fill="#444">限られた財源で</text>
+  <text x="626" y="194" text-anchor="middle" font-size="12" fill="#444">自国民を優先してよい</text>
+  <text x="626" y="215" text-anchor="middle" font-size="11.5" fill="#666">塩見訴訟 平元.3.2</text>
+  <rect x="522" y="238" width="208" height="96" rx="9" fill="#ffffff" stroke="#b7791f" stroke-width="2"/>
+  <text x="626" y="262" text-anchor="middle" font-size="13.5" font-weight="800" fill="#7a4d0b">生活保護法</text>
+  <text x="626" y="284" text-anchor="middle" font-size="12" fill="#444">対象は「国民」。外国人は</text>
+  <text x="626" y="302" text-anchor="middle" font-size="12" fill="#444">通知による事実上の保護だけ</text>
+  <text x="626" y="323" text-anchor="middle" font-size="11.5" fill="#666">最判平26.7.18</text>
+  <rect x="522" y="346" width="208" height="116" rx="9" fill="#ffffff" stroke="#e8c98a"/>
+  <text x="626" y="370" text-anchor="middle" font-size="13.5" font-weight="800" fill="#222">公務員の管理職</text>
+  <text x="626" y="392" text-anchor="middle" font-size="12" fill="#444">公権力を行使する職は</text>
+  <text x="626" y="410" text-anchor="middle" font-size="12" fill="#444">日本国籍を要件にしてよい</text>
+  <text x="626" y="430" text-anchor="middle" font-size="11.5" fill="#666">東京都管理職 平17.1.26</text>
+  <text x="626" y="450" text-anchor="middle" font-size="11.5" fill="#666">在留更新もマクリーン（広い裁量）</text>
+
+  <text x="380" y="504" text-anchor="middle" font-size="13.5" font-weight="800" fill="#183a34">太枠がこのカード。お金や地位を配る話は「国会・行政しだい」に入る</text>
+  <text x="380" y="526" text-anchor="middle" font-size="12" fill="#666">令和8年度問2肢1（生活保護法の直接の適用はない＝○）もここ</text>
+</svg>
