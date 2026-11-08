@@ -15063,23 +15063,28 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo:1217:choice:4",
-          "relation": "same_rule"
+          "relation": "same_rule",
+          "role": "application"
         },
         {
           "choiceId": "goukakudojyo:1217:choice:5",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "application"
         },
         {
           "choiceId": "goukakudojyo:1217:choice:3",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "application"
         },
         {
           "choiceId": "goukakudojyo:1217:choice:1",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1217:choice:2",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "application"
         }
       ],
       "evidenceHighlights": [
@@ -15172,23 +15177,28 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo:1693:choice:4",
-          "relation": "same_rule"
+          "relation": "same_rule",
+          "role": "application"
         },
         {
           "choiceId": "goukakudojyo:1693:choice:5",
-          "relation": "opposite_claim"
+          "relation": "opposite_claim",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1693:choice:1",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1693:choice:2",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1693:choice:3",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "application"
         }
       ],
       "evidenceHighlights": [
@@ -15254,23 +15264,28 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo:1214:choice:1",
-          "relation": "same_rule"
+          "relation": "same_rule",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1214:choice:2",
-          "relation": "opposite_claim"
+          "relation": "opposite_claim",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1214:choice:3",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "application"
         },
         {
           "choiceId": "goukakudojyo:1214:choice:4",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "application"
         },
         {
           "choiceId": "goukakudojyo:1514:choice:1",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "rule"
         }
       ],
       "evidenceHighlights": [
@@ -15377,11 +15392,13 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo:1454:choice:5",
-          "relation": "same_rule"
+          "relation": "same_rule",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1454:choice:4",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1454:choice:1",
@@ -15488,23 +15505,28 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo:1754:choice:1",
-          "relation": "same_rule"
+          "relation": "same_rule",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1754:choice:5",
-          "relation": "opposite_claim"
+          "relation": "opposite_claim",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1754:choice:2",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1754:choice:3",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1754:choice:4",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "application"
         }
       ],
       "evidenceHighlights": [
@@ -15586,23 +15608,28 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo:1273:choice:4",
-          "relation": "same_rule"
+          "relation": "same_rule",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1273:choice:1",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1273:choice:2",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1273:choice:3",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1273:choice:5",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "rule"
         }
       ],
       "evidenceHighlights": [
@@ -15738,17 +15765,20 @@
         {
           "choiceId": "goukakudojyo_archive:496:choice:2",
           "relation": "contrast",
-          "note": "Aと逆に○になる形。「法律によって」与えるのは憲法上禁止されない。Aとの違いは「条例」か「法律」かの1語だけ。"
+          "note": "Aと逆に○になる形。「法律によって」与えるのは憲法上禁止されない。Aとの違いは「条例」か「法律」かの1語だけ。",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo_archive:254:choice:4",
           "relation": "same_topic",
-          "note": "判決の1段目。93条2項の「住民」は日本国民のことなので、憲法は外国人に地方選挙権を保障していない（○）。"
+          "note": "判決の1段目。93条2項の「住民」は日本国民のことなので、憲法は外国人に地方選挙権を保障していない（○）。",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo_archive:254:choice:5",
           "relation": "same_topic",
-          "note": "判決の3段目。与えるかどうかは国会の立法裁量で、与えていなくても違憲ではない（○）。「仮に…としても」の言い回しは、判決の傍論の性格をそのまま映している。"
+          "note": "判決の3段目。与えるかどうかは国会の立法裁量で、与えていなくても違憲ではない（○）。「仮に…としても」の言い回しは、判決の傍論の性格をそのまま映している。",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo_archive:512:choice:1",
@@ -16040,32 +16070,38 @@
         {
           "choiceId": "goukakudojyo_archive:496:choice:4",
           "relation": "same_rule",
-          "note": "このカードのAそのもの（塩見訴訟）。「政治的判断」「限られた財源」「自国民を優先」の3語で覚える。令和8年度問2肢1（生活保護法の直接の適用はない＝○）も同じ流れの判例。"
+          "note": "このカードのAそのもの（塩見訴訟）。「政治的判断」「限られた財源」「自国民を優先」の3語で覚える。令和8年度問2肢1（生活保護法の直接の適用はない＝○）も同じ流れの判例。",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo_archive:613:choice:5",
           "relation": "wording_variant",
-          "note": "同じ判旨を短く書いた形。「特別の条約の存しない限り」が付いている。日本は難民条約に入ったあと、年金の国籍要件を外した。条約があれば話が変わる、という含み。"
+          "note": "同じ判旨を短く書いた形。「特別の条約の存しない限り」が付いている。日本は難民条約に入ったあと、年金の国籍要件を外した。条約があれば話が変わる、という含み。",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo_archive:556:choice:1",
           "relation": "contrast",
-          "note": "外国人の人権の出発点。「国民」と書いてある条文かどうかではなく、権利の性質で決める（×）。社会保障は性質上、国の判断に任される側に入る。"
+          "note": "外国人の人権の出発点。「国民」と書いてある条文かどうかではなく、権利の性質で決める（×）。社会保障は性質上、国の判断に任される側に入る。",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo_archive:613:choice:1",
           "relation": "same_topic",
-          "note": "社会保障と違い、みだりに指紋を押させられない自由（13条）は外国人にも及ぶ（×）。平成27年問3は外国人の人権を5肢そろえた問題で、このカードの肢5と並んで出た。"
+          "note": "社会保障と違い、みだりに指紋を押させられない自由（13条）は外国人にも及ぶ（×）。平成27年問3は外国人の人権を5肢そろえた問題で、このカードの肢5と並んで出た。",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo_archive:496:choice:5",
           "relation": "same_topic",
-          "note": "入国の自由も、海外旅行から戻る再入国の自由も保障されない（森川キャサリーン事件、×）。平成19年問6も外国人の人権を5肢そろえた問題で、肢4がこのカードのA。"
+          "note": "入国の自由も、海外旅行から戻る再入国の自由も保障されない（森川キャサリーン事件、×）。平成19年問6も外国人の人権を5肢そろえた問題で、肢4がこのカードのA。",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo_archive:613:choice:4",
           "relation": "same_topic",
-          "note": "公権力を行使する地方公務員には、外国人が就くことは想定されていない（東京都管理職事件、○）。社会保障と同じく、国の側の判断に任される話。"
+          "note": "公権力を行使する地方公務員には、外国人が就くことは想定されていない（東京都管理職事件、○）。社会保障と同じく、国の側の判断に任される話。",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1740:choice:ウ",
@@ -16438,7 +16474,8 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo:1216:choice:5",
-          "relation": "same_rule"
+          "relation": "same_rule",
+          "role": "rule"
         }
       ],
       "evidenceHighlights": [
@@ -16505,23 +16542,28 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo:1574:choice:2",
-          "relation": "same_rule"
+          "relation": "same_rule",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1574:choice:1",
-          "relation": "opposite_claim"
+          "relation": "opposite_claim",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1574:choice:4",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "application"
         },
         {
           "choiceId": "goukakudojyo:1574:choice:5",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "application"
         },
         {
           "choiceId": "goukakudojyo:1574:choice:3",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "application"
         }
       ],
       "evidenceHighlights": [
@@ -16608,23 +16650,28 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo:1274:choice:2",
-          "relation": "same_rule"
+          "relation": "same_rule",
+          "role": "application"
         },
         {
           "choiceId": "goukakudojyo:1274:choice:5",
-          "relation": "opposite_claim"
+          "relation": "opposite_claim",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1274:choice:1",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "application"
         },
         {
           "choiceId": "goukakudojyo:1274:choice:3",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1274:choice:4",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "rule"
         }
       ],
       "evidenceHighlights": [
@@ -16723,23 +16770,28 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo:1335:choice:2",
-          "relation": "same_rule"
+          "relation": "same_rule",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1335:choice:3",
-          "relation": "opposite_claim"
+          "relation": "opposite_claim",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1335:choice:1",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1335:choice:4",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1335:choice:5",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "rule"
         }
       ],
       "evidenceHighlights": [
@@ -16831,23 +16883,28 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo:1395:choice:1",
-          "relation": "same_rule"
+          "relation": "same_rule",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1395:choice:2",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1395:choice:3",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1395:choice:4",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "application"
         },
         {
           "choiceId": "goukakudojyo:1696:choice:1",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "application"
         }
       ],
       "evidenceHighlights": [
@@ -17384,7 +17441,8 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo:1456:choice:2",
-          "relation": "same_rule"
+          "relation": "same_rule",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1456:choice:5",
@@ -17548,23 +17606,28 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo:1577:choice:3",
-          "relation": "same_rule"
+          "relation": "same_rule",
+          "role": "application"
         },
         {
           "choiceId": "goukakudojyo:1577:choice:5",
-          "relation": "opposite_claim"
+          "relation": "opposite_claim",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1577:choice:2",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1577:choice:4",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1577:choice:1",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "application"
         }
       ],
       "evidenceHighlights": [
@@ -17666,23 +17729,28 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo_archive:495:choice:1",
-          "relation": "same_rule"
+          "relation": "same_rule",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo_archive:495:choice:3",
-          "relation": "parallel_rule"
+          "relation": "parallel_rule",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo_archive:616:choice:2",
-          "relation": "same_rule"
+          "relation": "same_rule",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo_archive:616:choice:4",
-          "relation": "parallel_rule"
+          "relation": "parallel_rule",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo_archive:616:choice:5",
-          "relation": "contrast"
+          "relation": "contrast",
+          "role": "rule"
         }
       ],
       "review": {
@@ -17778,7 +17846,8 @@
         },
         {
           "choiceId": "goukakudojyo:1577:choice:5",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "rule"
         }
       ],
       "review": {
@@ -17924,23 +17993,28 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo:1575:choice:1",
-          "relation": "same_rule"
+          "relation": "same_rule",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1575:choice:4",
-          "relation": "contrast"
+          "relation": "contrast",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1575:choice:2",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1575:choice:3",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1575:choice:5",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "application"
         }
       ],
       "evidenceHighlights": [
@@ -18018,27 +18092,33 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo:1695:choice:3",
-          "relation": "same_rule"
+          "relation": "same_rule",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1695:choice:4",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1695:choice:5",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1695:choice:1",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1695:choice:2",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "application"
         },
         {
           "choiceId": "goukakudojyo:1396:choice:1",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "rule"
         }
       ],
       "evidenceHighlights": [
@@ -20146,15 +20226,18 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo:1216:choice:1",
-          "relation": "opposite_claim"
+          "relation": "opposite_claim",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1216:choice:3",
-          "relation": "application"
+          "relation": "application",
+          "role": "application"
         },
         {
           "choiceId": "goukakudojyo:1515:choice:1",
-          "relation": "related_case"
+          "relation": "related_case",
+          "role": "rule"
         }
       ],
       "review": {
@@ -27342,11 +27425,13 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo:1334:choice:4",
-          "relation": "same_rule"
+          "relation": "same_rule",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1334:choice:3",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1334:choice:2",
@@ -27426,11 +27511,13 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo:1333:choice:5",
-          "relation": "same_rule"
+          "relation": "same_rule",
+          "role": "application"
         },
         {
           "choiceId": "goukakudojyo:1333:choice:1",
-          "relation": "contrast"
+          "relation": "contrast",
+          "role": "application"
         }
       ],
       "frequency": {
@@ -28478,19 +28565,23 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo_archive:553:choice:5",
-          "relation": "same_rule"
+          "relation": "same_rule",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo_archive:553:choice:1",
-          "relation": "contrast"
+          "relation": "contrast",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo_archive:134:choice:3",
-          "relation": "contrast"
+          "relation": "contrast",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo_archive:134:choice:5",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "role": "rule"
         }
       ],
       "crossFieldComparisons": [
@@ -32510,15 +32601,18 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo:1396:choice:2",
-          "relation": "same_rule"
+          "relation": "same_rule",
+          "role": "application"
         },
         {
           "choiceId": "goukakudojyo:1454:choice:4",
-          "relation": "comparison"
+          "relation": "comparison",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo_archive:313:choice:エ",
-          "relation": "condition"
+          "relation": "condition",
+          "role": "rule"
         }
       ],
       "review": {
@@ -32610,15 +32704,18 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo:1273:choice:3",
-          "relation": "same_rule"
+          "relation": "same_rule",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo:1397:choice:3",
-          "relation": "comparison"
+          "relation": "comparison",
+          "role": "rule"
         },
         {
           "choiceId": "goukakudojyo_archive:78:choice:オ",
-          "relation": "application"
+          "relation": "application",
+          "role": "application"
         }
       ],
       "review": {
