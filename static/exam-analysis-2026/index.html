@@ -115,7 +115,7 @@
       const ocr = tr ? `
         <details class="ocr" open><summary>問題文の書き起こし（読み取りの確認用）</summary>
           <p>${esc(tr.stem)}</p>
-          <div class="body">${esc(tr.body)}</div>
+          ${tr.body ? `<div class="body">${esc(tr.body)}</div>` : ''}
           <ul class="choices">${tr.choices.map(c => `<li>${esc(c)}</li>`).join('')}</ul>
           <p class="hand">書き込み：${esc(tr.handwriting)}</p>
           ${tr.screenshots.map(s => `<a href="private/${esc(s)}" target="_blank"><img src="private/${esc(s)}" alt="問${q.q}の問題用紙のスクショ" loading="lazy"></a>`).join('')}
