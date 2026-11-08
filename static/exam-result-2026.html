@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" type="image/svg+xml" href="assets/favicons/lab.svg">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183a34">
+  <title>令和8年度 本試験の結果 | 行政書士 過去問ラボ</title>
+  <link rel="stylesheet" href="architecture.css?v=20260807-1">
+  <style>
+    .goal-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px;
+      max-width: 820px; margin-top: 20px; border: 1px solid rgba(255,255,255,.18);
+      border-radius: 12px; background: rgba(255,255,255,.18); overflow: hidden; }
+    .goal-strip div { padding: 12px 14px; background: rgba(0,0,0,.18); }
+    .goal-strip span { display: block; font-size: 11px; opacity: .78; }
+    .goal-strip strong { display: block; margin-top: 3px; font-size: 18px; }
+    .table-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); }
+    .score-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .score-table th, .score-table td { padding: 8px 11px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    .score-table thead th { background: var(--green-soft); font-size: 12px; white-space: nowrap; }
+    .score-table td.num, .score-table th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .score-table td.c { text-align: center; white-space: nowrap; }
+    .score-table tr.group td { background: #f4f7f5; font-weight: 800; color: var(--deep); }
+    .score-table tfoot td { border-top: 2px solid var(--deep); font-weight: 900; }
+    .mark { display: inline-block; min-width: 2.2em; padding: 1px 6px; border-radius: 999px; font-weight: 900; font-size: 13px; text-align: center; }
+    .mark.ok { background: #dff1e6; color: #17603f; }
+    .mark.ng { background: #fbe1e1; color: #9b2c2c; }
+    .mark.part { background: var(--amber-soft); color: var(--amber); }
+    tr.row-ng td:first-child { box-shadow: inset 4px 0 0 #c94a4a; }
+    tr.row-ok td:first-child { box-shadow: inset 4px 0 0 #2f8f63; }
+    .guess { color: var(--muted); font-size: 12px; }
+    .memo { font-size: 13px; color: var(--muted); }
+    .memo b { color: var(--ink); }
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+    .filters button { padding: 6px 13px; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); font: inherit; font-size: 13px; cursor: pointer; }
+    .filters button[aria-pressed="true"] { background: var(--deep); border-color: var(--deep); color: #fff; }
+    .note-card { padding: 16px 19px; border: 1px solid var(--line); border-left: 4px solid var(--amber);
+      border-radius: 12px; background: #fffdf6; }
+    .note-card.ok { border-left-color: var(--green); background: var(--green-soft); }
+    .note-card.warn { border-left-color: #9b2c2c; background: #fdeaea; }
+    .note-card + .note-card { margin-top: 12px; }
+    .note-card h3 { margin: 0 0 6px; font-size: 15px; }
+    .note-card p, .note-card li { margin: 0; font-size: 14px; }
+    .note-card ul { margin: 4px 0 0; padding-left: 1.2em; }
+    .two-col { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .written { display: grid; gap: 12px; }
+    .written article { padding: 16px 19px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); }
+    .written h3 { margin: 0 0 8px; font-size: 16px; color: var(--deep); }
+    .written dl { margin: 0; display: grid; grid-template-columns: 7.5em 1fr; gap: 6px 12px; font-size: 14px; }
+    .written dt { color: var(--muted); font-size: 13px; }
+    .written dd { margin: 0; }
+    .bar { position: relative; height: 10px; border-radius: 999px; background: #e6ece8; overflow: hidden; min-width: 80px; }
+    .bar i { position: absolute; inset: 0 auto 0 0; background: var(--green); border-radius: 999px; }
+    @media (max-width: 820px) {
+      .goal-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .two-col { grid-template-columns: 1fr; }
+      .written dl { grid-template-columns: 1fr; gap: 2px; }
+      .written dd { margin-bottom: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">本文へ移動</a>
+  <header class="architecture-hero">
+    <div class="hero-inner">
+      <nav><a href="index.html">← 過去問ラボへ戻る</a><a href="score-plan.html">得点設計</a><span>2026-11-08 記録</span></nav>
+      <p class="eyebrow">EXAM RESULT 2026</p>
+      <h1>令和8年度 本試験の結果（速報で自己採点）</h1>
+      <p class="lead">2026年11月8日に受けた本試験の、自分の解答と予備校の解答速報を突き合わせたページです。どの問題が取れて、どれが取れなかったかを1問ずつ並べています。<strong>開始30分ごろから体調を崩し、残り約30分で途中退席</strong>した回なので、体調の影響を受けた問題には印を付けています。</p>
+      <div class="goal-strip">
+        <div><span>記述を除いた得点</span><strong>124点</strong></div>
+        <div><span>記述の見込み</span><strong>16〜32点</strong></div>
+        <div><span>合計の見込み</span><strong>140〜156点</strong></div>
+        <div><span>合格ライン</span><strong>180点</strong></div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="kicker">SUMMARY</p>
+        <h2>科目ごとの結果と勉強時間</h2>
+        <p>勉強時間は本人の申告（この1年の、その分野に使ったおおよその時間）です。点数は択一4点・多肢選択は空欄1つ2点で数えています。</p>
+      </div>
+      <div class="table-scroll">
+        <table class="score-table">
+          <thead><tr><th>科目</th><th class="num">正解</th><th class="num">点</th><th>勉強時間</th><th>ふり返り</th></tr></thead>
+          <tbody id="summary-body"></tbody>
+          <tfoot>
+            <tr><td>法令等（記述を除く）</td><td></td><td class="num">88 / 184</td><td></td><td>記述込みで122点以上が必要 → 記述で34点以上が要る</td></tr>
+            <tr><td>合計（記述を除く）</td><td></td><td class="num">124</td><td></td><td>180点まで記述で56点が要る計算</td></tr>
+          </tfoot>
+        </table>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="kicker">BY QUESTION</p>
+        <h2>1問ずつの結果</h2>
+        <p>「分野」は、科目（問1〜2基礎法学・問3〜7憲法・問8〜26行政法・問27〜35民法・問36〜40商法会社法・問47〜60基礎知識）までは確かです。<span class="guess">灰色の細かい分野は、例年の問題の並びから推定したもので、まだ問題文を見て確かめていません。</span>問題が公開されたら、テーマを書き足します。</p>
+      </div>
+      <div class="filters" role="group" aria-label="表示する問題">
+        <button type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button type="button" data-filter="ng" aria-pressed="false">取れなかった問だけ</button>
+        <button type="button" data-filter="ok" aria-pressed="false">取れた問だけ</button>
+      </div>
+      <div class="table-scroll">
+        <table class="score-table">
+          <thead><tr><th>問</th><th class="c">結果</th><th class="c">自分</th><th class="c">速報</th><th>分野</th><th>メモ</th></tr></thead>
+          <tbody id="question-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="kicker">WRITTEN</p>
+        <h2>記述式（問44〜46）</h2>
+        <p>公式の採点基準は公表されないので、点数は目安です。解答例はTACとユーキャンの速報で、両社とも中身は同じでした。</p>
+      </div>
+      <div class="written" id="written-body"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="kicker">NEXT YEAR</p>
+        <h2>来年に向けて（本人のふり返りから）</h2>
+      </div>
+      <div class="two-col">
+        <div class="note-card ok">
+          <h3>うまくいったところ</h3>
+          <ul>
+            <li>行政手続法・行政不服審査法・行政事件訴訟法は、最後の2日で詰めたカードだけで<strong>7/9</strong>（推定の並び）。カードの効き目が出ている。</li>
+            <li>多肢選択の問41・42は満点。記述の問44（行政法）も満点を狙える出来。</li>
+            <li>民法は総則中心の約27時間で5/9。商法は2時間で1/1。</li>
+            <li>基礎知識は9/14で足切りの心配なし。問60は落ち着いていれば取れていた。</li>
+          </ul>
+        </div>
+        <div class="note-card warn">
+          <h3>足りなかったところ</h3>
+          <ul>
+            <li><strong>行政法9/19</strong>。点を稼ぐ科目なのに足りない。総論（約40分）・国家賠償（約1時間）・損失補償（0）がほぼ手つかずだった。</li>
+            <li><strong>憲法1/5</strong>。勉強は約5時間でカードを少しだけ。テキストや肢別過去問集はほぼやっていない。</li>
+            <li>民法記述（問45・46）。債権が約2時間で、「特定」「併存的債務引受」の要件まで届かなかった。問46は「連帯債務」と書きかけて「共同債務」にしてしまった。</li>
+            <li>体調不良で問43（8点）と最後の数問を落とした。</li>
+          </ul>
+        </div>
+        <div class="note-card">
+          <h3>本人の方針</h3>
+          <ul>
+            <li>行政法をしっかりやる（3法のカードを早めに回し、肢別過去問も解く。総論・国家賠償・損失補償も入れる）。</li>
+            <li>憲法は、カードの質と量を上げつつ肢別過去問もやる。</li>
+            <li>会社法は設立だけ勉強して、ほかは今年と同じく深追いしない。</li>
+            <li>基礎知識は個人情報保護・戸籍法・サイバーセキュリティ関係・行政書士法を1時間ずつほどで、1問上積み。</li>
+            <li>基礎法学は範囲が広いので、今年のまま（勉強時間0で1/2）。</li>
+          </ul>
+        </div>
+        <div class="note-card">
+          <h3>体調のこと</h3>
+          <p>試験中に動悸・吐き気・尿意が出て、教室を出ると落ち着く形だった。知識より先に、ここで点が削られている。来年は受診して相談し、会場模試で本番の環境に慣れておく。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="kicker">SOURCE</p>
+        <h2>正解の出どころ</h2>
+        <p>正解は、11月8日18時台の予備校の解答速報（<a href="https://www.tac-school.co.jp/kouza_gyosei/sokuhou.html">TAC</a>・<a href="https://www.agaroot.jp/gyosei/honshikenh29/">アガルート</a>・<a href="https://www.u-can.co.jp/nr261108a">ユーキャン</a>）です。TACとアガルートは問1〜60の全問、ユーキャンは民法と問58〜60以外を出しており、重なる問はすべて一致していました。公式の正解は、試験研究センターが合格発表のときに出します。没問・複数正解が出たら、このページを直します。</p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+  (() => {
+    // 自分の解答と速報の正解。q=問, f=科目, s=推定の細分（例年の並びから。未確認）, me=自分, key=速報, memo=メモ
+    const Q = [
+      [1,"基礎法学","",1,3,""],
+      [2,"基礎法学","",2,2,""],
+      [3,"憲法","人権（推定）",5,4,""],
+      [4,"憲法","人権（推定）",5,2,""],
+      [5,"憲法","人権・統治（推定）",4,2,""],
+      [6,"憲法","統治（推定）",4,4,""],
+      [7,"憲法","統治（推定）",2,4,""],
+      [8,"行政法","行政法総論（推定）",3,5,""],
+      [9,"行政法","行政法総論（推定）",5,2,""],
+      [10,"行政法","行政法総論（推定）",3,2,""],
+      [11,"行政法","行政手続法（推定）",1,1,""],
+      [12,"行政法","行政手続法（推定）",5,5,""],
+      [13,"行政法","行政手続法（推定）",1,1,""],
+      [14,"行政法","行政不服審査法（推定）",5,5,""],
+      [15,"行政法","行政不服審査法（推定）",2,5,""],
+      [16,"行政法","行政不服審査法（推定）",2,2,""],
+      [17,"行政法","行政事件訴訟法（推定）",2,2,""],
+      [18,"行政法","行政事件訴訟法（推定）",1,1,""],
+      [19,"行政法","行政事件訴訟法（推定）",3,4,""],
+      [20,"行政法","国家賠償法（推定）",3,3,""],
+      [21,"行政法","国家賠償法・損失補償（推定）",2,4,""],
+      [22,"行政法","地方自治法（推定）",2,3,"捨てる方針の分野（勉強約20分）"],
+      [23,"行政法","地方自治法（推定）",1,4,"捨てる方針の分野"],
+      [24,"行政法","地方自治法（推定）",2,5,"捨てる方針の分野"],
+      [25,"行政法","行政法の総合・判例（推定）",2,2,""],
+      [26,"行政法","行政法の総合・判例（推定）",3,5,""],
+      [27,"民法","総則（推定）",4,4,""],
+      [28,"民法","総則（推定）",1,1,""],
+      [29,"民法","物権（推定）",4,4,""],
+      [30,"民法","物権・担保物権（推定）",4,5,""],
+      [31,"民法","債権（推定）",4,4,""],
+      [32,"民法","債権（推定）",3,3,""],
+      [33,"民法","債権（推定）",2,4,""],
+      [34,"民法","債権・不法行為（推定）",5,3,""],
+      [35,"民法","家族法（推定）",2,1,"家族法は勉強0時間"],
+      [36,"商法","商法",4,4,"真面目に解いて正解"],
+      [37,"会社法","会社法（設立が多い枠）",5,5,"<b>問題を見ずに5</b>（当たり）"],
+      [38,"会社法","会社法",5,1,"<b>問題を見ずに5</b>"],
+      [39,"会社法","会社法",5,3,"<b>問題を見ずに5</b>"],
+      [40,"会社法","会社法",5,3,"<b>問題を見ずに5</b>"],
+      [41,"多肢選択","憲法（推定）",[13,18,19,9],[13,18,19,9],""],
+      [42,"多肢選択","行政法（推定）",[16,2,9,11],[16,2,9,11],""],
+      [43,"多肢選択","行政法（推定）",[20,20,20,null],[2,10,14,19],"<b>体調不良で問題を見ずに20を塗った</b>"],
+      [47,"基礎知識","",4,4,""],
+      [48,"基礎知識","",5,5,""],
+      [49,"基礎知識","",1,1,""],
+      [50,"基礎知識","",5,3,""],
+      [51,"基礎知識","",1,1,""],
+      [52,"基礎知識","",5,5,""],
+      [53,"基礎知識","",3,4,""],
+      [54,"基礎知識","",5,2,""],
+      [55,"基礎知識","",5,5,""],
+      [56,"基礎知識","",1,3,""],
+      [57,"基礎知識","",2,2,""],
+      [58,"基礎知識","文章理解（推定）",4,4,""],
+      [59,"基礎知識","文章理解（推定）",1,1,""],
+      [60,"基礎知識","文章理解（推定）",1,5,"<b>時間がなく適当に塗った</b>（落ち着いていれば取れた）"]
+    ];
+
+    const SUMMARY = [
+      ["基礎法学","1 / 2","4 / 8",0,"0時間","範囲が広いので1/2で十分"],
+      ["憲法","1 / 5","4 / 20",5,"約5時間","カード少し・テキストと肢別ほぼなし"],
+      ["行政法","9 / 19","36 / 76",10,"約10時間","3法のカード約7h（最後の2日で一気に）・肢別過去問1h・総論40分・地方自治20分・国賠1h・損失補償0"],
+      ["民法","5 / 9","20 / 36",27,"約27時間","総則20h・物権5h・債権2h・家族法0。FP2級の下地あり"],
+      ["商法","1 / 1","4 / 4",2,"約2時間","真面目に解いて正解"],
+      ["会社法","1 / 4","4 / 16",0,"0","全部見ずに5。当たりは運"],
+      ["多肢選択","8 / 12 空欄","16 / 24",null,"—","問41・42は満点。問43は体調で0"]
+    ];
+
+    const WRITTEN = [
+      { q: 44, area: "行政法（取消訴訟の訴えの利益）",
+        me: "集会の開催日がすぎた事でXの訴えの利益がきえたため、却下判決を下すべき",
+        key: "開催予定日が経過したため、訴えの利益が消滅したことを理由に、却下判決を下す。",
+        est: "14〜20点", cls: "ok",
+        why: "「開催日の経過」「訴えの利益の消滅」「却下」の3つがそろっている。" },
+      { q: 45, area: "民法（種類物の特定・所有権の移転時期）",
+        me: "B酒屋がAから料金を受け取ったときが移転時期。",
+        key: "目的物が特定された時。Bがビール30本を分離し、Aに通知した時（物の給付に必要な行為を完了した時）。",
+        est: "0〜4点", cls: "ng",
+        why: "代金を受け取った時は別の時点。種類物は「特定」の時に移る（401条2項）。" },
+      { q: 46, area: "民法（併存的債務引受）",
+        me: "BはCに対してAと共同債務をおい、CはAとBのどちらにも請求できる。",
+        key: "併存的債務引受と呼び、CがBに対して承諾した時に、AとBがCに対して連帯債務を負う。",
+        est: "2〜8点", cls: "part",
+        why: "中身（どちらにも請求できる）は合っている。名前（併存的債務引受）・Cの承諾・「連帯債務」の語が足りない（470条）。" }
+    ];
+
+    const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+    const fmt = (v) => Array.isArray(v) ? v.map((x, i) => "アイウエ"[i] + (x == null ? "—" : x)).join(" ") : v;
+
+    // 科目別
+    document.getElementById("summary-body").innerHTML = SUMMARY.map(([name, ok, pt, , hours, note]) =>
+      `<tr><td>${esc(name)}</td><td class="num">${esc(ok)}</td><td class="num">${esc(pt)}</td><td>${esc(hours)}</td><td class="memo">${esc(note)}</td></tr>`
+    ).join("") + `<tr><td>基礎知識</td><td class="num">9 / 14</td><td class="num">36 / 56</td><td>—</td><td class="memo">足切り24点は通過。体調がよければ10〜11問。来年は諸法令を各1時間ほどで1問上積み</td></tr>`;
+
+    // 1問ずつ
+    let group = "";
+    const rows = [];
+    for (const [q, f, s, me, key, memo] of Q) {
+      let result, cls;
+      if (Array.isArray(key)) {
+        const hit = key.filter((k, i) => me[i] === k).length;
+        result = `<span class="mark ${hit === 4 ? "ok" : hit === 0 ? "ng" : "part"}">${hit}/4</span>`;
+        cls = hit === 4 ? "ok" : "ng";
+      } else {
+        cls = me === key ? "ok" : "ng";
+        result = `<span class="mark ${cls}">${cls === "ok" ? "○" : "×"}</span>`;
+      }
+      if (f !== group) {
+        group = f;
+        rows.push(`<tr class="group" data-group><td colspan="6">${esc(f)}</td></tr>`);
+      }
+      rows.push(`<tr class="row-${cls}" data-result="${cls}"><td class="num">問${q}</td><td class="c">${result}</td>` +
+        `<td class="c">${esc(fmt(me))}</td><td class="c">${esc(fmt(key))}</td><td>${s ? `<span class="guess">${esc(s)}</span>` : ""}</td><td class="memo">${memo}</td></tr>`);
+      if (q === 43) {
+        group = "記述式";
+        rows.push(`<tr class="group" data-group><td colspan="6">記述式</td></tr>`);
+        for (const w of WRITTEN) {
+          const c = w.cls === "ok" ? "ok" : "ng";
+          rows.push(`<tr class="row-${c}" data-result="${c}"><td class="num">問${w.q}</td><td class="c"><span class="mark ${w.cls}">${esc(w.est)}</span></td>` +
+            `<td class="c">—</td><td class="c">—</td><td><span class="guess">${esc(w.area)}</span></td><td class="memo">下の「記述式」を参照</td></tr>`);
+        }
+      }
+    }
+    const body = document.getElementById("question-body");
+    body.innerHTML = rows.join("");
+
+    // 記述
+    document.getElementById("written-body").innerHTML = WRITTEN.map((w) => `
+      <article>
+        <h3>問${w.q}　${esc(w.area)}　<span class="mark ${w.cls}">見込み ${esc(w.est)}</span></h3>
+        <dl>
+          <dt>自分の答え</dt><dd>${esc(w.me)}</dd>
+          <dt>解答例（要旨）</dt><dd>${esc(w.key)}</dd>
+          <dt>差</dt><dd>${esc(w.why)}</dd>
+        </dl>
+      </article>`).join("");
+
+    // 絞り込み
+    const buttons = document.querySelectorAll(".filters button");
+    buttons.forEach((b) => b.addEventListener("click", () => {
+      buttons.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+      const f = b.dataset.filter;
+      body.querySelectorAll("tr[data-result]").forEach((tr) => {
+        tr.hidden = f !== "all" && tr.dataset.result !== f;
+      });
+    }));
+  })();
+  </script>
+</body>
+</html>
