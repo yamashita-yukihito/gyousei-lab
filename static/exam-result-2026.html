@@ -100,7 +100,7 @@
       <div class="section-heading">
         <p class="kicker">BY QUESTION</p>
         <h2>1問ずつの結果</h2>
-        <p>「分野」は、科目（問1〜2基礎法学・問3〜7憲法・問8〜26行政法・問27〜35民法・問36〜40商法会社法・問47〜60基礎知識）までは確かです。<span class="guess">灰色の細かい分野は、例年の問題の並びから推定したもので、まだ問題文を見て確かめていません。</span>問題が公開されたら、テーマを書き足します。</p>
+        <p>「分野」は、科目（問1〜2基礎法学・問3〜7憲法・問8〜26行政法・問27〜35民法・問36〜40商法会社法・問47〜60基礎知識）までは確かです。<span class="guess">「（推定）」の付いた灰色の細かい分野は、例年の問題の並びから推定したものです。憲法の人権・統治と、基礎知識の政治・経済・時事／法令の分け方は、手元の問題文で確かめています。</span>問題が公開されたら、テーマを書き足します。</p>
       </div>
       <div class="filters" role="group" aria-label="表示する問題">
         <button type="button" data-filter="all" aria-pressed="true">全部</button>
@@ -122,6 +122,51 @@
         <p>公式の採点基準は公表されないので、点数は目安です。解答例はTACとユーキャンの速報で、両社とも中身は同じでした。</p>
       </div>
       <div class="written" id="written-body"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="kicker">HISTORY</p>
+        <h2>これまでの勉強時間</h2>
+        <p>本人の申告をもとにした、受験年ごとのおおよその時間です。2026年は科目ごとに聞いた分の合計で、基礎知識やその他に使った時間は入っていません。</p>
+      </div>
+      <div class="table-scroll">
+        <table class="score-table">
+          <thead><tr><th>年</th><th class="num">憲法</th><th class="num">行政法</th><th class="num">民法</th><th class="num">基礎法学</th><th class="num">商法・会社法</th><th class="num">基礎知識の法令</th><th class="num">合計</th></tr></thead>
+          <tbody>
+            <tr><td>2022年</td><td class="num">20</td><td class="num">10</td><td class="num">10</td><td class="num">5</td><td class="num">4</td><td class="num">1<span class="guess">（個人情報）</span></td><td class="num">50</td></tr>
+            <tr><td>2023年</td><td class="num">5</td><td class="num">15</td><td class="num">10</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">30</td></tr>
+            <tr><td>2024年</td><td class="num">10</td><td class="num">20</td><td class="num">20</td><td class="num">5</td><td class="num">4</td><td class="num">1<span class="guess">（個人情報）</span></td><td class="num">60</td></tr>
+            <tr><td>2025年</td><td class="num">1</td><td class="num">10</td><td class="num">3</td><td class="num">0</td><td class="num">0</td><td class="num">1<span class="guess">（行政書士法）</span></td><td class="num">15</td></tr>
+            <tr><td>2026年</td><td class="num">5</td><td class="num">10</td><td class="num">27</td><td class="num">0</td><td class="num">2</td><td class="num">—</td><td class="num">44</td></tr>
+          </tbody>
+          <tfoot>
+            <tr><td>5年の合計</td><td class="num">41</td><td class="num">65</td><td class="num">70</td><td class="num">10</td><td class="num">10</td><td class="num">3</td><td class="num">約199時間</td></tr>
+          </tfoot>
+        </table>
+      </div>
+      <div class="note-card" style="margin-top:12px">
+        <h3>読み方</h3>
+        <p>5年で約200時間、1年あたり平均40時間ほどです。いちばん多く使ったのは民法（70時間）と行政法（65時間）で、ここは5年分の下地があります。2026年の行政法10時間のうち約7時間は、行政手続法・行政不服審査法・行政事件訴訟法のカードを最後の2日で回した分です。</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="kicker">TARGET</p>
+        <h2>分野ごとの今年の結果と来年の狙い</h2>
+        <p>「今年」は速報での正解数、「来年」は本人が決めた狙いです。憲法（問3〜5人権・問6〜7統治）と基礎知識（問47〜51政治・経済・時事、問52〜57法令・情報）の分け方は問題文で確かめ済み、それ以外の分け方は例年の並びからの推定です。</p>
+      </div>
+      <div class="table-scroll">
+        <table class="score-table">
+          <thead><tr><th>分野</th><th class="c">今年</th><th class="c">来年の狙い</th><th>本人のひとこと</th></tr></thead>
+          <tbody id="target-body"></tbody>
+        </table>
+      </div>
+      <div class="note-card ok" style="margin-top:12px">
+        <h3>狙いどおりに取れたら何点か</h3>
+        <p id="target-total"></p>
+      </div>
     </section>
 
     <section class="section">
@@ -180,11 +225,11 @@
     const Q = [
       [1,"基礎法学","",1,3,""],
       [2,"基礎法学","",2,2,""],
-      [3,"憲法","人権（推定）",5,4,""],
-      [4,"憲法","人権（推定）",5,2,""],
-      [5,"憲法","人権・統治（推定）",4,2,""],
-      [6,"憲法","統治（推定）",4,4,""],
-      [7,"憲法","統治（推定）",2,4,""],
+      [3,"憲法","人権",5,4,""],
+      [4,"憲法","人権",5,2,""],
+      [5,"憲法","人権",4,2,""],
+      [6,"憲法","統治",4,4,""],
+      [7,"憲法","統治",2,4,""],
       [8,"行政法","行政法総論（推定）",3,5,""],
       [9,"行政法","行政法総論（推定）",5,2,""],
       [10,"行政法","行政法総論（推定）",3,2,""],
@@ -221,17 +266,17 @@
       [41,"多肢選択","憲法（推定）",[13,18,19,9],[13,18,19,9],""],
       [42,"多肢選択","行政法（推定）",[16,2,9,11],[16,2,9,11],""],
       [43,"多肢選択","行政法（推定）",[20,20,20,null],[2,10,14,19],"<b>体調不良で問題を見ずに20を塗った</b>"],
-      [47,"基礎知識","",4,4,""],
-      [48,"基礎知識","",5,5,""],
-      [49,"基礎知識","",1,1,""],
-      [50,"基礎知識","",5,3,""],
-      [51,"基礎知識","",1,1,""],
-      [52,"基礎知識","",5,5,""],
-      [53,"基礎知識","",3,4,""],
-      [54,"基礎知識","",5,2,""],
-      [55,"基礎知識","",5,5,""],
-      [56,"基礎知識","",1,3,""],
-      [57,"基礎知識","",2,2,""],
+      [47,"基礎知識","政治・経済・時事",4,4,""],
+      [48,"基礎知識","政治・経済・時事",5,5,""],
+      [49,"基礎知識","政治・経済・時事",1,1,""],
+      [50,"基礎知識","政治・経済・時事",5,3,""],
+      [51,"基礎知識","政治・経済・時事",1,1,""],
+      [52,"基礎知識","業務関連の法令・情報",5,5,""],
+      [53,"基礎知識","業務関連の法令・情報",3,4,""],
+      [54,"基礎知識","業務関連の法令・情報",5,2,""],
+      [55,"基礎知識","業務関連の法令・情報",5,5,""],
+      [56,"基礎知識","業務関連の法令・情報",1,3,""],
+      [57,"基礎知識","業務関連の法令・情報",2,2,""],
       [58,"基礎知識","文章理解（推定）",4,4,""],
       [59,"基礎知識","文章理解（推定）",1,1,""],
       [60,"基礎知識","文章理解（推定）",1,5,"<b>時間がなく適当に塗った</b>（落ち着いていれば取れた）"]
@@ -265,6 +310,28 @@
         why: "中身（どちらにも請求できる）は合っている。名前（併存的債務引受）・Cの承諾・「連帯債務」の語が足りない（470条）。" }
     ];
 
+    // 分野ごとの今年と来年。[分野, 今年, [来年の下限, 上限, 問数], ひとこと]
+    const TARGETS = [
+      ["基礎法学（問1〜2）", "1/2", [1,1,2], "範囲が広いので今年のまま（勉強0時間で1/2）"],
+      ["憲法・人権（問3〜5）", "0/3", [1,2,3], "今年は勉強が足りなかった。しっかりやれば1〜2/3"],
+      ["憲法・統治（問6〜7）", "1/2", [1,2,2], "1/2は割といい。しっかりやれば安定して1〜2/2"],
+      ["行政法総論（問8〜10・推定）", "0/3", [1,2,3], "勉強40分なので妥当。来年は1〜2/3"],
+      ["行政手続法（問11〜13・推定）", "3/3", [3,3,3], "勉強時間の割にすごい。来年も3/3"],
+      ["行政不服審査法（問14〜16・推定）", "2/3", [3,3,3], "重点分野なので3/3"],
+      ["行政事件訴訟法（問17〜19・推定）", "2/3", [3,3,3], "記述でも問われやすいので3/3"],
+      ["国家賠償法・損失補償（問20〜21・推定）", "1/2", [2,2,2], "しっかりやれば2/2"],
+      ["地方自治法（問22〜24・推定）", "0/3", [1,1,3], "ほかの分野にも役立つところと頻出だけで1/3"],
+      ["行政法の総合（問25〜26・推定）", "1/2", [1,1,2], "（狙いは未定。今年と同じ1/2で計算）"],
+      ["民法・総則（問27〜28・推定）", "2/2", [2,2,2], "しっかりやった分野。勉強は正しかった"],
+      ["民法・物権（問29〜30・推定）", "1/2", [1,1,2], "勉強時間を考えると妥当。来年もこのくらい"],
+      ["民法・債権（問31〜34・推定）", "2/4", [3,3,4], "記述でも出るし、契約や不法行為が好き。3/4"],
+      ["民法・家族法（問35・推定）", "0/1", [0,1,1], "頻出だけやる（0〜1で計算）"],
+      ["商法（問36）", "1/1", [1,1,1], "いい感じ。来年もこれ"],
+      ["会社法（問37〜40）", "1/4", [1,2,4], "設立だけ勉強して、ほかは運で1〜2/4"],
+      ["多肢選択（問41〜43・空欄）", "8/12", [10,11,12], "知識＋日本語。問43も体調がよければ3/4はあった"],
+      ["基礎知識（問47〜60）", "9/14", [11,14,14], "実力は10/14。法令（問52〜57）を勉強して1問底上げし、11〜14/14"]
+    ];
+
     const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
     const fmt = (v) => Array.isArray(v) ? v.map((x, i) => "アイウエ"[i] + (x == null ? "—" : x)).join(" ") : v;
 
@@ -272,6 +339,22 @@
     document.getElementById("summary-body").innerHTML = SUMMARY.map(([name, ok, pt, , hours, note]) =>
       `<tr><td>${esc(name)}</td><td class="num">${esc(ok)}</td><td class="num">${esc(pt)}</td><td>${esc(hours)}</td><td class="memo">${esc(note)}</td></tr>`
     ).join("") + `<tr><td>基礎知識</td><td class="num">9 / 14</td><td class="num">36 / 56</td><td>—</td><td class="memo">足切り24点は通過。体調がよければ10〜11問。来年は諸法令を各1時間ほどで1問上積み</td></tr>`;
+
+    // 分野ごとの狙い
+    document.getElementById("target-body").innerHTML = TARGETS.map(([name, now, [lo, hi, n], note]) =>
+      `<tr><td>${esc(name)}</td><td class="c">${esc(now)}</td><td class="c"><strong>${lo === hi ? lo : lo + "〜" + hi}/${n}</strong></td><td class="memo">${esc(note)}</td></tr>`
+    ).join("");
+    {
+      let lo = 0, hi = 0;
+      for (const [name, , [a, b]] of TARGETS) {
+        const pt = name.startsWith("多肢") ? 2 : 4;
+        lo += a * pt; hi += b * pt;
+      }
+      document.getElementById("target-total").innerHTML =
+        `記述式を入れずに<strong>${lo}〜${hi}点</strong>です（択一・基礎知識は1問4点、多肢選択は空欄1つ2点で計算）。` +
+        `下の端でも、記述式で<strong>${Math.max(0, 180 - lo)}点</strong>取れれば180点に届きます。今年の問44のように、行政法の記述1問で満点近くを取れればほぼ足ります。` +
+        `ただし、狙いを全部同時に達成するのは簡単ではありません。とくに基礎知識の政治・経済・時事（問47〜51）は範囲に限りがなく、上の端の14/14には運も要ります。`;
+    }
 
     // 1問ずつ
     let group = "";
@@ -291,7 +374,7 @@
         rows.push(`<tr class="group" data-group><td colspan="6">${esc(f)}</td></tr>`);
       }
       rows.push(`<tr class="row-${cls}" data-result="${cls}"><td class="num">問${q}</td><td class="c">${result}</td>` +
-        `<td class="c">${esc(fmt(me))}</td><td class="c">${esc(fmt(key))}</td><td>${s ? `<span class="guess">${esc(s)}</span>` : ""}</td><td class="memo">${memo}</td></tr>`);
+        `<td class="c">${esc(fmt(me))}</td><td class="c">${esc(fmt(key))}</td><td>${s ? (s.includes("推定") ? `<span class="guess">${esc(s)}</span>` : esc(s)) : ""}</td><td class="memo">${memo}</td></tr>`);
       if (q === 43) {
         group = "記述式";
         rows.push(`<tr class="group" data-group><td colspan="6">記述式</td></tr>`);
