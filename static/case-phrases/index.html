@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicons/tech.svg">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183a34">
+  <title>判例の言い回し | 行政書士 過去問ラボ</title>
+  <link rel="stylesheet" href="../architecture.css?v=20260807-1">
+  <link rel="stylesheet" href="../assets/text-marks.css?v=20261101-4">
+  <style>
+    .subject-filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
+    .filter-button { min-height: 40px; padding: 7px 14px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--deep); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
+    .filter-button[aria-pressed="true"] { border-color: var(--green); background: var(--green-soft); }
+    .phrase-group[hidden], .load-error[hidden] { display: none; }
+    .phrase-group { margin-top: 24px; }
+    .phrase-group h3 { margin: 0 0 10px; color: var(--deep); font-size: 18px; }
+    .phrase-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+    .phrase { min-width: 0; padding: 16px 17px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); font-size: 15px; line-height: 1.75; overflow-wrap: anywhere; }
+    .phrase blockquote { margin: 0; padding: 10px 13px; border-left: 4px solid var(--deep); background: #fff; color: var(--deep); font-size: 16px; font-weight: 800; line-height: 1.6; }
+    .case-line { margin: 8px 0 0; color: var(--muted); font-size: 13px; line-height: 1.55; }
+    .weight { display: inline-block; margin-top: 8px; padding: 3px 10px; border-radius: 999px; background: #fff3d6; color: #6b4a00; font-size: 13px; font-weight: 800; line-height: 1.5; }
+    .part { margin-top: 12px; }
+    .part p { margin: 3px 0 0; }
+    .part p + p { margin-top: 8px; }
+    .part.trap { padding: 9px 12px; border-radius: 9px; background: #fdf2f0; }
+    .part-label { display: block; color: var(--muted); font-size: 11.5px; font-weight: 800; }
+    .exam-list { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; }
+    .exam-chip { display: inline-flex; align-items: center; gap: 4px; min-height: 28px; padding: 2px 8px; border: 1px solid var(--line); border-radius: 999px; background: #fff; font-size: 12px; line-height: 1.5; text-decoration: none; }
+    .exam-chip .ok { color: #17603f; font-weight: 800; }
+    .exam-chip .ng { color: #b42318; font-weight: 800; }
+    a.exam-chip:hover { background: var(--green-soft); }
+    .card-block { margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--line); }
+    .card-list { margin: 3px 0 0; padding-left: 18px; font-size: 13.5px; line-height: 1.6; }
+    .solve-all { display: inline-block; margin-top: 6px; font-size: 13px; font-weight: 800; }
+    .load-error { margin-top: 14px; padding: 12px 14px; border-radius: 10px; background: #fdeaea; color: #8a2424; font-weight: 700; }
+    .scale { width: 100%; min-width: 0; border-collapse: collapse; margin-top: 10px; background: #fff; font-size: 14px; line-height: 1.6; }
+    .scale th, .scale td { padding: 8px 10px; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+    .scale th { background: var(--green-soft); color: var(--deep); font-size: 13px; }
+    .scale td:first-child { white-space: nowrap; font-weight: 800; color: var(--deep); }
+    .tips { margin: 10px 0 0; padding-left: 20px; line-height: 1.8; }
+    .tips li + li { margin-top: 6px; }
+    .page-foot { padding: 24px 0 40px; color: var(--muted); font-size: 12.5px; }
+    @media (max-width: 720px) {
+      .scale, .scale tbody, .scale tr, .scale td { display: block; width: 100%; }
+      .scale thead { display: none; }
+      .scale tr { margin-bottom: 8px; border: 1px solid var(--line); border-radius: 8px; }
+      .scale td { border: 0; }
+      .scale td:first-child { white-space: normal; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">本文へ移動</a>
+  <header class="architecture-hero">
+    <div class="hero-inner">
+      <nav><a href="../index.html">← 過去問ラボへ戻る</a><a href="../legal-doctrines/">法理・法原則 →</a><a href="../simple-rules/">法律家の常識 →</a></nav>
+      <p class="eyebrow">CASE PHRASES</p>
+      <h1>判例の言い回し</h1>
+      <p class="lead">判例には、事件ごとに決まった言い回しがあります。「この言い回しはこの判例」と結びつけ、どれくらい強い言葉なのかを知っておくと、別の判例の言葉を持ち込んだ誤りの肢を見抜けます。</p>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section">
+      <div class="section-heading">
+        <p class="kicker">HOW TO READ</p>
+        <h2>読み方のコツ</h2>
+      </div>
+      <ul class="tips">
+        <li><strong>言い回しは判例ごとに決まっている。</strong>誤りの肢の定番は、ある判例の言葉を別の判例へ持ち込む形です（解散に砂川事件の「一見極めて明白」、新聞閲読に経済規制の「明白」など）。正しい言葉でも、場面が違えば×です。</li>
+        <li><strong>「全く」「明白に」「著しく」「一見極めて」が重なるほど、裁判所はゆるい。</strong>違法・違憲にしにくい、という意味です。逆に「具体的な」「相当の」「必要かつ合理的」が出てきたら、物差しは厳しめです。</li>
+        <li><strong>「保障される」と「尊重に値する」は別物。</strong>「尊重」と言われた権利は、制限しやすい側です。</li>
+        <li><strong>硬くて怪しく見える言い回しが、判決そのもののことも多い。</strong>「重視すべきでない事情を重視した結果、社会通念に照らし著しく妥当性を欠く」は、違法と言うときの決まり文句です。</li>
+      </ul>
+
+      <h3 style="margin-top:20px;color:var(--deep);font-size:17px;">審査の物差しの強さ（ゆるい → 厳しい）</h3>
+      <table class="scale">
+        <thead><tr><th>強さ</th><th>言い回し</th><th>判例（場面）</th></tr></thead>
+        <tbody>
+          <tr><td>ほぼ審査しない</td><td>一見極めて明白に違憲無効でない限り</td><td>砂川事件（条約）</td></tr>
+          <tr><td>とてもゆるい</td><td>著しく合理性を欠き明らかに裁量の逸脱・濫用／著しく不合理であることの明白である場合に限り</td><td>堀木訴訟（生存権）、小売市場事件（経済を良くするための規制）</td></tr>
+          <tr><td>ゆるめ</td><td>合理的関連性／立法府の合理的裁量の範囲にとどまる限り尊重</td><td>猿払事件（公務員の政治的行為）、薬の対面販売（職業活動の規制）</td></tr>
+          <tr><td>中間</td><td>相当の蓋然性＋必要かつ合理的な範囲</td><td>よど号事件（施設の中で新聞を読む自由）</td></tr>
+          <tr><td>厳しめ</td><td>必要かつ合理的（よりゆるやかな規制では足りない）／重要な公益＋具体的な危険</td><td>薬事法事件（危険を防ぐための許可制）、宮本から君へ事件（表現への助成）</td></tr>
+          <tr><td>とても厳しい</td><td>厳格かつ明確な要件のもとにおいてのみ許容</td><td>北方ジャーナル事件（裁判所による出版の事前差止め）</td></tr>
+          <tr><td>例外なし</td><td>絶対的禁止</td><td>税関検査事件（検閲）</td></tr>
+        </tbody>
+      </table>
+
+      <h3 style="margin-top:20px;color:var(--deep);font-size:17px;">保障の強さ（強い → 弱い）</h3>
+      <table class="scale">
+        <thead><tr><th>強さ</th><th>言い回し</th><th>例</th></tr></thead>
+        <tbody>
+          <tr><td>直接の保障</td><td>憲法21条の保障の下にある</td><td>報道の自由（博多駅事件）</td></tr>
+          <tr><td>一段下</td><td>21条の精神に照らし、十分尊重に値する</td><td>取材の自由（博多駅事件）</td></tr>
+          <tr><td>さらに下</td><td>21条1項の規定の精神に照らして尊重されるべき</td><td>法廷でメモを取る自由（レペタ事件）</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="kicker">PHRASES</p>
+        <h2>言い回しの一覧（<span id="phrase-count">0</span>）</h2>
+        <p>20年分の過去問と令和8年度の本試験に出た言い回しだけを載せました。過去問の○×は肢の文章の正誤で、合格道場の問題ページへのリンクです（令和8年度はページができたら付けます）。</p>
+      </div>
+      <div class="subject-filter" id="subject-filter" aria-label="区分で絞り込む"></div>
+      <p class="load-error" id="load-error" hidden></p>
+      <div id="phrase-list"></div>
+    </section>
+
+    <p class="page-foot">内容の正本は static/case-phrases/content.md です。判決の言葉は要の部分だけを短く引き、説明は自分で書いています。カードへのリンクから解いた回答はふつうの学習として記録され、このページ自体は何も書き込みません。</p>
+  </main>
+  <script src="../assets/text-marks.js?v=20261101-4"></script>
+  <script src="app.js?v=20261109-1"></script>
+  <script src="../assets/plain-words.js?v=20261109-1"></script>
+</body>
+</html>

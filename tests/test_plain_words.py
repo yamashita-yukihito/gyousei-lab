@@ -22,7 +22,7 @@ PAGES = [
     "index.html",
     *(f"{name}-d/index.html" for name in ("minpo", "gyosei", "kenpo", "shoho", "kiso", "chishiki")),
     *(f"{name}-map/index.html" for name in ("minpo", "gyosei", "kenpo", "shoho", "kiso", "chishiki")),
-    *(f"{name}/index.html" for name in ("memorize-map", "simple-rules", "technique", "legal-doctrines", "exam-practice", "numbers", "reading-schema", "written-patterns")),
+    *(f"{name}/index.html" for name in ("memorize-map", "simple-rules", "technique", "legal-doctrines", "case-phrases", "exam-practice", "numbers", "reading-schema", "written-patterns")),
     "tools/quiz2.html", "tools/quiz3.html", "tools/quiz99.html",
     *(f"tools/{p.stem}.html" for p in sorted((STATIC / "tools/data").glob("*.json"))),
 ]
