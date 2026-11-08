@@ -1052,6 +1052,8 @@ a.past-exam-ref { color: inherit; text-decoration: underline; text-decoration-co
 .study-related-item footer .amended { background: #fdf0dd; color: #8a5a12; }
 /* 旧10年の肢。取得元の解説が無く、現行法の正誤をe-Govで確かめたもの */
 .study-related-item footer .rechecked { background: #e9f5ee; color: #1c7157; }
+.study-related-item footer .role-rule { background: #e8eefc; color: #2b4a9b; }
+.study-related-item footer .role-application { background: #fff1d6; color: #8a5300; }
 /* 旧10年の元問題。リンクが無いので、リンク風に見せない */
 .source-link.archive { color: var(--muted); text-decoration: none; cursor: default; }
 /* 語句だけの肢で、何を問われたのかを肢本文の前に小さく添える */
@@ -1177,3 +1179,8 @@ a.past-exam-ref { color: inherit; text-decoration: underline; text-decoration-co
   .study-hint { grid-template-columns: minmax(0, 1fr); }
 }
 .study-broken-spot { padding: 1px 2px; border-radius: 4px; background: #fbdcd8; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+
+/* Aの見出しの横の印：判例の一般論（物差し）か、当てはめ（この事件の結論）か。⑤の印と同じ色 */
+.study-a-role { display: inline-block; margin-left: 8px; padding: 1px 9px; border-radius: 999px; font-size: 12px; font-weight: 800; line-height: 1.6; vertical-align: 2px; }
+.study-a-role.role-rule { background: #e8eefc; color: #2b4a9b; }
+.study-a-role.role-application { background: #fff1d6; color: #8a5300; }

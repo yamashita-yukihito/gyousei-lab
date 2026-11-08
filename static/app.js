@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "20261109-5";
+  const APP_VERSION = "20261109-7";
   const API = "api";
   const PAGE_SIZE = 250;
   const MASTERY_SCORE = 3;
@@ -1677,8 +1677,9 @@
       read("assets/card-hints.json", "json"),
       read("technique/word-signals.json", "json"),
       read("assets/card-hitokoto.json", "json"),
-      read("simple-rules/exam-links.json", "json")
-    ]).then(([rules, hints, signals, hitokoto, examLinks]) => {
+      read("simple-rules/exam-links.json", "json"),
+      read("assets/card-a-role.json", "json")
+    ]).then(([rules, hints, signals, hitokoto, examLinks, aRole]) => {
       if (examLinks && typeof examLinks === "object") {
         pastExamLinks = examLinks;
         const panel = $("panel-study");
@@ -1693,7 +1694,7 @@
           }).observe(panel, { childList: true, subtree: true });
         }
       }
-      const next = { rules: new Map(), cards: {}, kinds: {}, words: [], hitokoto: (hitokoto && hitokoto.cards) || {} };
+      const next = { rules: new Map(), cards: {}, kinds: {}, words: [], hitokoto: (hitokoto && hitokoto.cards) || {}, aRole: (aRole && aRole.cards) || {} };
       if (rules) next.rules = parseSimpleRules(rules);
       if (hints) {
         next.cards = hints.cards || {};
@@ -1803,6 +1804,14 @@
       && (state.studyAnswered || $("study-show-answer").checked);
     const hint = visible ? cardHints.cards[studyCardId(item)] || {} : {};
     if (item) markStudyBrokenSpot(item, hint.break && hint.break.spot);
+    // Aが判例の一般論（物差し）か、事件への当てはめ（結論）か（assets/card-a-role.json、2026-11-09に利用者が依頼）。
+    // ○×は割れないので、解く前から出す。⑤の印と同じ名前にそろえる
+    const roleBox = $("study-a-role");
+    const aRole = item ? (cardHints.aRole || {})[studyCardId(item)] : "";
+    roleBox.hidden = !aRole;
+    roleBox.className = "study-a-role" + (aRole ? " role-" + aRole : "");
+    roleBox.textContent = aRole === "rule" ? "物差し（一般論）" : aRole === "application" ? "当てはめ（この事件の結論）" : "";
+    roleBox.title = aRole === "rule" ? "判例が示した、ほかの事件にも使う一般論" : aRole === "application" ? "判例の物差しを、その事件や事例に当てはめた結論" : "";
     // ひとこと（assets/card-hitokoto.json、2026-11-06に利用者が依頼）：問題文のすぐ下に、ニュースや身近な場面で
     // ピンとくる柔らかい一言を出す。答えが分かる文なので、この欄と同じく回答後か「解く前に答えを表示」のときだけ出す。
     const hitokotoBox = $("study-hitokoto");
@@ -2394,6 +2403,10 @@
         meta.appendChild(make("span", { className: "rechecked" }, "今年の本試験（書き起こし・リンクは公開後）"));
       }
       meta.appendChild(make("span", {}, relationLabel(ref.relation)));
+      // 判例の肢が「今後も使う一般論」か「この事件の結論」か（2026-11-09に利用者が依頼）。
+      // 一緒に正誤が決まる当てはめの肢を見分け、肢の向きをそろえて読むための印
+      if (ref.role === "rule") meta.appendChild(make("span", { className: "role-rule", title: "判例が示した、ほかの事件にも使う一般論" }, "物差し（一般論）"));
+      if (ref.role === "application") meta.appendChild(make("span", { className: "role-application", title: "その事件に物差しを当てはめた結論" }, "当てはめ（この事件の結論）"));
       const url = ref.sourceUrl || evidence.sourceUrl;
       if (safeUrl(url)) meta.appendChild(make("a", { href: url, target: "_blank", rel: "noopener noreferrer" }, "出典を見る ↗"));
       article.appendChild(meta);

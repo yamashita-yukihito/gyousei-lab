@@ -906,6 +906,16 @@ class ProductionBundleTests(unittest.TestCase):
         with self.assertRaisesRegex(ProductionBundleError, "must not repeat an id"):
             self.build(explanation_cards=repeated)
 
+    def test_related_role_is_projected_and_checked(self) -> None:
+        # ⑤の肢の役割（物差し＝rule／当てはめ＝application）はカード側に持ち、そのまま画面へ渡す。
+        cards = explanation_cards()
+        cards["items"][0]["relatedPastQuestions"][0]["role"] = "application"
+        bundle = self.build(explanation_cards=cards)
+        self.assertEqual("application", bundle["explanationCards"][0]["relatedPastQuestions"][0]["role"])
+        cards["items"][0]["relatedPastQuestions"][0]["role"] = "conclusion"
+        with self.assertRaisesRegex(ProductionBundleError, "role must be one of"):
+            self.build(explanation_cards=cards)
+
     def test_source_question_links_fail_closed_and_stay_deduplicated(self) -> None:
         missing_provider_url = related_question_source()
         del missing_provider_url["records"][0]["providerUrl"]

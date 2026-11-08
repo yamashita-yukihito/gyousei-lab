@@ -58,6 +58,8 @@ RECONCILIATION_STATUSES = frozenset(
 # exam_transcript＝受験したばかりの本試験（令和8年度）を、利用者の問題用紙の写真から
 # 書き起こした肢（2026-11-09に利用者が依頼）。合格道場に問題ページができたら providerUrl を足す。
 URL_OPTIONAL_ERAS = frozenset({"archive", "exam_transcript"})
+# ⑤の判例の肢の役割。rule＝判例が示した一般論（物差し）、application＝その事件への当てはめ・結論。
+RELATED_ROLES = frozenset({"rule", "application"})
 
 
 class ProductionBundleError(ValueError):
@@ -847,6 +849,12 @@ def _project_explanation_card(value: Any, index: int) -> dict[str, Any]:
             if len(note) > 200:
                 raise ProductionBundleError(f"{related_context}.note is longer than 200 characters")
             projected_related["note"] = note
+        # 判例の肢が「今後も使う一般論（物差し）」か「この事件の結論（当てはめ）」か。2026-11-09に利用者が依頼。
+        if "role" in related:
+            role = _text(related.get("role"), f"{related_context}.role")
+            if role not in RELATED_ROLES:
+                raise ProductionBundleError(f"{related_context}.role must be one of {sorted(RELATED_ROLES)}")
+            projected_related["role"] = role
         projected["relatedPastQuestions"].append(projected_related)
     for comparison_index, comparison_value in enumerate(
         _array(card.get("crossFieldComparisons", []), f"{context}.crossFieldComparisons")
