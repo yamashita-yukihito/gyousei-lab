@@ -15717,9 +15717,19 @@
           "rawId": "goukakudojyo_archive:392",
           "choiceNumber": "3",
           "relationship": "related-past-question"
+        },
+        {
+          "rawId": "exam2026:q2",
+          "choiceNumber": "2",
+          "relationship": "related-past-question"
         }
       ],
       "relatedPastQuestions": [
+        {
+          "choiceId": "exam2026:q2:choice:2",
+          "relation": "same_rule",
+          "note": "今年の問2の答え（×）。平成18年問2肢ウとほぼ同じ文に、被選挙権と「認められている」を足した形。条例では与えられず、与える法律も今は無い。"
+        },
         {
           "choiceId": "goukakudojyo_archive:552:choice:ウ",
           "relation": "same_rule",
@@ -15974,9 +15984,59 @@
           "rawId": "goukakudojyo:1776",
           "choiceNumber": "3",
           "relationship": "related-past-question"
+        },
+        {
+          "rawId": "exam2026:q2",
+          "choiceNumber": "1",
+          "relationship": "related-past-question"
+        },
+        {
+          "rawId": "exam2026:q2",
+          "choiceNumber": "2",
+          "relationship": "related-past-question"
+        },
+        {
+          "rawId": "exam2026:q2",
+          "choiceNumber": "3",
+          "relationship": "related-past-question"
+        },
+        {
+          "rawId": "exam2026:q2",
+          "choiceNumber": "4",
+          "relationship": "related-past-question"
+        },
+        {
+          "rawId": "exam2026:q2",
+          "choiceNumber": "5",
+          "relationship": "related-past-question"
         }
       ],
       "relatedPastQuestions": [
+        {
+          "choiceId": "exam2026:q2:choice:1",
+          "relation": "same_rule",
+          "note": "今年の問2肢1（○）。生活保護法は国民が対象で、外国人に直接の適用はない（最判平成26年7月18日）。塩見訴訟を覚えていると「言い過ぎでは」と迷う位置に置かれていた。"
+        },
+        {
+          "choiceId": "exam2026:q2:choice:2",
+          "relation": "same_topic",
+          "note": "今年の問2の答え（×）。条例で外国人に地方選挙権・被選挙権は与えられない。詳しくは地方選挙権のカード。"
+        },
+        {
+          "choiceId": "exam2026:q2:choice:3",
+          "relation": "same_topic",
+          "note": "帰化で日本の国籍を取れる（国籍法4条、○）。父母の国籍で決まる血統主義（2条）とセットで覚える。"
+        },
+        {
+          "choiceId": "exam2026:q2:choice:4",
+          "relation": "same_topic",
+          "note": "外国人が国外で日本国民を殺したら、日本の刑法が適用される（刑法3条の2、○）。平成18年問2肢イ（適用されることはない＝×）の裏返し。"
+        },
+        {
+          "choiceId": "exam2026:q2:choice:5",
+          "relation": "same_topic",
+          "note": "外国会社は登記をするまで日本で継続して取引できない（会社法818条1項、○）。外国人の横断問題に会社法まで混ざった例。"
+        },
         {
           "choiceId": "goukakudojyo_archive:496:choice:4",
           "relation": "same_rule",
@@ -16181,9 +16241,59 @@
           "rawId": "goukakudojyo:1520",
           "choiceNumber": "2",
           "relationship": "related-past-question"
+        },
+        {
+          "rawId": "exam2026:q3",
+          "choiceNumber": "2",
+          "relationship": "related-past-question"
+        },
+        {
+          "rawId": "exam2026:q3",
+          "choiceNumber": "4",
+          "relationship": "related-past-question"
+        },
+        {
+          "rawId": "exam2026:q3",
+          "choiceNumber": "1",
+          "relationship": "related-past-question"
+        },
+        {
+          "rawId": "exam2026:q3",
+          "choiceNumber": "3",
+          "relationship": "related-past-question"
+        },
+        {
+          "rawId": "exam2026:q3",
+          "choiceNumber": "5",
+          "relationship": "related-past-question"
         }
       ],
       "relatedPastQuestions": [
+        {
+          "choiceId": "exam2026:q3:choice:2",
+          "relation": "same_rule",
+          "note": "今年の問3肢2（○）。このカードのAの裏返しで、読む自由は19条・21条の派生原理として保障される。"
+        },
+        {
+          "choiceId": "exam2026:q3:choice:4",
+          "relation": "contrast",
+          "note": "今年の問3の答え（×）。「明白である場合を除き許される」は経済規制で使う言い方に近く、よど号事件の物差しではない。肢1・2・3・5と言葉の種類が違う1肢だった。"
+        },
+        {
+          "choiceId": "exam2026:q3:choice:1",
+          "relation": "same_topic",
+          "note": "よど号事件の較量の部分（○）。制限が必要な程度と、制限される自由の内容・性質、制限の態様・程度をくらべる。"
+        },
+        {
+          "choiceId": "exam2026:q3:choice:3",
+          "relation": "same_topic",
+          "note": "受刑者の手紙の判例（最判平成18年3月23日、○）。よど号事件と同じ「相当のがい然性」「必要かつ合理的」の物差し。"
+        },
+        {
+          "choiceId": "exam2026:q3:choice:5",
+          "relation": "same_topic",
+          "note": "よど号事件の当てはめの部分（○）。施設の長の認定に合理的な根拠があれば適法。人権に冷たく見えるが判決そのもの。"
+        },
         {
           "choiceId": "goukakudojyo_archive:556:choice:2",
           "relation": "same_rule",
@@ -21531,9 +21641,19 @@
           "rawId": "goukakudojyo_archive:444",
           "choiceNumber": "4",
           "relationship": "related-past-question"
+        },
+        {
+          "rawId": "exam2026:q1",
+          "choiceNumber": "3",
+          "relationship": "related-past-question"
         }
       ],
       "relatedPastQuestions": [
+        {
+          "choiceId": "exam2026:q1:choice:3",
+          "relation": "same_rule",
+          "note": "今年の問1。このカードの歴史を、文章の空欄補充で聞いた。決め手は「行政裁判所という特別の機構」と「行政権の一部である司法省」。内務省（肢1）がひっかけで、日本語としては通ってしまうので知識で切る。"
+        },
         {
           "choiceId": "goukakudojyo_archive:312:choice:ウ",
           "relation": "same_rule",

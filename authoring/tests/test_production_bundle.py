@@ -925,6 +925,22 @@ class ProductionBundleTests(unittest.TestCase):
         self.assertNotIn("sourceUrl", bundle["relatedQuestionEvidence"][0])
         self.assertEqual("archive", bundle["relatedQuestionEvidence"][0]["sourceEra"])
 
+        # 受験したばかりの本試験を書き起こした肢（exam_transcript）も、問題ページが公開されるまではURLを省ける。
+        transcript = related_question_source()
+        del transcript["records"][0]["providerUrl"]
+        del transcript["records"][0]["officialQuestionUrl"]
+        transcript["records"][0]["sourceEra"] = "exam_transcript"
+        bundle = self.build(related_question_source=transcript)
+        self.assertNotIn("providerUrl", bundle["explanationCards"][0]["sourceRefs"][0])
+        self.assertNotIn("sourceUrl", bundle["relatedQuestionEvidence"][0])
+        self.assertEqual("exam_transcript", bundle["relatedQuestionEvidence"][0]["sourceEra"])
+        # それ以外の名前の期間ではURLを省けない
+        unknown = related_question_source()
+        del unknown["records"][0]["providerUrl"]
+        unknown["records"][0]["sourceEra"] = "someday"
+        with self.assertRaisesRegex(ProductionBundleError, "providerUrl must be"):
+            self.build(related_question_source=unknown)
+
         # 旧10年でもURLがあれば、元問題リンクと⑤の「出典を見る」の両方へ出す（2026-10-24）。
         archive_url = "https://www.pro.goukakudojyo.com/worksheet2/w_mainarch.php?queID=405"
         archive_linked = related_question_source()

@@ -54,6 +54,12 @@ RECONCILIATION_STATUSES = frozenset(
 )
 
 
+# URLを省いてよい出典の期間。archive＝平成18〜27年度（取得元が解説を出していない）。
+# exam_transcript＝受験したばかりの本試験（令和8年度）を、利用者の問題用紙の写真から
+# 書き起こした肢（2026-11-09に利用者が依頼）。合格道場に問題ページができたら providerUrl を足す。
+URL_OPTIONAL_ERAS = frozenset({"archive", "exam_transcript"})
+
+
 class ProductionBundleError(ValueError):
     """An input cannot safely cross the private production boundary."""
 
@@ -1153,7 +1159,7 @@ def _project_related_question_evidence(
             evidence["sourceUrl"] = _text(
                 record.get("providerUrl"), f"{context}.providerUrl"
             )
-        elif record.get("sourceEra") != "archive":
+        elif record.get("sourceEra") not in URL_OPTIONAL_ERAS:
             evidence["sourceUrl"] = _text(
                 record.get("officialQuestionUrl"), f"{context}.officialQuestionUrl"
             )
@@ -1245,7 +1251,7 @@ def _attach_source_question_links(
             # URLを省けるのは旧10年（sourceEra が archive）だけ。旧10年もURLがあれば
             # 出す（2026-10-24から入れている）。それ以外の年度は今までどおり必須。
             era = record.get("sourceEra")
-            if era == "archive":
+            if era in URL_OPTIONAL_ERAS:
                 if record.get("providerUrl"):
                     ref["providerUrl"] = _text(
                         record.get("providerUrl"), f"{context}.providerUrl"

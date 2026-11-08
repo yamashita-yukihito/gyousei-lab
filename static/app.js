@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "20261109-4";
+  const APP_VERSION = "20261109-5";
   const API = "api";
   const PAGE_SIZE = 250;
   const MASTERY_SCORE = 3;
@@ -1470,7 +1470,7 @@
       const label = [ref.eraYear, ref.questionNumber ? "問" + ref.questionNumber : null, ref.choiceNumber ? "肢" + ref.choiceNumber : null].filter(Boolean).join(" ");
       // 旧10年（平成18〜27年度）は取得元の解説が無く、現行法での正誤をe-Govで確かめている。
       // 2026-10-24から合格道場の問題ページへのリンクも出すが、その印は残す
-      const recheck = ref.sourceEra === "archive" ? "（現行法で再確認済み）" : "";
+      const recheck = ref.sourceEra === "archive" ? "（現行法で再確認済み）" : ref.sourceEra === "exam_transcript" ? "（今年の本試験）" : "";
       if (safeUrl(ref.providerUrl)) {
         nodes.push(make("a", { href: ref.providerUrl, className: "source-link", target: "_blank", rel: "noopener noreferrer" }, "元問題" + (label ? " " + label : "") + recheck + " ↗"));
       }
@@ -2387,6 +2387,11 @@
       // 確かめている。読み手が裏取りの経路を区別できるように印を出す
       if ((ref.sourceEra || evidence.sourceEra) === "archive") {
         meta.appendChild(make("span", { className: "rechecked" }, "現行法で再確認済み"));
+      }
+      // 受験したばかりの本試験（令和8年度）の肢は、利用者の問題用紙から書き起こしたもの。
+      // 合格道場に問題ページができるまでは出典リンクが無いので、その旨を出す
+      if ((ref.sourceEra || evidence.sourceEra) === "exam_transcript") {
+        meta.appendChild(make("span", { className: "rechecked" }, "今年の本試験（書き起こし・リンクは公開後）"));
       }
       meta.appendChild(make("span", {}, relationLabel(ref.relation)));
       const url = ref.sourceUrl || evidence.sourceUrl;
@@ -4854,7 +4859,7 @@
   function truthLabel(value) { return value === true ? "○ 正しい" : value === false ? "× 誤り" : ""; }
   function statusLabel(value) { return ({ confirmed: "現行法でも同じ", changed: "法改正等で変化", uncertain: "要確認" })[value] || value || "要確認"; }
   function relationLabel(value) { return ({ same_rule: "同じルール", wording_variant: "聞き方違い", opposite_claim: "逆の言い方", exception: "原則と例外", contrast: "比べて覚える", same_topic: "同じテーマ" })[value] || value || "関連問題"; }
-  function evidenceFormatLabel(value) { return ({ combination: "組合せ問題の肢", multiple_blank: "多肢選択式", written: "記述式" })[value] || ""; }
+  function evidenceFormatLabel(value) { return ({ combination: "組合せ問題の肢", multiple_blank: "多肢選択式", written: "記述式", blank: "空欄補充（正解の語を入れた文章）" })[value] || ""; }
   function runStatusLabel(value) { return ({ completed: "完了", rate_limited: "レート制限", claude_failed: "実行失敗", invalid_stream: "応答形式エラー", invalid_outer_json: "応答形式エラー" })[value] || value; }
   function tierRank(value) { return value === "strict" ? 0 : 1; }
   function percentage(value) { return Number.isFinite(Number(value)) ? Math.round(Number(value) * 100) + "%" : "—"; }
