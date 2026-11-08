@@ -375,7 +375,13 @@ function renderQuestionCard(chapter, question, index, options = {}) {
     badges.appendChild(el('span', 'badge topic', '本番変換'));
   }
   if (question.skipNote) badges.appendChild(el('span', 'badge skip', '△ 今年は飛ばしてよい'));
-  head.append(badges, el('span', 'q-no', `${index + 1} / ${chapter.questions.length}`));
+  // 問のID。押すとその問を直接開くリンクになる（分析ページなどからIDで指せるように）。
+  const meta = el('div', 'q-meta');
+  const idLink = el('a', 'q-id', question.id);
+  idLink.href = `#id=${encodeURIComponent(question.id)}`;
+  idLink.title = 'この問へのリンク';
+  meta.append(idLink, el('span', 'q-no', `${index + 1} / ${chapter.questions.length}`));
+  head.append(badges, meta);
   card.appendChild(head);
   // 本番変換は論点名を隠すので、論点が分かる理由の文も出さない。
   if (question.skipNote && state.mode !== 'exam') card.appendChild(el('p', 'skip-note', question.skipNote));
@@ -952,6 +958,7 @@ function showRoute(route, mode) {
       if (summary) showSummary(summary);
       else openChapter(route.chapter, route.index);
     } else openChapter(route.chapter, route.index);
+    if (route.focusId) requestAnimationFrame(() => focusQuestion(route.focusId));
   } else renderHome();
 }
 
@@ -974,7 +981,25 @@ function parseHash() {
     chapter: params.get('chapter'),
     index: Math.max(0, Number(params.get('q') || 1) - 1),
     summary: params.get('summary') === '1',
+    ...questionRoute(params.get('id')),
   };
+}
+
+// `#id=kenpo-d-hr-002` のように問のIDで開く。章と位置はデータから引く。
+function questionRoute(id) {
+  if (!id || !state.data) return {};
+  for (const chapter of state.data.chapters) {
+    const index = chapter.questions.findIndex((question) => question.id === id);
+    if (index >= 0) return { chapter: chapter.id, index, focusId: id };
+  }
+  return {};
+}
+
+function focusQuestion(id) {
+  const card = document.getElementById(`question-${id}`);
+  if (!card) return;
+  card.classList.add('focused');
+  card.scrollIntoView({ block: 'start' });
 }
 
 function savedSummary(chapterId, mode) {

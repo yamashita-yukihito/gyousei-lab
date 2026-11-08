@@ -106,6 +106,7 @@
         return `<a href="${PAGES.find(p => p[0] === m)[1]}">${m}</a>`;
       });
       h = h.replace(/(平成\d+年|令和(?:元|\d+)年)問(\d+)/g, (m) => LINKS[m] ? `<a href="${esc(LINKS[m])}" target="_blank" rel="noopener">${m}</a>` : m);
+      h = h.replace(/\b((minpo|gyosei|kenpo|shoho|kiso|chishiki)-d-[a-z0-9-]+-\d{3})\b/g, (m, id, drill) => `<a href="../${drill}-d/#id=${id}">${id}</a>`);
       h = h.replace(/\b((?:gyo|min|con|com|leg|gk)-[a-z0-9-]+-\d{3})\b/g, (m) => `<a href="../?cardIds=${m}&from=analysis#study">${m}</a>`);
       return h;
     }
