@@ -67,10 +67,11 @@
       <div class="section-heading"><p class="kicker">OVERVIEW</p><h2>分析済みの問題</h2></div>
       <div class="table-scroll">
         <table class="score-table">
-          <thead><tr><th>問</th><th>結果</th><th>分野・論点</th><th>間違えた原因</th><th>カードだけで</th><th>ラボ全体で</th></tr></thead>
+          <thead><tr><th>問</th><th>結果</th><th>分野・論点</th><th>間違えた原因</th><th>得点の期待値</th><th>カードだけで</th><th>ラボ全体で</th></tr></thead>
           <tbody id="overview"></tbody>
         </table>
       </div>
+      <p id="overview-total" style="margin:10px 0 0;font-size:14px;line-height:1.7"></p>
     </section>
 
     <section class="section" id="questions"></section>
@@ -147,6 +148,10 @@
       </article>`;
     }
 
+    function expectCell(q) {
+      if (!q.expect) return '';
+      return `<strong>${Math.round(q.expect.rate * 100)}%</strong>（${q.expect.rate * q.expect.points}点）<br><span class="muted" style="white-space:normal">${esc(q.expect.basis)}</span>`;
+    }
     (async () => {
       const [data, links, tr] = await Promise.all([
         fetch('analysis.json', {cache: 'no-store'}).then(r => r.json()),
@@ -157,7 +162,12 @@
       document.getElementById('conditions').innerHTML = data.conditions.map(c => `<li>${esc(c)}</li>`).join('');
       document.getElementById('overview').innerHTML = data.questions.map(q => `
         <tr><td><a href="#q${q.q}">問${q.q}</a></td><td class="c">${markOf(q.result)}</td><td>${esc(q.subject)}<br><span class="muted">${esc(q.topic)}</span></td>
-        <td>${esc(q.cause)}</td><td>${esc(q.cardOnly.level)}</td><td>${esc(q.labWide.level)}</td></tr>`).join('');
+        <td>${esc(q.cause)}</td><td class="c">${expectCell(q)}</td><td>${esc(q.cardOnly.level)}</td><td>${esc(q.labWide.level)}</td></tr>`).join('');
+      const counted = data.questions.filter(q => q.expect);
+      const got = counted.reduce((n, q) => n + (q.result === '○' ? q.expect.points : 0), 0);
+      const exp = counted.reduce((n, q) => n + q.expect.rate * q.expect.points, 0);
+      const full = counted.reduce((n, q) => n + q.expect.points, 0);
+      document.getElementById('overview-total').innerHTML = counted.length ? `<strong>問${counted.map(q => q.q).join('・')}の合計</strong>：実際 ${got}点 ／ 期待値 ${exp}点（${full}点満点）<br><span class="muted">${esc(data.note_expect || '')}</span>` : '';
       document.getElementById('questions').innerHTML = data.questions.map(q => renderQuestion(q, tr && tr.questions[String(q.q)])).join('');
       document.getElementById('todo').innerHTML = data.questions.flatMap(q => q.actions.map(a => `
         <tr><td><a href="#q${q.q}">問${q.q}</a></td><td class="c"><span class="act ${a.status}">${a.status === 'done' ? '済' : 'メモ'}</span></td><td>${esc(a.kind)}</td><td>${rich(a.text)}${a.href ? ` <a href="${esc(a.href)}">→ 直した箇所を開く</a>` : ''}</td></tr>`)).join('');
