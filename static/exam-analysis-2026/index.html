@@ -44,6 +44,27 @@
     .act.done { background: #dff1e6; color: #17603f; }
     .act.memo { background: var(--amber-soft); color: var(--amber); }
     .muted { color: var(--muted); font-size: 13px; }
+    /* 読みやすさ（2026-11-09に利用者が依頼）：本文を大きく・行間を広く、要点ごとに箱で区切る */
+    .q p, .q li { font-size: 15px; line-height: 1.9; }
+    .q h3 { margin: 26px 0 10px; padding: 0 0 6px 10px; border-bottom: 1px solid var(--line); border-left: 4px solid var(--green); font-size: 16px; }
+    .lesson { margin: 14px 0 6px; padding: 12px 15px; border-radius: 12px; background: #fff7df; border: 1px solid #f0d58a; font-size: 15.5px; line-height: 1.85; font-weight: 700; color: #4a3a05; }
+    .lesson > span { display: block; margin-bottom: 2px; color: #8a6a10; font-size: 12px; font-weight: 800; letter-spacing: .04em; }
+    .points { display: grid; gap: 10px; }
+    .point { padding: 12px 15px; border: 1px solid var(--line); border-left: 4px solid #8fb9a6; border-radius: 10px; background: #fff; font-size: 15px; line-height: 1.9; }
+    .point-head { display: block; margin-bottom: 4px; color: var(--deep); font-size: 15.5px; font-weight: 800; }
+    .rt p { margin: 0; }
+    .para { font-size: 15px; line-height: 1.9; }
+    .para .level { margin-bottom: 6px; }
+    .rt p + p, .rt p + ul, .rt ul + p, .rt .callout + p, .rt p + .callout { margin-top: 8px; }
+    .rt ul { margin: 6px 0 0; padding-left: 1.3em; }
+    .rt li { margin: 2px 0; }
+    .callout { margin: 8px 0; padding: 9px 13px; border-radius: 9px; background: #f2f6fb; border: 1px solid #d6e2f0; line-height: 1.9; }
+    .callout b { color: #2d4f75; }
+    .q-index { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 6px; }
+    .q-index a { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--deep); font-weight: 800; text-decoration: none; font-size: 14px; }
+    .q-index a:hover { background: var(--green-soft); }
+    .choice-mark .ok, .choice-mark .ng { font-weight: 900; }
+    .choice-mark .ok { color: #17603f; } .choice-mark .ng { color: #b42318; }
     @media (max-width: 820px) { .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } .q { padding: 14px 14px; } }
   </style>
 </head>
@@ -103,8 +124,28 @@
       ['法理・法原則', '../legal-doctrines/'], ['判例の言い回し', '../case-phrases/'], ['演習D案（基礎法学）', '../kiso-d/'], ['記述の型を読む', '../written-patterns/'],
       ['暗記クイズ', '../tools/'], ['数字の覚え方', '../numbers/'], ['暗記と思考の仕分け', '../memorize-map/'],
     ];
+    // 本文の書き方（analysis.json）：カードと同じ装飾記法（**用語** __条件__ ==結論== !!ひっかけ!! %%だれ%% @@根拠@@）、
+    // 改行は \n、「・」で始まる行は箇条書き、「> 」で始まる行は青い枠（たとえ・くらべ）、先頭の【…】は見出し。
+    const INLINE = { '**': ['strong', 'mk-strong'], '__': ['span', 'mk-underline'], '==': ['mark', 'mk-mark'], '!!': ['span', 'mk-warn'], '%%': ['span', 'mk-key'], '@@': ['span', 'mk-quiet'] };
     function rich(text) {
+      const lines = String(text ?? '').split('\n');
+      let head = '';
+      const m = /^【([^】]+)】\s*/.exec(lines[0] || '');
+      if (m) { head = `<span class="point-head">${inline(m[1])}</span>`; lines[0] = lines[0].slice(m[0].length); if (!lines[0]) lines.shift(); }
+      const out = []; let list = null; let box = null; let para = null;
+      const flush = () => { if (list) out.push(`<ul>${list.join('')}</ul>`); if (box) out.push(`<div class="callout">${box.join('<br>')}</div>`); if (para) out.push(`<p>${para.join('<br>')}</p>`); list = box = para = null; };
+      lines.forEach(line => {
+        if (/^・/.test(line)) { if (!list) { flush(); list = []; } list.push(`<li>${inline(line.slice(1))}</li>`); }
+        else if (/^> ?/.test(line)) { if (!box) { flush(); box = []; } box.push(inline(line.replace(/^> ?/, ''))); }
+        else if (!line.trim()) { flush(); }
+        else { if (!para) { flush(); para = []; } para.push(inline(line)); }
+      });
+      flush();
+      return head + (out.length === 1 && out[0].startsWith('<p>') && !head ? out[0].slice(3, -4) : `<div class="rt">${out.join('')}</div>`);
+    }
+    function inline(text) {
       let h = esc(text);
+      h = h.replace(/(\*\*|__|==|!!|%%|@@)([^\n]+?)\1/g, (all, t, body) => `<${INLINE[t][0]} class="${INLINE[t][1]}">${body}</${INLINE[t][0]}>`);
       const used = new Set();
       h = h.replace(new RegExp(PAGES.map(p => p[0].replace(/[()（）]/g, '\\$&')).join('|'), 'g'), (m) => {
         if (used.has(m)) return m; used.add(m);
@@ -158,17 +199,18 @@
           <div><span>当日の手応え</span><strong>${esc(q.feel)}</strong></div>
           <div><span>原因</span><strong>${esc(q.cause)}</strong></div>
         </div>
+        ${q.lesson ? `<div class="lesson"><span>この問から持ち帰ること</span>${inline(q.lesson)}</div>` : ''}
         ${ocr}
-        <h3>1. なぜ間違えたか</h3><ul>${q.why.map(x => `<li>${rich(x)}</li>`).join('')}</ul>
+        <h3>1. なぜ間違えたか</h3><div class="points">${q.why.map(x => `<div class="point">${rich(x)}</div>`).join('')}</div>
         ${q.blanks ? `<h3>空欄ごとの決め手</h3><div class="table-scroll"><table class="score-table blank-table"><tbody>${q.blanks.map(b => `<tr><td>${esc(b.blank)}＝${esc(b.answer)}</td><td>${rich(b.key)}</td></tr>`).join('')}</tbody></table></div>` : ''}
-        ${q.choices ? `<h3>肢ごとの判定</h3><div class="table-scroll"><table class="score-table blank-table"><tbody>${q.choices.map(b => `<tr><td>${esc(b.no)}　${esc(b.mark)}</td><td>${rich(b.key)}</td></tr>`).join('')}</tbody></table></div>` : ''}
-        <h3>2. カードの知識だけで解けるか</h3><p><span class="level">${esc(q.cardOnly.level)}</span>${rich(q.cardOnly.text)}</p>
-        <h3>3. ラボ全体の知識で解けるか</h3><p><span class="level">${esc(q.labWide.level)}</span>${rich(q.labWide.text)}</p>
+        ${q.choices ? `<h3>肢ごとの判定</h3><div class="table-scroll"><table class="score-table blank-table"><tbody>${q.choices.map(b => `<tr><td class="choice-mark">${esc(b.no)}　${esc(b.mark).replace(/正解：○/, '正解：<span class="ok">○</span>').replace(/正解：×/, '正解：<span class="ng">×</span>')}</td><td>${rich(b.key)}</td></tr>`).join('')}</tbody></table></div>` : ''}
+        <h3>2. カードの知識だけで解けるか</h3><div class="para"><span class="level">${esc(q.cardOnly.level)}</span>${rich(q.cardOnly.text)}</div>
+        <h3>3. ラボ全体の知識で解けるか</h3><div class="para"><span class="level">${esc(q.labWide.level)}</span>${rich(q.labWide.text)}</div>
         <h3>4. 作問者の意図</h3><ul>${q.intent.map(x => `<li>${rich(x)}</li>`).join('')}</ul>
         <h3>5. 同じ問番号の過去問との比較</h3><ul>
           <li><b>直近</b>：${rich(ps.recent)}</li><li><b>傾向</b>：${rich(ps.trend)}</li>
           ${ps.related ? `<li><b>関連</b>：${rich(ps.related)}</li>` : ''}${ps.answers ? `<li><b>正解の番号</b>：${rich(ps.answers)}</li>` : ''}</ul>
-        <h3>6. 体調の影響</h3><p>${rich(q.health)}</p>
+        <h3>6. 体調の影響</h3><div class="para">${rich(q.health)}</div>
         <h3>7. 直したもの・メモ</h3><ul>${q.actions.map(a => `<li><span class="act ${a.status}">${a.status === 'done' ? '済' : 'メモ'}</span>${esc(a.kind)}：${rich(a.text)}${a.href ? ` <a href="${esc(a.href)}">→ 直した箇所を開く</a>` : ''}</li>`).join('')}</ul>
       </article>`;
     }
@@ -195,7 +237,7 @@
       const exp = counted.reduce((n, q) => n + q.expect.rate * q.expect.points, 0);
       const full = counted.reduce((n, q) => n + q.expect.points, 0);
       document.getElementById('overview-total').innerHTML = counted.length ? `<strong>問${counted.map(q => q.q).join('・')}の合計</strong>：実際 ${got}点 ／ 期待値 ${exp}点（${full}点満点）<br><span class="muted">${esc(data.note_expect || '')}</span>` : '';
-      document.getElementById('questions').innerHTML = data.questions.map(q => renderQuestion(q, tr && tr.questions[String(q.q)])).join('');
+      document.getElementById('questions').innerHTML = `<div class="section-heading"><p class="kicker">QUESTIONS</p><h2>1問ずつ</h2></div><nav class="q-index" aria-label="問へ移動">${data.questions.map(q => `<a href="#q${q.q}">問${q.q} ${markOf(q.result)}</a>`).join('')}<a href="#todo-list">作業メモ ↓</a></nav>` + data.questions.map(q => renderQuestion(q, tr && tr.questions[String(q.q)])).join('');
       // 問に結び付かない残作業（backlog）を先頭に出す。あとでやる作業は analysis.json の backlog か、問の actions に status: memo で書く。
       const backlogRows = (data.backlog || []).map(a => `
         <tr><td>全体</td><td class="c"><span class="act ${a.status}">${a.status === 'done' ? '済' : 'メモ'}</span></td><td>${esc(a.kind)}</td><td>${rich(a.text)}${a.href ? ` <a href="${esc(a.href)}">→ 開く</a>` : ''}</td></tr>`).join('');
