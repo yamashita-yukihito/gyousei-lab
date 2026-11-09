@@ -19,6 +19,8 @@
 
 ## 0. 次のMac AIへ最初に依頼する内容
 
+**残作業の一覧（2026-11-09から）は `static/exam-analysis-2026/analysis.json` の `backlog` と、各問の `actions` のうち `status: "memo"` のもの**（画面は本試験の分析ページの「作業メモ」欄で、未済のものが先頭に出る）。利用者が「あとでやる」と言った作業はここへ足し、済んだら `done` にする。セッションをまたいで忘れないための正本なので、チャットやメモリだけに残さない。
+
 現在の構成と優先順位は `ARCHITECTURE.md` と
 `docs/FUTURE_STUDY_AND_DEVELOPMENT_PROPOSALS_20260802.md` が最新である。
 `docs/SESSION_HANDOFF_20260729.md` は7月29日時点の履歴として参照する。

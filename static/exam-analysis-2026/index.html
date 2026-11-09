@@ -79,9 +79,9 @@
 
     <section class="section" id="questions"></section>
 
-    <section class="section">
+    <section class="section" id="todo-list">
       <div class="section-heading"><p class="kicker">TODO</p><h2>作業メモ（ラボの直し・カード追加の候補）</h2>
-        <p>「済」はその場で直したもの、「メモ」は後でまとめてやるものです。</p></div>
+        <p>「メモ」はあとでやる残作業で、上にまとめて出します（「全体」は問に結び付かない作業）。「済」はその場で直したものです。</p></div>
       <div class="table-scroll">
         <table class="score-table">
           <thead><tr><th>問</th><th>状態</th><th>種類</th><th>内容</th></tr></thead>
@@ -196,7 +196,12 @@
       const full = counted.reduce((n, q) => n + q.expect.points, 0);
       document.getElementById('overview-total').innerHTML = counted.length ? `<strong>問${counted.map(q => q.q).join('・')}の合計</strong>：実際 ${got}点 ／ 期待値 ${exp}点（${full}点満点）<br><span class="muted">${esc(data.note_expect || '')}</span>` : '';
       document.getElementById('questions').innerHTML = data.questions.map(q => renderQuestion(q, tr && tr.questions[String(q.q)])).join('');
-      document.getElementById('todo').innerHTML = data.questions.flatMap(q => q.actions.map(a => `
+      // 問に結び付かない残作業（backlog）を先頭に出す。あとでやる作業は analysis.json の backlog か、問の actions に status: memo で書く。
+      const backlogRows = (data.backlog || []).map(a => `
+        <tr><td>全体</td><td class="c"><span class="act ${a.status}">${a.status === 'done' ? '済' : 'メモ'}</span></td><td>${esc(a.kind)}</td><td>${rich(a.text)}${a.href ? ` <a href="${esc(a.href)}">→ 開く</a>` : ''}</td></tr>`).join('');
+      const memoRows = data.questions.flatMap(q => q.actions.filter(a => a.status !== 'done').map(a => `
+        <tr><td><a href="#q${q.q}">問${q.q}</a></td><td class="c"><span class="act ${a.status}">メモ</span></td><td>${esc(a.kind)}</td><td>${rich(a.text)}${a.href ? ` <a href="${esc(a.href)}">→ 開く</a>` : ''}</td></tr>`)).join('');
+      document.getElementById('todo').innerHTML = backlogRows + memoRows + data.questions.flatMap(q => q.actions.filter(a => a.status === 'done').map(a => `
         <tr><td><a href="#q${q.q}">問${q.q}</a></td><td class="c"><span class="act ${a.status}">${a.status === 'done' ? '済' : 'メモ'}</span></td><td>${esc(a.kind)}</td><td>${rich(a.text)}${a.href ? ` <a href="${esc(a.href)}">→ 直した箇所を開く</a>` : ''}</td></tr>`)).join('');
     })();
   </script>
