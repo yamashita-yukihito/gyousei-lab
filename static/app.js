@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "20261109-7";
+  const APP_VERSION = "20261109-8";
   const API = "api";
   const PAGE_SIZE = 250;
   const MASTERY_SCORE = 3;
@@ -1678,8 +1678,9 @@
       read("technique/word-signals.json", "json"),
       read("assets/card-hitokoto.json", "json"),
       read("simple-rules/exam-links.json", "json"),
-      read("assets/card-a-role.json", "json")
-    ]).then(([rules, hints, signals, hitokoto, examLinks, aRole]) => {
+      read("assets/card-a-role.json", "json"),
+      read("assets/related-spots.json", "json")
+    ]).then(([rules, hints, signals, hitokoto, examLinks, aRole, relatedSpots]) => {
       if (examLinks && typeof examLinks === "object") {
         pastExamLinks = examLinks;
         const panel = $("panel-study");
@@ -1694,7 +1695,7 @@
           }).observe(panel, { childList: true, subtree: true });
         }
       }
-      const next = { rules: new Map(), cards: {}, kinds: {}, words: [], hitokoto: (hitokoto && hitokoto.cards) || {}, aRole: (aRole && aRole.cards) || {} };
+      const next = { rules: new Map(), cards: {}, kinds: {}, words: [], hitokoto: (hitokoto && hitokoto.cards) || {}, aRole: (aRole && aRole.cards) || {}, relatedSpots: (relatedSpots && relatedSpots.spots) || {} };
       if (rules) next.rules = parseSimpleRules(rules);
       if (hints) {
         next.cards = hints.cards || {};
@@ -1709,7 +1710,10 @@
         });
       }
       cardHints = next;
-      if (state.studyCurrent) renderStudyHints(state.studyCurrent);
+      if (state.studyCurrent) {
+        renderStudyHints(state.studyCurrent);
+        renderStudyRelated(state.studyCurrent);
+      }
     });
   }
 
@@ -2376,8 +2380,8 @@
       // 語句だけの肢は、何を問われたのかが分からないので設問の文脈を添える
       const context = evidence.contextSummary || ref.contextSummary;
       if (context) article.appendChild(make("p", { className: "study-related-context" }, context));
-      const body = make("p");
-      body.replaceChildren(...highlightNodes(statement, item.evidenceHighlights));
+      const body = make("p", { className: "study-related-text" });
+      body.replaceChildren(...relatedStatementNodes(statement, (cardHints.relatedSpots || {})[ref.choiceId], item.evidenceHighlights));
       article.appendChild(body);
       const meta = make("footer");
       const historical = ref.historicalTruth !== undefined ? ref.historicalTruth : evidence.historicalTruth;
@@ -4789,7 +4793,34 @@
   }
 
   // ⑤の肢は原文を書き換えられないので、カード側の強調語リストで表示だけ目立たせる
-  function highlightNodes(text, terms) {
+  // ⑤の肢の文に、カードと同じ「色の意味」の色（assets/text-marks.js の規則）を付け、
+  // ×の肢は誤っている箇所の背景を赤くする（assets/related-spots.json。2026-11-09に利用者が依頼）。
+  // 色の付かない部分には、従来どおりカードの evidenceHighlights の印を付ける。
+  function relatedStatementNodes(text, spot, terms) {
+    const source = String(text === undefined || text === null ? "" : text);
+    const decorate = (part) => {
+      if (!part) return [];
+      // 根拠の語（evidenceHighlights）は「色の意味」の用語（太字）で出す。黄色の箱は結論の黄と紛れるため。
+      if (!window.TextMarks) return highlightNodes(part, terms, "strong");
+      return TextMarks.segments(part).flatMap((seg) => {
+        if (!seg.kind) return highlightNodes(seg.text, terms, "strong");
+        return [makeMarkNode(seg)];
+      });
+    };
+    const at = spot ? source.indexOf(spot) : -1;
+    if (at < 0) return decorate(source);
+    const mark = make("span", { className: "study-broken-spot", title: "この肢の誤っている箇所" });
+    mark.append(...decorate(spot));
+    return decorate(source.slice(0, at)).concat(mark, decorate(source.slice(at + spot.length)));
+  }
+
+  function makeMarkNode(seg) {
+    const tags = { strong: ["strong", "mk-strong"], underline: ["span", "mk-underline"], mark: ["mark", "mk-mark"], warn: ["span", "mk-warn"], key: ["span", "mk-key"], quiet: ["span", "mk-quiet"] };
+    const [tag, className] = tags[seg.kind] || ["span", ""];
+    return make(tag, { className }, seg.text);
+  }
+
+  function highlightNodes(text, terms, style) {
     const source = String(text === undefined || text === null ? "" : text);
     const words = (Array.isArray(terms) ? terms : []).map((term) => String(term || "")).filter((term) => term.length > 1);
     if (!source || !words.length) return [document.createTextNode(source)];
@@ -4810,7 +4841,7 @@
       });
       if (hitIndex < 0) break;
       if (hitIndex > 0) nodes.push(document.createTextNode(rest.slice(0, hitIndex)));
-      nodes.push(make("mark", { className: "mk-evidence" }, hitWord));
+      nodes.push(style === "strong" ? make("strong", { className: "mk-strong" }, hitWord) : make("mark", { className: "mk-evidence" }, hitWord));
       rest = rest.slice(hitIndex + hitWord.length);
     }
     if (rest) nodes.push(document.createTextNode(rest));

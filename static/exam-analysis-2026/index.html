@@ -7,7 +7,9 @@
   <meta name="theme-color" content="#183a34">
   <title>令和8年度 1問ずつの分析 | 行政書士 過去問ラボ</title>
   <link rel="stylesheet" href="../architecture.css?v=20260807-1">
+  <link rel="stylesheet" href="../assets/text-marks.css?v=20261101-4">
   <style>
+    .study-broken-spot { padding: 1px 2px; border-radius: 4px; background: #fbdcd8; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
     .table-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); }
     .score-table { width: 100%; border-collapse: collapse; font-size: 14px; }
     .score-table th, .score-table td { padding: 8px 11px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
@@ -31,6 +33,7 @@
     .facts strong { font-size: 15px; }
     .level { display: inline-block; margin-right: 6px; padding: 1px 8px; border-radius: 999px; background: var(--green-soft); color: var(--deep); font-weight: 800; font-size: 13px; }
     details.ocr { margin-top: 10px; padding: 10px 14px; border: 1px dashed var(--line); border-radius: 10px; background: #fbfcfb; }
+    .legend-line { margin: 6px 0 10px; color: #66736d; font-size: 12.5px; line-height: 1.9; }
     details.ocr summary { cursor: pointer; font-weight: 800; font-size: 14px; }
     .ocr .body { white-space: pre-wrap; font-size: 14px; line-height: 1.8; }
     .ocr .choices { margin: 8px 0 0; padding: 0; list-style: none; }
@@ -88,6 +91,7 @@
     </section>
   </main>
 
+  <script src="../assets/text-marks.js?v=20261101-4"></script>
   <script>
     const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
     let LINKS = {};
@@ -111,14 +115,35 @@
       h = h.replace(/\b((?:gyo|min|con|com|leg|gk)-[a-z0-9-]+-\d{3})\b/g, (m) => `<a href="../?cardIds=${m}&from=analysis#study">${m}</a>`);
       return h;
     }
+    // 書き起こしに、学習カードと同じ「色の意味」の色（text-marks.js の規則）を付ける。
+    // ×の肢は、誤っている箇所の背景を赤くする（../assets/related-spots.json。カードの⑤と同じデータ）。
+    let SPOTS = {};
+    const MK = { strong: ['strong', 'mk-strong'], underline: ['span', 'mk-underline'], mark: ['mark', 'mk-mark'], warn: ['span', 'mk-warn'], key: ['span', 'mk-key'], quiet: ['span', 'mk-quiet'] };
+    function deco(text) {
+      if (!text) return '';
+      if (!window.TextMarks) return esc(text);
+      return TextMarks.segments(text).map(p => p.kind ? `<${MK[p.kind][0]} class="${MK[p.kind][1]}">${esc(p.text)}</${MK[p.kind][0]}>` : esc(p.text)).join('');
+    }
+    function decoSpot(text, spot) {
+      const at = spot ? text.indexOf(spot) : -1;
+      if (at < 0) return deco(text);
+      return deco(text.slice(0, at)) + `<span class="study-broken-spot" title="この肢の誤っている箇所">${deco(spot)}</span>` + deco(text.slice(at + spot.length));
+    }
+    function choiceHtml(q, line) {
+      const m = /^(\S+)\s+([\s\S]*)$/.exec(line);
+      if (!m) return deco(line);
+      return `${esc(m[1])} ${decoSpot(m[2], SPOTS[`exam2026:q${q}:choice:${m[1]}`])}`;
+    }
+    const LEGEND = `<p class="legend-line">色は学習カードの「色の意味」と同じです：<span class="mk-key">だれ・立場</span> <span class="mk-underline">条件・期間</span> <strong class="mk-strong">用語・制度</strong> <mark class="mk-mark">結論</mark> <span class="mk-quiet">根拠・補足</span> <span class="study-broken-spot">誤っている箇所</span>（規則で付けているので、付いていない大事な語もあります）</p>`;
     const markOf = r => r === '○' ? '<span class="mark ok">○</span>' : '<span class="mark ng">×</span>';
 
     function renderQuestion(q, tr) {
       const ocr = tr ? `
         <details class="ocr" open><summary>問題文の書き起こし（読み取りの確認用）</summary>
-          <p>${esc(tr.stem)}</p>
-          ${tr.body ? `<div class="body">${esc(tr.body)}</div>` : ''}
-          <ul class="choices">${tr.choices.map(c => `<li>${esc(c)}</li>`).join('')}</ul>
+          ${LEGEND}
+          <p>${deco(tr.stem)}</p>
+          ${tr.body ? `<div class="body">${deco(tr.body)}</div>` : ''}
+          <ul class="choices">${tr.choices.map(c => `<li>${choiceHtml(q.q, c)}</li>`).join('')}</ul>
           <p class="hand">書き込み：${esc(tr.handwriting)}</p>
           ${tr.screenshots.map(s => `<a href="private/${esc(s)}" target="_blank"><img src="private/${esc(s)}" alt="問${q.q}の問題用紙のスクショ" loading="lazy"></a>`).join('')}
         </details>` : '<p class="muted">（書き起こしはLAN内のページでだけ表示されます）</p>';
@@ -153,11 +178,13 @@
       return `<strong>${Math.round(q.expect.rate * 100)}%</strong>（${q.expect.rate * q.expect.points}点）<br><span class="muted" style="white-space:normal">${esc(q.expect.basis)}</span>`;
     }
     (async () => {
-      const [data, links, tr] = await Promise.all([
+      const [data, links, tr, spots] = await Promise.all([
         fetch('analysis.json', {cache: 'no-store'}).then(r => r.json()),
         fetch('../simple-rules/exam-links.json').then(r => r.ok ? r.json() : {}).catch(() => ({})),
         fetch('private/transcripts.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : null).catch(() => null),
+        fetch('../assets/related-spots.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : {}).catch(() => ({})),
       ]);
+      SPOTS = (spots && spots.spots) || {};
       LINKS = links;
       document.getElementById('conditions').innerHTML = data.conditions.map(c => `<li>${esc(c)}</li>`).join('');
       document.getElementById('overview').innerHTML = data.questions.map(q => `
