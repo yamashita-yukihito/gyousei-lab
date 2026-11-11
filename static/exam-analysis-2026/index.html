@@ -264,7 +264,7 @@
       </article>`;
     }
 
-    // 原因の分類（通し演習と同じ5つ）・カードの状態・分析の深さ（analysis.json の causeType / cardState / depth）
+    // 原因の分類（通し演習と同じ5つ）・カードの状態（analysis.json の causeType / cardState）
     const CAUSES = ['知らなかった', '覚え違い', '2択まで絞って外した', '読み違い', '時間不足'];
     const CARD_STATES = ['無かった', 'あったが未着手', '解いたことがある'];
     const CARD_CLASS = {'無かった': 'card-none', 'あったが未着手': 'card-idle', '解いたことがある': 'card-done'};
@@ -275,7 +275,6 @@
       const t = [];
       if (q.causeType) t.push(`<span class="tag cause">原因：${esc(q.causeType)}</span>`);
       if (q.cardState) t.push(`<span class="tag ${CARD_CLASS[q.cardState] || ''}">カード：${esc(q.cardState)}</span>`);
-      if (q.depth) t.push(`<span class="tag">分析の深さ：${esc(q.depth)}</span>`);
       return t.length ? `<div class="tags">${t.join('')}</div>` : '';
     }
     function renderTally(data) {
