@@ -261,7 +261,6 @@
           ${ps.related ? `<li><b>関連</b>：${rich(ps.related)}</li>` : ''}${ps.answers ? `<li><b>正解の番号</b>：${rich(ps.answers)}</li>` : ''}</ul>` : ''}
         ${q.health ? `<h3>6. 体調の影響</h3><div class="para">${rich(q.health)}</div>` : ''}
         ${(q.actions || []).length ? `<h3>7. 直したもの・メモ</h3><ul>${q.actions.map(a => `<li><span class="act ${a.status}">${a.status === 'done' ? '済' : 'メモ'}</span>${esc(a.kind)}：${rich(a.text)}${a.href ? ` <a href="${esc(a.href)}">→ 直した箇所を開く</a>` : ''}</li>`).join('')}</ul>` : ''}
-        ${q.depth === '軽く' ? '<p class="muted">正解した問は「軽く」（期待値と要点だけ）で記録しています。</p>' : ''}
       </article>`;
     }
 
