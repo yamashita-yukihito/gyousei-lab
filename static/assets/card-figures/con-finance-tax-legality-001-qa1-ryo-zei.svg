@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 600" role="img" aria-labelledby="t d">
+  <title id="t">国民健康保険の「料」と「税」：憲法84条の当てはめと、制度の違い</title>
+  <desc id="d">上：判例の物差し。特別の給付の見返りとしてではなく、条件に当てはまる全員に課すお金が租税。下の左：国民健康保険料は国民健康保険法76条が根拠で、保険給付の見返りなので租税ではなく、84条は直接適用されないが、強制加入・強制徴収なので84条の趣旨が及ぶ。時効は2年、賦課決定の期間は2年。下の右：国民健康保険税は地方税法703条の4が根拠の目的税で、形式が税なので84条が直接適用される。時効は5年、賦課決定の期間は3年、不正があれば7年。いちばん下：市町村が条例でどちらか一方を選ぶ。二重には取らず、計算の仕組みもほぼ同じ。</desc>
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; fill: #1d2a26; }
+    .h { font-size: 21px; font-weight: 800; fill: #183a34; }
+    .rule { font-size: 15px; font-weight: 800; fill: #183a34; }
+    .t { font-size: 14px; }
+    .s { font-size: 13px; fill: #55635d; }
+    .col { font-size: 19px; font-weight: 800; }
+    .k { font-size: 13px; font-weight: 800; fill: #55635d; }
+    .v { font-size: 15px; font-weight: 800; fill: #183a34; }
+    .ok { font-size: 16px; font-weight: 800; fill: #1f6b45; }
+    .mid { font-size: 16px; font-weight: 800; fill: #8a5a00; }
+  </style>
+  <rect width="640" height="600" fill="#ffffff"/>
+  <text class="h" x="320" y="34" text-anchor="middle">国保の「料」と「税」：84条はどう効くか</text>
+
+  <rect x="30" y="54" width="580" height="74" rx="10" fill="#f3f6f4" stroke="#c9d6cf"/>
+  <text class="rule" x="320" y="80" text-anchor="middle">判例の物差し：84条の「租税」とは</text>
+  <text class="t" x="320" y="104" text-anchor="middle">特別の給付の見返りとして「でなく」、条件に当てはまる全員に課すお金</text>
+  <text class="s" x="320" y="122" text-anchor="middle">（最大判平成18年3月1日・旭川市国民健康保険条例事件）</text>
+
+  <rect x="30" y="148" width="280" height="340" rx="12" fill="#fff8ec" stroke="#e7cf9f"/>
+  <text class="col" x="170" y="180" text-anchor="middle" style="fill:#8a5a00">国民健康保険「料」</text>
+  <text class="k" x="50" y="214">根拠</text>
+  <text class="v" x="50" y="236">国民健康保険法76条</text>
+  <text class="k" x="50" y="268">性質</text>
+  <text class="v" x="50" y="290">保険給付の見返り → 租税ではない</text>
+  <text class="k" x="50" y="322">84条</text>
+  <text class="mid" x="50" y="346">直接適用ではなく「趣旨が及ぶ」</text>
+  <text class="s" x="50" y="368">強制加入・強制徴収で租税に似るから</text>
+  <text class="k" x="50" y="400">時効</text>
+  <text class="v" x="50" y="422">2年（国保法110条）</text>
+  <text class="k" x="50" y="454">賦課決定の期間</text>
+  <text class="v" x="50" y="476">2年（国保法110条の2）</text>
+
+  <rect x="330" y="148" width="280" height="340" rx="12" fill="#eef6f1" stroke="#b9d6c4"/>
+  <text class="col" x="470" y="180" text-anchor="middle" style="fill:#1f6b45">国民健康保険「税」</text>
+  <text class="k" x="350" y="214">根拠</text>
+  <text class="v" x="350" y="236">地方税法703条の4</text>
+  <text class="k" x="350" y="268">性質</text>
+  <text class="v" x="350" y="290">市町村の目的税 → 形式が税</text>
+  <text class="k" x="350" y="322">84条</text>
+  <text class="ok" x="350" y="346">そのまま「直接適用」</text>
+  <text class="s" x="350" y="368">見返りの性質があっても、形式が税だから</text>
+  <text class="k" x="350" y="400">時効</text>
+  <text class="v" x="350" y="422">5年（地方税法18条）</text>
+  <text class="k" x="350" y="454">賦課決定の期間</text>
+  <text class="v" x="350" y="476">3年・不正なら7年（17条の5）</text>
+
+  <rect x="30" y="508" width="580" height="72" rx="10" fill="#f3f6f4" stroke="#c9d6cf"/>
+  <text class="t" x="320" y="536" text-anchor="middle">市町村が条例でどちらか一方を選ぶ（二重には取らない）</text>
+  <text class="t" x="320" y="562" text-anchor="middle">計算の仕組みはほぼ同じ。旭川市は「料」だったので、この事件が起きた</text>
+</svg>
