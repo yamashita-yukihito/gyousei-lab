@@ -5699,6 +5699,7 @@
        "url": "https://laws.e-gov.go.jp/law/321CONSTITUTION?occasion_date=20260401"
       }
      ],
+     "cardId": "con-finance-reserve-fund-001",
      "examRefs": [
       "平成24年問5肢4",
       "平成24年問5肢2",
@@ -5759,10 +5760,10 @@
        "url": "https://laws.e-gov.go.jp/law/321CONSTITUTION?occasion_date=20260401"
       }
      ],
+     "cardId": "con-finance-reserve-fund-001",
      "examRefs": [
       "平成24年問5肢1"
-     ],
-     "skipNote": "過去問の出典は平成24年問5が最後（直近10年の出典なし）"
+     ]
     },
     {
      "id": "kenpo-d-fn-003",
