@@ -5945,11 +5945,13 @@
        "url": "https://laws.e-gov.go.jp/law/321CONSTITUTION?occasion_date=20260401"
       }
      ],
+     "cardId": "con-finance-tax-legality-001",
      "examRefs": [
       "平成22年問6肢エ",
-      "平成22年問6肢イ"
-     ],
-     "skipNote": "過去問の出典は平成22年問6が最後（直近10年の出典なし）"
+      "平成22年問6肢イ",
+      "平成28年問24肢4",
+      "令和7年問22肢4"
+     ]
     },
     {
      "id": "kenpo-d-fn-006",
@@ -6176,6 +6178,7 @@
   "2015-q4": "https://www.pro.goukakudojyo.com/worksheet2/w_mainarch.php?queID=614",
   "2015-q6": "https://www.pro.goukakudojyo.com/worksheet2/w_mainarch.php?queID=616",
   "2015-q7": "https://www.pro.goukakudojyo.com/worksheet2/w_mainarch.php?queID=617",
+  "2016-q24": "https://www.pro.goukakudojyo.com/worksheet2/w_mainnendo.php?queID=1234",
   "2016-q3": "https://www.pro.goukakudojyo.com/worksheet2/w_mainnendo.php?queID=1213",
   "2016-q5": "https://www.pro.goukakudojyo.com/worksheet2/w_mainnendo.php?queID=1215",
   "2016-q6": "https://www.pro.goukakudojyo.com/worksheet2/w_mainnendo.php?queID=1216",
@@ -6208,6 +6211,7 @@
   "2024-q4": "https://www.pro.goukakudojyo.com/worksheet2/w_mainnendo.php?queID=1694",
   "2024-q5": "https://www.pro.goukakudojyo.com/worksheet2/w_mainnendo.php?queID=1695",
   "2024-q7": "https://www.pro.goukakudojyo.com/worksheet2/w_mainnendo.php?queID=1697",
+  "2025-q22": "https://www.pro.goukakudojyo.com/worksheet2/w_mainnendo.php?queID=1772",
   "2025-q3": "https://www.pro.goukakudojyo.com/worksheet2/w_mainnendo.php?queID=1753",
   "2025-q4": "https://www.pro.goukakudojyo.com/worksheet2/w_mainnendo.php?queID=1754",
   "2025-q6": "https://www.pro.goukakudojyo.com/worksheet2/w_mainnendo.php?queID=1756",

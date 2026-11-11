@@ -87,6 +87,7 @@
   "min-security-subrogation-attachment-001": "rule",
   "min-tort-defamation-honor-001": "rule",
   "min-tort-employer-liability-recourse-001": "rule",
-  "min-tort-medical-standard-001": "rule"
+  "min-tort-medical-standard-001": "rule",
+  "con-finance-tax-legality-001": "application"
  }
 }

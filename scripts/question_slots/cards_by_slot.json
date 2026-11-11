@@ -68,7 +68,8 @@
   "con-pm-status-001",
   "con-rel-purpose-effect-001",
   "con-rel-separation-001",
-  "gyo-aps-due-process-narita-001"
+  "gyo-aps-due-process-narita-001",
+  "con-finance-tax-legality-001"
  ],
  "7": [
   "con-court-judge-discipline-001",
@@ -82,7 +83,8 @@
   "con-finance-settlement-001",
   "con-gen-respect-duty-001",
   "con-gen-rigid-constitution-001",
-  "con-gen-substantive-meaning-001"
+  "con-gen-substantive-meaning-001",
+  "con-finance-tax-legality-001"
  ],
  "8": [
   "gyo-act-defect-001",
@@ -340,7 +342,8 @@
   "gyo-local-autonomous-affairs-001",
   "gyo-local-ordinance-direct-request-001",
   "gyo-local-special-ward-001",
-  "gyo-local-statutory-entrusted-ordinance-001"
+  "gyo-local-statutory-entrusted-ordinance-001",
+  "con-finance-tax-legality-001"
  ],
  "23": [
   "gyo-local-autonomous-affairs-001",
@@ -365,7 +368,8 @@
   "gyo-local-ordinance-penalty-001",
   "gyo-local-reconsideration-001",
   "gyo-local-residents-audit-001",
-  "gyo-local-statutory-entrusted-ordinance-001"
+  "gyo-local-statutory-entrusted-ordinance-001",
+  "con-finance-tax-legality-001"
  ],
  "25": [
   "gyo-litigation-interest-after-effect-001",
