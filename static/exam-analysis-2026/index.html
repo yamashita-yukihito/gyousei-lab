@@ -67,6 +67,10 @@
     .q-index a:hover { background: var(--green-soft); }
     .choice-mark .ok, .choice-mark .ng { font-weight: 900; }
     .choice-mark .ok { color: #17603f; } .choice-mark .ng { color: #b42318; }
+    .blank-table { min-width: 0; }
+    @media (max-width: 640px) { .blank-table td:first-child { white-space: normal; width: 6.5em; } }
+    .plain-bc p { margin: 0 0 6px; } .plain-bc p:last-child { margin-bottom: 0; }
+    .plain-bc .lbl { display: inline-block; min-width: 2.2em; font-weight: 800; font-size: 12px; color: #5b6b63; }
     .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 10px; }
     .tag { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 12.5px; font-weight: 800; line-height: 1.6; background: #eef2f0; color: var(--deep); }
     .tag.cause { background: #fdeceb; color: #8a2424; }
@@ -250,6 +254,7 @@
         </div>
         ${q.lesson ? `<div class="lesson"><span>この問から持ち帰ること</span>${inline(q.lesson)}</div>` : ''}
         ${ocr}
+        ${q.plain ? `<h3>やさしく読むと</h3><p class="muted">カードのB（やさしい言い換え）とC（ひとことで）と同じ書き方。中身は元の文と同じで、誤りの肢は誤りのまま言い換えている。</p><div class="table-scroll"><table class="score-table blank-table plain-bc"><tbody><tr><td>問い</td><td><p><span class="lbl">B</span>${inline(q.plain.stem.b)}</p><p><span class="lbl">C</span>${inline(q.plain.stem.c)}</p></td></tr>${q.plain.choices.map(c => `<tr><td class="choice-mark">肢${esc(c.no)}　<span class="${c.ok ? 'ok' : 'ng'}">${c.ok ? '○' : '×'}</span></td><td><p><span class="lbl">B</span>${inline(c.b)}</p><p><span class="lbl">C</span>${inline(c.c)}</p></td></tr>`).join('')}</tbody></table></div>${q.plain.notes ? `<div class="points">${q.plain.notes.map(x => `<div class="point">${rich(x)}</div>`).join('')}</div>` : ''}` : ''}
         ${q.why ? `<h3>${q.result === '○' ? '1. どう解いたか' : '1. なぜ間違えたか'}</h3><div class="points">${q.why.map(x => `<div class="point">${rich(x)}</div>`).join('')}</div>` : ''}
         ${q.blanks ? `<h3>空欄ごとの決め手</h3><div class="table-scroll"><table class="score-table blank-table"><tbody>${q.blanks.map(b => `<tr><td>${esc(b.blank)}＝${esc(b.answer)}</td><td>${rich(b.key)}</td></tr>`).join('')}</tbody></table></div>` : ''}
         ${q.choices ? `<h3>肢ごとの判定</h3><div class="table-scroll"><table class="score-table blank-table"><tbody>${q.choices.map(b => `<tr><td class="choice-mark">${esc(b.no)}　${esc(b.mark).replace(/正解：○/, '正解：<span class="ok">○</span>').replace(/正解：×/, '正解：<span class="ng">×</span>')}</td><td>${rich(b.key)}</td></tr>`).join('')}</tbody></table></div>` : ''}
