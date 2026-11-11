@@ -118,7 +118,7 @@ CHAPTER["questions"] = [
        "国会の予算修正＝できる（増額修正も現行法は予想）",
        "国民健康保険料は、租税法律主義の対象になるか。"),
       [E("憲法86条")],
-      ["平成27年問7肢2", "令和5年問7肢2"],
+      ["平成27年問7肢2", "令和5年問7肢2"], card="con-finance-budget-amendment-001",
       hidden=["audit", "emperor", "people"]),
 
     Q("kenpo-d-fn-005", "国民健康保険料と租税法律主義", "straight",

@@ -337,6 +337,9 @@
     - 署名数の緩和 [捨て候補] :: 1/3の請求は、有権者40万人を超える部分の要件が軽くなる
   - 住民監査請求 [捨て候補] :: 住民なら1人でもできる。財務会計上の行為・怠る事実が対象。行為から原則1年以内 {gyo-local-audit-one-resident-001} {gyo-local-resident-suit-neglect-001}
   - 住民訴訟 :: 住民監査請求をした住民だけ（監査請求前置）。4類型 {gyo-local-residents-audit-001}
+- 財務
+  - 地方債 :: 許可ではなく、総務大臣か都道府県知事との協議（地方財政法5条の3）。許可が要るのは財政の悪い団体だけ {gyo-local-bond-consultation-001}
+  - 金銭債権の時効 :: 5年で消滅し、援用は要らず、放棄もできない（236条。国は会計法）。公立病院の診療費は民法 {gyo-local-money-claim-prescription-001}
 - 公の施設 @gyosei-d/local-structure
   - 利用関係 :: 正当な理由なく拒めない。不当な差別的取扱いの禁止 {gyo-local-public-facility-use-001}
   - 指定管理者 :: 条例で定め、指定には議会の議決が要る。法人その他の団体 {gyo-local-designated-manager-001}

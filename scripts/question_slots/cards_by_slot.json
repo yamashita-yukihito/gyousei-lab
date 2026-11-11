@@ -52,7 +52,10 @@
   "con-pm-status-001",
   "con-rel-purpose-effect-001",
   "con-soc-livelihood-001",
-  "con-vote-right-001"
+  "con-vote-right-001",
+  "con-finance-debt-burden-001",
+  "con-finance-budget-amendment-001",
+  "con-finance-audit-board-001"
  ],
  "6": [
   "con-vote-right-001",
@@ -69,7 +72,9 @@
   "con-rel-purpose-effect-001",
   "con-rel-separation-001",
   "gyo-aps-due-process-narita-001",
-  "con-finance-tax-legality-001"
+  "con-finance-tax-legality-001",
+  "con-finance-debt-burden-001",
+  "con-finance-budget-law-gap-001"
  ],
  "7": [
   "con-court-judge-discipline-001",
@@ -84,7 +89,11 @@
   "con-gen-respect-duty-001",
   "con-gen-rigid-constitution-001",
   "con-gen-substantive-meaning-001",
-  "con-finance-tax-legality-001"
+  "con-finance-tax-legality-001",
+  "con-finance-debt-burden-001",
+  "con-finance-budget-amendment-001",
+  "con-finance-audit-board-001",
+  "con-finance-budget-law-gap-001"
  ],
  "8": [
   "gyo-act-defect-001",
@@ -98,7 +107,9 @@
   "gyo-litigation-filing-period-001",
   "gyo-litigation-invalidity-subsidiarity-001",
   "gyo-litigation-issue-suit-001",
-  "gyo-state-comp-no-prior-cancel-001"
+  "gyo-state-comp-no-prior-cancel-001",
+  "con-finance-tax-circular-001",
+  "gyo-local-money-claim-prescription-001"
  ],
  "9": [
   "gyo-act-public-private-law-001",
@@ -117,7 +128,8 @@
   "gyo-litigation-invalidity-stay-001",
   "gyo-litigation-invalidity-subsidiarity-001",
   "gyo-litigation-issue-suit-001",
-  "gyo-litigation-review-prerequisite-001"
+  "gyo-litigation-review-prerequisite-001",
+  "gyo-local-money-claim-prescription-001"
  ],
  "10": [
   "gyo-state-comp-no-prior-cancel-001",
@@ -131,7 +143,8 @@
   "gyo-enforcement-immediate-compulsion-001",
   "gyo-enforcement-periodic-penalty-001",
   "gyo-legislation-delegation-limit-001",
-  "gyo-litigation-issue-suit-001"
+  "gyo-litigation-issue-suit-001",
+  "gyo-local-money-claim-prescription-001"
  ],
  "11": [
   "gyo-aps-guidance-definition-001",
@@ -356,7 +369,8 @@
   "gyo-local-public-facility-use-001",
   "gyo-local-reconsideration-001",
   "gyo-local-resident-suit-neglect-001",
-  "gyo-local-statutory-entrusted-ordinance-001"
+  "gyo-local-statutory-entrusted-ordinance-001",
+  "gyo-local-money-claim-prescription-001"
  ],
  "24": [
   "gyo-local-audit-one-resident-001",
@@ -369,7 +383,8 @@
   "gyo-local-reconsideration-001",
   "gyo-local-residents-audit-001",
   "gyo-local-statutory-entrusted-ordinance-001",
-  "con-finance-tax-legality-001"
+  "con-finance-tax-legality-001",
+  "gyo-local-bond-consultation-001"
  ],
  "25": [
   "gyo-litigation-interest-after-effect-001",
@@ -639,7 +654,9 @@
  ],
  "50": [
   "gk-gen-foreigner-001",
-  "gk-gen-trade-001"
+  "gk-gen-trade-001",
+  "gyo-local-bond-consultation-001",
+  "gk-finance-public-bond-types-001"
  ],
  "51": [
   "gk-gen-gender-work-001"
