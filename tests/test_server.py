@@ -3,6 +3,7 @@ from __future__ import annotations
 import copy
 import http.client
 import importlib.util
+import io
 import json
 import os
 import re
@@ -1808,6 +1809,15 @@ class CardEditTest(unittest.TestCase):
                 {"cardId": "card-1", "editable": {"crossFieldComparisons": [complete, dict(complete)]}}
             )
         self.assertIn("⑥の id が重複しています", context.exception.message)
+
+        # ⑥は素の文字列で出すので、記法を書くと記号がそのまま画面に出る（2026-11-12）。
+        for key in ("title", "explanation", "memoryCue"):
+            marked = dict(complete, **{key: "ここが__大事__です。"})
+            with self.assertRaises(server.ApiError) as context:
+                server.save_card_edit(
+                    {"cardId": "card-1", "editable": {"crossFieldComparisons": [marked]}}
+                )
+            self.assertIn(f"⑥[0] の{key}に装飾記法は使えません", context.exception.message)
         self.assertEqual(self.document, self.stored())
 
     def test_rejects_broken_learner_qa(self) -> None:
@@ -2322,3 +2332,411 @@ class MockExamResultsTest(unittest.TestCase):
                 connection.execute("UPDATE mock_exam_results SET total_score = 0")
             with self.assertRaises(sqlite3.DatabaseError):
                 connection.execute("DELETE FROM mock_exam_results")
+
+
+class PublicFailureTextTest(unittest.TestCase):
+    """生成側の失敗文をブラウザへ返すときの整形（内部パスを出さない）。"""
+
+    def test_absolute_paths_become_file_names_and_reasons_stay(self) -> None:
+        raw = (
+            "production bundle failed: カード数が 330 ではなく 328 です: "
+            "/Users/someone/.local/share/yuki-services/gyousei-lab/builds/x.json, "
+            "'/private/var/tmp/y.json' と ~/dev/z.py:12. "
+            "/opt/homebrew/etc/w.conf (and/or) /var/log/v.log"
+        )
+        text = server.public_failure_text(raw)
+        self.assertIn("カード数が 330 ではなく 328 です", text)
+        for needle in ("/Users/", "/private/", "/opt/", "/var/", "~/", "someone"):
+            self.assertNotIn(needle, text)
+        for name in ("x.json", "y.json", "z.py:12", "w.conf", "v.log"):
+            self.assertIn(name, text)
+        self.assertIn("and/or", text, "絶対パスでない斜線は触らない")
+
+    def test_length_is_capped(self) -> None:
+        text = server.public_failure_text("あ" * 5000)
+        self.assertLessEqual(len(text), server.PUBLIC_FAILURE_LIMIT)
+        self.assertTrue(text.endswith("…"))
+        self.assertEqual(server.public_failure_text("短い理由"), "短い理由")
+
+
+class RebuildFailureAndErrorLogTest(ProductionApiTest):
+    """bundle再生成の失敗文とHTTP 500が、ブラウザへは安全な形で・ログには全文で出ること。"""
+
+    def setUp(self) -> None:
+        super().setUp()
+        bundle = fixture_bundle()
+        bundle["summary"].update(
+            {
+                "explanationCardCount": 2,
+                "relatedQuestionEvidenceCount": 2,
+                "similarityPairCount": 1,
+            }
+        )
+        self.write_bundle(bundle)
+
+    def run_http(self):
+        http_server = ThreadingHTTPServer(("127.0.0.1", 0), server.ProductionHandler)
+        http_server.daemon_threads = True
+        thread = threading.Thread(target=http_server.serve_forever, daemon=True)
+        thread.start()
+
+        def stop() -> None:
+            http_server.shutdown()
+            http_server.server_close()
+            thread.join(timeout=5)
+
+        self.addCleanup(stop)
+        return http_server
+
+    def test_rebuild_failure_is_logged_in_full_but_returned_without_paths(self) -> None:
+        secret = "/Users/someone/.local/share/yuki-services/gyousei-lab/authoring/x.json"
+
+        class FakeProductionBundle:
+            @staticmethod
+            def main(argv):
+                print(
+                    f"production bundle failed: カード数が合いません: {secret}",
+                    file=sys.stderr,
+                )
+                return 1
+
+        log = io.StringIO()
+        with mock.patch.object(
+            server, "_card_edit_modules", return_value=(None, FakeProductionBundle)
+        ), mock.patch.object(sys, "stderr", log):
+            with self.assertRaises(server.ApiError) as raised:
+                server._rebuild_bundle_in_place()
+        self.assertEqual(raised.exception.status, HTTPStatus.BAD_REQUEST)
+        self.assertIn("カード数が合いません", raised.exception.message)
+        self.assertIn("x.json", raised.exception.message)
+        self.assertNotIn("/Users/", raised.exception.message)
+        self.assertNotIn("someone", raised.exception.message)
+        self.assertIn(secret, log.getvalue(), "全文はサーバーのログへ残す")
+
+    def test_500_is_logged_with_traceback_but_not_with_query_or_body(self) -> None:
+        http_server = self.run_http()
+        log = io.StringIO()
+        with mock.patch.object(sys, "stderr", log):
+            with mock.patch.object(
+                server, "overview", side_effect=RuntimeError("get-boom")
+            ):
+                status, payload = self.request(
+                    http_server, "GET", "/api/overview?search=SECRET_QUERY"
+                )
+            self.assertEqual(status, HTTPStatus.INTERNAL_SERVER_ERROR)
+            self.assertEqual(payload, {"error": "internal server error"})
+
+            origin = f"http://127.0.0.1:{http_server.server_port}"
+            with mock.patch.object(
+                server, "add_card_attempt", side_effect=RuntimeError("post-boom")
+            ):
+                status, payload = self.request(
+                    http_server,
+                    "POST",
+                    "/api/card-attempts",
+                    {"note": "SECRET_BODY"},
+                    headers={
+                        "X-Gyousei-Client": server.CLIENT_HEADER,
+                        "Origin": origin,
+                        "Cookie": "token=SECRET_COOKIE",
+                    },
+                )
+            self.assertEqual(status, HTTPStatus.INTERNAL_SERVER_ERROR)
+            self.assertEqual(payload, {"error": "internal server error"})
+        text = log.getvalue()
+        self.assertIn("GET /api/overview", text)
+        self.assertIn("get-boom", text)
+        self.assertIn("Traceback", text)
+        self.assertIn("POST /api/card-attempts", text)
+        self.assertIn("post-boom", text)
+        # 5xx のアクセスログ（標準ライブラリの1行。リクエスト行なのでクエリを含む）は
+        # 前からある挙動なので、ここで足した「unexpected error」の出力だけを見る。
+        added = "\n".join(
+            line for line in text.splitlines() if not line.rstrip().endswith('" 500 -')
+        )
+        for secret in ("SECRET_QUERY", "SECRET_BODY", "SECRET_COOKIE"):
+            self.assertNotIn(secret, added)
+
+    def test_weakness_refresh_failure_is_logged_but_attempt_still_saved(self) -> None:
+        http_server = self.run_http()
+        log = io.StringIO()
+        origin = f"http://127.0.0.1:{http_server.server_port}"
+        with mock.patch.object(sys, "stderr", log), mock.patch.object(
+            server, "refresh_weakness_latest", side_effect=RuntimeError("weak-boom")
+        ):
+            status, payload = self.request(
+                http_server,
+                "POST",
+                "/api/card-attempts",
+                self.card_attempt_payload(),
+                headers={"X-Gyousei-Client": server.CLIENT_HEADER, "Origin": origin},
+            )
+        self.assertEqual(status, HTTPStatus.CREATED)
+        self.assertTrue(payload["saved"])
+        self.assertFalse(payload["learningAnalysisUpdated"])
+        self.assertIn("weak-boom", log.getvalue())
+
+
+class StudyQueueResponseTest(unittest.TestCase):
+    """`study_queue_response` と `rating_preview_response` を、サーバーのコードごと直接呼ぶ。
+
+    `StudyFrequencyFilterTest` のように絞り込みをテストの中で書き直さず、
+    一時DB・一時bundleに対してサーバーの関数を呼んで今の挙動を固定する。
+    期日の来た復習は、過去の `created_at_server` を持つ行を一時DBへ直接入れて作る
+    （キューは「いま」を基準にするため）。
+    """
+
+    NEW_LIMIT_CARDS = 7
+
+    def setUp(self) -> None:
+        try:
+            import fsrs  # noqa: F401
+        except ImportError:  # pragma: no cover - 環境依存
+            raise unittest.SkipTest("fsrs が入っていない環境ではキューを検証しない")
+        if str(SERVICE_ROOT) not in sys.path:
+            sys.path.insert(0, str(SERVICE_ROOT))
+        self.temp_directory = tempfile.TemporaryDirectory()
+        self.root = Path(self.temp_directory.name)
+        self.bundle_path = self.root / "bundle.json"
+        self.database_path = self.root / "state" / "production.sqlite3"
+        self.original_database_path = server.DB_PATH
+        self.original_catalog = server.CATALOG
+        server.DB_PATH = self.database_path
+        server.CATALOG = server.BundleCatalog(self.bundle_path)
+        self.write_cards(self.default_cards())
+        server.init_database()
+
+    def tearDown(self) -> None:
+        server.DB_PATH = self.original_database_path
+        server.CATALOG = self.original_catalog
+        self.temp_directory.cleanup()
+
+    @staticmethod
+    def make_card(card_id: str, subject: str, topic: str, **extra) -> dict:
+        card = {
+            "id": card_id,
+            "questionId": "q-regular",
+            "subjectId": subject,
+            "category": "行政法" if subject == "administrative-law" else "民法",
+            "topic": topic,
+            "subtopic": f"{card_id}の小論点",
+            "variants": {
+                "a": f"{card_id}の命題。",
+                "b": "やさしい言い換えです。",
+                "c": "要約",
+            },
+            "correct": True,
+            "relatedPastQuestions": [],
+            "learningType": "memorize",
+            "frequency": {"label": "頻出"},
+        }
+        card.update(extra)
+        return card
+
+    def default_cards(self) -> list[dict]:
+        return [
+            self.make_card("civ-1", "civil-law", "代理"),
+            self.make_card("civ-2", "civil-law", "代理"),
+            self.make_card("civ-3", "civil-law", "時効"),
+            self.make_card("adm-1", "administrative-law", "行政手続法"),
+            self.make_card("adm-2", "administrative-law", "行政手続法"),
+            self.make_card("adm-3", "administrative-law", "行政不服審査法"),
+            self.make_card(
+                "adm-4",
+                "administrative-law",
+                "行政不服審査法",
+                variants={
+                    "a": "ZzzUniqueWord を含む命題。",
+                    "b": "やさしい言い換えです。",
+                    "c": "要約",
+                },
+            ),
+        ]
+
+    def write_cards(self, cards: list[dict]) -> None:
+        bundle = fixture_bundle()
+        bundle["explanationCards"] = cards
+        bundle["studyDecks"] = [
+            {
+                "id": "deck-1",
+                "title": "確認用deck",
+                "lawAsOf": "2026-04-01",
+                "cardIds": [card["id"] for card in cards],
+            }
+        ]
+        self.bundle_path.write_text(json.dumps(bundle, ensure_ascii=False), encoding="utf-8")
+        stat = self.bundle_path.stat()
+        os.utime(self.bundle_path, ns=(stat.st_atime_ns, stat.st_mtime_ns + 1_000_000))
+
+    @staticmethod
+    def past(days: float) -> str:
+        from datetime import datetime, timedelta, timezone
+
+        moment = datetime.now(timezone.utc) - timedelta(days=days)
+        return moment.isoformat(timespec="milliseconds").replace("+00:00", "Z")
+
+    def insert_attempt(self, card_id: str, correct: bool, days_ago: float) -> str:
+        when = self.past(days_ago)
+        event_id = f"attempt-{card_id}-{days_ago}-{int(correct)}"
+        with server.connect() as connection:
+            connection.execute(
+                """
+                INSERT INTO card_attempts (
+                    event_id, session_id, study_deck_id, card_id, answer_revision,
+                    selected_answer, correct_answer, is_correct, mode,
+                    answered_at_client, payload_digest, created_at_server
+                ) VALUES (?,?,?,?,?,?,?,?,?,?,?,?)
+                """,
+                (
+                    event_id, "session-q", "deck-1", card_id, "rev", 1, 1,
+                    int(correct), "review", when, "digest", when,
+                ),
+            )
+        return event_id
+
+    def insert_certain(self, card_id: str, days_ago: float = 0.5) -> None:
+        when = self.past(days_ago)
+        with server.connect() as connection:
+            connection.execute(
+                """
+                INSERT INTO card_marks (
+                    event_id, session_id, study_deck_id, card_id, action, scope,
+                    marked_at_client, payload_digest, created_at_server
+                ) VALUES (?,?,?,?,?,?,?,?,?)
+                """,
+                (f"mark-{card_id}", "session-q", "deck-1", card_id, "certain",
+                 "card", when, "digest", when),
+            )
+
+    @staticmethod
+    def query(**values: str) -> dict[str, list[str]]:
+        return {key: [value] for key, value in values.items()}
+
+    def test_new_limit_caps_never_seen_cards(self) -> None:
+        capped = server.study_queue_response(self.query(newLimit="2"))
+        self.assertEqual(capped["counts"]["new"], self.NEW_LIMIT_CARDS)
+        self.assertEqual(capped["counts"]["selectedNew"], 2)
+        self.assertEqual(len(capped["cardIds"]), 2)
+        self.assertEqual(capped["newLimit"], 2)
+        self.assertEqual(len(capped["cards"]), 2, "画面用のカード本体も同数を返す")
+
+        default = server.study_queue_response({})
+        self.assertEqual(default["newLimit"], 6, "既定の新規上限は6")
+        self.assertEqual(default["counts"]["selectedNew"], 6)
+
+        review_only = server.study_queue_response(self.query(newLimit="0"))
+        self.assertEqual(review_only["cardIds"], [])
+
+    def test_new_cards_come_out_subject_by_subject_in_the_fixed_order(self) -> None:
+        result = server.study_queue_response(self.query(newLimit="7"))
+        self.assertEqual(
+            result["cardIds"],
+            ["civ-1", "civ-2", "civ-3", "adm-1", "adm-2", "adm-3", "adm-4"],
+            "民法→行政法の順で、科目の中はカードの並びのまま",
+        )
+
+    def test_every_due_review_is_returned_and_comes_before_new_cards(self) -> None:
+        for card_id in ("adm-3", "civ-2", "adm-1"):
+            self.insert_attempt(card_id, correct=False, days_ago=30)
+        result = server.study_queue_response(self.query(newLimit="0"))
+        self.assertEqual(result["counts"]["due"], 3)
+        self.assertEqual(set(result["cardIds"]), {"adm-3", "civ-2", "adm-1"})
+        self.assertEqual({item["state"] for item in result["items"]}, {"review"})
+        self.assertTrue(all(item["dueNow"] for item in result["items"]))
+
+        mixed = server.study_queue_response(self.query(newLimit="1"))
+        self.assertEqual(mixed["counts"]["selectedDue"], 3)
+        self.assertEqual(mixed["counts"]["selectedNew"], 1)
+        self.assertEqual(set(mixed["cardIds"][:3]), {"adm-3", "civ-2", "adm-1"})
+        self.assertEqual(mixed["items"][3]["state"], "new")
+
+    def test_due_reviews_are_ordered_oldest_due_first(self) -> None:
+        self.insert_attempt("adm-1", correct=False, days_ago=10)
+        self.insert_attempt("civ-1", correct=False, days_ago=40)
+        self.insert_attempt("adm-2", correct=False, days_ago=20)
+        result = server.study_queue_response(self.query(newLimit="0"))
+        self.assertEqual(result["cardIds"], ["civ-1", "adm-2", "adm-1"])
+
+    def test_filters_by_subject_topic_and_search_run_in_the_server(self) -> None:
+        civil = server.study_queue_response(self.query(subjectId="civil-law", newLimit="20"))
+        self.assertEqual(civil["counts"]["eligible"], 3)
+        self.assertEqual(set(civil["cardIds"]), {"civ-1", "civ-2", "civ-3"})
+
+        topic = server.study_queue_response(
+            self.query(subjectId="administrative-law", topic="行政不服審査法", newLimit="20")
+        )
+        self.assertEqual(set(topic["cardIds"]), {"adm-3", "adm-4"})
+
+        # 大文字小文字・全角も画面と同じ正規化で当たる（StudySearchParityTest と対）。
+        for word in ("zzzuniqueword", "ＺＺＺＵＮＩＱＵＥＷＯＲＤ", "ZzzUnique Word"):
+            found = server.study_queue_response(self.query(search=word, newLimit="20"))
+            self.assertEqual(found["cardIds"], ["adm-4"], word)
+        nothing = server.study_queue_response(self.query(search="存在しない語", newLimit="20"))
+        self.assertEqual(nothing["cardIds"], [])
+        self.assertEqual(nothing["counts"]["eligible"], 0)
+
+    def test_filters_do_not_spend_the_slots_on_other_subjects(self) -> None:
+        # 行政法で絞ったとき、民法の期日ぎれがキューへ入らない。
+        self.insert_attempt("civ-1", correct=False, days_ago=30)
+        result = server.study_queue_response(
+            self.query(subjectId="administrative-law", newLimit="0")
+        )
+        self.assertEqual(result["cardIds"], [])
+
+    def test_certain_cards_are_left_out_even_when_due(self) -> None:
+        self.insert_attempt("adm-1", correct=False, days_ago=30)
+        self.insert_attempt("adm-2", correct=False, days_ago=30)
+        self.insert_certain("adm-1")
+        result = server.study_queue_response(self.query(newLimit="20"))
+        self.assertNotIn("adm-1", result["cardIds"])
+        self.assertIn("adm-2", result["cardIds"])
+        self.assertEqual(result["counts"]["certain"], 1)
+        # 履歴は消えていない（外れるだけ）。
+        with server.connect() as connection:
+            rows = connection.execute(
+                "SELECT COUNT(*) FROM card_attempts WHERE card_id = 'adm-1'"
+            ).fetchone()[0]
+        self.assertEqual(rows, 1)
+
+    def test_a_card_without_learning_type_stops_the_queue_with_409(self) -> None:
+        cards = self.default_cards()
+        del cards[0]["learningType"]
+        self.write_cards(cards)
+        for query in ({}, self.query(learningType="memorize"), self.query(subjectId="administrative-law")):
+            with self.assertRaises(server.ApiError) as raised:
+                server.study_queue_response(query)
+            self.assertEqual(raised.exception.status, HTTPStatus.CONFLICT)
+            self.assertIn("civ-1", raised.exception.message)
+
+    def test_bad_parameters_are_rejected(self) -> None:
+        for bad in (
+            self.query(newLimit="-1"),
+            self.query(limit="0"),
+            self.query(limit="201"),
+            self.query(limit="abc"),
+            self.query(learningType="other"),
+            self.query(minFrequency="なし"),
+            self.query(desiredRetention="0.5"),
+        ):
+            with self.assertRaises(server.ApiError) as raised:
+                server.study_queue_response(bad)
+            self.assertEqual(raised.exception.status, HTTPStatus.BAD_REQUEST, bad)
+
+    def test_rating_preview_returns_the_four_ratings(self) -> None:
+        result = server.rating_preview_response(self.query(cardId="adm-1"))
+        self.assertEqual(result["cardId"], "adm-1")
+        self.assertEqual(set(result["intervals"]), {"again", "hard", "good", "easy"})
+        for label, text in result["intervals"].items():
+            self.assertTrue(text and isinstance(text, str), label)
+        # 複習済みのカードでも4評価が返り、わからなかったがいちばん短い。
+        self.insert_attempt("adm-2", correct=True, days_ago=3)
+        reviewed = server.rating_preview_response(self.query(cardId="adm-2"))
+        self.assertEqual(set(reviewed["intervals"]), {"again", "hard", "good", "easy"})
+
+    def test_rating_preview_validates_the_card(self) -> None:
+        with self.assertRaises(server.ApiError) as missing:
+            server.rating_preview_response({})
+        self.assertEqual(missing.exception.status, HTTPStatus.BAD_REQUEST)
+        with self.assertRaises(server.ApiError) as unknown:
+            server.rating_preview_response(self.query(cardId="no-such-card"))
+        self.assertEqual(unknown.exception.status, HTTPStatus.NOT_FOUND)

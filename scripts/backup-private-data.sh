@@ -160,11 +160,20 @@ log "復元不能なデータを集める"
 # curation:  頻出度監査と類似候補の判断。人の判断が入っている。
 # all_subjects: 合格道場からの取得結果。再取得は可能だが、提供が終われば戻せない。
 # builds/ と backups/ は正本と SQLite から作り直せるので入れない。
+# 2026-11-12に足したもの（3か月のあいだに増えた、手で確かめた・作り直せないデータ）：
+# exam-2026: 令和8年度の本試験（問題用紙の写真・書き起こし・自分の解答）。撮り直せない。
+# exam_practice: 本試験形式の練習の選定と検証（verify_*.json）。
+# question_slots / finance_cards / archive_frequency: 過去問20年の調査結果。
 for path in \
     "authoring/canonical" \
     "authoring/curation" \
     "authoring/all_subjects" \
     "authoring/incoming" \
+    "authoring/exam_practice" \
+    "authoring/question_slots" \
+    "authoring/finance_cards" \
+    "authoring/archive_frequency" \
+    "exam-2026" \
     "analytics"
 do
     if [ -e "$RUNTIME/$path" ]; then

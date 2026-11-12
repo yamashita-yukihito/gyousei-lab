@@ -110,5 +110,21 @@ if (!checks.every(Boolean)) process.exit(1);
         )
 
 
+    def test_past_exam_pending_sync_quarantines_4xx_instead_of_blocking(self) -> None:
+        source = (ROOT / "static" / "app.js").read_text(encoding="utf-8")
+        start = source.index("  async function syncPendingAttempts()")
+        end = source.index("  function quarantinePendingAttempt", start)
+        sync = source[start:end]
+
+        # 4xx（408・429を除く）は隔離して次の1件へ進み、通信断・5xx は break で次回に回す。
+        self.assertIn("isPermanentCardAttemptError(error)", sync)
+        self.assertIn("quarantinePendingAttempt(payload", sync)
+        self.assertLess(sync.index("continue;"), sync.index("break;"))
+        self.assertIn("break;", sync)
+        self.assertIn('const PENDING_FAILED_PREFIX = "gyousei_production_pending_failed_v1:"', source)
+        # 古い保留を黙って捨てる切り詰めをしない。
+        self.assertNotIn(".slice(-100)", source[source.index("  function loadPendingAttempts()"):source.index("  function queuePendingAttempt")])
+
+
 if __name__ == "__main__":
     unittest.main()

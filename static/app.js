@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "20261109-8";
+  const APP_VERSION = "20261112-1";
   const API = "api";
   const PAGE_SIZE = 250;
   const MASTERY_SCORE = 3;
@@ -10,6 +10,7 @@
   const PENDING_ATTEMPTS_KEY = "gyousei_production_pending_attempts_v1";
   const CARD_PENDING_PREFIX = "gyousei_production_card_pending_v1:";
   const CARD_FAILED_PREFIX = "gyousei_production_card_failed_v1:";
+  const PENDING_FAILED_PREFIX = "gyousei_production_pending_failed_v1:";
 
   const state = {
     // 「今日の学習」（py-fsrs）。期日はサーバー側で毎回導出するので端末には持たない。
@@ -4459,7 +4460,8 @@
   function loadPendingAttempts() {
     try {
       const parsed = JSON.parse(localStorage.getItem(PENDING_ATTEMPTS_KEY) || "[]");
-      return Array.isArray(parsed) ? parsed.filter((item) => item && typeof item.eventId === "string").slice(-100) : [];
+      // 古い保留を黙って捨てない（容量超過は persistPendingAttempts の try/catch が拾う）。
+      return Array.isArray(parsed) ? parsed.filter((item) => item && typeof item.eventId === "string") : [];
     } catch (_) {
       return [];
     }
@@ -4467,9 +4469,10 @@
 
   function persistPendingAttempts() {
     try {
-      localStorage.setItem(PENDING_ATTEMPTS_KEY, JSON.stringify(state.pendingAttempts.slice(-100)));
+      localStorage.setItem(PENDING_ATTEMPTS_KEY, JSON.stringify(state.pendingAttempts));
       return true;
-    } catch (_) {
+    } catch (error) {
+      console.warn("保留中の回答履歴を端末に保存できませんでした（容量超過の可能性）", error);
       return false;
     }
   }
@@ -4493,10 +4496,43 @@
         removePendingAttempt(payload.eventId);
         if (response.overall || response.byQuestion) state.progress = normalizeProgress(response);
       } catch (error) {
+        // 送っても二度と通らない4xx（408・429を除く）は、その1件だけ隔離して先へ進む。
+        // 通信断・5xx・タイムアウトは、学習カード側と同じく次回に再送する。
+        if (isPermanentCardAttemptError(error)) {
+          if (quarantinePendingAttempt(payload, "API " + error.status)) {
+            console.warn("送れない回答履歴を端末内の要確認データへ移しました（隔離 " + countPendingFailedAttempts() + "件）", error);
+          } else {
+            console.warn("送れない回答履歴を隔離できなかったため、保留のまま残します", error);
+          }
+          continue;
+        }
         console.warn("保留中の回答履歴は次回再送します", error);
         break;
       }
     }
+  }
+
+  function quarantinePendingAttempt(payload, reason) {
+    try {
+      localStorage.setItem(PENDING_FAILED_PREFIX + payload.eventId, JSON.stringify({
+        failedAt: new Date().toISOString(), reason, attempt: payload
+      }));
+    } catch (_) {
+      return false;
+    }
+    removePendingAttempt(payload.eventId);
+    return true;
+  }
+
+  function countPendingFailedAttempts() {
+    try {
+      let count = 0;
+      for (let index = 0; index < localStorage.length; index += 1) {
+        const key = localStorage.key(index);
+        if (key && key.startsWith(PENDING_FAILED_PREFIX)) count += 1;
+      }
+      return count;
+    } catch (_) { return 0; }
   }
 
   function normalizeProgress(raw) {

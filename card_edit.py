@@ -242,6 +242,11 @@ def validate_card(
         for key in ("id", "comparedCategory", "comparedTopic", "title", "explanation", "memoryCue"):
             if not isinstance(comparison.get(key), str) or not comparison[key].strip():
                 problems.append(f"{card_id}: ⑥[{index}] に {key} が必要です")
+        # ⑥も⑦と同じく素の文字列で表示する（画面は textContent で出す）。記法を書くと
+        # `__` や `@@` がそのまま画面に出る（2026-11-12に2枚で見つかったので検査を足した）。
+        for key in ("title", "explanation", "memoryCue"):
+            if MARKUP.search(str(comparison.get(key) or "")):
+                problems.append(f"{card_id}: ⑥[{index}] の{key}に装飾記法は使えません")
         if isinstance(comparison.get("id"), str):
             comparison_ids.append(comparison["id"])
         target = comparison.get("relatedCardId")

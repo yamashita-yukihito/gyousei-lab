@@ -11,7 +11,9 @@ import os
 import re
 import unicodedata
 import sqlite3
+import sys
 import threading
+import traceback
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from http import HTTPStatus
@@ -835,6 +837,35 @@ def _card_edit_modules():
     return card_edit, production_bundle
 
 
+PUBLIC_FAILURE_LIMIT = 600
+_INTERNAL_PATH = re.compile(
+    r"(?<![\w/.])(?:~|/(?:Users|private|opt|var|tmp|Library|home|usr|etc|Volumes|"
+    r"System|Applications|Network|cores))(?:/[^\s'\"`<>()\[\]{},;]*)+"
+)
+
+
+def public_failure_text(text: str, limit: int = PUBLIC_FAILURE_LIMIT) -> str:
+    """生成側などの失敗文をブラウザへ返せる形にする。
+
+    絶対パス（/Users/…、/private/…、~/… など）はファイル名だけに置き換え、
+    長さに上限を付ける。理由（件数不一致など）は画面で読めるまま残す。
+    """
+
+    def _basename(match: re.Match) -> str:
+        found = match.group(0)
+        trailing = ""
+        while found and found[-1] in ".:":
+            trailing = found[-1] + trailing
+            found = found[:-1]
+        name = found.rstrip("/").rsplit("/", 1)[-1]
+        return (name if name and name != "~" else "(path)") + trailing
+
+    cleaned = _INTERNAL_PATH.sub(_basename, text).strip()
+    if len(cleaned) > limit:
+        cleaned = cleaned[: limit - 1].rstrip() + "…"
+    return cleaned
+
+
 def _rebuild_bundle_in_place() -> str:
     """正本から bundle を作り直し、稼働中のものと差し替えて revision を返す。"""
     import io
@@ -863,9 +894,12 @@ def _rebuild_bundle_in_place() -> str:
     with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(stderr):
         code = production_bundle.main(argv)
     if code != 0:
+        full = stderr.getvalue().strip() or "unknown"
+        # 全文は内部パスを含みうるので、サーバーのログ（標準エラー）にだけ残す。
+        print("bundle rebuild failed: " + full, file=sys.stderr, flush=True)
         raise ApiError(
             HTTPStatus.BAD_REQUEST,
-            "bundle rebuild failed: " + (stderr.getvalue().strip() or "unknown"),
+            "bundle rebuild failed: " + public_failure_text(full),
         )
     released = production_bundle.data_root() / "builds" / "releases" / "gyousei-production.json"
     staging = BUNDLE_PATH.with_name(".gyousei-production.install.json")
@@ -3485,6 +3519,23 @@ class ProductionHandler(BaseHTTPRequestHandler):
     server_version = "GyouseiProduction/1"
     protocol_version = "HTTP/1.1"
 
+    def log_unexpected_error(self, method: str) -> None:
+        """500の原因をサーバーログ（標準エラー）へ残す。
+
+        出すのはメソッド・パス（クエリは含めない）・トレースバックだけ。
+        リクエスト本文、ヘッダ、Cookie は出さない。
+        """
+        try:
+            path = urlsplit(self.path).path
+            print(
+                f"[{self.log_date_time_string()}] unexpected error: {method} {path}\n"
+                + traceback.format_exc().rstrip(),
+                file=sys.stderr,
+                flush=True,
+            )
+        except Exception:
+            pass
+
     def do_GET(self) -> None:
         try:
             parsed = urlsplit(self.path)
@@ -3632,6 +3683,7 @@ class ProductionHandler(BaseHTTPRequestHandler):
         except ApiError as error:
             self.send_json({"error": error.message}, error.status)
         except Exception:
+            self.log_unexpected_error("GET")
             self.send_json(
                 {"error": "internal server error"},
                 HTTPStatus.INTERNAL_SERVER_ERROR,
@@ -3653,6 +3705,8 @@ class ProductionHandler(BaseHTTPRequestHandler):
                         refresh_weakness_latest(snapshot, deck)
                         analysis_updated = True
                     except Exception:
+                        # 応答は変えず（保存は成功扱い）、原因だけログへ残す。
+                        self.log_unexpected_error("POST (refresh_weakness_latest)")
                         analysis_updated = False
                 self.send_json(
                     {
@@ -3723,6 +3777,7 @@ class ProductionHandler(BaseHTTPRequestHandler):
             self.close_connection = True
             self.send_json({"error": "invalid JSON"}, HTTPStatus.BAD_REQUEST)
         except Exception:
+            self.log_unexpected_error("POST")
             self.close_connection = True
             self.send_json(
                 {"error": "internal server error"},
