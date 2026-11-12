@@ -980,7 +980,7 @@
     {
       "status": "memo",
       "kind": "バックアップ（定期実行）",
-      "text": "30分ごとの定期実行（launchd の com.yuki.gyousei-lab-backup）は止まったまま。共有フォルダがつながっていても、定期実行からの書き込みだけが「Operation not permitted」で失敗している（ログに約1,800回。ターミナルから手で流すと書ける）。macOSのプライバシー設定で、裏で動く bash がネットワークの共有へ書けないのが原因とみている（推測。未確認）。直すまでは、月に1回くらい手で bash scripts/backup-private-data.sh を流す。"
+      "text": "30分ごとの定期実行（launchd の com.yuki.gyousei-lab-backup）は止まったまま。共有フォルダがつながっていても、定期実行からの書き込みだけが「Operation not permitted」で失敗している（ログに約1,800回。ターミナルから手で流すと書ける）。macOSのプライバシー設定で、裏で動く bash がネットワークの共有へ書けないのが原因とみている（推測。未確認）。直すまでは、月に1回くらい手で bash scripts/backup-private-data.sh を流す。 2026-11-12に利用者が「後日修正する」と決めた。直すときは、システム設定の「プライバシーとセキュリティ」で /bin/bash にネットワークボリューム（またはフルディスクアクセス）を許可して、定期実行から書けるかを確かめるところから。"
     },
     {
       "status": "memo",
@@ -1012,7 +1012,7 @@
     {
       "status": "memo",
       "kind": "調査で見つかった小さな残り",
-      "text": "(1) 問番号ごとの出題傾向の cards_by_slot.json に、後から足したカード10枚が入っていない（手書きの一覧で、作るスクリプトが無い）。(2) con-court-judge-discipline-001 は⑤に役割（物差し／当てはめ）があるのに、問題文（A）の印が無い。(3) 暗記クイズへの入口を出すカード（MEMORIZE_ONLY_CARD_IDS）の候補：gyo-legislation-circular-nature-001、gyo-litigation-nonaction-period-001。(4) クラウド点検（docs/CLOUD_AUDIT_PROGRESS.md）は行政法80枚目まで。81枚目以降と T3〜T7 が未着手。(5) カードを画面から直したとき、補助のファイル（card-hints の赤い箇所など）とのずれを保存時に確かめる仕組みが無い（テストを流せば分かる）。カード追加の漏れを表で出すスクリプトの案もある。(6) 弱点分析（苦手・要観察）は「リセット」を見ていないので、リセット前の誤答で苦手に残る可能性がある。そう数えるのが望みかどうかを決める。(7) nginx の実際の設定が、正本（deploy/macos/nginx）より新しい（別サービス /services/files/ の部分）。(8) 実行時データに手動の退避（gyousei-production.pre-*.json）が53本・312MBたまっている。調査の報告は非公開編集データの project_review_20261112/ にある。"
+      "text": "(1) 問番号ごとの出題傾向の cards_by_slot.json に、後から足したカード10枚が入っていない（手書きの一覧で、作るスクリプトが無い）。(2) con-court-judge-discipline-001 は⑤に役割（物差し／当てはめ）があるのに、問題文（A）の印が無い。(3) 暗記クイズへの入口を出すカード（MEMORIZE_ONLY_CARD_IDS）の候補：gyo-legislation-circular-nature-001、gyo-litigation-nonaction-period-001。(4) クラウド点検（docs/CLOUD_AUDIT_PROGRESS.md）は行政法80枚目まで。81枚目以降と T3〜T7 が未着手。(5) カードを画面から直したとき、補助のファイル（card-hints の赤い箇所など）とのずれを保存時に確かめる仕組みが無い（テストを流せば分かる）。カード追加の漏れを表で出すスクリプトの案もある。(6) nginx の実際の設定が、正本（deploy/macos/nginx）より新しい（別サービス /services/files/ の部分）。(7) 実行時データに手動の退避（gyousei-production.pre-*.json）が53本・312MBたまっている。調査の報告は非公開編集データの project_review_20261112/ にある。"
     }
   ]
 }

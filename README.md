@@ -9,6 +9,7 @@
 ## AI向けドキュメント
 
 - `AGENTS.md`: 毎回守る作業ルールの正本
+- `docs/rules/`: 機能別の決まり（AGENTS.md から分けた正本。触る機能のファイルだけ読む。一覧は AGENTS.md §5 の表）
 - `CLAUDE.md`: `AGENTS.md`へのシンボリックリンク
 - `ARCHITECTURE.md`: AI向けの全体構成・データフロー・3か月ロードマップ
 - `HANDOFF.md`: VPS版からの経緯、現行仕様、問題追加ルール、既知の課題

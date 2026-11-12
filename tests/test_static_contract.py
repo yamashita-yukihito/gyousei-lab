@@ -125,6 +125,59 @@ if (!checks.every(Boolean)) process.exit(1);
         # 古い保留を黙って捨てる切り詰めをしない。
         self.assertNotIn(".slice(-100)", source[source.index("  function loadPendingAttempts()"):source.index("  function queuePendingAttempt")])
 
+    def test_past_exam_pending_sync_behaviour_in_node(self) -> None:
+        """実際に動かして確かめる：4xx の1件は隔離して後ろを送り、通信断はそこで止めて残す。"""
+        source = (ROOT / "static" / "app.js").read_text(encoding="utf-8")
+        start = source.index("  function loadPendingAttempts()")
+        end = source.index("  function normalizeProgress(raw)", start)
+        helpers = source[start:end]
+        start = source.index("  function isPermanentCardAttemptError(error)")
+        permanent = source[start:source.index("\n  }\n", start) + 5]
+        script = f"""
+const store = new Map();
+const localStorage = {{
+  getItem: (k) => (store.has(k) ? store.get(k) : null),
+  setItem: (k, v) => {{ store.set(k, String(v)); }},
+  removeItem: (k) => {{ store.delete(k); }},
+  key: (i) => [...store.keys()][i] ?? null,
+  get length() {{ return store.size; }},
+}};
+const navigator = {{ onLine: true }};
+const API = "api";
+const PENDING_ATTEMPTS_KEY = "pending";
+const PENDING_FAILED_PREFIX = "failed:";
+const console = {{ warn() {{}} }};
+const normalizeProgress = (raw) => raw;
+const sent = [];
+async function postJson(url, payload) {{
+  if (payload.eventId === "e2") {{ const e = new Error("conflict"); e.status = 409; throw e; }}
+  if (payload.eventId === "e4") throw new TypeError("network down");
+  sent.push(payload.eventId);
+  return {{}};
+}}
+const state = {{ pendingAttempts: ["e1", "e2", "e3", "e4", "e5"].map((eventId) => ({{ eventId }})), progress: null }};
+{permanent}
+{helpers}
+(async () => {{
+  await syncPendingAttempts();
+  const left = state.pendingAttempts.map((item) => item.eventId).join(",");
+  const stored = JSON.parse(localStorage.getItem("pending")).map((item) => item.eventId).join(",");
+  const quarantined = JSON.parse(localStorage.getItem("failed:e2") || "null");
+  const ok = sent.join(",") === "e1,e3"
+    && left === "e4,e5" && stored === "e4,e5"
+    && quarantined && quarantined.attempt.eventId === "e2" && quarantined.reason === "API 409"
+    && countPendingFailedAttempts() === 1;
+  if (!ok) {{ process.stderr.write(JSON.stringify({{ sent, left, stored, quarantined }})); process.exit(1); }}
+}})();
+"""
+        completed = subprocess.run(
+            ["/opt/homebrew/bin/node", "-e", script],
+            check=False,
+            capture_output=True,
+            text=True,
+        )
+        self.assertEqual(completed.returncode, 0, completed.stderr)
+
 
 if __name__ == "__main__":
     unittest.main()
