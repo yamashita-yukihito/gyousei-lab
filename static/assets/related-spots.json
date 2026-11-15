@@ -206,6 +206,7 @@
   "goukakudojyo:1339:choice:3": "物権変動の対抗要件に関する民法の規定の適用はない",
   "goukakudojyo_archive:320:choice:3": "民法が定める双方代理の禁止の規定の適用または類推適用はない",
   "goukakudojyo_archive:320:choice:4": "民法の対抗要件の規定は適用されず",
-  "goukakudojyo_archive:140:choice:4": "原則として公法関係と解されるので、法令に特別の定めがない限り、民法の規定は適用されない"
+  "goukakudojyo_archive:140:choice:4": "原則として公法関係と解されるので、法令に特別の定めがない限り、民法の規定は適用されない",
+  "goukakudojyo_archive:320:choice:1": "民法の対抗要件の規定が適用されるので"
  }
 }
