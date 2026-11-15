@@ -113,7 +113,7 @@
   - 承諾を得た転貸 :: 転借人は賃貸人に対して直接、賃料を払う義務を負う（元の賃料の範囲で） {min-contract-sublease-direct-rent-001}
   - 元の賃貸借の合意解除 :: 賃貸人は、合意解除を転借人に対抗できない。賃借人の債務不履行による解除なら対抗できる {min-contract-sublease-mutual-termination-001}
   - 費用の償還 :: 賃借人は、必要費は直ちに、有益費は賃貸借が終わったときに、賃貸人に請求できる {min-contract-lease-necessary-expenses-001}
-  - 借地借家法 [捨て候補] :: 建物所有目的の土地の賃貸借と、建物の賃貸借に適用される。公営住宅の使用関係にも、特別の定めがない限り適用される {min-contract-leased-land-act-scope-001}
+  - 借地借家法 [重点] :: 建物所有目的の土地の賃貸借と、建物の賃貸借に適用される。公営住宅・公社住宅の使用関係にも、特別の定めがない限り適用される（公社住宅の家賃減額請求も可。最判令6.6.24） {min-contract-leased-land-act-scope-001}
 - 請負・委任・寄託 [抑えめ] @minpo-d/work-mandate-deposit
   - 請負の報酬 :: 注文者は、目的物の引渡しと同時に報酬を払う。仕事の完成は報酬より先（完成しただけでは、請負人は先払いを求められない） {min-contract-work-remuneration-timing-001}
 

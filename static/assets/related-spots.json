@@ -201,6 +201,11 @@
   "goukakudojyo_archive:198:choice:5": "違法である",
   "goukakudojyo_archive:453:choice:5": "時効により消滅することはない",
   "goukakudojyo_archive:140:choice:5": "すべて会計法の規定に基づいて判断される",
-  "goukakudojyo_archive:513:choice:1": "予算について増額して議決することはできない"
+  "goukakudojyo_archive:513:choice:1": "予算について増額して議決することはできない",
+  "exam2026:q9:choice:2": "借地借家法の規定は適用されない",
+  "goukakudojyo:1339:choice:3": "物権変動の対抗要件に関する民法の規定の適用はない",
+  "goukakudojyo_archive:320:choice:3": "民法が定める双方代理の禁止の規定の適用または類推適用はない",
+  "goukakudojyo_archive:320:choice:4": "民法の対抗要件の規定は適用されず",
+  "goukakudojyo_archive:140:choice:4": "原則として公法関係と解されるので、法令に特別の定めがない限り、民法の規定は適用されない"
  }
 }

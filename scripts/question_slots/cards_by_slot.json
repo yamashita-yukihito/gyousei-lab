@@ -113,6 +113,7 @@
  ],
  "9": [
   "gyo-act-public-private-law-001",
+  "gyo-act-tax-seizure-registration-001",
   "gyo-discretion-judicial-review-001",
   "gyo-act-administrative-contract-001",
   "gyo-act-defect-001",
@@ -144,7 +145,8 @@
   "gyo-enforcement-periodic-penalty-001",
   "gyo-legislation-delegation-limit-001",
   "gyo-litigation-issue-suit-001",
-  "gyo-local-money-claim-prescription-001"
+  "gyo-local-money-claim-prescription-001",
+  "gyo-act-tax-seizure-registration-001"
  ],
  "11": [
   "gyo-aps-guidance-definition-001",

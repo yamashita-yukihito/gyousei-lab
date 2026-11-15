@@ -89,6 +89,7 @@
   "min-tort-employer-liability-recourse-001": "rule",
   "min-tort-medical-standard-001": "rule",
   "con-finance-tax-legality-001": "application",
-  "con-finance-tax-circular-001": "application"
+  "con-finance-tax-circular-001": "application",
+  "gyo-act-tax-seizure-registration-001": "rule"
  }
 }
