@@ -206,6 +206,7 @@
         "con-dissolution-001",
         "con-court-open-001",
         "con-court-internal-dispute-001",
+        "con-diet-party-list-expulsion-001",
         "con-court-judge-discipline-001",
         "con-finance-settlement-001",
         "con-finance-reserve-fund-001",
@@ -313,6 +314,7 @@
         "gyo-act-good-faith-tax-001",
         "gyo-act-public-private-law-001",
         "gyo-act-tax-seizure-registration-001",
+        "gyo-act-mayor-dual-agency-001",
         "gyo-litigation-objective-suits-001",
         "gyo-local-water-supply-refusal-001",
         "gyo-local-reconsideration-001",
@@ -455,7 +457,7 @@
         "yearCount": 9,
         "recentOccurrences": 3,
         "archiveOccurrences": 6,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -634,7 +636,7 @@
         "yearCount": 2,
         "recentOccurrences": 2,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -751,7 +753,7 @@
         "yearCount": 3,
         "recentOccurrences": 2,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -871,7 +873,7 @@
         "yearCount": 10,
         "recentOccurrences": 6,
         "archiveOccurrences": 5,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -1040,7 +1042,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -1136,7 +1138,7 @@
         "yearCount": 6,
         "recentOccurrences": 5,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -1390,7 +1392,7 @@
         "yearCount": 3,
         "recentOccurrences": 3,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -1589,7 +1591,7 @@
         "yearCount": 5,
         "recentOccurrences": 2,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "行政行為の附款（期限・条件・負担・撤回権の留保、附款を付ける根拠）を問う問題を集計"
       },
       "learnerQa": [
@@ -1863,7 +1865,7 @@
         "yearCount": 3,
         "recentOccurrences": 2,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -2204,7 +2206,7 @@
         "yearCount": 3,
         "recentOccurrences": 3,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -2313,7 +2315,7 @@
         "yearCount": 7,
         "recentOccurrences": 6,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -2424,7 +2426,7 @@
         "yearCount": 8,
         "recentOccurrences": 3,
         "archiveOccurrences": 5,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -2552,7 +2554,7 @@
         "yearCount": 2,
         "recentOccurrences": 1,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "20年分の全科目を語句（地方債・起債・許可・協議）で検索し、地方債の発行の手続（許可か協議か、誰に）を問う肢がある問を数えた（平成26年問50エ・平成28年問24肢1）"
       },
       "learningType": "memorize"
@@ -2675,7 +2677,7 @@
         "yearCount": 5,
         "recentOccurrences": 2,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "20年分の全科目を語句（金銭の給付・時効・会計法・地方自治法・援用）で検索し、国・地方公共団体の金銭債権の消滅時効を問う肢がある問を数えた（平成20年問23肢5・平成25年問10肢5・平成27年問9肢5・令和3年問8肢4・令和6年問10肢5）"
       },
       "learningType": "memorize"
@@ -2768,7 +2770,7 @@
         "yearCount": 10,
         "recentOccurrences": 4,
         "archiveOccurrences": 6,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -2869,7 +2871,7 @@
         "yearCount": 11,
         "recentOccurrences": 6,
         "archiveOccurrences": 5,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -2966,7 +2968,7 @@
         "yearCount": 6,
         "recentOccurrences": 4,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -3097,7 +3099,7 @@
         "yearCount": 6,
         "recentOccurrences": 3,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -3209,7 +3211,7 @@
         "yearCount": 6,
         "recentOccurrences": 5,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "申請者以外の者の意見を聴く機会（行手法10条）の義務・努力義務の区別と、聴聞・公聴会の取り違えを問う問題を集計"
       }
     },
@@ -3307,7 +3309,7 @@
         "yearCount": 5,
         "recentOccurrences": 3,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -3412,7 +3414,7 @@
         "yearCount": 5,
         "recentOccurrences": 4,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -3523,7 +3525,7 @@
         "yearCount": 5,
         "recentOccurrences": 3,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -3618,7 +3620,7 @@
         "yearCount": 8,
         "recentOccurrences": 5,
         "archiveOccurrences": 4,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -3735,7 +3737,7 @@
         "yearCount": 3,
         "recentOccurrences": 3,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -3855,7 +3857,7 @@
         "yearCount": 7,
         "recentOccurrences": 6,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -3963,7 +3965,7 @@
         "yearCount": 4,
         "recentOccurrences": 4,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -4075,7 +4077,7 @@
         "yearCount": 9,
         "recentOccurrences": 6,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -4279,7 +4281,7 @@
         "yearCount": 3,
         "recentOccurrences": 1,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "聴聞の主宰者の指名と、主宰できない者（行手法19条）を問う問題を集計"
       },
       "learnerQa": [
@@ -4410,7 +4412,7 @@
         "yearCount": 4,
         "recentOccurrences": 3,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -4528,7 +4530,7 @@
         "yearCount": 3,
         "recentOccurrences": 2,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -4640,11 +4642,11 @@
       },
       "frequency": {
         "label": "頻出",
-        "occurrences": 7,
-        "yearCount": 7,
+        "occurrences": 8,
+        "yearCount": 8,
         "recentOccurrences": 6,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -4768,7 +4770,7 @@
         "yearCount": 5,
         "recentOccurrences": 5,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -4877,7 +4879,7 @@
         "yearCount": 2,
         "recentOccurrences": 2,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -4957,7 +4959,7 @@
         "yearCount": 2,
         "recentOccurrences": 2,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -5037,7 +5039,7 @@
         "yearCount": 3,
         "recentOccurrences": 3,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -5121,7 +5123,7 @@
         "yearCount": 3,
         "recentOccurrences": 3,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -5250,7 +5252,7 @@
         "yearCount": 3,
         "recentOccurrences": 3,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "審理員となるべき者の名簿の作成・公表（行審法17条）を問う問題を集計"
       },
       "learnerQa": [
@@ -5347,7 +5349,7 @@
         "yearCount": 3,
         "recentOccurrences": 3,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -5487,7 +5489,7 @@
         "yearCount": 4,
         "recentOccurrences": 3,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "行審法の執行停止（職権でできる審査庁、しなければならない場合と例外、事情変更による取消し）を問う問題を集計"
       }
     },
@@ -5549,7 +5551,7 @@
         "yearCount": 6,
         "recentOccurrences": 4,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -5623,7 +5625,7 @@
         "yearCount": 2,
         "recentOccurrences": 2,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -5696,7 +5698,7 @@
         "yearCount": 5,
         "recentOccurrences": 4,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -5785,7 +5787,7 @@
         "yearCount": 3,
         "recentOccurrences": 2,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -5890,7 +5892,7 @@
         "yearCount": 9,
         "recentOccurrences": 5,
         "archiveOccurrences": 4,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -5998,12 +6000,12 @@
         "humanReview": "goukakudojyo-explanation-primary"
       },
       "frequency": {
-        "label": "頻出",
-        "occurrences": 9,
-        "yearCount": 7,
+        "label": "最頻出",
+        "occurrences": 10,
+        "yearCount": 8,
         "recentOccurrences": 6,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -6097,7 +6099,7 @@
         "yearCount": 5,
         "recentOccurrences": 2,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -6191,7 +6193,7 @@
         "yearCount": 7,
         "recentOccurrences": 5,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -6445,7 +6447,7 @@
         "yearCount": 7,
         "recentOccurrences": 4,
         "archiveOccurrences": 4,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "独立再監査済み。問題単位で同一・逆向き・条件・例外・比較を集計"
       },
       "subjectId": "administrative-law",
@@ -6535,7 +6537,7 @@
         "yearCount": 9,
         "recentOccurrences": 7,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "独立再監査済み。問題単位で同一・逆向き・条件・例外・比較を集計"
       },
       "subjectId": "administrative-law",
@@ -6674,7 +6676,7 @@
         "yearCount": 6,
         "recentOccurrences": 5,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "独立再監査済み。問題単位で同一・逆向き・条件・例外・比較を集計"
       },
       "subjectId": "administrative-law",
@@ -6880,7 +6882,7 @@
         "yearCount": 6,
         "recentOccurrences": 3,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "独立再監査済み。問題単位で同一・逆向き・条件・例外・比較を集計"
       },
       "subjectId": "administrative-law",
@@ -6961,7 +6963,7 @@
         "yearCount": 10,
         "recentOccurrences": 7,
         "archiveOccurrences": 5,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "独立再監査済み。問題単位で同一・逆向き・条件・例外・比較を集計"
       },
       "subjectId": "administrative-law",
@@ -7067,7 +7069,7 @@
         "yearCount": 6,
         "recentOccurrences": 3,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "独立再監査済み。問題単位で同一・逆向き・条件・例外・比較を集計"
       },
       "subjectId": "administrative-law",
@@ -7146,7 +7148,7 @@
         "yearCount": 8,
         "recentOccurrences": 5,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "独立再監査済み。問題単位で同一・逆向き・条件・例外・比較を集計"
       },
       "subjectId": "administrative-law",
@@ -7246,7 +7248,7 @@
         "yearCount": 6,
         "recentOccurrences": 7,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "独立再監査済み。問題単位で同一・逆向き・条件・例外・比較を集計"
       },
       "subjectId": "administrative-law",
@@ -7349,7 +7351,7 @@
         "yearCount": 5,
         "recentOccurrences": 4,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "独立再監査済み。問題単位で同一・逆向き・条件・例外・比較を集計"
       },
       "subjectId": "administrative-law",
@@ -7478,7 +7480,7 @@
         "yearCount": 9,
         "recentOccurrences": 9,
         "archiveOccurrences": 5,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "独立再監査済み。問題単位で同一・逆向き・条件・例外・比較を集計"
       },
       "subjectId": "administrative-law",
@@ -7563,7 +7565,7 @@
         "yearCount": 8,
         "recentOccurrences": 4,
         "archiveOccurrences": 5,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "独立再監査済み。問題単位で同一・逆向き・条件・例外・比較を集計"
       },
       "subjectId": "administrative-law",
@@ -7635,7 +7637,7 @@
         "yearCount": 6,
         "recentOccurrences": 3,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "独立再監査済み。問題単位で同一・逆向き・条件・例外・比較を集計"
       },
       "subjectId": "administrative-law",
@@ -7762,7 +7764,7 @@
         "yearCount": 4,
         "recentOccurrences": 2,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "無効等確認訴訟への執行停止の準用（行訴法38条3項）を問う問題を集計"
       },
       "learnerQa": [
@@ -7871,7 +7873,7 @@
         "yearCount": 6,
         "recentOccurrences": 5,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "独立再監査済み。問題単位で同一・逆向き・条件・例外・比較を集計"
       },
       "subjectId": "administrative-law",
@@ -7952,7 +7954,7 @@
         "yearCount": 8,
         "recentOccurrences": 5,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "独立再監査済み。問題単位で同一・逆向き・条件・例外・比較を集計"
       },
       "subjectId": "administrative-law",
@@ -8092,7 +8094,7 @@
         "yearCount": 5,
         "recentOccurrences": 4,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "独立再監査済み。問題単位で同一・逆向き・条件・例外・比較を集計"
       },
       "subjectId": "administrative-law",
@@ -8197,7 +8199,7 @@
         "yearCount": 8,
         "recentOccurrences": 4,
         "archiveOccurrences": 4,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "独立再監査済み。問題単位で同一・逆向き・条件・例外・比較を集計"
       },
       "subjectId": "administrative-law",
@@ -8317,7 +8319,7 @@
         "yearCount": 3,
         "recentOccurrences": 2,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "営造物の設置・管理の瑕疵で、予算措置が困難なことが責任を免れる理由になるか（高知落石事件）を問う問題を集計"
       }
     },
@@ -8402,7 +8404,7 @@
         "yearCount": 5,
         "recentOccurrences": 3,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "供用関連瑕疵（道路・空港の騒音などによる周辺住民の被害）が国家賠償法2条の瑕疵にあたるかを問う問題を集計"
       }
     },
@@ -8514,7 +8516,7 @@
         "yearCount": 5,
         "recentOccurrences": 1,
         "archiveOccurrences": 4,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "国家賠償法3条の費用負担者の責任（双方の責任・費用負担者の範囲・内部の求償）を問う問題を集計"
       },
       "learnerQa": [
@@ -8609,7 +8611,7 @@
         "yearCount": 9,
         "recentOccurrences": 6,
         "archiveOccurrences": 4,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "独立再監査済み。問題単位で同一・逆向き・条件・例外・比較を集計"
       },
       "subjectId": "administrative-law",
@@ -8684,7 +8686,7 @@
         "yearCount": 6,
         "recentOccurrences": 3,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "独立再監査済み。問題単位で同一・逆向き・条件・例外・比較を集計"
       },
       "subjectId": "administrative-law",
@@ -8773,7 +8775,7 @@
         "yearCount": 7,
         "recentOccurrences": 5,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "独立再監査済み。問題単位で同一・逆向き・条件・例外・比較を集計"
       },
       "subjectId": "administrative-law",
@@ -8858,7 +8860,7 @@
         "yearCount": 8,
         "recentOccurrences": 4,
         "archiveOccurrences": 4,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "独立再監査済み。問題単位で同一・逆向き・条件・例外・比較を集計"
       },
       "subjectId": "administrative-law",
@@ -8981,7 +8983,7 @@
         "yearCount": 4,
         "recentOccurrences": 2,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "civil-law",
@@ -9191,7 +9193,7 @@
         "yearCount": 5,
         "recentOccurrences": 3,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "civil-law",
@@ -9339,7 +9341,7 @@
         "yearCount": 5,
         "recentOccurrences": 3,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "civil-law",
@@ -9601,7 +9603,7 @@
         "yearCount": 4,
         "recentOccurrences": 2,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "civil-law",
@@ -9723,7 +9725,7 @@
         "yearCount": 3,
         "recentOccurrences": 2,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "保佐人・補助人の同意権と代理権の付与（審判・本人の同意・同意に代わる許可）を問う問題を集計"
       }
     },
@@ -9797,7 +9799,7 @@
         "yearCount": 3,
         "recentOccurrences": 1,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "civil-law",
@@ -9925,7 +9927,7 @@
         "yearCount": 8,
         "recentOccurrences": 5,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "civil-law",
@@ -10035,7 +10037,7 @@
         "yearCount": 6,
         "recentOccurrences": 3,
         "archiveOccurrences": 4,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "civil-law",
@@ -10317,7 +10319,7 @@
         "yearCount": 4,
         "recentOccurrences": 2,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "civil-law",
@@ -10589,7 +10591,7 @@
         "yearCount": 5,
         "recentOccurrences": 3,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "civil-law",
@@ -10669,7 +10671,7 @@
         "yearCount": 5,
         "recentOccurrences": 3,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "civil-law",
@@ -10808,7 +10810,7 @@
         "yearCount": 5,
         "recentOccurrences": 4,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "civil-law",
@@ -10888,7 +10890,7 @@
         "yearCount": 4,
         "recentOccurrences": 3,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "civil-law",
@@ -10991,7 +10993,7 @@
         "yearCount": 3,
         "recentOccurrences": 3,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "根抵当権の元本確定後の極度額の減額請求と、極度額を超える優先弁済の可否を問う問題を集計"
       },
       "learnerQa": [
@@ -11086,7 +11088,7 @@
         "yearCount": 6,
         "recentOccurrences": 3,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "civil-law",
@@ -11218,7 +11220,7 @@
         "yearCount": 5,
         "recentOccurrences": 4,
         "archiveOccurrences": 4,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "civil-law",
@@ -11294,7 +11296,7 @@
         "yearCount": 7,
         "recentOccurrences": 2,
         "archiveOccurrences": 5,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "civil-law",
@@ -11450,7 +11452,7 @@
         "yearCount": 2,
         "recentOccurrences": 2,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "civil-law",
@@ -11564,7 +11566,7 @@
         "yearCount": 4,
         "recentOccurrences": 3,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "civil-law",
@@ -11668,7 +11670,7 @@
         "yearCount": 6,
         "recentOccurrences": 2,
         "archiveOccurrences": 4,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "civil-law",
@@ -11775,7 +11777,7 @@
         "yearCount": 5,
         "recentOccurrences": 2,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "civil-law",
@@ -11874,7 +11876,7 @@
         "yearCount": 5,
         "recentOccurrences": 3,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "civil-law",
@@ -11950,7 +11952,7 @@
         "yearCount": 8,
         "recentOccurrences": 3,
         "archiveOccurrences": 5,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "civil-law",
@@ -12107,7 +12109,7 @@
         "yearCount": 6,
         "recentOccurrences": 3,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "civil-law",
@@ -12210,7 +12212,7 @@
         "yearCount": 5,
         "recentOccurrences": 2,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "civil-law",
@@ -12299,7 +12301,7 @@
         "yearCount": 5,
         "recentOccurrences": 3,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "civil-law",
@@ -12371,7 +12373,7 @@
         "yearCount": 4,
         "recentOccurrences": 3,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "civil-law",
@@ -12439,7 +12441,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "subjectId": "general-knowledge",
@@ -12519,7 +12521,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "subjectId": "general-knowledge",
@@ -12587,7 +12589,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "subjectId": "general-knowledge",
@@ -12653,7 +12655,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "subjectId": "general-knowledge",
@@ -12737,7 +12739,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "subjectId": "general-knowledge",
@@ -12805,7 +12807,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "subjectId": "general-knowledge",
@@ -12887,7 +12889,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "subjectId": "general-knowledge",
@@ -12969,7 +12971,7 @@
         "yearCount": 2,
         "recentOccurrences": 2,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "subjectId": "general-knowledge",
@@ -13047,7 +13049,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "subjectId": "general-knowledge",
@@ -13115,7 +13117,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "subjectId": "general-knowledge",
@@ -13191,7 +13193,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "subjectId": "general-knowledge",
@@ -13257,7 +13259,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "subjectId": "general-knowledge",
@@ -13346,7 +13348,7 @@
         "yearCount": 5,
         "recentOccurrences": 5,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "subjectId": "general-knowledge",
@@ -13434,7 +13436,7 @@
         "yearCount": 2,
         "recentOccurrences": 2,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "subjectId": "general-knowledge",
@@ -13513,7 +13515,7 @@
         "yearCount": 3,
         "recentOccurrences": 3,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "subjectId": "general-knowledge",
@@ -13584,7 +13586,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "subjectId": "general-knowledge",
@@ -13651,7 +13653,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "subjectId": "general-knowledge",
@@ -13734,7 +13736,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "crossFieldComparisons": [],
@@ -13817,7 +13819,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "crossFieldComparisons": [],
@@ -13908,7 +13910,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "商法・会社法99問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "crossFieldComparisons": [
@@ -13993,7 +13995,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "商法・会社法99問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "learningType": "memorize"
@@ -14062,7 +14064,7 @@
         "yearCount": 2,
         "recentOccurrences": 2,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "商法・会社法99問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "learningType": "memorize"
@@ -14132,7 +14134,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "商法・会社法99問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "learningType": "memorize"
@@ -14215,7 +14217,7 @@
         "yearCount": 3,
         "recentOccurrences": 3,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "商法・会社法99問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "comparisonTable": {
@@ -14319,7 +14321,7 @@
         "yearCount": 3,
         "recentOccurrences": 1,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "商法・会社法99問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "learningType": "memorize"
@@ -14389,7 +14391,7 @@
         "yearCount": 2,
         "recentOccurrences": 1,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "商法・会社法99問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "comparisonTable": {
@@ -14527,7 +14529,7 @@
         "yearCount": 3,
         "recentOccurrences": 1,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "商法・会社法99問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "crossFieldComparisons": [
@@ -14769,7 +14771,7 @@
         "yearCount": 2,
         "recentOccurrences": 1,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "商法・会社法99問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "crossFieldComparisons": [
@@ -14863,7 +14865,7 @@
         "yearCount": 4,
         "recentOccurrences": 1,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "商法・会社法99問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "learningType": "memorize"
@@ -14935,7 +14937,7 @@
         "yearCount": 5,
         "recentOccurrences": 4,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "商法・会社法99問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "learningType": "memorize"
@@ -15011,7 +15013,7 @@
         "yearCount": 8,
         "recentOccurrences": 6,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "商法・会社法99問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "learningType": "memorize"
@@ -15094,7 +15096,7 @@
         "yearCount": 8,
         "recentOccurrences": 6,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "商法・会社法99問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "learningType": "memorize"
@@ -15185,7 +15187,7 @@
         "yearCount": 7,
         "recentOccurrences": 4,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "商法・会社法99問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "learningType": "memorize"
@@ -15289,7 +15291,7 @@
         "yearCount": 9,
         "recentOccurrences": 6,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "商法・会社法99問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "learningType": "memorize"
@@ -15377,7 +15379,7 @@
         "yearCount": 6,
         "recentOccurrences": 3,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "憲法120問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "learningType": "understand",
@@ -15490,7 +15492,7 @@
         "yearCount": 2,
         "recentOccurrences": 2,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "憲法120問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "learningType": "understand"
@@ -15578,7 +15580,7 @@
         "yearCount": 5,
         "recentOccurrences": 3,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "憲法120問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "crossFieldComparisons": [
@@ -15703,7 +15705,7 @@
         "yearCount": 2,
         "recentOccurrences": 1,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "憲法120問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "learningType": "understand",
@@ -15819,7 +15821,7 @@
         "yearCount": 3,
         "recentOccurrences": 1,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "憲法120問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "learningType": "understand",
@@ -15923,12 +15925,12 @@
         "民事裁判権"
       ],
       "frequency": {
-        "label": "繰り返し出題",
-        "occurrences": 5,
-        "yearCount": 5,
+        "label": "頻出",
+        "occurrences": 6,
+        "yearCount": 6,
         "recentOccurrences": 1,
         "archiveOccurrences": 4,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "憲法120問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "crossFieldComparisons": [
@@ -16144,11 +16146,11 @@
       ],
       "frequency": {
         "label": "繰り返し出題",
-        "occurrences": 3,
-        "yearCount": 3,
+        "occurrences": 4,
+        "yearCount": 4,
         "recentOccurrences": 0,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎法学・憲法・行政法の20年分を語句（外国人・選挙権・参政権・93条など）で検索し、外国人の地方選挙権を正面から問う肢がある問だけを数えた。直接請求の資格として聞いた地方自治法の2問（平成19年問22・平成21年問22）は⑤に載せたが数えていない。令和8年度問2も同じ論点だが、集計範囲の外"
       },
       "learningType": "memorize",
@@ -16490,12 +16492,12 @@
         }
       ],
       "frequency": {
-        "label": "重要論点",
-        "occurrences": 2,
-        "yearCount": 2,
+        "label": "繰り返し出題",
+        "occurrences": 3,
+        "yearCount": 3,
         "recentOccurrences": 0,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "憲法・基礎法学の20年分を語句（外国人・社会保障・生活保護・福祉など）で検索し、社会保障での外国人の扱いを正面から問う肢がある問だけを数えた（平成19年問6・平成27年問3）。⑤に載せた外国人関係のほかの肢は数えていない。令和8年度問2肢1も同じ論点だが、集計範囲の外"
       },
       "learningType": "memorize"
@@ -16702,11 +16704,11 @@
       ],
       "frequency": {
         "label": "繰り返し出題",
-        "occurrences": 3,
-        "yearCount": 3,
+        "occurrences": 4,
+        "yearCount": 4,
         "recentOccurrences": 2,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "憲法・行政法・基礎知識の20年分を語句（在監者・被収容者・閲読・未決勾留など）で検索し、よど号事件（被拘禁者の新聞閲読の自由）を正面から問う肢がある問だけを数えた（平成18年問6・令和2年問3・令和5年問3）。令和8年度問3も同じ論点だが、集計範囲の外"
       },
       "learningType": "understand"
@@ -16774,7 +16776,7 @@
         "yearCount": 2,
         "recentOccurrences": 1,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "憲法120問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "learningType": "understand"
@@ -16870,11 +16872,11 @@
       ],
       "frequency": {
         "label": "繰り返し出題",
-        "occurrences": 3,
-        "yearCount": 3,
+        "occurrences": 4,
+        "yearCount": 4,
         "recentOccurrences": 1,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "憲法120問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "crossFieldComparisons": [
@@ -16996,11 +16998,11 @@
       ],
       "frequency": {
         "label": "重要論点",
-        "occurrences": 1,
-        "yearCount": 1,
+        "occurrences": 2,
+        "yearCount": 2,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "憲法120問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "crossFieldComparisons": [
@@ -17120,7 +17122,7 @@
         "yearCount": 3,
         "recentOccurrences": 1,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "憲法120問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "learningType": "understand",
@@ -17241,11 +17243,11 @@
       ],
       "frequency": {
         "label": "頻出",
-        "occurrences": 8,
-        "yearCount": 7,
+        "occurrences": 9,
+        "yearCount": 8,
         "recentOccurrences": 3,
         "archiveOccurrences": 5,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "憲法120問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "learningType": "understand"
@@ -17328,7 +17330,7 @@
         "yearCount": 4,
         "recentOccurrences": 3,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "憲法120問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "learningType": "memorize",
@@ -17439,7 +17441,7 @@
         "yearCount": 3,
         "recentOccurrences": 2,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "憲法120問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "learningType": "understand",
@@ -17536,7 +17538,7 @@
         "yearCount": 4,
         "recentOccurrences": 4,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "議院の自律権（議員の資格争訟・懲罰）と司法審査、地方議会の懲罰との違いを問う問題を集計"
       }
     },
@@ -17618,7 +17620,7 @@
         "yearCount": 5,
         "recentOccurrences": 3,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "憲法120問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "learningType": "memorize"
@@ -17701,7 +17703,7 @@
         "yearCount": 5,
         "recentOccurrences": 2,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "憲法120問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "learningType": "memorize",
@@ -17799,7 +17801,7 @@
         "yearCount": 5,
         "recentOccurrences": 2,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "憲法120問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "crossFieldComparisons": [
@@ -17968,7 +17970,7 @@
         "yearCount": 4,
         "recentOccurrences": 3,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "憲法120問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "crossFieldComparisons": [
@@ -18096,13 +18098,93 @@
       },
       "frequency": {
         "label": "繰り返し出題",
-        "occurrences": 3,
-        "yearCount": 3,
+        "occurrences": 4,
+        "yearCount": 4,
         "recentOccurrences": 1,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "団体の内部の紛争と司法審査（部分社会の法理：大学・政党・地方議会）を問う問題を集計"
       }
+    },
+    {
+      "id": "con-diet-party-list-expulsion-001",
+      "category": "憲法",
+      "topic": "統治",
+      "subtopic": "比例名簿からの除名と繰上補充：除名届が出た人は繰り上がらず、除名が有効かは裁判所も審査しない（日本新党繰上補充事件）",
+      "clusterId": "constitution-court",
+      "variants": {
+        "a": "衆参両議院の**比例代表選出議員**に欠員が出た場合、__当選順位に従い__**繰上補充**が行われるが、名簿登載者のうち、__除名、離党その他の事由により名簿届出政党等に所属する者でなくなった旨の届出がなされているもの__は、繰上補充の対象と==ならない==。",
+        "b": "%%政党%%の比例名簿に載っていた%%Aさん%%は、選挙では当選しませんでした。その後、Aさんは政党から除名され、政党は選挙長に「Aさんはもう党員ではない」と届け出ました。\n\nあとで議員の席が空いても、Aさんは名簿の順番が上でも、繰り上げで当選==できません==。",
+        "bCasual": "**繰上補充**は、比例代表の議員が辞めるなどして席が空いたとき、同じ政党の名簿の次の順番の人を当選させる仕組みです。\n\n政党から「もう所属していない」と届け出られた人（除名・離党など）は、この繰り上げの対象に==なりません==。",
+        "bCasualStyle": "用語からほどく",
+        "c": "除名・離党の届出がされた名簿の人は、繰上補充の対象に==ならない=="
+      },
+      "correct": true,
+      "correction": "そのとおりです。公職選挙法は、名簿登載者で当選人とならなかった者について、除名、離党その他の事由で名簿届出政党等に所属する者でなくなった旨の届出が文書で選挙長にされているときは、==当選人と定めることができない==としています@@（公職選挙法98条3項）@@。\n判例は、除名届が適法にされていれば、選挙会は除名が本当にあったか・有効かを実質的に審査せず、除名が無効であっても繰上当選の無効の理由に==ならない==としました@@（最判平7.5.25・日本新党繰上補充事件）@@。",
+      "memoryPoint": "除名届が出た名簿の人は**繰り上がらない**。除名が有効かは==審査しない==（政党の自律）@@（最判平7.5.25）@@",
+      "explanations": {
+        "normal": "比例代表の名簿は政党が作ります。議員の席が空いたときは名簿の順に繰り上げますが、政党から「除名・離党などでもう所属していない」と届け出られた人は飛ばされます@@（公職選挙法98条3項）@@。\n\n日本新党繰上補充事件では、除名された人が「除名は無効だから、自分が繰り上がるはずだった」と争いました。最高裁は、除名届が適法に出ていれば、選挙会は除名の中身に立ち入らず届出どおりに当選人を決めればよく、除名が無効でも繰上当選は無効にならない、としました@@（最判平7.5.25）@@。名簿に誰を載せ、誰を外すかは、**政党の自律**に任せるという考え方です。",
+        "deepDive": {
+          "background": "政党は、国民の政治的な意思をまとめる大事な団体ですが、国家機関ではありません。誰を党員にし、誰を名簿に載せるかに国（選挙会や裁判所）が深く立ち入ると、政党の自由がしぼみます。だから判例は、政党の内部の判断にはなるべく立ち入らない立場をとります。共産党袴田事件（党員の除名）と同じ流れです。",
+          "trap": "!!「名簿の選定は選挙の仕組みの最も重要な一部だから、裁判所が除名の効力を審査できる」!!という形が定番の誤りです。この言い回しは、最高裁にくつがえされた高裁判決のものです。\n・@@令和元年問3@@の記述ア：除名・離党の届出がされた人は繰上補充の対象にならない → ○（このカードのA）\n・@@令和8年度問6@@の肢3：選挙の仕組みの最も重要な一部だから、除名の効力を裁判所が審査できる → ×",
+          "example": "%%政党X%%の比例名簿で6番目だった%%Aさん%%は、落選しました。その後、XはAさんを除名し、選挙長に届け出ました。1年後、Xの議員が1人辞めました。\n\n本来ならAさんが繰り上がる順番でしたが、除名届が出ているので、7番目の%%Bさん%%が繰り上がります。Aさんが「除名は不当だ」と言っても、除名届が適法に出ていれば、Bさんの当選は==無効になりません==。"
+        },
+        "commonSense": "名簿は政党の「推薦リスト」です。リストから外すかどうかは政党が決めることで、選挙の役所は届出を見て機械的に決めるだけ。中身の争いは政党の中でしてください、という線引きです。"
+      },
+      "legalBasis": [
+        {
+          "label": "公職選挙法98条3項",
+          "url": "https://laws.e-gov.go.jp/law/325AC1000000100?occasion_date=20260401"
+        },
+        {
+          "label": "最判平成7年5月25日（日本新党繰上補充事件）",
+          "url": "https://www.courts.go.jp/hanrei/57074/detail2/index.html"
+        }
+      ],
+      "sourceRefs": [
+        {
+          "rawId": "goukakudojyo:1393",
+          "choiceNumber": "ア",
+          "relationship": "provider-explanation-primary"
+        }
+      ],
+      "relatedPastQuestions": [
+        {
+          "choiceId": "goukakudojyo:1393:choice:ア",
+          "relation": "same_rule",
+          "note": "このカードのAそのもの（○）。令和元年問3の記述ア。除名・離党などの届出がされた名簿登載者は、繰上補充の対象にならない（公職選挙法98条3項）。"
+        },
+        {
+          "choiceId": "exam2026:q6:choice:3",
+          "relation": "same_topic",
+          "role": "rule",
+          "note": "令和8年度問6肢3（×）。名簿の選定は選挙の仕組みの最も重要な一部だから、除名の効力を裁判所が審査できる、とする誤り。除名届が適法なら、除名の効力には立ち入らない（最判平成7年5月25日）。"
+        }
+      ],
+      "review": {
+        "currentLawStatus": "egov-verified-2026-04-01",
+        "humanReview": "goukakudojyo-result-plus-egov-2026-04-01"
+      },
+      "frequency": {
+        "label": "重要論点",
+        "occurrences": 2,
+        "yearCount": 2,
+        "recentOccurrences": 1,
+        "archiveOccurrences": 0,
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
+        "basis": "比例名簿からの除名と繰上補充を直接扱う問題を集計"
+      },
+      "subjectId": "constitutional-law",
+      "crossFieldComparisons": [],
+      "evidenceHighlights": [
+        "繰上補充",
+        "除名",
+        "名簿届出政党等",
+        "対象とならない"
+      ],
+      "figures": [],
+      "learningType": "memorize",
+      "learnerQa": []
     },
     {
       "category": "憲法",
@@ -18197,7 +18279,7 @@
         "yearCount": 3,
         "recentOccurrences": 3,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "裁判官の懲戒（懲戒の内容・懲戒を行う機関・手続の公開）と罷免の区別を問う問題を集計"
       }
     },
@@ -18300,11 +18382,11 @@
       ],
       "frequency": {
         "label": "頻出",
-        "occurrences": 6,
-        "yearCount": 6,
+        "occurrences": 7,
+        "yearCount": 7,
         "recentOccurrences": 2,
         "archiveOccurrences": 4,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "憲法120問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "learningType": "memorize",
@@ -18451,11 +18533,11 @@
       ],
       "frequency": {
         "label": "繰り返し出題",
-        "occurrences": 3,
-        "yearCount": 3,
+        "occurrences": 4,
+        "yearCount": 4,
         "recentOccurrences": 1,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "20年分の全科目を語句（予備費・緊急＋支出）で検索し、予備費や国会を通さない支出を問う肢がある問を数えた（平成24年問5・平成27年問7・令和4年問6）。令和8年度問7も同じ論点だが、集計範囲の外"
       },
       "learningType": "understand"
@@ -18592,11 +18674,11 @@
       ],
       "frequency": {
         "label": "繰り返し出題",
-        "occurrences": 4,
-        "yearCount": 4,
+        "occurrences": 5,
+        "yearCount": 5,
         "recentOccurrences": 2,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "20年分の全科目を語句（国民健康保険・84条・租税法律主義）で検索し、旭川市国民健康保険条例事件の判断を問う肢がある問を数えた（平成19年問3・平成22年問6・平成28年問24・令和7年問22）"
       },
       "learningType": "understand",
@@ -18731,11 +18813,11 @@
       ],
       "frequency": {
         "label": "繰り返し出題",
-        "occurrences": 3,
-        "yearCount": 3,
+        "occurrences": 4,
+        "yearCount": 4,
         "recentOccurrences": 1,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "20年分の全科目を語句（国費の支出・債務の負担・予備費・国会の議決に基づかない支出）で検索し、国会の議決なしに国のお金を使えるか（85条）を問う肢がある問を数えた（平成24年問5肢1・平成27年問7肢1・令和4年問6肢5）。債務の負担そのものを正面から問うのは平成27年問7肢1の1問"
       },
       "learningType": "understand"
@@ -18856,11 +18938,11 @@
       ],
       "frequency": {
         "label": "繰り返し出題",
-        "occurrences": 3,
-        "yearCount": 3,
+        "occurrences": 4,
+        "yearCount": 4,
         "recentOccurrences": 1,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "20年分の全科目を語句（予算・修正・提出）で検索し、予算の作成・提出（内閣）と国会による修正を問う肢がある問を数えた（平成24年問5肢2・平成27年問7肢2・令和5年問7肢2）。地方議会の予算増額議決（平成19年問23肢1）は含めない"
       },
       "learningType": "understand"
@@ -18973,11 +19055,11 @@
       ],
       "frequency": {
         "label": "繰り返し出題",
-        "occurrences": 4,
-        "yearCount": 4,
+        "occurrences": 5,
+        "yearCount": 5,
         "recentOccurrences": 2,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "20年分の全科目を語句（会計検査院・決算）で検索し、会計検査院の検査（憲法90条）や組織・権限を問う肢がある問を数えた（平成24年問5肢3・平成27年問7肢5・令和5年問7肢5・令和7年問7肢5）。国家行政組織法との関係を問う平成25年問25肢5は含めていない"
       },
       "learningType": "understand"
@@ -19074,12 +19156,12 @@
         "予算法形式説"
       ],
       "frequency": {
-        "label": "重要論点",
-        "occurrences": 2,
-        "yearCount": 2,
+        "label": "繰り返し出題",
+        "occurrences": 3,
+        "yearCount": 3,
         "recentOccurrences": 2,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "20年分の全科目を語句（予算・法律・形式・執行）で検索し、予算の法的性格や、予算と法律の関係（予算があっても法律が無ければ執行できないか）を問う肢がある問を数えた（平成29年問6・令和5年問7肢3）"
       },
       "learningType": "understand"
@@ -19185,7 +19267,7 @@
         "yearCount": 1,
         "recentOccurrences": 0,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "20年分の全科目を語句（通達・課税・租税法律主義）で検索し、通達による課税と租税法律主義を問う肢がある問を数えた（平成24年問8肢5）"
       },
       "learningType": "understand"
@@ -19273,7 +19355,7 @@
         "yearCount": 3,
         "recentOccurrences": 2,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "憲法120問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "crossFieldComparisons": [
@@ -19377,7 +19459,7 @@
         "yearCount": 5,
         "recentOccurrences": 3,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "憲法120問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "learningType": "understand",
@@ -19493,7 +19575,7 @@
         "yearCount": 3,
         "recentOccurrences": 1,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎法学40問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "learningType": "memorize"
@@ -19572,7 +19654,7 @@
         "yearCount": 4,
         "recentOccurrences": 2,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎法学40問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "crossFieldComparisons": [
@@ -19666,7 +19748,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎法学40問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "learningType": "understand"
@@ -19744,7 +19826,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎法学40問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "learningType": "understand"
@@ -19823,7 +19905,7 @@
         "yearCount": 2,
         "recentOccurrences": 1,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎法学40問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "crossFieldComparisons": [
@@ -19913,7 +19995,7 @@
         "yearCount": 2,
         "recentOccurrences": 1,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎法学40問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "learningType": "memorize"
@@ -19996,7 +20078,7 @@
         "yearCount": 2,
         "recentOccurrences": 1,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎法学40問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "learningType": "memorize"
@@ -20079,7 +20161,7 @@
         "yearCount": 3,
         "recentOccurrences": 3,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎法学40問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "learningType": "memorize"
@@ -20162,7 +20244,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎法学40問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "crossFieldComparisons": [
@@ -20256,7 +20338,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎法学40問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "comparisonTable": {
@@ -20379,7 +20461,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "learningType": "memorize"
@@ -20461,7 +20543,7 @@
         "yearCount": 2,
         "recentOccurrences": 2,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "learningType": "memorize"
@@ -20543,7 +20625,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "learningType": "memorize"
@@ -20622,7 +20704,7 @@
         "yearCount": 3,
         "recentOccurrences": 3,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "crossFieldComparisons": [
@@ -20715,7 +20797,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "learningType": "memorize"
@@ -20798,7 +20880,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "learningType": "memorize"
@@ -20881,7 +20963,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "crossFieldComparisons": [
@@ -20976,7 +21058,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "learningType": "memorize"
@@ -21106,7 +21188,7 @@
         "yearCount": 3,
         "recentOccurrences": 1,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "20年分の基礎知識を語句（国債・公債・赤字国債・財政法）で検索し、国債・公債の種類や発行の制度を問う肢がある問を数えた（平成19年問49・平成26年問50・令和2年問50）。平成19年問49は数値の空欄補充で、時点が古いため⑤には載せていない"
       },
       "learningType": "memorize"
@@ -21189,7 +21271,7 @@
         "yearCount": 2,
         "recentOccurrences": 2,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "learningType": "memorize"
@@ -21272,7 +21354,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "crossFieldComparisons": [
@@ -21366,7 +21448,7 @@
         "yearCount": 3,
         "recentOccurrences": 3,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "learningType": "memorize"
@@ -21449,7 +21531,7 @@
         "yearCount": 2,
         "recentOccurrences": 2,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "learningType": "memorize"
@@ -21532,7 +21614,7 @@
         "yearCount": 2,
         "recentOccurrences": 2,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "crossFieldComparisons": [
@@ -21623,7 +21705,7 @@
         "yearCount": 3,
         "recentOccurrences": 2,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "憲法120問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "crossFieldComparisons": [],
@@ -21708,7 +21790,7 @@
         "yearCount": 13,
         "recentOccurrences": 9,
         "archiveOccurrences": 7,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "処分の効果消滅後に取消しで回復できる法律上の利益が残るかを直接扱う問題を集計"
       },
       "crossFieldComparisons": [
@@ -21844,7 +21926,7 @@
         "yearCount": 5,
         "recentOccurrences": 2,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "公文書の非公開決定の取消訴訟で、文書が書証として提出された後の訴えの利益を問う問題を集計"
       }
     },
@@ -21924,7 +22006,7 @@
         "yearCount": 12,
         "recentOccurrences": 5,
         "archiveOccurrences": 10,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "実質的・形式的当事者訴訟の分類・典型と他の訴訟との区別を直接扱う問題を集計"
       },
       "crossFieldComparisons": [
@@ -22107,7 +22189,7 @@
         "yearCount": 6,
         "recentOccurrences": 3,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "仮の義務付け・仮の差止めについて本案訴訟の係属要件を直接扱う問題を集計"
       },
       "crossFieldComparisons": [
@@ -22261,7 +22343,7 @@
         "yearCount": 2,
         "recentOccurrences": 2,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "商法・会社法99問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "crossFieldComparisons": [],
@@ -22338,7 +22420,7 @@
         "yearCount": 2,
         "recentOccurrences": 2,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "商法・会社法99問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "crossFieldComparisons": [],
@@ -22406,7 +22488,7 @@
         "yearCount": 2,
         "recentOccurrences": 1,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "商法・会社法99問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "crossFieldComparisons": [],
@@ -22482,7 +22564,7 @@
         "yearCount": 5,
         "recentOccurrences": 3,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "商法・会社法99問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "crossFieldComparisons": [],
@@ -22562,7 +22644,7 @@
         "yearCount": 6,
         "recentOccurrences": 3,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "商法・会社法99問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "crossFieldComparisons": [],
@@ -22639,7 +22721,7 @@
         "yearCount": 3,
         "recentOccurrences": 2,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "商法・会社法99問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "crossFieldComparisons": [],
@@ -22708,7 +22790,7 @@
         "yearCount": 2,
         "recentOccurrences": 1,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "憲法120問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "crossFieldComparisons": [],
@@ -22781,7 +22863,7 @@
         "yearCount": 2,
         "recentOccurrences": 1,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "憲法120問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "crossFieldComparisons": [],
@@ -22857,7 +22939,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "憲法120問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "crossFieldComparisons": [],
@@ -22942,7 +23024,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎法学40問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "crossFieldComparisons": [],
@@ -23019,7 +23101,7 @@
         "yearCount": 3,
         "recentOccurrences": 1,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎法学40問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
       },
       "crossFieldComparisons": [
@@ -23194,12 +23276,12 @@
         }
       ],
       "frequency": {
-        "label": "重要論点",
-        "occurrences": 2,
-        "yearCount": 2,
+        "label": "繰り返し出題",
+        "occurrences": 3,
+        "yearCount": 3,
         "recentOccurrences": 0,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎法学・憲法・行政法の20年分を語句（行政裁判所・行政裁判法・明治憲法・司法省など）で検索し、明治憲法の行政裁判所とその廃止を問う肢がある問だけを数えた。令和8年度問1も同じ論点だが、集計範囲の外"
       },
       "learningType": "understand"
@@ -23330,12 +23412,12 @@
         "humanReview": "ai-cross-review-plus-primary-source-2026-07-29"
       },
       "frequency": {
-        "label": "頻出",
-        "occurrences": 9,
-        "yearCount": 8,
+        "label": "最頻出",
+        "occurrences": 10,
+        "yearCount": 9,
         "recentOccurrences": 4,
         "archiveOccurrences": 5,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "行政裁量の逸脱・濫用、判断過程および裁量審査を主題とする問題を集計"
       },
       "crossFieldComparisons": [
@@ -23435,7 +23517,7 @@
         "yearCount": 6,
         "recentOccurrences": 2,
         "archiveOccurrences": 4,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "法規命令・行政規則・委任命令・通達を主題とする行政立法の問題を集計"
       },
       "crossFieldComparisons": [
@@ -23579,7 +23661,7 @@
         "yearCount": 15,
         "recentOccurrences": 8,
         "archiveOccurrences": 10,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "意見公募手続の対象・実施・例外・結果公示を直接扱う関連問題を集計"
       },
       "crossFieldComparisons": [
@@ -23682,7 +23764,7 @@
         "yearCount": 7,
         "recentOccurrences": 4,
         "archiveOccurrences": 4,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -23815,7 +23897,7 @@
         "yearCount": 5,
         "recentOccurrences": 1,
         "archiveOccurrences": 4,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "意見公募手続の結果の公示（意見がなかった場合・定めなかった場合・実施しなかった場合）を問う問題を集計"
       }
     },
@@ -23894,7 +23976,7 @@
         "yearCount": 7,
         "recentOccurrences": 5,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "損失補償の要否・補償額・収用補償を主題とする問題を集計"
       },
       "crossFieldComparisons": [
@@ -23992,7 +24074,7 @@
         "yearCount": 11,
         "recentOccurrences": 5,
         "archiveOccurrences": 6,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "行政代執行・執行罰・直接強制・即時強制・行政罰を主題とする問題を集計"
       },
       "crossFieldComparisons": [
@@ -24123,7 +24205,7 @@
         "yearCount": 5,
         "recentOccurrences": 2,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "執行罰の性質（繰り返し科せる・刑罰との関係・一般法の有無・秩序罰との区別）を問う問題を集計"
       }
     },
@@ -24198,7 +24280,7 @@
         "yearCount": 6,
         "recentOccurrences": 4,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "行政不服審査法・行政事件訴訟法の教示と誤教示を主題とする問題を集計"
       },
       "crossFieldComparisons": [
@@ -24404,7 +24486,7 @@
         "yearCount": 4,
         "recentOccurrences": 2,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "行審法の教示の方法（書面でする処分の書面教示、利害関係人からの請求、書面での教示）を問う問題を集計"
       }
     },
@@ -24479,7 +24561,7 @@
         "yearCount": 15,
         "recentOccurrences": 10,
         "archiveOccurrences": 9,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "国家賠償法1条の中核要件・適用範囲を主題とする問題を集計"
       },
       "crossFieldComparisons": [
@@ -24592,7 +24674,7 @@
         "yearCount": 5,
         "recentOccurrences": 3,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "国家賠償法1条1項の「職務を行うについて」（外形標準説）を問う問題を集計"
       }
     },
@@ -24703,7 +24785,7 @@
         "yearCount": 3,
         "recentOccurrences": 2,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "規制権限の不行使が国家賠償法1条1項の適用上違法となる場合（判断基準と事例）を問う問題を集計"
       }
     },
@@ -24786,7 +24868,7 @@
         "yearCount": 5,
         "recentOccurrences": 4,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "動産売買先取特権の追及力・物上代位・第三取得者を直接扱う問題を集計"
       },
       "crossFieldComparisons": [],
@@ -24871,7 +24953,7 @@
         "yearCount": 5,
         "recentOccurrences": 3,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "事務管理の成立・継続・費用償還を直接扱う問題を集計"
       },
       "crossFieldComparisons": [
@@ -25003,7 +25085,7 @@
         "yearCount": 4,
         "recentOccurrences": 2,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "承諾転貸・無断転貸と賃貸人に対する転借人の義務を直接扱う問題を集計"
       },
       "crossFieldComparisons": [],
@@ -25071,7 +25153,7 @@
         "yearCount": 4,
         "recentOccurrences": 1,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "法定地上権の成立要件を直接扱う問題を集計"
       },
       "crossFieldComparisons": [],
@@ -25151,7 +25233,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "2020年施行後の生命・身体侵害の時効期間を直接問う現行法対応問題を集計"
       },
       "crossFieldComparisons": [
@@ -25253,7 +25335,7 @@
         "yearCount": 2,
         "recentOccurrences": 1,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "譲渡制限株式の承認機関を直接問う問題だけを集計"
       },
       "crossFieldComparisons": [],
@@ -25342,7 +25424,7 @@
         "yearCount": 3,
         "recentOccurrences": 3,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "監査等委員会の人数・社外取締役要件を直接問う問題だけを集計"
       },
       "crossFieldComparisons": [
@@ -25433,7 +25515,7 @@
         "yearCount": 3,
         "recentOccurrences": 1,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "株主総会決議の内容の法令違反と無効・取消しの区別を直接問う問題だけを集計"
       },
       "crossFieldComparisons": [
@@ -25514,9 +25596,9 @@
         "label": "重要論点",
         "occurrences": 2,
         "yearCount": 2,
-        "recentOccurrences": 2,
+        "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "crossFieldComparisons": [],
@@ -25590,9 +25672,9 @@
         "label": "重要論点",
         "occurrences": 2,
         "yearCount": 2,
-        "recentOccurrences": 2,
+        "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "crossFieldComparisons": [],
@@ -25660,7 +25742,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "crossFieldComparisons": [],
@@ -25736,7 +25818,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "crossFieldComparisons": [],
@@ -25808,7 +25890,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "crossFieldComparisons": [],
@@ -25880,7 +25962,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "crossFieldComparisons": [],
@@ -25951,7 +26033,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "基礎知識110問を1問ずつ突き合わせて集計（令和3年改正で行政機関個人情報保護法が廃止・一元化され、諸法令枠は令和6年度の新設のため、旧10年は集計対象にしない）"
       },
       "crossFieldComparisons": [],
@@ -26022,7 +26104,7 @@
         "yearCount": 3,
         "recentOccurrences": 2,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "行訴法14条の準用範囲（義務付け訴訟・差止訴訟・無効等確認訴訟）を直接扱う問題を集計"
       },
       "crossFieldComparisons": [],
@@ -26110,7 +26192,7 @@
         "yearCount": 5,
         "recentOccurrences": 2,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -26262,7 +26344,7 @@
         "yearCount": 4,
         "recentOccurrences": 2,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "subjectId": "administrative-law",
@@ -26359,7 +26441,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "仮の差止めの消極要件（公共の福祉に重大な影響）を直接扱う問題を集計"
       },
       "crossFieldComparisons": [],
@@ -26430,7 +26512,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "仮の差止めの申立て要件（職権では命じられない）を直接扱う問題を集計"
       },
       "crossFieldComparisons": [],
@@ -26498,7 +26580,7 @@
         "yearCount": 9,
         "recentOccurrences": 6,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "行政上の秩序罰（過料）を科す主体と手続を直接扱う問題を集計"
       },
       "crossFieldComparisons": [],
@@ -26560,12 +26642,12 @@
         "humanReview": "goukakudojyo-explanation-primary"
       },
       "frequency": {
-        "label": "頻出",
-        "occurrences": 9,
+        "label": "最頻出",
+        "occurrences": 10,
         "yearCount": 7,
         "recentOccurrences": 4,
         "archiveOccurrences": 5,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "法律上の争訟にあたるかを正面から判定させる問題を集計（憲法枠の統治行為論を含む）"
       },
       "crossFieldComparisons": [
@@ -26640,9 +26722,9 @@
         "label": "繰り返し出題",
         "occurrences": 3,
         "yearCount": 3,
-        "recentOccurrences": 2,
+        "recentOccurrences": 1,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "民法717条の工作物責任の成立と所有者の無過失責任を直接扱う問題を集計（国家賠償法2条との比較を含む）"
       },
       "crossFieldComparisons": [
@@ -26722,7 +26804,7 @@
         "yearCount": 2,
         "recentOccurrences": 1,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "無権代理の相手方の催告権と、確答が無い場合の効果を直接扱う問題を集計"
       },
       "evidenceHighlights": [
@@ -26793,7 +26875,7 @@
         "yearCount": 3,
         "recentOccurrences": 1,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "無権代理の相手方の取消権の行使時期と悪意による制限を直接扱う問題を集計"
       },
       "evidenceHighlights": [
@@ -26863,7 +26945,7 @@
         "yearCount": 3,
         "recentOccurrences": 1,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "無権代理人の責任の要件と、117条2項2号ただし書の例外を直接扱う問題を集計"
       },
       "evidenceHighlights": [
@@ -27023,7 +27105,7 @@
         "yearCount": 2,
         "recentOccurrences": 1,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "盗品・遺失物の回復期間と代価弁償を直接扱う問題を集計"
       },
       "evidenceHighlights": [
@@ -27094,7 +27176,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "共同遺言の禁止を直接扱う問題を集計"
       },
       "evidenceHighlights": [
@@ -27164,7 +27246,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "遺言の撤回の方式を直接扱う問題を集計"
       },
       "evidenceHighlights": [
@@ -27235,7 +27317,7 @@
         "yearCount": 2,
         "recentOccurrences": 2,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "成年被後見人が遺言をするための要件と立会人を直接扱う問題を集計"
       },
       "evidenceHighlights": [
@@ -27306,7 +27388,7 @@
         "yearCount": 1,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "受遺者が遺言者より先に死亡した場合の遺贈の効力を直接扱う問題を集計"
       },
       "evidenceHighlights": [
@@ -27372,7 +27454,7 @@
         "yearCount": 3,
         "recentOccurrences": 2,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "使用貸借の終了・解除と賃貸借との違いを直接扱う問題を集計"
       },
       "evidenceHighlights": [
@@ -27443,7 +27525,7 @@
         "yearCount": 2,
         "recentOccurrences": 2,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "任意後見と法定後見の代理権の範囲、成年後見人の権限を直接扱う問題を集計"
       },
       "evidenceHighlights": [
@@ -27510,7 +27592,7 @@
         "yearCount": 2,
         "recentOccurrences": 0,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "法定相続分の割合と養子の相続分を直接扱う問題を集計"
       },
       "evidenceHighlights": [
@@ -27588,7 +27670,7 @@
         "yearCount": 3,
         "recentOccurrences": 0,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "代襲相続の原因（死亡・欠格・廃除・放棄）を直接扱う問題を集計"
       },
       "evidenceHighlights": [
@@ -27663,7 +27745,7 @@
         "yearCount": 2,
         "recentOccurrences": 0,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "相続放棄の効果と、詐害行為取消権・代襲相続との関係を直接扱う問題を集計"
       },
       "evidenceHighlights": [
@@ -27767,11 +27849,11 @@
       ],
       "frequency": {
         "label": "頻出",
-        "occurrences": 6,
-        "yearCount": 6,
+        "occurrences": 7,
+        "yearCount": 7,
         "recentOccurrences": 2,
         "archiveOccurrences": 4,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "借地借家法が適用される範囲（地上権・公営住宅）を直接扱う問題を集計。公営住宅の使用関係に民法・借地借家法が適用されるかを問う問題を含む"
       },
       "evidenceHighlights": [
@@ -27853,7 +27935,7 @@
         "yearCount": 3,
         "recentOccurrences": 3,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "公立学校の処分・施設利用をめぐる判例と司法審査の方法を直接扱う問題を集計"
       },
       "evidenceHighlights": [
@@ -27927,7 +28009,7 @@
         "yearCount": 2,
         "recentOccurrences": 3,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "不利益処分の理由提示の時期と、理由の具体性を直接扱う問題を集計"
       },
       "evidenceHighlights": [
@@ -27998,7 +28080,7 @@
         "yearCount": 3,
         "recentOccurrences": 2,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "法の一般原則（信義則・施策変更・権利濫用）を直接扱う問題を集計"
       },
       "evidenceHighlights": [
@@ -28112,11 +28194,11 @@
       ],
       "frequency": {
         "label": "頻出",
-        "occurrences": 7,
-        "yearCount": 6,
+        "occurrences": 8,
+        "yearCount": 7,
         "recentOccurrences": 3,
         "archiveOccurrences": 4,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "行政上の法律関係における民法の適用の有無を直接扱う問題を集計"
       },
       "evidenceHighlights": [
@@ -28223,12 +28305,12 @@
         "humanReview": "goukakudojyo-result-plus-egov-2026-04-01"
       },
       "frequency": {
-        "label": "重要論点",
-        "occurrences": 2,
-        "yearCount": 2,
+        "label": "繰り返し出題",
+        "occurrences": 3,
+        "yearCount": 3,
         "recentOccurrences": 1,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "租税滞納処分による差押えに民法177条（対抗要件）が適用されるかを直接扱う問題を集計"
       },
       "subjectId": "administrative-law",
@@ -28238,6 +28320,85 @@
         "差押債権者",
         "民法177条",
         "対抗要件"
+      ],
+      "figures": [],
+      "learningType": "understand",
+      "learnerQa": []
+    },
+    {
+      "id": "gyo-act-mayor-dual-agency-001",
+      "category": "行政法",
+      "topic": "行政総論",
+      "subtopic": "長の双方代理：民法108条が類推適用され、議会が追認すれば有効（116条の類推）",
+      "clusterId": "admin-legal-relations",
+      "variants": {
+        "a": "普通地方公共団体が当該地方公共団体の**関連団体**と契約を結ぶ場合、当該地方公共団体を代表するのは**長**であり、また相手方である団体の代表が当該地方公共団体の長であるとしても、そのような契約の締結は、__いわば行政内部における機関相互間の行為と同視すべきもの__であるから、民法が定める**双方代理**の禁止の規定の適用または類推適用は==ない==。",
+        "b": "%%C市%%の市長は、市の外郭団体%%D財団%%の理事長も兼ねています。市長は、C市の代表としても、D財団の代表としてもハンコを押して、C市とD財団の売買契約を結びました。\n\nこれは市役所の中の話のようなものなので、民法の「1人が両方の代理人になってはいけない」というルールは==関係ありません==。",
+        "bCasual": "**双方代理**は、1人が取引の両方の側の代理人になることです。民法は、これを代理権の無い人がした行為とみなします。\n\n市長が市と団体の両方を代表する契約は、行政の内部の行為と同じなので、このルールは==当てはまりません==。",
+        "bCasualStyle": "用語からほどく",
+        "c": "長が市と関連団体の両方を代表した契約に、双方代理の禁止は==及ばない=="
+      },
+      "correct": false,
+      "correction": "!!類推適用されます!!。判例は、長が地方公共団体を代表して行う契約の締結でも、長が相手方を代表・代理することで、私人間の双方代理と同じように地方公共団体の利益が害されるおそれがあるとして、==民法108条が類推適用される==としました。そのうえで、議会が長の双方代理行為を追認したときは、==民法116条の類推適用==により、地方公共団体に法律効果が帰属するとしています@@（最判平16.7.13・名古屋市世界デザイン博覧会事件）@@。",
+      "memoryPoint": "長が両方を代表＝**双方代理**（108条の類推）。**議会の追認**で有効（116条の類推）@@（最判平16.7.13）@@",
+      "explanations": {
+        "normal": "民法では、1人が取引の両方の側の代理人になる**双方代理**は、代理権の無い人がした行為（無権代理）とみなされます@@（民法108条1項）@@。片方の側が損をしかねないからです。ただし、本人があとで「それでよい」と認めれば（追認）、契約の時にさかのぼって有効になります@@（116条）@@。\n\n判例は、市長が市を代表し、同時に相手の団体も代表して契約を結んだ場面に、この流れをそのまま当てはめました。市長の契約には108条が**類推適用**され、議会が追認すれば116条の類推で、契約の効果は市に及びます@@（最判平16.7.13）@@。",
+        "deepDive": {
+          "background": "市長が市とその外郭団体の両方の代表を兼ねることは、珍しくありません。そのまま両方の印を押せば、市の側の利益を守る人がいなくなります。民法と同じ心配があるので、108条を類推します。\n\n「行政の内部の行為だから民法は関係ない」という見方は採られていません。外郭団体は市とは別の法人で、契約によってお金や物が市の外へ動くからです。追認を議会がするのは、議会が市の意思を決める機関だからだ、と考えると覚えやすくなります。",
+          "trap": "!!「行政内部の行為と同視できるから、双方代理の禁止は及ばない」!!と、理由で結論をねじるのが定番の誤りです。\n・@@平成22年問10@@の肢3：行政内部の機関相互の行為と同視すべきだから、108条の適用・類推適用はない → ×（このカードのA）\n・@@令和8年度問9@@の肢3：108条が類推適用されるが、議会が追認すれば116条の類推で市に効果が帰属する → ○",
+          "example": "%%C市%%の市長は、市が出資した%%D財団%%の理事長も兼ねています。D財団が博覧会のために作った設備を、C市が買い取ることになりました。市長は、C市の代表とD財団の代表の両方の立場で、売買契約に印を押しました。\n\nこの契約は、そのままでは無権代理と同じ扱いで、C市には効果が及びません。あとで%%C市の議会%%が「この契約でよい」と追認すれば、C市に効果が==及びます==。"
+        },
+        "commonSense": "会社でも、取締役が自分のもう一つの会社と取引するときは、株主総会や取締役会の承認が要ります@@（会社法356条・365条）@@。両側に同じ人がいる取引は、誰かがチェックしてはじめて有効、という考え方はどこでも同じです。"
+      },
+      "legalBasis": [
+        {
+          "label": "民法108条・116条",
+          "url": "https://laws.e-gov.go.jp/law/129AC0000000089?occasion_date=20260401"
+        },
+        {
+          "label": "最判平成16年7月13日（長の双方代理と民法108条・116条の類推）",
+          "url": "https://www.courts.go.jp/hanrei/52313/detail2/index.html"
+        }
+      ],
+      "sourceRefs": [
+        {
+          "rawId": "goukakudojyo_archive:320",
+          "choiceNumber": "3",
+          "relationship": "archive-choice-rechecked"
+        }
+      ],
+      "relatedPastQuestions": [
+        {
+          "choiceId": "goukakudojyo_archive:320:choice:3",
+          "relation": "same_rule",
+          "note": "このカードのAそのもの（×）。平成22年問10肢3。長が市と関連団体の両方を代表しても「行政内部の行為」だから双方代理の禁止は及ばない、とする誤り。判例は民法108条を類推適用する。"
+        },
+        {
+          "choiceId": "exam2026:q9:choice:3",
+          "relation": "opposite_claim",
+          "note": "令和8年度問9肢3（○）。108条が類推適用され、議会が追認すれば116条の類推で契約の効果が市に帰属する（最判平成16年7月13日）。このカードの正しい形。"
+        }
+      ],
+      "review": {
+        "currentLawStatus": "egov-verified-2026-04-01",
+        "humanReview": "caselaw-plus-egov-2026-04-01"
+      },
+      "frequency": {
+        "label": "重要論点",
+        "occurrences": 2,
+        "yearCount": 2,
+        "recentOccurrences": 0,
+        "archiveOccurrences": 1,
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
+        "basis": "地方公共団体の長の双方代理と民法108条・116条の類推を直接扱う問題を集計"
+      },
+      "subjectId": "administrative-law",
+      "crossFieldComparisons": [],
+      "evidenceHighlights": [
+        "双方代理",
+        "類推適用",
+        "追認",
+        "関連団体"
       ],
       "figures": [],
       "learningType": "understand",
@@ -28296,7 +28457,7 @@
         "yearCount": 4,
         "recentOccurrences": 3,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "民衆訴訟・機関訴訟の定義、提起要件、準用関係を直接扱う問題を集計"
       },
       "evidenceHighlights": [
@@ -28403,12 +28564,12 @@
         }
       ],
       "frequency": {
-        "label": "重要論点",
-        "occurrences": 2,
-        "yearCount": 2,
+        "label": "繰り返し出題",
+        "occurrences": 3,
+        "yearCount": 3,
         "recentOccurrences": 2,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "水道法15条の給水義務と「正当の理由」を直接扱う問題を集計"
       },
       "evidenceHighlights": [
@@ -28483,7 +28644,7 @@
         "yearCount": 2,
         "recentOccurrences": 2,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "長の再議権、不信任と解散、専決処分を直接扱う問題を集計"
       },
       "evidenceHighlights": [
@@ -28562,7 +28723,7 @@
         "yearCount": 2,
         "recentOccurrences": 2,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "内閣法・国家行政組織法における各省大臣の権限と行政機関の組織を直接扱う問題を集計"
       },
       "evidenceHighlights": [
@@ -28637,7 +28798,7 @@
         "yearCount": 2,
         "recentOccurrences": 2,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "行政契約（入札方式の制限、随意契約の効力、公害防止協定）を直接扱う問題を集計"
       },
       "evidenceHighlights": [
@@ -28711,7 +28872,7 @@
         "yearCount": 2,
         "recentOccurrences": 2,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "物権的請求権の相手方（登記名義を残した譲渡人）と占有訴権を直接扱う問題を集計"
       },
       "evidenceHighlights": [
@@ -28786,7 +28947,7 @@
         "yearCount": 2,
         "recentOccurrences": 2,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "失踪の宣告の要件・死亡とみなされる時期・取消しの効果を直接扱う問題を集計"
       },
       "evidenceHighlights": [
@@ -28861,7 +29022,7 @@
         "yearCount": 2,
         "recentOccurrences": 2,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "医療水準を医師の注意義務の基準として正面から問う問題を集計"
       },
       "evidenceHighlights": [
@@ -28931,7 +29092,7 @@
         "yearCount": 2,
         "recentOccurrences": 2,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "名誉毀損の被侵害利益（客観的な社会的評価と名誉感情の区別）を直接扱う問題を集計。令和6年問34は没問のため数えない"
       },
       "evidenceHighlights": [
@@ -29018,7 +29179,7 @@
         "yearCount": 5,
         "recentOccurrences": 3,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "学問の自由・大学の自治・教授の自由を肢で正面から問う問題を集計"
       },
       "evidenceHighlights": [
@@ -29089,7 +29250,7 @@
         "yearCount": 2,
         "recentOccurrences": 1,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "百里基地訴訟の98条1項の解釈（私法上の行為の扱い）を正面から問う問題を集計"
       },
       "evidenceHighlights": [
@@ -29224,7 +29385,7 @@
         "yearCount": 4,
         "recentOccurrences": 2,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "会計参与の職務・資格・設置を肢で正面から問う問題を集計"
       },
       "evidenceHighlights": [
@@ -29297,7 +29458,7 @@
         "yearCount": 4,
         "recentOccurrences": 2,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "株主総会の招集請求・株主提案権・総会検査役の選任を肢で正面から問う問題を集計"
       },
       "evidenceHighlights": [
@@ -29372,7 +29533,7 @@
         "yearCount": 2,
         "recentOccurrences": 1,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "匿名組合員の地位・出資・対外的責任を正面から問う問題を集計"
       },
       "evidenceHighlights": [
@@ -29525,7 +29686,7 @@
         "yearCount": 2,
         "recentOccurrences": 1,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "情報公開法の目的規定と開示請求権者を正面から問う問題を集計"
       },
       "evidenceHighlights": [
@@ -29614,7 +29775,7 @@
         "yearCount": 2,
         "recentOccurrences": 1,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "情報公開法5条1号の個人に関する情報（個人識別型）を正面から問う問題を集計"
       },
       "evidenceHighlights": [
@@ -29688,7 +29849,7 @@
         "yearCount": 4,
         "recentOccurrences": 1,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "住民監査請求・住民訴訟の対象（怠る事実）と請求できる者を正面から問う問題を集計"
       },
       "evidenceHighlights": [
@@ -29762,7 +29923,7 @@
         "yearCount": 3,
         "recentOccurrences": 1,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "特別区の性格と指定都市・中核市の大都市制度を正面から問う問題を集計"
       },
       "evidenceHighlights": [
@@ -29848,7 +30009,7 @@
         "yearCount": 7,
         "recentOccurrences": 3,
         "archiveOccurrences": 4,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "通達の法的性質・処分性を正面から問う問題を集計"
       },
       "evidenceHighlights": [
@@ -29917,7 +30078,7 @@
         "yearCount": 3,
         "recentOccurrences": 2,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "国家賠償法4条と失火責任法の適用関係を正面から問う問題を集計"
       },
       "evidenceHighlights": [
@@ -29991,7 +30152,7 @@
         "yearCount": 3,
         "recentOccurrences": 2,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "留置権の成立要件・留置権者の義務を正面から問う問題を集計"
       },
       "evidenceHighlights": [
@@ -30070,7 +30231,7 @@
         "yearCount": 2,
         "recentOccurrences": 1,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "認知の要件・効力・取消しの禁止を正面から問う問題を集計"
       },
       "evidenceHighlights": [
@@ -30164,7 +30325,7 @@
         "yearCount": 2,
         "recentOccurrences": 0,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "人権規定の私人間効力を正面から問う問題を集計"
       },
       "evidenceHighlights": [
@@ -30287,7 +30448,7 @@
         "yearCount": 2,
         "recentOccurrences": 0,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "支配人の権限・競業避止義務・表見支配人を正面から問う問題を集計"
       },
       "evidenceHighlights": [
@@ -30376,7 +30537,7 @@
         "yearCount": 3,
         "recentOccurrences": 1,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "個人情報取扱事業者の義務の適用除外を正面から問う問題を集計"
       },
       "evidenceHighlights": [
@@ -30450,7 +30611,7 @@
         "yearCount": 2,
         "recentOccurrences": 2,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "質権の成立・対抗要件・使用収益・目的を正面から問う問題を集計"
       },
       "evidenceHighlights": [
@@ -30515,7 +30676,7 @@
         "yearCount": 3,
         "recentOccurrences": 3,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "抵当権に基づく妨害排除請求と直接自己への明渡しを正面から問う問題を集計"
       },
       "evidenceHighlights": [
@@ -30586,7 +30747,7 @@
         "yearCount": 2,
         "recentOccurrences": 2,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "連帯債務者間の求償における事前・事後の通知を正面から問う問題を集計"
       },
       "evidenceHighlights": [
@@ -30674,7 +30835,7 @@
         "yearCount": 3,
         "recentOccurrences": 2,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "弁済の提供の方法（現実の提供・口頭の提供・受領しない意思が明確な場合）を正面から問う問題を集計"
       },
       "evidenceHighlights": [
@@ -30775,7 +30936,7 @@
         "yearCount": 2,
         "recentOccurrences": 1,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "代物弁済の効果（所有権の移転時期・債務の消滅時期・成立の要件）を正面から問う問題を集計"
       },
       "evidenceHighlights": [
@@ -30834,7 +30995,7 @@
         "yearCount": 0,
         "recentOccurrences": 0,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "令和7年法律第65号（2026年1月1日施行）で新しく入った規定のため、過去の出題はない。改正後最初の試験に備え、利用者の指示（2026-10-21）でカード化した"
       },
       "subjectId": "general-knowledge",
@@ -30889,7 +31050,7 @@
         "yearCount": 0,
         "recentOccurrences": 0,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "令和7年法律第65号（2026年1月1日施行）で新しく入った規定のため、過去の出題はない。改正後最初の試験に備え、利用者の指示（2026-10-21）でカード化した"
       },
       "subjectId": "general-knowledge",
@@ -30944,7 +31105,7 @@
         "yearCount": 0,
         "recentOccurrences": 0,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "令和7年法律第65号（2026年1月1日施行）で新しく入った規定のため、過去の出題はない。改正後最初の試験に備え、利用者の指示（2026-10-21）でカード化した"
       },
       "subjectId": "general-knowledge",
@@ -30999,7 +31160,7 @@
         "yearCount": 0,
         "recentOccurrences": 0,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "令和7年法律第65号（2026年1月1日施行）で新しく入った規定のため、過去の出題はない。改正後最初の試験に備え、利用者の指示（2026-10-21）でカード化した"
       },
       "subjectId": "general-knowledge",
@@ -31054,7 +31215,7 @@
         "yearCount": 0,
         "recentOccurrences": 0,
         "archiveOccurrences": 0,
-        "scope": "平成28年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "令和7年法律第65号（2026年1月1日施行）で新しく入った規定のため、過去の出題はない。改正後最初の試験に備え、利用者の指示（2026-10-21）でカード化した"
       },
       "subjectId": "general-knowledge",
@@ -31138,7 +31299,7 @@
         "yearCount": 5,
         "recentOccurrences": 2,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "相手方以外の人による詐欺・強迫と取消しの可否を正面から問う問題を集計"
       },
       "subjectId": "civil-law",
@@ -31213,7 +31374,7 @@
         "yearCount": 3,
         "recentOccurrences": 2,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "錯誤の要件と効果（重要な錯誤・動機の錯誤の表示・表意者の重過失・第三者）を問う問題を集計。4問とも改正前（錯誤は無効）の出題で、今の法律で結論が同じ肢が無いため⑤は付けていない"
       }
     },
@@ -31293,7 +31454,7 @@
         "yearCount": 4,
         "recentOccurrences": 1,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "原賃貸借の合意解除・債務不履行解除と転借人（借地上の建物の賃借人を含む）を正面から問う問題を集計"
       },
       "subjectId": "civil-law",
@@ -31388,7 +31549,7 @@
         "yearCount": 3,
         "recentOccurrences": 2,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "占有回収の訴えを使える者と効果を正面から問う問題を集計"
       },
       "subjectId": "civil-law",
@@ -31539,7 +31700,7 @@
         "yearCount": 3,
         "recentOccurrences": 1,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "売主の代金債権による留置権を転得者に主張できるかを正面から問う問題を集計"
       },
       "subjectId": "civil-law",
@@ -31638,7 +31799,7 @@
         "yearCount": 3,
         "recentOccurrences": 1,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "抵当権に後れる建物賃借人の明渡猶予と対価の支払を正面から問う問題を集計"
       },
       "subjectId": "civil-law",
@@ -31735,7 +31896,7 @@
         "yearCount": 3,
         "recentOccurrences": 2,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "賃借人が支出した必要費・有益費の償還時期を正面から問う問題を集計"
       },
       "subjectId": "civil-law",
@@ -31812,7 +31973,7 @@
         "yearCount": 3,
         "recentOccurrences": 1,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "請負の報酬の支払時期（引渡しと同時）を正面から問う問題を集計"
       },
       "subjectId": "civil-law",
@@ -31905,7 +32066,7 @@
         "yearCount": 3,
         "recentOccurrences": 1,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "不法原因給付（708条）と「給付」の完了・返還の合意を正面から問う問題を集計"
       },
       "subjectId": "civil-law",
@@ -31995,7 +32156,7 @@
         "yearCount": 2,
         "recentOccurrences": 3,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "相続による承継のうち法定相続分を超える部分の対抗要件（899条の2）を正面から問う問題を集計"
       },
       "subjectId": "civil-law",
@@ -32109,7 +32270,7 @@
         "yearCount": 3,
         "recentOccurrences": 3,
         "archiveOccurrences": 0,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "相続と登記（相続放棄・遺産分割・遺贈・相続させる遺言・共同相続の持分）で登記が要るかを比べて問う問題を集計"
       }
     },
@@ -32207,7 +32368,7 @@
         "yearCount": 13,
         "recentOccurrences": 9,
         "archiveOccurrences": 5,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "訴えの却下（訴訟要件を欠く）と請求の棄却（理由がない）の区別を正面から問う問題を集計"
       },
       "subjectId": "administrative-law",
@@ -32320,7 +32481,7 @@
         "yearCount": 7,
         "recentOccurrences": 3,
         "archiveOccurrences": 6,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "事情判決・事情裁決の要件と効果を正面から問う問題を集計"
       },
       "subjectId": "administrative-law",
@@ -32488,7 +32649,7 @@
         "yearCount": 7,
         "recentOccurrences": 6,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "争点訴訟と、処分の無効を民事訴訟・当事者訴訟で主張できることを正面から問う問題を集計"
       },
       "subjectId": "administrative-law",
@@ -32601,7 +32762,7 @@
         "yearCount": 6,
         "recentOccurrences": 2,
         "archiveOccurrences": 5,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "裁量基準・通達・審査基準など行政規則に反した処分の違法性を正面から問う問題を集計"
       },
       "subjectId": "administrative-law",
@@ -32710,7 +32871,7 @@
         "yearCount": 7,
         "recentOccurrences": 6,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "審査請求・再審査請求・再調査の請求の裁決（決定）の種類と、みなし規定が無いことを正面から問う問題を集計"
       },
       "subjectId": "administrative-law",
@@ -32806,7 +32967,7 @@
         "yearCount": 6,
         "recentOccurrences": 2,
         "archiveOccurrences": 4,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "取消訴訟への第三者・行政庁の訴訟参加を正面から問う問題を集計"
       },
       "subjectId": "administrative-law",
@@ -32883,7 +33044,7 @@
         "yearCount": 5,
         "recentOccurrences": 3,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "取消訴訟で自己の法律上の利益に関係のない違法を主張できないこと（10条1項）を正面から問う問題を集計"
       },
       "subjectId": "administrative-law",
@@ -32978,11 +33139,11 @@
       },
       "frequency": {
         "label": "頻出",
-        "occurrences": 6,
-        "yearCount": 6,
+        "occurrences": 7,
+        "yearCount": 7,
         "recentOccurrences": 3,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "行政指導の定義（特定の者・任務又は所掌事務の範囲内・処分でない）を正面から問う問題を集計"
       },
       "subjectId": "administrative-law",
@@ -33084,7 +33245,7 @@
         "yearCount": 5,
         "recentOccurrences": 4,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "認容裁決で一定の処分をすべきときの措置（上級行政庁は命ずる・処分庁は自らする）を正面から問う問題を集計"
       },
       "subjectId": "administrative-law",
@@ -33192,7 +33353,7 @@
         "yearCount": 4,
         "recentOccurrences": 2,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "執行停止への内閣総理大臣の異議の要件・効果・準用を正面から問う問題を集計"
       },
       "subjectId": "administrative-law",
@@ -33377,7 +33538,7 @@
         "yearCount": 5,
         "recentOccurrences": 1,
         "archiveOccurrences": 4,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "行政庁・補助機関・諮問機関・執行機関の区別と専決を正面から問う問題を集計"
       },
       "subjectId": "administrative-law",
@@ -33476,7 +33637,7 @@
         "yearCount": 5,
         "recentOccurrences": 3,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "行政手続への憲法31条の保障と成田新法事件の判断枠組みを正面から問う問題を集計"
       },
       "subjectId": "administrative-law",
@@ -33571,7 +33732,7 @@
         "yearCount": 4,
         "recentOccurrences": 1,
         "archiveOccurrences": 3,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "公権力の行使に当たる行為についての仮処分の排除（44条）を正面から問う問題を集計"
       },
       "subjectId": "administrative-law",
@@ -33663,7 +33824,7 @@
         "yearCount": 4,
         "recentOccurrences": 2,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "自治事務・法定受託事務に対する関与の種類（是正の要求・是正の指示・代執行）を正面から問う問題を集計"
       },
       "subjectId": "administrative-law",
@@ -33749,7 +33910,7 @@
         "yearCount": 4,
         "recentOccurrences": 2,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "申請に関連する行政指導の限界（行手法33条・品川マンション事件）を正面から問う問題を集計"
       },
       "subjectId": "administrative-law",
@@ -33834,7 +33995,7 @@
         "yearCount": 4,
         "recentOccurrences": 3,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "地方公共団体の施策の変更と信頼保護（宜野座村工場誘致事件）を正面から問う問題を集計"
       },
       "subjectId": "administrative-law",
@@ -33925,7 +34086,7 @@
         "yearCount": 3,
         "recentOccurrences": 3,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "理由の提示の程度（根拠規定だけでは不十分・処分基準の適用関係）と不備の効果を正面から問う問題を集計"
       },
       "subjectId": "administrative-law",
@@ -34015,7 +34176,7 @@
         "yearCount": 3,
         "recentOccurrences": 1,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "原子炉設置許可の取消訴訟の審理の枠組み（伊方原発訴訟）を正面から問う問題を集計"
       },
       "subjectId": "administrative-law",
@@ -34102,11 +34263,11 @@
       },
       "frequency": {
         "label": "繰り返し出題",
-        "occurrences": 3,
-        "yearCount": 3,
+        "occurrences": 4,
+        "yearCount": 4,
         "recentOccurrences": 2,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "医療法に基づく病院開設中止の勧告の処分性を正面から問う問題を集計"
       },
       "subjectId": "administrative-law",
@@ -34212,7 +34373,7 @@
         "yearCount": 6,
         "recentOccurrences": 5,
         "archiveOccurrences": 1,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "検閲の定義・絶対的禁止と、事前抑制（裁判所の差止め・教科書検定）を正面から問う問題を集計"
       },
       "subjectId": "constitutional-law",
@@ -34315,7 +34476,7 @@
         "yearCount": 5,
         "recentOccurrences": 3,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "公務員の政治的行為の禁止と処罰範囲（猿払事件・堀越事件・裁判官）を正面から問う問題を集計"
       },
       "subjectId": "constitutional-law",
@@ -34406,7 +34567,7 @@
         "yearCount": 3,
         "recentOccurrences": 1,
         "archiveOccurrences": 2,
-        "scope": "平成18年度〜令和7年度",
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "政令の限界（執行命令・委任命令に限られ、緊急政令・独立命令は認められない）を正面から問う問題を集計"
       },
       "subjectId": "constitutional-law",

@@ -311,7 +311,7 @@
 
     function expectCell(q) {
       if (!q.expect) return '';
-      return `<strong>${Math.round(q.expect.rate * 100)}%</strong>（${q.expect.rate * q.expect.points}点）<br><span class="muted" style="white-space:normal">${esc(q.expect.basis)}</span>`;
+      return `<strong>${Math.round(q.expect.rate * 100)}%</strong>（${Math.round(q.expect.rate * q.expect.points * 100) / 100}点）<br><span class="muted" style="white-space:normal">${esc(q.expect.basis)}</span>`;
     }
     (async () => {
       const [data, links, tr, spots] = await Promise.all([
@@ -331,7 +331,7 @@
       const exp = counted.reduce((n, q) => n + q.expect.rate * q.expect.points, 0);
       const full = counted.reduce((n, q) => n + q.expect.points, 0);
       renderTally(data);
-      document.getElementById('overview-total').innerHTML = counted.length ? `<strong>問${counted.map(q => q.q).join('・')}の合計</strong>：実際 ${got}点 ／ 期待値 ${exp}点（${full}点満点）<br><span class="muted">${esc(data.note_expect || '')}</span>` : '';
+      document.getElementById('overview-total').innerHTML = counted.length ? `<strong>問${counted.map(q => q.q).join('・')}の合計</strong>：実際 ${got}点 ／ 期待値 ${Math.round(exp * 100) / 100}点（${full}点満点）<br><span class="muted">${esc(data.note_expect || '')}</span>` : '';
       document.getElementById('questions').innerHTML = `<div class="section-heading"><p class="kicker">QUESTIONS</p><h2>1問ずつ</h2></div><nav class="q-index" aria-label="問へ移動">${data.questions.map(q => `<a href="#q${q.q}">問${q.q} ${markOf(q.result)}</a>`).join('')}<a href="#todo-list">作業メモ ↓</a></nav>` + data.questions.map(q => renderQuestion(q, tr && tr.questions[String(q.q)])).join('');
       // 問に結び付かない残作業（backlog）を先頭に出す。あとでやる作業は analysis.json の backlog か、問の actions に status: memo で書く。
       const backlogRows = (data.backlog || []).map(a => `
