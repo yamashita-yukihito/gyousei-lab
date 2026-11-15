@@ -231,7 +231,7 @@
 - 判例のカードなら `static/assets/card-a-role.json`（§5。手）。憲法の判例の肢を⑤へ足したら `role`（§5。手）
 - ⑤の×の肢の誤っている箇所 `static/assets/related-spots.json`（§5。手）
 - 処分性・原告適格・訴えの利益のカードなら `static/app.js` の `MEMORIZE_ONLY_CARD_IDS`（§5.1。手）
-- 旧10年・令和8年度の肢を⑤へ足したら、出典の記録とURL（§5.3）
+- 旧10年・令和8年度の肢を⑤へ足したら、出典の記録とURL（§5.3）。令和8年度の肢なら、監査正本のそのカードの `exam2026.questionKeys` にも `2026-q<問>` を足す（§5.3。テストはラベルと回数の一致だけを見る）
 - 財政のカードで記事や資料に触れたら、③根拠資料にURL（§5.3。手）
 - 新しい専門用語を使ったら、読みのたすけの辞書 `static/assets/plain-words.json`（§5.13・§5.14。手）
 - 最後に、全カードへ `card_edit.validate_card` → `tests/` → bundleの作り直しと差し替え（§5、§6）
