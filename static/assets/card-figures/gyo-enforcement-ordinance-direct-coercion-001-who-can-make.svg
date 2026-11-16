@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 600" role="img" aria-labelledby="t d">
+  <title id="t">直接強制の場面と、その仕組みを法律と条例のどちらで作れるか</title>
+  <desc id="d">上段は直接強制の実例。成田新法3条で、国土交通大臣が団結小屋の使用禁止を命じ（1項）、命令に違反して使われ続けると封鎖し（6項）、ほかの手段では足りないときは除去する（8項）。先に命令がある点が即時強制との違い。下段は、義務を守らせる道具を国会の法律と地方議会の条例のどちらで作れるかの表。代執行は一般法の行政代執行法があり、条例で課した義務にも使える（2条の括弧書き）。直接強制と執行罰は法律でしか作れず、条例では作れない（1条「別に法律で」）。執行罰の例は砂防法36条。条例で置けるのは罰則（2年以下の拘禁刑、100万円以下の罰金、5万円以下の過料など。地方自治法14条3項）や公表。条例の過料は一度きりの罰で、守るまで何度も科す執行罰とは別物。</desc>
+  <defs>
+    <marker id="dc-arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#555"/></marker>
+  </defs>
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; fill: #1d2a26; }
+    .h { font-size: 20px; font-weight: 800; fill: #183a34; }
+    .sec { font-size: 16px; font-weight: 800; fill: #183a34; }
+    .box { font-size: 15px; font-weight: 800; fill: #183a34; }
+    .t { font-size: 13px; }
+    .law { font-size: 12px; font-weight: 800; fill: #2c5f8a; }
+    .ok { font-size: 15px; font-weight: 800; fill: #1f6b45; }
+    .ng { font-size: 15px; font-weight: 800; fill: #b23a2e; }
+    .ngs { font-size: 13px; font-weight: 800; fill: #b23a2e; }
+    .th { font-size: 14px; font-weight: 800; fill: #fff; }
+  </style>
+  <rect width="680" height="600" fill="#fbfaf6"/>
+  <text x="340" y="32" text-anchor="middle" class="h">直接強制は、国会の法律でしか作れない</text>
+
+  <text x="20" y="66" class="sec">場面：成田新法3条（団結小屋）</text>
+  <rect x="20" y="78" width="196" height="92" rx="10" fill="#fff" stroke="#2c5f8a" stroke-width="2"/>
+  <text x="118" y="102" text-anchor="middle" class="box">① 命令</text>
+  <text x="32" y="126" class="t">国土交通大臣が、小屋を</text>
+  <text x="32" y="146" class="t">使うなと命じる</text>
+  <text x="32" y="164" class="law">3条1項</text>
+  <line x1="220" y1="124" x2="240" y2="124" stroke="#555" stroke-width="2" marker-end="url(#dc-arrow)"/>
+  <rect x="244" y="78" width="196" height="92" rx="10" fill="#fff" stroke="#2c5f8a" stroke-width="2"/>
+  <text x="342" y="102" text-anchor="middle" class="box">② 違反</text>
+  <text x="256" y="126" class="t">命令を無視して</text>
+  <text x="256" y="146" class="t">使い続ける</text>
+  <line x1="444" y1="124" x2="464" y2="124" stroke="#555" stroke-width="2" marker-end="url(#dc-arrow)"/>
+  <rect x="468" y="78" width="192" height="92" rx="10" fill="#fff" stroke="#b23a2e" stroke-width="2"/>
+  <text x="564" y="102" text-anchor="middle" class="box">③ 実力</text>
+  <text x="480" y="126" class="t">封鎖する（6項）</text>
+  <text x="480" y="146" class="t">他に手が無ければ</text>
+  <text x="480" y="164" class="t">除去する（8項）</text>
+  <text x="20" y="196" class="t">先に命令（義務）があるのが直接強制。命令をはさまずにその場で実力を使うのは即時強制（⑥にリンク）。</text>
+
+  <text x="20" y="234" class="sec">義務を守らせる道具を、どちらで作れるか</text>
+  <rect x="20" y="246" width="640" height="34" rx="6" fill="#2c5f8a"/>
+  <text x="34" y="268" class="th">道具</text>
+  <text x="300" y="268" text-anchor="middle" class="th">国会の法律</text>
+  <text x="520" y="268" text-anchor="middle" class="th">地方議会の条例</text>
+
+  <rect x="20" y="280" width="640" height="70" fill="#fff" stroke="#cfd8d4"/>
+  <text x="34" y="306" class="box">代執行</text>
+  <text x="34" y="328" class="t">役所が代わりにやる</text>
+  <text x="300" y="306" text-anchor="middle" class="ok">○ 一般法あり</text>
+  <text x="300" y="328" text-anchor="middle" class="law">行政代執行法</text>
+  <text x="520" y="306" text-anchor="middle" class="ok">○ 条例の義務にも使える</text>
+  <text x="520" y="328" text-anchor="middle" class="law">2条の括弧書き</text>
+
+  <rect x="20" y="350" width="640" height="70" fill="#fff5f2" stroke="#cfd8d4"/>
+  <text x="34" y="376" class="box">直接強制</text>
+  <text x="34" y="398" class="t">体や物に直接実力</text>
+  <text x="300" y="376" text-anchor="middle" class="ok">○ 個別の法律だけ</text>
+  <text x="300" y="398" text-anchor="middle" class="law">例：成田新法3条</text>
+  <text x="520" y="376" text-anchor="middle" class="ng">× 作れない</text>
+  <text x="520" y="398" text-anchor="middle" class="law">1条「別に法律で」</text>
+
+  <rect x="20" y="420" width="640" height="70" fill="#fff5f2" stroke="#cfd8d4"/>
+  <text x="34" y="446" class="box">執行罰</text>
+  <text x="34" y="468" class="t">守るまで過料を何度も</text>
+  <text x="300" y="446" text-anchor="middle" class="ok">○ 個別の法律だけ</text>
+  <text x="300" y="468" text-anchor="middle" class="law">例：砂防法36条</text>
+  <text x="520" y="446" text-anchor="middle" class="ng">× 作れない</text>
+  <text x="520" y="468" text-anchor="middle" class="law">1条「別に法律で」</text>
+
+  <rect x="20" y="504" width="640" height="82" rx="10" fill="#f3f8f4" stroke="#1f6b45" stroke-width="1.5"/>
+  <text x="34" y="530" class="box">条例で置けるのは、罰則と公表まで</text>
+  <text x="34" y="554" class="t">2年以下の拘禁刑・100万円以下の罰金・5万円以下の過料など（地方自治法14条3項）</text>
+  <text x="34" y="576" class="ngs">条例の過料は一度きりの罰。守るまで何度も科す執行罰とは別物</text>
+</svg>

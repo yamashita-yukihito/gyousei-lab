@@ -70,6 +70,10 @@
     .choice-mark .ok, .choice-mark .ng { font-weight: 900; }
     .choice-mark .ok { color: #17603f; } .choice-mark .ng { color: #b42318; }
     .near { display: inline-block; margin-top: 6px; padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 800; background: #eef3fb; color: #2c5f8a; white-space: nowrap; }
+    .figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; margin: 6px 0 4px; }
+    .figs figure { margin: 0; background: #fff; border: 1px solid #d9e1dd; border-radius: 8px; padding: 8px; }
+    .figs img { display: block; width: 100%; height: auto; }
+    .figs figcaption { font-size: 13px; color: #44514c; margin-top: 6px; line-height: 1.6; }
     .near-note { margin: 0 0 8px; padding: 6px 10px; border-left: 4px solid #8fb0d6; background: #f5f8fc; }
     .blank-table { min-width: 0; }
     @media (max-width: 640px) { .blank-table td:first-child { white-space: normal; width: 6.5em; } }
@@ -262,6 +266,7 @@
         ${q.why ? `<h3>${q.result === '○' ? '1. どう解いたか' : '1. なぜ間違えたか'}</h3><div class="points">${q.why.map(x => `<div class="point">${rich(x)}</div>`).join('')}</div>` : ''}
         ${q.blanks ? `<h3>空欄ごとの決め手</h3><div class="table-scroll"><table class="score-table blank-table"><tbody>${q.blanks.map(b => `<tr><td>${esc(b.blank)}＝${esc(b.answer)}</td><td>${rich(b.key)}</td></tr>`).join('')}</tbody></table></div>` : ''}
         ${q.choices ? `<h3>肢ごとの判定</h3><div class="table-scroll"><table class="score-table blank-table"><tbody>${q.choices.map(b => `<tr><td class="choice-mark">${esc(b.no)}　${esc(b.mark).replace(/正解：○/, '正解：<span class="ok">○</span>').replace(/正解：×/, '正解：<span class="ng">×</span>')}${b.near ? `<br><span class="near">考え方の近さ ${esc(b.near.pct)}%</span>` : ''}</td><td>${b.near ? `<div class="near-note"><strong>あなたの考え方と正解の近さ ${esc(b.near.pct)}%</strong>　${rich(b.near.note)}</div>` : ''}${rich(b.key)}</td></tr>`).join('')}</tbody></table></div>` : ''}
+        ${(q.figures || []).length ? `<h3>図で整理</h3><p class="muted">図を押すと大きく開きます。同じ図はカードの解説にも出ます。</p><div class="figs">${q.figures.map(f => `<figure><a href="../${esc(f.src)}" target="_blank"><img src="../${esc(f.src)}" alt="${esc(f.alt)}"></a><figcaption>${esc(f.caption)}${f.card ? `　<a href="../?cardIds=${encodeURIComponent(f.card)}#study">→ カードを開く</a>` : ''}</figcaption></figure>`).join('')}</div>` : ''}
         ${q.cardOnly ? `<h3>2. カードの知識だけで解けるか</h3><div class="para"><span class="level">${esc(q.cardOnly.level)}</span>${rich(q.cardOnly.text)}</div>` : ''}
         ${q.labWide ? `<h3>3. ラボ全体の知識で解けるか</h3><div class="para"><span class="level">${esc(q.labWide.level)}</span>${rich(q.labWide.text)}</div>` : ''}
         ${q.intent ? `<h3>4. 作問者の意図</h3><ul>${q.intent.map(x => `<li>${rich(x)}</li>`).join('')}</ul>` : ''}
