@@ -60,7 +60,7 @@
   <text x="516" y="362" class="ng">要らない</text>
 
   <rect x="16" y="394" width="648" height="150" rx="10" fill="#fff5f2" stroke="#b23a2e" stroke-width="1.5"/>
-  <text x="32" y="420" class="box">やってはいけない3つ（令和8年度問10の×の肢）</text>
+  <text x="32" y="420" class="box">令和8年度の問10で問われた線引き（3つとも「できない」）</text>
   <text x="32" y="448" class="t">① 条例で直接強制・執行罰を作る → できない。</text>
   <text x="340" y="448" class="law">行政代執行法1条「別に法律で」</text>
   <text x="32" y="476" class="t">② 強制徴収できるお金を民事訴訟で取る → できない。</text>
