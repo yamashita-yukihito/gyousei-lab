@@ -14,7 +14,7 @@
   決まりは `docs/rules/exam-analysis.md`）。どこまで済んだかは `analysis.json` の `questions` で確かめる。
 - 残作業（利用者が「あとでやる」と決めた作業）の正本は、`static/exam-analysis-2026/analysis.json` の
   `backlog` と、各問の `actions` の `status: "memo"`。画面は本試験の分析ページの「作業メモ」欄。
-- `HANDOFF.md` と `ARCHITECTURE.md` の本文には、2026年8月時点の件数や、終わった計画が残っている。
+- `HANDOFF.md` と `ARCHITECTURE.md` の本文には、2026年8月時点の件数や、令和8年度の試験までの計画が残っている。
   今の件数は `content/explanation_cards.json`、稼働中のbundleは `/health` で確かめる。
 
 ## AI向けドキュメント
