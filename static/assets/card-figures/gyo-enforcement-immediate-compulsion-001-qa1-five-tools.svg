@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 560" role="img" aria-labelledby="t d">
+  <title id="t">行政の実効性を確保する5つの道具と、根拠に何が要るか</title>
+  <desc id="d">先に義務を課し、守られないときに使うのが行政上の強制執行の4つ。代執行は一般法の行政代執行法があり、法律の委任に基づく条例で課した義務にも使える。例は違法建築物の取り壊し。直接強制は一般法が無く、個別の法律だけ。例は成田新法3条の団結小屋の封鎖・除去。執行罰も個別の法律だけで、いま生きているのは砂防法36条。強制徴収は国税徴収法と、個別の法律が「国税（地方税）滞納処分の例による」と書いたものだけ。義務を課さずにいきなり実力を使うのが即時強制で、法律か条例の根拠が要る。例は警察官職務執行法3条の泥酔者の保護、消防法29条の延焼防止のための取り壊し。下の注：直接強制・執行罰を条例で作ることはできない（行政代執行法1条）。強制徴収ができる債権を民事訴訟で取り立てることもできない（最大判昭和41年2月23日）。行政上の義務の履行を民事訴訟で求めることもできない（最判平成14年7月9日）。</desc>
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; fill: #1d2a26; }
+    .h { font-size: 20px; font-weight: 800; fill: #183a34; }
+    .g { font-size: 15px; font-weight: 800; fill: #fff; }
+    .box { font-size: 17px; font-weight: 800; fill: #183a34; }
+    .t { font-size: 13px; }
+    .law { font-size: 13px; font-weight: 800; fill: #2c5f8a; }
+    .ng { font-size: 13px; font-weight: 800; fill: #b23a2e; }
+    .ok { font-size: 13px; font-weight: 800; fill: #1f6b45; }
+  </style>
+  <rect width="680" height="560" fill="#fbfaf6"/>
+  <text x="340" y="32" text-anchor="middle" class="h">行政の実効性を確保する5つの道具</text>
+
+  <rect x="16" y="52" width="476" height="30" rx="6" fill="#2c5f8a"/>
+  <text x="254" y="72" text-anchor="middle" class="g">先に義務を課す → 守られない → 実現する（強制執行）</text>
+  <rect x="504" y="52" width="160" height="30" rx="6" fill="#b23a2e"/>
+  <text x="584" y="72" text-anchor="middle" class="g">義務なしでいきなり</text>
+
+  <rect x="16" y="94" width="230" height="150" rx="10" fill="#fff" stroke="#2c5f8a" stroke-width="2"/>
+  <text x="131" y="122" text-anchor="middle" class="box">代執行</text>
+  <text x="30" y="148" class="t">役所が代わりにやり、費用を取る</text>
+  <text x="30" y="172" class="ok">一般法あり＝行政代執行法</text>
+  <text x="30" y="194" class="t">法律の委任に基づく条例の義務も可</text>
+  <text x="30" y="222" class="t">例：違法建築物の取り壊し</text>
+
+  <rect x="262" y="94" width="230" height="150" rx="10" fill="#fff" stroke="#2c5f8a" stroke-width="2"/>
+  <text x="377" y="122" text-anchor="middle" class="box">直接強制</text>
+  <text x="276" y="148" class="t">義務者の体や物に直接実力</text>
+  <text x="276" y="172" class="ng">一般法なし＝個別の法律だけ</text>
+  <text x="276" y="194" class="t">例：成田新法3条6項・8項</text>
+  <text x="276" y="216" class="t">使用禁止命令に違反した</text>
+  <text x="276" y="234" class="t">団結小屋を封鎖・除去</text>
+
+  <rect x="16" y="256" width="230" height="122" rx="10" fill="#fff" stroke="#2c5f8a" stroke-width="2"/>
+  <text x="131" y="284" text-anchor="middle" class="box">執行罰</text>
+  <text x="30" y="310" class="t">守るまで過料を何度も科す</text>
+  <text x="30" y="334" class="ng">一般法なし＝個別の法律だけ</text>
+  <text x="30" y="358" class="t">いま生きているのは砂防法36条</text>
+
+  <rect x="262" y="256" width="230" height="122" rx="10" fill="#fff" stroke="#2c5f8a" stroke-width="2"/>
+  <text x="377" y="284" text-anchor="middle" class="box">強制徴収</text>
+  <text x="276" y="310" class="t">お金を差し押さえて取る</text>
+  <text x="276" y="334" class="ng">国税徴収法＋個別の法律の</text>
+  <text x="276" y="356" class="ng">「滞納処分の例による」だけ</text>
+
+  <rect x="504" y="94" width="160" height="284" rx="10" fill="#fff" stroke="#b23a2e" stroke-width="2"/>
+  <text x="584" y="122" text-anchor="middle" class="box">即時強制</text>
+  <text x="516" y="148" class="t">命令する暇がない</text>
+  <text x="516" y="168" class="t">危険へ、すぐ実力</text>
+  <text x="516" y="196" class="law">根拠：法律か条例</text>
+  <text x="516" y="226" class="t">例：泥酔者の保護</text>
+  <text x="530" y="246" class="t">（警職法3条）</text>
+  <text x="516" y="274" class="t">例：延焼を防ぐため</text>
+  <text x="530" y="294" class="t">隣家を壊す</text>
+  <text x="530" y="314" class="t">（消防法29条）</text>
+  <text x="516" y="344" class="ng">緊急避難の要件は</text>
+  <text x="516" y="362" class="ng">要らない</text>
+
+  <rect x="16" y="394" width="648" height="150" rx="10" fill="#fff5f2" stroke="#b23a2e" stroke-width="1.5"/>
+  <text x="32" y="420" class="box">やってはいけない3つ（令和8年度問10の×の肢）</text>
+  <text x="32" y="448" class="t">① 条例で直接強制・執行罰を作る → できない。</text>
+  <text x="340" y="448" class="law">行政代執行法1条「別に法律で」</text>
+  <text x="32" y="476" class="t">② 強制徴収できるお金を民事訴訟で取る → できない。</text>
+  <text x="408" y="476" class="law">最大判昭41.2.23（農業共済）</text>
+  <text x="32" y="504" class="t">③ 行政上の義務を民事訴訟で守らせる → できない。</text>
+  <text x="408" y="504" class="law">最判平14.7.9（宝塚市）</text>
+  <text x="32" y="530" class="t">国税徴収法は一般法ではない：個別の法律に「滞納処分の例による」が無ければ強制徴収できない</text>
+</svg>

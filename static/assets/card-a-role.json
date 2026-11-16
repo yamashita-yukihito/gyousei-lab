@@ -91,6 +91,7 @@
   "con-finance-tax-legality-001": "application",
   "con-finance-tax-circular-001": "application",
   "gyo-act-tax-seizure-registration-001": "rule",
-  "gyo-act-mayor-dual-agency-001": "rule"
+  "gyo-act-mayor-dual-agency-001": "rule",
+  "gyo-litigation-takarazuka-duty-suit-001": "rule"
  }
 }

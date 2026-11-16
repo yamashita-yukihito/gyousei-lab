@@ -69,6 +69,8 @@
     .q-index a:hover { background: var(--green-soft); }
     .choice-mark .ok, .choice-mark .ng { font-weight: 900; }
     .choice-mark .ok { color: #17603f; } .choice-mark .ng { color: #b42318; }
+    .near { display: inline-block; margin-top: 6px; padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 800; background: #eef3fb; color: #2c5f8a; white-space: nowrap; }
+    .near-note { margin: 0 0 8px; padding: 6px 10px; border-left: 4px solid #8fb0d6; background: #f5f8fc; }
     .blank-table { min-width: 0; }
     @media (max-width: 640px) { .blank-table td:first-child { white-space: normal; width: 6.5em; } }
     .plain-bc p { margin: 0 0 6px; } .plain-bc p:last-child { margin-bottom: 0; }
@@ -259,7 +261,7 @@
         ${q.plain ? `<h3>やさしく読むと</h3><p class="muted">カードのB（やさしい言い換え）とC（ひとことで）と同じ書き方。中身は元の文と同じで、誤りの肢は誤りのまま言い換えている。</p><div class="table-scroll"><table class="score-table blank-table plain-bc"><tbody><tr><td>問い</td><td><p><span class="lbl">B</span>${inline(q.plain.stem.b)}</p><p><span class="lbl">C</span>${inline(q.plain.stem.c)}</p></td></tr>${q.plain.body ? `<tr><td>文章</td><td><p><span class="lbl">B</span>${q.plain.body.b.split('\n').map(inline).join('<br>')}</p><p><span class="lbl">C</span>${inline(q.plain.body.c)}</p></td></tr>` : ''}${q.plain.choices.map(c => `<tr><td class="choice-mark">肢${esc(c.no)}　<span class="${c.ok ? 'ok' : 'ng'}">${c.ok ? '○' : '×'}</span></td><td><p><span class="lbl">B</span>${inline(c.b)}</p><p><span class="lbl">C</span>${inline(c.c)}</p></td></tr>`).join('')}</tbody></table></div>${q.plain.notes ? `<div class="points">${q.plain.notes.map(x => `<div class="point">${rich(x)}</div>`).join('')}</div>` : ''}` : ''}
         ${q.why ? `<h3>${q.result === '○' ? '1. どう解いたか' : '1. なぜ間違えたか'}</h3><div class="points">${q.why.map(x => `<div class="point">${rich(x)}</div>`).join('')}</div>` : ''}
         ${q.blanks ? `<h3>空欄ごとの決め手</h3><div class="table-scroll"><table class="score-table blank-table"><tbody>${q.blanks.map(b => `<tr><td>${esc(b.blank)}＝${esc(b.answer)}</td><td>${rich(b.key)}</td></tr>`).join('')}</tbody></table></div>` : ''}
-        ${q.choices ? `<h3>肢ごとの判定</h3><div class="table-scroll"><table class="score-table blank-table"><tbody>${q.choices.map(b => `<tr><td class="choice-mark">${esc(b.no)}　${esc(b.mark).replace(/正解：○/, '正解：<span class="ok">○</span>').replace(/正解：×/, '正解：<span class="ng">×</span>')}</td><td>${rich(b.key)}</td></tr>`).join('')}</tbody></table></div>` : ''}
+        ${q.choices ? `<h3>肢ごとの判定</h3><div class="table-scroll"><table class="score-table blank-table"><tbody>${q.choices.map(b => `<tr><td class="choice-mark">${esc(b.no)}　${esc(b.mark).replace(/正解：○/, '正解：<span class="ok">○</span>').replace(/正解：×/, '正解：<span class="ng">×</span>')}${b.near ? `<br><span class="near">考え方の近さ ${esc(b.near.pct)}%</span>` : ''}</td><td>${b.near ? `<div class="near-note"><strong>あなたの考え方と正解の近さ ${esc(b.near.pct)}%</strong>　${rich(b.near.note)}</div>` : ''}${rich(b.key)}</td></tr>`).join('')}</tbody></table></div>` : ''}
         ${q.cardOnly ? `<h3>2. カードの知識だけで解けるか</h3><div class="para"><span class="level">${esc(q.cardOnly.level)}</span>${rich(q.cardOnly.text)}</div>` : ''}
         ${q.labWide ? `<h3>3. ラボ全体の知識で解けるか</h3><div class="para"><span class="level">${esc(q.labWide.level)}</span>${rich(q.labWide.text)}</div>` : ''}
         ${q.intent ? `<h3>4. 作問者の意図</h3><ul>${q.intent.map(x => `<li>${rich(x)}</li>`).join('')}</ul>` : ''}

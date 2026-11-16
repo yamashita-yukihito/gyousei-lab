@@ -111,7 +111,10 @@
   "gyo-litigation-issue-suit-001",
   "gyo-state-comp-no-prior-cancel-001",
   "con-finance-tax-circular-001",
-  "gyo-local-money-claim-prescription-001"
+  "gyo-local-money-claim-prescription-001",
+  "gyo-enforcement-collection-basis-001",
+  "gyo-enforcement-ordinance-direct-coercion-001",
+  "gyo-litigation-takarazuka-duty-suit-001"
  ],
  "9": [
   "gyo-act-public-private-law-001",
@@ -150,7 +153,10 @@
   "gyo-litigation-issue-suit-001",
   "gyo-local-money-claim-prescription-001",
   "gyo-act-tax-seizure-registration-001",
-  "gyo-act-mayor-dual-agency-001"
+  "gyo-act-mayor-dual-agency-001",
+  "gyo-enforcement-collection-basis-001",
+  "gyo-enforcement-ordinance-direct-coercion-001",
+  "gyo-litigation-takarazuka-duty-suit-001"
  ],
  "11": [
   "gyo-aps-guidance-definition-001",
@@ -631,7 +637,8 @@
   "gyo-litigation-filing-period-001",
   "gyo-litigation-legal-dispute-001",
   "gyo-written-h30-duty-inaction-001",
-  "gyo-written-r7-decision-defect-001"
+  "gyo-written-r7-decision-defect-001",
+  "gyo-litigation-takarazuka-duty-suit-001"
  ],
  "45": [
   "min-obligation-assignment-restriction-001",

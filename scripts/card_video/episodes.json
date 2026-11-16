@@ -120,11 +120,13 @@
         "gyo-act-withdrawal-001",
         "gyo-act-incidental-terms-001",
         "gyo-enforcement-ordinance-substitution-001",
+        "gyo-enforcement-ordinance-direct-coercion-001",
         "gyo-discretion-judicial-review-001",
         "gyo-act-discretion-standard-001",
         "gyo-legislation-delegation-limit-001",
         "gyo-enforcement-immediate-compulsion-001",
         "gyo-enforcement-periodic-penalty-001",
+        "gyo-enforcement-collection-basis-001",
         "gyo-enforcement-order-fine-001"
       ]
     },
@@ -279,6 +281,7 @@
         "gyo-litigation-provisional-injunction-application-001",
         "gyo-litigation-no-provisional-disposition-001",
         "gyo-litigation-legal-dispute-001",
+        "gyo-litigation-takarazuka-duty-suit-001",
         "gyo-litigation-medical-recommendation-001",
         "gyo-litigation-objective-suits-001",
         "gyo-litigation-ikata-review-001"

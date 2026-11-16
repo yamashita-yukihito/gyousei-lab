@@ -331,6 +331,9 @@
   "gyo-local-money-claim-prescription-001": "役所のお金は**5年**で時効、しかも**援用不要**。",
   "gyo-act-tax-seizure-registration-001": "税務署の差押えも、**登記の早い者勝ち**で決まる。",
   "con-diet-party-list-expulsion-001": "党を除名されたら、**繰り上げ当選**の切符も消える。",
-  "gyo-act-mayor-dual-agency-001": "市長が両側でハンコ＝**双方代理**。**議会のOK**で有効。"
+  "gyo-act-mayor-dual-agency-001": "市長が両側でハンコ＝**双方代理**。**議会のOK**で有効。",
+  "gyo-enforcement-collection-basis-001": "水道代は差し押さえられないが、**下水道代**は差し押さえられる。",
+  "gyo-enforcement-ordinance-direct-coercion-001": "条例で**罰金**は置けても、**力ずく**の仕組みは作れない。",
+  "gyo-litigation-takarazuka-duty-suit-001": "宝塚市、パチンコ店を止めようと裁判へ。結果は**門前払い**。"
  }
 }
