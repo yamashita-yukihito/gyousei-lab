@@ -334,6 +334,8 @@
   "gyo-act-mayor-dual-agency-001": "市長が両側でハンコ＝**双方代理**。**議会のOK**で有効。",
   "gyo-enforcement-collection-basis-001": "**下水道代**は裁判なしで差し押さえ可。水道代は裁判が要る。",
   "gyo-enforcement-ordinance-direct-coercion-001": "条例で**罰金**は置けても、**力ずく**の仕組みは作れない。",
-  "gyo-litigation-takarazuka-duty-suit-001": "宝塚市、パチンコ店を止めようと裁判へ。結果は**門前払い**。"
+  "gyo-litigation-takarazuka-duty-suit-001": "宝塚市、パチンコ店を止めようと裁判へ。結果は**門前払い**。",
+  "gyo-aps-hearing-question-permission-001": "役所への質問は、手を挙げて**司会の許可**をもらってから。",
+  "gyo-aps-hearing-participant-001": "聴聞の会には、**司会が認めた人**なら加われる。弁明には席が無い。"
  }
 }
