@@ -8343,6 +8343,31 @@
         {
           "choiceId": "goukakudojyo:1655:choice:1",
           "relation": "opposite_claim"
+        },
+        {
+          "choiceId": "exam2026:q18:choice:1",
+          "relation": "same_topic",
+          "note": "令和8年度の問18肢1（×。答え）。サテライト大阪（最判平21.10.15）。位置基準が守るのは医療施設の開設者の業務で、医療施設の利用者や周辺住民には原告適格が無い。"
+        },
+        {
+          "choiceId": "exam2026:q18:choice:2",
+          "relation": "same_topic",
+          "note": "令和8年度の問18肢2（○）。一般廃棄物処理業の既存業者は、同じ区域で他の者に出された許可を争える（最判平26.1.28）。"
+        },
+        {
+          "choiceId": "exam2026:q18:choice:3",
+          "relation": "same_topic",
+          "note": "令和8年度の問18肢3（○）。産廃の最終処分場の環境影響調査で対象とされた地域に住む人は、処分業の許可を争える（最判平26.7.29）。"
+        },
+        {
+          "choiceId": "exam2026:q18:choice:4",
+          "relation": "same_topic",
+          "note": "令和8年度の問18肢4（○）。市の規則が人家からの距離で納骨堂の許可を制限していれば、その距離内に住む人は許可を争える（最判令5.5.9）。"
+        },
+        {
+          "choiceId": "exam2026:q18:choice:5",
+          "relation": "same_topic",
+          "note": "令和8年度の問18肢5（○）。労災保険の支給決定で保険料が上がるかもしれなくても、事業主は支給決定を争えない（最判令6.7.4）。"
         }
       ],
       "review": {
@@ -8350,9 +8375,9 @@
         "humanReview": "goukakudojyo-explanation-primary"
       },
       "frequency": {
-        "label": "頻出",
-        "occurrences": 9,
-        "yearCount": 8,
+        "label": "最頻出",
+        "occurrences": 10,
+        "yearCount": 9,
         "recentOccurrences": 4,
         "archiveOccurrences": 5,
         "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
