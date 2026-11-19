@@ -298,7 +298,8 @@
   "gyo-litigation-filing-period-001",
   "gyo-litigation-pm-objection-001",
   "gyo-aia-stay-effect-subsidiarity-001",
-  "gyo-aia-re-review-scope-001"
+  "gyo-aia-re-review-scope-001",
+  "gyo-litigation-nonapplication-mandamus-001"
  ],
  "17": [
   "gyo-litigation-interest-after-effect-001",
@@ -319,7 +320,8 @@
   "gyo-written-h30-duty-inaction-001",
   "gyo-aia-stay-effect-subsidiarity-001",
   "gyo-litigation-reason-substitution-001",
-  "gyo-written-r7-decision-defect-001"
+  "gyo-written-r7-decision-defect-001",
+  "gyo-litigation-nonapplication-mandamus-001"
  ],
  "18": [
   "gyo-litigation-filing-period-001",
@@ -337,7 +339,8 @@
   "gyo-litigation-special-circumstances-001",
   "gyo-litigation-standing-001",
   "gyo-litigation-substantive-party-action-001",
-  "gyo-litigation-zoning-001"
+  "gyo-litigation-zoning-001",
+  "gyo-litigation-nonapplication-mandamus-001"
  ],
  "19": [
   "gyo-litigation-provisional-mandate-main-action-001",
@@ -358,7 +361,8 @@
   "gyo-litigation-review-prerequisite-001",
   "gyo-litigation-special-circumstances-001",
   "gyo-litigation-standing-001",
-  "gyo-litigation-stay-001"
+  "gyo-litigation-stay-001",
+  "gyo-litigation-nonapplication-mandamus-001"
  ],
  "20": [
   "gyo-state-comp-public-power-scope-001",
@@ -667,7 +671,8 @@
   "gyo-litigation-legal-dispute-001",
   "gyo-written-h30-duty-inaction-001",
   "gyo-written-r7-decision-defect-001",
-  "gyo-litigation-takarazuka-duty-suit-001"
+  "gyo-litigation-takarazuka-duty-suit-001",
+  "gyo-litigation-nonapplication-mandamus-001"
  ],
  "45": [
   "min-obligation-assignment-restriction-001",
