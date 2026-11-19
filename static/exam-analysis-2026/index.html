@@ -52,6 +52,8 @@
     .q p, .q li { font-size: 15px; line-height: 1.9; }
     .q h3 { margin: 26px 0 10px; padding: 0 0 6px 10px; border-bottom: 1px solid var(--line); border-left: 4px solid var(--green); font-size: 16px; }
     .lesson { margin: 14px 0 6px; padding: 12px 15px; border-radius: 12px; background: #fff7df; border: 1px solid #f0d58a; font-size: 15.5px; line-height: 1.85; font-weight: 700; color: #4a3a05; }
+    .pending { margin: 12px 0 6px; padding: 10px 14px; border-radius: 12px; background: #f1f4f8; border: 1px dashed #8fa3bb; font-size: 14px; line-height: 1.8; color: #34465c; }
+    .pending > b { color: #2c5f8a; }
     .lesson > span { display: block; margin-bottom: 2px; color: #8a6a10; font-size: 12px; font-weight: 800; letter-spacing: .04em; }
     .points { display: grid; gap: 10px; }
     .point { padding: 12px 15px; border: 1px solid var(--line); border-left: 4px solid #8fb9a6; border-radius: 10px; background: #fff; font-size: 15px; line-height: 1.9; }
@@ -260,6 +262,7 @@
           <div><span>当日の手応え</span><strong>${esc(q.feel)}</strong></div>
           <div><span>原因</span><strong>${esc(q.cause)}</strong></div>
         </div>
+        ${q.pending ? `<div class="pending"><b>考え方待ち</b>　${rich(q.pending)}</div>` : ''}
         ${q.lesson ? `<div class="lesson"><span>この問から持ち帰ること</span>${inline(q.lesson)}</div>` : ''}
         ${ocr}
         ${q.plain ? `<h3>やさしく読むと</h3><p class="muted">カードのB（やさしい言い換え）とC（ひとことで）と同じ書き方。中身は元の文と同じで、誤りの肢は誤りのまま言い換えている。</p><div class="table-scroll"><table class="score-table blank-table plain-bc"><tbody><tr><td>問い</td><td><p><span class="lbl">B</span>${inline(q.plain.stem.b)}</p><p><span class="lbl">C</span>${inline(q.plain.stem.c)}</p></td></tr>${q.plain.body ? `<tr><td>文章</td><td><p><span class="lbl">B</span>${q.plain.body.b.split('\n').map(inline).join('<br>')}</p><p><span class="lbl">C</span>${inline(q.plain.body.c)}</p></td></tr>` : ''}${q.plain.choices.map(c => `<tr><td class="choice-mark">肢${esc(c.no)}　<span class="${c.ok ? 'ok' : 'ng'}">${c.ok ? '○' : '×'}</span></td><td><p><span class="lbl">B</span>${inline(c.b)}</p><p><span class="lbl">C</span>${inline(c.c)}</p></td></tr>`).join('')}</tbody></table></div>${q.plain.notes ? `<div class="points">${q.plain.notes.map(x => `<div class="point">${rich(x)}</div>`).join('')}</div>` : ''}` : ''}

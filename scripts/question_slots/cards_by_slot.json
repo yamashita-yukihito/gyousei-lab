@@ -185,7 +185,8 @@
   "gyo-aps-hearing-question-permission-001",
   "gyo-aps-hearing-participant-001",
   "gyo-aps-hearing-presider-001",
-  "gyo-aps-hearing-absence-001"
+  "gyo-aps-hearing-absence-001",
+  "gyo-aps-public-comment-exemption-001"
  ],
  "12": [
   "gyo-aps-hearing-file-access-001",
@@ -208,7 +209,9 @@
   "gyo-aps-public-comment-scope-001",
   "gyo-aps-standard-period-001",
   "gyo-aps-hearing-question-permission-001",
-  "gyo-aps-hearing-participant-001"
+  "gyo-aps-hearing-participant-001",
+  "gyo-aps-public-comment-result-001",
+  "gyo-aps-public-comment-exemption-001"
  ],
  "13": [
   "gyo-aps-disposition-standard-001",
@@ -227,7 +230,8 @@
   "gyo-aps-hearing-report-001",
   "gyo-aps-public-comment-scope-001",
   "gyo-aps-scope-001",
-  "gyo-aps-third-party-hearing-001"
+  "gyo-aps-third-party-hearing-001",
+  "gyo-aps-public-comment-exemption-001"
  ],
  "14": [
   "gyo-aia-agent-withdrawal-001",

@@ -226,6 +226,17 @@
   "exam2026:q11:choice:5": "主宰者の許可を得ることなく参加できる",
   "goukakudojyo_archive:381:choice:4": "行政不服審査法に基づく不服申立てをすることができる",
   "goukakudojyo:1582:choice:5": "法はその定めを政令に委任している",
-  "goukakudojyo:1462:choice:4": "聴聞、弁明の機会の付与のいずれの場合についても"
+  "goukakudojyo:1462:choice:4": "聴聞、弁明の機会の付与のいずれの場合についても",
+  "exam2026:q12:choice:1": "利害関係を有する者として政令で定めるものは、意見を提出することはできない",
+  "exam2026:q12:choice:2": "実質的に同一の命令等を定めようとするときにも、意見公募手続を実施しなければならない",
+  "exam2026:q12:choice:3": "その旨を公示することを要しない",
+  "exam2026:q12:choice:4": "その理由を公示することを要しない",
+  "goukakudojyo:1343:choice:1": "内容が完全に同一でなければ",
+  "goukakudojyo:1343:choice:2": "整理または要約することなく、そのまま命令制定後に公示しなければならない",
+  "goukakudojyo:1521:choice:2": "自らが意見公募手続を実施しなければならない",
+  "goukakudojyo:1521:choice:3": "当該命令等の廃止をしようとするときでも、意見公募手続を実施しなければならない",
+  "goukakudojyo_archive:621:choice:3": "意見の提出を個別に求めなければならない",
+  "goukakudojyo_archive:202:choice:3": "同一の意見が法定された数を超えたものについて",
+  "goukakudojyo_archive:202:choice:4": "命令等を制定しないことは許されず"
  }
 }
