@@ -529,7 +529,10 @@
   "min-property-prescription-registration-001",
   "min-property-registration-bad-faith-001",
   "min-security-collective-movables-001",
-  "min-security-movables-sale-preference-third-party-001"
+  "min-security-movables-sale-preference-third-party-001",
+  "min-general-incapacitated-agent-001",
+  "min-general-agency-defect-001",
+  "min-family-conflict-of-interest-001"
  ],
  "29": [
   "min-inheritance-renunciation-registration-001",

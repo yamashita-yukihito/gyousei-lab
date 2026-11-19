@@ -31,7 +31,9 @@
       "title": "民法 追加回　総則（その2）",
       "description": "令和8年度の本試験の分析で足した総則のカード（第1回が16枚で埋まったため）。",
       "cardIds": [
-        "min-general-declaration-arrival-001"
+        "min-general-declaration-arrival-001",
+        "min-general-incapacitated-agent-001",
+        "min-general-agency-defect-001"
       ]
     },
     {
@@ -108,6 +110,7 @@
         "min-family-adoption-types-001",
         "min-family-divorce-property-001",
         "min-family-acknowledgement-effect-001",
+        "min-family-conflict-of-interest-001",
         "min-inheritance-deposit-division-001",
         "min-inheritance-statutory-share-001",
         "min-inheritance-substitution-cause-001",
