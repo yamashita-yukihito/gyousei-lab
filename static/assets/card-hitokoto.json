@@ -350,6 +350,9 @@
   "gyo-state-comp-prefectural-police-001": "県警のおまわりさんのミスは、まず**県**が払う。",
   "gyo-loss-administrative-property-revocation-001": "社員寮は会社が使うと言えば**出ていく前提**。",
   "gyo-loss-expropriation-scope-001": "立ち退きなら、家の値段＋**引っ越し代と休業の損**。",
-  "gyo-local-settlement-flow-001": "家計簿は、つける人・チェックする人・**認める人**を分ける。"
+  "gyo-local-settlement-flow-001": "家計簿は、つける人・チェックする人・**認める人**を分ける。",
+  "gyo-local-town-assembly-001": "議員のなり手がいない村は、**全員集会**で決めてもいい。",
+  "gyo-local-designated-city-ward-001": "「横浜市青葉区」は市役所の**支店**。世田谷区は独立した会社。",
+  "gyo-local-municipality-type-001": "入学の条件を満たした学校は、成績が下がっても**自動で退学しない**。"
  }
 }

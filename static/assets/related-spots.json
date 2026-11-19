@@ -300,6 +300,17 @@
   "exam2026:q23:choice:ア": "すべて法定受託事務になった",
   "exam2026:q23:choice:ウ": "受託者は委託者の指揮監督を受ける",
   "exam2026:q23:choice:エ": "そして後者の事務を第三号法定受託事務と呼んでいる",
-  "goukakudojyo:1712:choice:5": "その全てが自治事務である"
+  "goukakudojyo:1712:choice:5": "その全てが自治事務である",
+  "exam2026:q24:choice:1": "すべての市町村は、都道府県内の区域を画する地理的名称である郡に属しており",
+  "exam2026:q24:choice:2": "市町は、議会を置かなければならないが、村は",
+  "exam2026:q24:choice:3": "市を町村に変更することは認められていない",
+  "exam2026:q24:choice:4": "中核市は、市長の権限に属する事務を分掌させるため",
+  "goukakudojyo:1293:choice:1": "住民投票を経なければならない",
+  "goukakudojyo_archive:332:choice:1": "中核市は、指定都市と同様",
+  "goukakudojyo_archive:332:choice:2": "都に置かれる特別区と同様に、法人格が認められている",
+  "goukakudojyo_archive:332:choice:4": "条例で、区の議会を置くことができる",
+  "goukakudojyo_archive:455:choice:2": "条例で設ける区を、特別区という",
+  "goukakudojyo_archive:455:choice:5": "人口要件を下回った市は、町または村となる",
+  "goukakudojyo:1652:choice:4": "当該都道府県の条例で人口要件を定めることはできる"
  }
 }

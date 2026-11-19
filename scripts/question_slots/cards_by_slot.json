@@ -399,7 +399,8 @@
   "gyo-state-comp-acquittal-001",
   "gyo-state-comp-prefectural-police-001",
   "gyo-loss-administrative-property-revocation-001",
-  "gyo-loss-expropriation-scope-001"
+  "gyo-loss-expropriation-scope-001",
+  "gyo-local-town-assembly-001"
  ],
  "22": [
   "gyo-local-designated-manager-001",
@@ -412,7 +413,9 @@
   "gyo-local-statutory-entrusted-ordinance-001",
   "con-finance-tax-legality-001",
   "gyo-local-settlement-flow-001",
-  "gyo-local-involvement-law-001"
+  "gyo-local-involvement-law-001",
+  "gyo-local-designated-city-ward-001",
+  "gyo-local-municipality-type-001"
  ],
  "23": [
   "gyo-local-autonomous-affairs-001",
@@ -427,7 +430,8 @@
   "gyo-local-resident-suit-neglect-001",
   "gyo-local-statutory-entrusted-ordinance-001",
   "gyo-local-money-claim-prescription-001",
-  "gyo-local-settlement-flow-001"
+  "gyo-local-settlement-flow-001",
+  "gyo-local-town-assembly-001"
  ],
  "24": [
   "gyo-local-audit-one-resident-001",
@@ -442,7 +446,11 @@
   "gyo-local-statutory-entrusted-ordinance-001",
   "con-finance-tax-legality-001",
   "gyo-local-bond-consultation-001",
-  "gyo-aps-grant-no-reason-001"
+  "gyo-aps-grant-no-reason-001",
+  "gyo-local-town-assembly-001",
+  "gyo-local-designated-city-ward-001",
+  "gyo-local-municipality-type-001",
+  "gyo-local-special-ward-001"
  ],
  "25": [
   "gyo-litigation-interest-after-effect-001",
@@ -463,7 +471,9 @@
   "gyo-state-comp-no-prior-cancel-001",
   "gyo-state-comp-public-facility-001",
   "gyo-litigation-reason-substitution-001",
-  "gyo-state-comp-designated-inspection-001"
+  "gyo-state-comp-designated-inspection-001",
+  "gyo-local-designated-city-ward-001",
+  "gyo-local-municipality-type-001"
  ],
  "26": [
   "gyo-act-school-discipline-review-001",
