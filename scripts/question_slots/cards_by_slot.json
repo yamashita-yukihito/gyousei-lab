@@ -410,7 +410,8 @@
   "gyo-local-ordinance-direct-request-001",
   "gyo-local-special-ward-001",
   "gyo-local-statutory-entrusted-ordinance-001",
-  "con-finance-tax-legality-001"
+  "con-finance-tax-legality-001",
+  "gyo-local-settlement-flow-001"
  ],
  "23": [
   "gyo-local-autonomous-affairs-001",
@@ -424,7 +425,8 @@
   "gyo-local-reconsideration-001",
   "gyo-local-resident-suit-neglect-001",
   "gyo-local-statutory-entrusted-ordinance-001",
-  "gyo-local-money-claim-prescription-001"
+  "gyo-local-money-claim-prescription-001",
+  "gyo-local-settlement-flow-001"
  ],
  "24": [
   "gyo-local-audit-one-resident-001",
