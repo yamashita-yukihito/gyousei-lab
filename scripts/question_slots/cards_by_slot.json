@@ -257,7 +257,8 @@
   "gyo-aia-oral-opinion-001",
   "gyo-aia-order-disposition-001",
   "gyo-aia-stay-authority-001",
-  "gyo-litigation-special-circumstances-001"
+  "gyo-litigation-special-circumstances-001",
+  "gyo-aia-stay-effect-subsidiarity-001"
  ],
  "15": [
   "gyo-aia-review-board-consultation-001",
@@ -290,7 +291,8 @@
   "gyo-aia-review-board-consultation-001",
   "gyo-litigation-cancel-judgment-effects-001",
   "gyo-litigation-filing-period-001",
-  "gyo-litigation-pm-objection-001"
+  "gyo-litigation-pm-objection-001",
+  "gyo-aia-stay-effect-subsidiarity-001"
  ],
  "17": [
   "gyo-litigation-interest-after-effect-001",
@@ -308,7 +310,8 @@
   "gyo-litigation-nursery-ordinance-001",
   "gyo-litigation-standing-001",
   "gyo-litigation-zoning-001",
-  "gyo-written-h30-duty-inaction-001"
+  "gyo-written-h30-duty-inaction-001",
+  "gyo-aia-stay-effect-subsidiarity-001"
  ],
  "18": [
   "gyo-litigation-filing-period-001",
