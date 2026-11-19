@@ -130,7 +130,8 @@
   - 審査基準 :: 定める義務・公にしておく義務 {gyo-aps-review-criteria-001}
   - 標準処理期間 :: 定めるのは努力義務、定めたら公にする義務 {gyo-aps-standard-period-001}
   - 審査・応答 :: 到達したら遅滞なく審査を始める義務。形式不備は補正を求めるか拒否 {gyo-aps-formal-defect-001}
-  - 理由の提示 :: 拒否するときは同時に示す義務 {gyo-aps-refusal-reason-001}
+  - 理由の提示 :: 拒否するときは同時に示す義務（差し迫った必要の例外は無い。書面でするなら理由も書面） {gyo-aps-refusal-reason-001}
+    - 認めるとき :: 申請どおり認める処分には、理由を示す義務も努力義務も無い {gyo-aps-grant-no-reason-001}
     - 程度 [重点] :: 根拠条文を示すだけでは足りない。どの事実がどの基準に当たるか {gyo-aps-reason-degree-001}
   - 情報の提供 :: 審査の進行状況と見通し。努力義務 {gyo-aps-progress-info-001}
   - 公聴会の開催 :: 申請者以外の利害を考慮する処分で。努力義務 {gyo-aps-third-party-hearing-001}

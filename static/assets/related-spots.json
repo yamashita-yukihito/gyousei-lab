@@ -237,6 +237,14 @@
   "goukakudojyo:1521:choice:3": "当該命令等の廃止をしようとするときでも、意見公募手続を実施しなければならない",
   "goukakudojyo_archive:621:choice:3": "意見の提出を個別に求めなければならない",
   "goukakudojyo_archive:202:choice:3": "同一の意見が法定された数を超えたものについて",
-  "goukakudojyo_archive:202:choice:4": "命令等を制定しないことは許されず"
+  "goukakudojyo_archive:202:choice:4": "命令等を制定しないことは許されず",
+  "exam2026:q13:choice:2": "その内容と理由を当該行政庁の事務所に掲示しなければならない",
+  "exam2026:q13:choice:3": "理由を示さないでこれをすべき差し迫った必要があるときには",
+  "exam2026:q13:choice:4": "申請を認容する処分をする場合であっても",
+  "exam2026:q13:choice:5": "当該処分を口頭でするときであっても",
+  "goukakudojyo_archive:442:choice:3": "理由を示さないで処分をすべき差し迫った必要がある場合には",
+  "goukakudojyo_archive:214:choice:3": "同時に理由を提示しなければならず",
+  "goukakudojyo:1581:choice:3": "当該処分の理由を示すよう努めなければならない",
+  "goukakudojyo:1522:choice:1": "利害関係を有するものと認められる者から請求があったときは"
  }
 }
