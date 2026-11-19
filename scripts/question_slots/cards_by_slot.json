@@ -136,7 +136,8 @@
   "gyo-litigation-issue-suit-001",
   "gyo-litigation-review-prerequisite-001",
   "gyo-local-money-claim-prescription-001",
-  "gyo-act-mayor-dual-agency-001"
+  "gyo-act-mayor-dual-agency-001",
+  "gyo-loss-administrative-property-revocation-001"
  ],
  "10": [
   "gyo-state-comp-no-prior-cancel-001",
@@ -379,7 +380,8 @@
   "gyo-state-comp-designated-inspection-001",
   "gyo-state-comp-acquittal-001",
   "gyo-state-comp-policy-judgment-001",
-  "gyo-state-comp-prefectural-police-001"
+  "gyo-state-comp-prefectural-police-001",
+  "gyo-loss-expropriation-scope-001"
  ],
  "21": [
   "gyo-state-comp-public-power-scope-001",
@@ -395,7 +397,9 @@
   "gyo-state-comp-objective-appearance-001",
   "gyo-state-comp-designated-inspection-001",
   "gyo-state-comp-acquittal-001",
-  "gyo-state-comp-prefectural-police-001"
+  "gyo-state-comp-prefectural-police-001",
+  "gyo-loss-administrative-property-revocation-001",
+  "gyo-loss-expropriation-scope-001"
  ],
  "22": [
   "gyo-local-designated-manager-001",
@@ -657,7 +661,8 @@
   "gyo-litigation-interest-after-effect-001",
   "gyo-litigation-medical-recommendation-001",
   "gyo-loss-compensation-project-restriction-value-001",
-  "gyo-written-r7-decision-defect-001"
+  "gyo-written-r7-decision-defect-001",
+  "gyo-loss-expropriation-scope-001"
  ],
  "43": [
   "gyo-litigation-substantive-party-action-001",
