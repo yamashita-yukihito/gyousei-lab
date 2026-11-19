@@ -214,7 +214,8 @@
   "gyo-aps-public-comment-result-001",
   "gyo-aps-public-comment-exemption-001",
   "gyo-aps-refusal-reason-001",
-  "gyo-aps-grant-no-reason-001"
+  "gyo-aps-grant-no-reason-001",
+  "gyo-litigation-reason-substitution-001"
  ],
  "13": [
   "gyo-aps-disposition-standard-001",
@@ -316,7 +317,9 @@
   "gyo-litigation-standing-001",
   "gyo-litigation-zoning-001",
   "gyo-written-h30-duty-inaction-001",
-  "gyo-aia-stay-effect-subsidiarity-001"
+  "gyo-aia-stay-effect-subsidiarity-001",
+  "gyo-litigation-reason-substitution-001",
+  "gyo-written-r7-decision-defect-001"
  ],
  "18": [
   "gyo-litigation-filing-period-001",
@@ -439,7 +442,8 @@
   "gyo-litigation-standing-001",
   "gyo-state-comp-facility-use-related-001",
   "gyo-state-comp-no-prior-cancel-001",
-  "gyo-state-comp-public-facility-001"
+  "gyo-state-comp-public-facility-001",
+  "gyo-litigation-reason-substitution-001"
  ],
  "26": [
   "gyo-act-school-discipline-review-001",
@@ -456,7 +460,8 @@
   "gyo-litigation-interest-after-effect-001",
   "gyo-litigation-nursery-ordinance-001",
   "gyo-litigation-review-prerequisite-001",
-  "gyo-local-public-facility-use-001"
+  "gyo-local-public-facility-use-001",
+  "gyo-litigation-reason-substitution-001"
  ],
  "27": [
   "min-general-assistance-consent-agency-001",

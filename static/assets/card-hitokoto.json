@@ -341,6 +341,7 @@
   "gyo-aps-grant-no-reason-001": "合格通知に「なぜ合格か」は**書いてない**。理由が要るのは不合格。",
   "gyo-aia-stay-effect-subsidiarity-001": "薬は弱いものから。**効力の停止**は最後の切り札。",
   "gyo-aia-re-review-scope-001": "延長戦は**ルールにある**試合だけ。相手が「いいよ」でも延長はない。",
-  "gyo-aia-re-review-decision-001": "採点ミスがあっても、答案が0点なら**やり直しても0点**。"
+  "gyo-aia-re-review-decision-001": "採点ミスがあっても、答案が0点なら**やり直しても0点**。",
+  "gyo-litigation-reason-substitution-001": "裁判で調べるのは**処分が正しいか**。最初の理由が正しいかではない。"
  }
 }

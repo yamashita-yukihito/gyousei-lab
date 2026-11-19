@@ -101,8 +101,8 @@
 - [暗★] 訴訟参加は、第三者（22条）も行政庁（23条）も、**申立てでも職権でも**できる。{gyo-litigation-intervention-001}
 - [暗★] 審査請求を先にするかは**原則自由**（8条）。前置を定めた法律があるときだけ必要。{gyo-litigation-review-prerequisite-001}
 - [暗★] 処分性の結論：用途地域の指定は×、土地区画整理事業計画の決定は○、保育所廃止条例は○、病院開設中止の勧告は○。{gyo-litigation-zoning-001} {gyo-litigation-land-readjustment-plan-001} {gyo-litigation-nursery-ordinance-001} {gyo-litigation-medical-recommendation-001}
-- [暗] 取消訴訟では、**自分の法律上の利益に関係のない違法**は主張できない（10条1項）。それしか言えなければ却下でなく**棄却**。{gyo-litigation-claim-restriction-001}
-- [暗] 処分と裁決の両方を争えるとき、裁決の取消訴訟で言えるのは**裁決固有の瑕疵だけ**（10条2項）。{gyo-written-r7-decision-defect-001}
+- [暗★] 取消訴訟では、**自分の法律上の利益に関係のない違法**は主張できない（10条1項）。それしか言えなければ却下でなく**棄却**。{gyo-litigation-claim-restriction-001}
+- [暗★] 処分と裁決の両方を争えるとき、裁決の取消訴訟で言えるのは**裁決固有の瑕疵だけ**（10条2項）。{gyo-written-r7-decision-defect-001}
 - [暗] 民衆訴訟・機関訴訟は、**法律に定める場合に、法律に定める者だけ**が起こせる（42条）。{gyo-litigation-objective-suits-001}
 - [考★] 却下と棄却：訴えが不適法（処分性・原告適格・期間）なら却下、適法だが理由が無ければ棄却。{gyo-litigation-dismissal-rejection-001}
 - [考★] 事情判決（31条）は「違法だが取り消すと公益を著しく害する」ときの逃げ道。だから主文で違法を宣言する。{gyo-litigation-special-circumstances-001}
