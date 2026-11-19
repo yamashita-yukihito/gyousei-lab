@@ -7875,6 +7875,11 @@
         {
           "choiceId": "goukakudojyo:1646:choice:5",
           "relation": "exception"
+        },
+        {
+          "choiceId": "exam2026:q16:choice:イ",
+          "relation": "contrast",
+          "note": "令和8年度の問16イ（×）。行政不服審査会でも、審査関係人の申立てがあれば口頭で意見を述べる機会を与えなければならない（75条1項）。断れるのは審査会が必要がないと認めるとき。審理員の口頭意見陳述（31条1項。断れるのは機会を与えることが困難なとき）と並べて覚える。"
         }
       ],
       "review": {
@@ -7883,8 +7888,8 @@
       },
       "frequency": {
         "label": "頻出",
-        "occurrences": 8,
-        "yearCount": 8,
+        "occurrences": 9,
+        "yearCount": 9,
         "recentOccurrences": 5,
         "archiveOccurrences": 3,
         "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
@@ -7975,6 +7980,21 @@
         {
           "choiceId": "goukakudojyo:1584:choice:5",
           "relation": "exception"
+        },
+        {
+          "choiceId": "exam2026:q16:choice:ア",
+          "relation": "same_topic",
+          "note": "令和8年度の問16ア（○）。審査会は、必要があると認めるときは、審査関係人（審査請求人・参加人・諮問した審査庁）に主張書面や資料の提出を求められる（74条）。"
+        },
+        {
+          "choiceId": "exam2026:q16:choice:ウ",
+          "relation": "same_topic",
+          "note": "令和8年度の問16ウ（○）。審査会に出された主張書面・資料の閲覧や写しの交付は、第三者の利益を害するおそれがあるときその他正当な理由があれば拒める（78条1項）。"
+        },
+        {
+          "choiceId": "exam2026:q16:choice:エ",
+          "relation": "same_topic",
+          "note": "令和8年度の問16エ（×）。写しの交付の手数料を納めるのは審査請求人と参加人だけ（78条4項）。諮問した審査庁は納めない。"
         }
       ],
       "review": {
@@ -7983,8 +8003,8 @@
       },
       "frequency": {
         "label": "頻出",
-        "occurrences": 7,
-        "yearCount": 6,
+        "occurrences": 8,
+        "yearCount": 7,
         "recentOccurrences": 7,
         "archiveOccurrences": 0,
         "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",

@@ -260,6 +260,8 @@
   "goukakudojyo:1465:choice:3": "行政不服審査会となる",
   "goukakudojyo:1465:choice:4": "再審査請求は当該裁決を対象として行わなければならない",
   "goukakudojyo:1465:choice:5": "原裁決があった日ではなく、原処分があった日を基準として算定する",
-  "goukakudojyo_archive:504:choice:3": "再審査請求期間についての規定はない"
+  "goukakudojyo_archive:504:choice:3": "再審査請求期間についての規定はない",
+  "exam2026:q16:choice:イ": "行政不服審査法が定める一定の事由が認められる場合に限られる",
+  "exam2026:q16:choice:エ": "審査庁を含め"
  }
 }
