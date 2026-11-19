@@ -349,6 +349,7 @@
         "com-act-silent-partnership-001",
         "gk-joho-kokai-requester-001",
         "gk-joho-kokai-personal-identification-001",
+        "gk-joho-kokai-partial-disclosure-001",
         "gyo-local-resident-suit-neglect-001",
         "gyo-local-special-ward-001",
         "gyo-local-town-assembly-001",
@@ -27596,6 +27597,16 @@
         {
           "choiceId": "goukakudojyo:1327:choice:5",
           "relation": "same_rule"
+        },
+        {
+          "choiceId": "exam2026:q25:choice:ア",
+          "relation": "same_topic",
+          "note": "令和8年度の問25ア（○。答えに入る）。国の機関などの内部・相互間の審議・検討・協議に関する情報で、率直な意見交換・意思決定の中立性が不当に損なわれるおそれ、国民の間に不当に混乱を生じさせるおそれ、特定の者に不当に利益・不利益を与えるおそれがあるものは不開示情報（5条5号）。"
+        },
+        {
+          "choiceId": "exam2026:q25:choice:イ",
+          "relation": "same_topic",
+          "note": "令和8年度の問25イ（×）。法人等の情報は「公にすることにより正当な利益を害するおそれがあるもの」が不開示（5条2号イ）。「行政機関の長が認めることにつき相当の理由」は、国の安全（3号）・公共の安全（4号）の書き方。"
         }
       ],
       "review": {
@@ -27604,8 +27615,8 @@
       },
       "frequency": {
         "label": "重要論点",
-        "occurrences": 1,
-        "yearCount": 1,
+        "occurrences": 2,
+        "yearCount": 2,
         "recentOccurrences": 1,
         "archiveOccurrences": 0,
         "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
@@ -31684,12 +31695,17 @@
         {
           "choiceId": "goukakudojyo_archive:184:choice:3",
           "relation": "same_topic"
+        },
+        {
+          "choiceId": "exam2026:q25:choice:エ",
+          "relation": "same_topic",
+          "note": "令和8年度の問25エ（×）。情報公開法の目的（1条）は、国民主権の理念・一層の公開・説明責任・公正で民主的な行政の推進。「新たな産業の創出」「活力ある経済社会」は個人情報保護法1条の言葉で、そのような改正は無い。"
         }
       ],
       "frequency": {
-        "label": "重要論点",
-        "occurrences": 2,
-        "yearCount": 2,
+        "label": "繰り返し出題",
+        "occurrences": 3,
+        "yearCount": 3,
         "recentOccurrences": 1,
         "archiveOccurrences": 1,
         "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
@@ -31762,6 +31778,11 @@
         {
           "choiceId": "goukakudojyo:1776:choice:5",
           "relation": "contrast"
+        },
+        {
+          "choiceId": "exam2026:q25:choice:ウ",
+          "relation": "same_topic",
+          "note": "令和8年度の問25ウ（×）。人の生命・健康などを保護するため公にすることが必要な情報は、個人情報でも開示される（5条1号ロ）が、個人情報保護委員会に通知する決まりは無い。第三者（その個人）に意見書を出す機会を与える決まりはある（13条）。"
         }
       ],
       "crossFieldComparisons": [
@@ -31776,9 +31797,9 @@
         }
       ],
       "frequency": {
-        "label": "重要論点",
-        "occurrences": 2,
-        "yearCount": 2,
+        "label": "繰り返し出題",
+        "occurrences": 3,
+        "yearCount": 3,
         "recentOccurrences": 1,
         "archiveOccurrences": 1,
         "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
@@ -31797,6 +31818,80 @@
         "humanReview": "goukakudojyo-explanation-primary-plus-egov-2026-04-01"
       },
       "learningType": "understand"
+    },
+    {
+      "id": "gk-joho-kokai-partial-disclosure-001",
+      "category": "基礎知識",
+      "topic": "諸法令",
+      "subtopic": "情報公開法の部分開示（不開示情報の部分を容易に区分して除けるなら、残りを開示する義務。残りに有意の情報が無ければ不要。新しい文書を作る義務は無い。6条1項）",
+      "clusterId": "gk-information-law",
+      "variants": {
+        "a": "%%行政機関の長%%は、開示請求に係る行政文書の一部に不開示情報が記録されている場合において、__不開示情報が記録されている部分を容易に区分して除くことができるときは__、法の定める場合を除き、開示請求者の求めに応じ、当該部分を除いた情報の概要を記載した**新たな別の文書**を作成し、これを==交付しなければならない==。",
+        "b": "役所に「この文書を見せて」と請求したら、その一部に見せられない情報（個人の名前など）が書いてありました。\n\n見せられない部分を簡単に分けて取り除けるときは、役所は、請求した人の求めに応じて、残りの情報の要点をまとめた新しい文書を作って、渡さなければ==なりません==。",
+        "bCasual": "流れで追います。\n\n① 文書の一部に、不開示情報がある。\n② その部分を簡単に分けて除ける。\n③ 役所は、残りの情報の要点を書いた==新しい文書を作って渡す==。",
+        "bCasualStyle": "時間の流れで追う",
+        "c": "一部が不開示なら、残りの要点をまとめた**新しい文書**を作って==渡す=="
+      },
+      "correct": false,
+      "correction": "!!新しい文書を作る義務はありません!!。@@情報公開法6条1項@@は、不開示情報が記録されている部分を__容易に区分して除くことができるとき__は、行政機関の長は、開示請求者に対し、==当該部分を除いた部分につき開示しなければならない==としています（部分開示）。黒塗りにした元の文書を見せる、という形です。\nただし、除いた残りの部分に__有意の情報が記録されていないと認められるとき__は、部分開示をしなくてよい（同項ただし書）。個人識別情報は、氏名など個人を識別できる部分だけを除けば足りる場合があります@@（同条2項）@@。",
+      "memoryPoint": "不開示部分を**容易に区分して除ける**なら、残りを==開示する義務==（6条1項）。残りに有意の情報が無ければ不要。新しい文書を作る義務は無い",
+      "explanations": {
+        "normal": "情報公開法では、文書の一部に不開示情報があっても、文書全体を不開示にするのではなく、その部分だけを除いて残りを見せるのが原則です（**部分開示**。6条1項）。いわゆる「黒塗り」で開示する形です。\n\n部分開示の義務がかかるのは、不開示の部分を__容易に区分して除ける__ときです。除いた残りが意味をなさない（有意の情報が無い）なら、部分開示はしなくてかまいません。役所が、残りの内容をまとめた新しい文書を作る義務はありません。",
+        "deepDive": {
+          "background": "情報公開の目的は、行政の持っている情報をできるだけ国民に見せることです@@（1条）@@。一部に見せられない情報があるだけで全体を隠すと、目的に反します。そこで、見せられない部分だけを除いて見せる義務を役所に負わせました。\n\nただ、除く作業がとても大変な場合や、除いた残りが白紙同然の場合まで義務にすると、役所に無理を強いるだけなので、「容易に区分して除ける」「有意の情報が残る」という条件を付けています。情報公開法は、今ある文書を見せる制度で、新しい文書を作る制度ではありません。",
+          "trap": "!!「新たな文書を作成して交付」「求めがあったときだけ部分開示」!!などが誤りの形です。\n・@@令和7年問26@@の肢5：部分を除いた情報の概要を記載した新たな別の文書を作成し、交付しなければならない → ×（このカードのA）\n・@@令和8年度問25@@のオ：容易に区分して除けるときは、残りに有意の情報が無い場合を除き、残りを開示しなければならない → ○",
+          "example": "%%Aさん%%が、ある省に、公共工事の入札に関する文書の開示を請求しました。文書には、落札しなかった会社の技術的なノウハウが書かれた部分がありました。\n・その部分だけを黒塗りにでき、残りに意味のある情報があるなら、省は==残りを開示しなければならない==。\n・ノウハウの部分を除くと、残りが日付と表題だけになるなら、部分開示はしなくてよい。\n・省が、残りの内容の要約を新しく作って渡す義務は無い。"
+        },
+        "commonSense": "黒塗りの書類は「見せられる所は見せる」の結果。全部を隠すのでも、要約を作り直すのでもありません。"
+      },
+      "legalBasis": [
+        {
+          "label": "情報公開法6条（2026年4月1日基準）",
+          "url": "https://laws.e-gov.go.jp/law/411AC0000000042?occasion_date=20260401"
+        }
+      ],
+      "sourceRefs": [
+        {
+          "rawId": "goukakudojyo:1776",
+          "choiceNumber": "5",
+          "relationship": "provider-explanation-primary"
+        }
+      ],
+      "relatedPastQuestions": [
+        {
+          "choiceId": "goukakudojyo:1776:choice:5",
+          "relation": "same_rule",
+          "note": "このカードのAそのもの（×）。令和7年問26肢5。部分開示は残りを開示するもので、新しい文書を作る義務は無い。"
+        },
+        {
+          "choiceId": "exam2026:q25:choice:オ",
+          "relation": "opposite_claim",
+          "note": "令和8年度の問25オ（○。答えに入る）。容易に区分して除けるときは、残りに有意の情報が無い場合を除き、残りを開示しなければならない（6条1項）。"
+        }
+      ],
+      "review": {
+        "currentLawStatus": "egov-verified-2026-04-01",
+        "humanReview": "goukakudojyo-result-plus-egov-2026-04-01"
+      },
+      "frequency": {
+        "label": "重要論点",
+        "occurrences": 2,
+        "yearCount": 2,
+        "recentOccurrences": 1,
+        "archiveOccurrences": 0,
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
+        "basis": "情報公開法の部分開示（6条）を問う問題を集計"
+      },
+      "subjectId": "general-knowledge",
+      "crossFieldComparisons": [],
+      "evidenceHighlights": [
+        "部分開示",
+        "容易に区分して除く",
+        "有意の情報"
+      ],
+      "figures": [],
+      "learningType": "memorize",
+      "learnerQa": []
     },
     {
       "id": "gyo-local-resident-suit-neglect-001",
