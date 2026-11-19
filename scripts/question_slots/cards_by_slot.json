@@ -258,7 +258,9 @@
   "gyo-aia-order-disposition-001",
   "gyo-aia-stay-authority-001",
   "gyo-litigation-special-circumstances-001",
-  "gyo-aia-stay-effect-subsidiarity-001"
+  "gyo-aia-stay-effect-subsidiarity-001",
+  "gyo-aia-re-review-scope-001",
+  "gyo-aia-re-review-decision-001"
  ],
  "15": [
   "gyo-aia-review-board-consultation-001",
@@ -274,7 +276,9 @@
   "gyo-aia-inaction-scope-001",
   "gyo-aia-no-adverse-change-001",
   "gyo-aia-noncorporate-group-001",
-  "gyo-aia-order-disposition-001"
+  "gyo-aia-order-disposition-001",
+  "gyo-aia-re-review-scope-001",
+  "gyo-aia-re-review-decision-001"
  ],
  "16": [
   "gyo-aia-decision-kinds-001",
@@ -292,7 +296,8 @@
   "gyo-litigation-cancel-judgment-effects-001",
   "gyo-litigation-filing-period-001",
   "gyo-litigation-pm-objection-001",
-  "gyo-aia-stay-effect-subsidiarity-001"
+  "gyo-aia-stay-effect-subsidiarity-001",
+  "gyo-aia-re-review-scope-001"
  ],
  "17": [
   "gyo-litigation-interest-after-effect-001",
