@@ -7,6 +7,7 @@
       "title": "民法 第1回　総則",
       "description": "総則の14枚。",
       "cardIds": [
+        "min-general-mental-reservation-001",
         "min-general-prescription-invoker-001",
         "min-general-prescription-life-body-five-years-001",
         "min-general-unauthorized-agency-succession-001",
@@ -20,7 +21,17 @@
         "min-general-disappearance-declaration-001",
         "min-general-false-representation-third-party-001",
         "min-general-third-party-fraud-duress-001",
+        "min-general-fraud-rescission-third-party-001",
         "min-general-mistake-gross-negligence-001"
+      ]
+    },
+    {
+      "id": "min-01b",
+      "group": "民法",
+      "title": "民法 追加回　総則（その2）",
+      "description": "令和8年度の本試験の分析で足した総則のカード（第1回が16枚で埋まったため）。",
+      "cardIds": [
+        "min-general-declaration-arrival-001"
       ]
     },
     {
