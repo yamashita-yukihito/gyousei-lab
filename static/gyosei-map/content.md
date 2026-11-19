@@ -297,9 +297,12 @@
 > 優先度：毎年2問。1条と2条の判例の結論を覚えれば取れる。
 - 国賠法1条（公務員の行為） [重要] @gyosei-d/state-comp-official
   - 公権力の行使 :: 純粋な私経済作用と2条以外の全部。行政指導・学校の教育活動も含む {gyo-state-comp-public-power-scope-001}
+    - 指定確認検査機関 [重点] :: 民間の建築確認も公権力の行使。責任は建築主事を置く地方公共団体（最決平17.6.24） {gyo-state-comp-designated-inspection-001}
+    - 都道府県警察 :: 警察官の捜査の損害は都道府県が賠償（最判昭54.7.10） {gyo-state-comp-prefectural-police-001}
+  - 違法の判断 :: 無罪が確定しても逮捕・起訴が直ちに違法ではない（芦別事件）。政策の判断の誤りは政治的責任にとどまる {gyo-state-comp-acquittal-001} {gyo-state-comp-policy-judgment-001}
   - 職務を行うについて [抑えめ] :: 客観的な外形で判断（非番の警察官の強盗殺人） {gyo-state-comp-objective-appearance-001}
   - 規制権限の不行使 [抑えめ] :: 著しく合理性を欠くときは違法（筑豊じん肺・泉南アスベスト） {gyo-state-comp-regulatory-inaction-001}
-  - 公務員個人の責任 [抑えめ] :: 被害者に直接は負わない。国は故意・重過失のときだけ求償 {gyo-state-comp-public-official-liability-001}
+  - 公務員個人の責任 [重点] :: 被害者に直接は負わない。国は故意・重過失のときだけ求償 {gyo-state-comp-public-official-liability-001}
   - 取消訴訟との関係 :: 先に取消判決は要らない {gyo-state-comp-no-prior-cancel-001}
 - 国賠法2条（営造物） [重要] @gyosei-d/state-comp-facility
   - 瑕疵 :: 通常有すべき安全性を欠く。過失は要らない（無過失責任） {gyo-state-comp-public-facility-001}

@@ -362,7 +362,8 @@
   "gyo-litigation-special-circumstances-001",
   "gyo-litigation-standing-001",
   "gyo-litigation-stay-001",
-  "gyo-litigation-nonapplication-mandamus-001"
+  "gyo-litigation-nonapplication-mandamus-001",
+  "gyo-state-comp-prefectural-police-001"
  ],
  "20": [
   "gyo-state-comp-public-power-scope-001",
@@ -374,7 +375,11 @@
   "gyo-state-comp-facility-use-related-001",
   "gyo-state-comp-fire-liability-001",
   "gyo-state-comp-no-prior-cancel-001",
-  "gyo-state-comp-public-facility-001"
+  "gyo-state-comp-public-facility-001",
+  "gyo-state-comp-designated-inspection-001",
+  "gyo-state-comp-acquittal-001",
+  "gyo-state-comp-policy-judgment-001",
+  "gyo-state-comp-prefectural-police-001"
  ],
  "21": [
   "gyo-state-comp-public-power-scope-001",
@@ -387,7 +392,10 @@
   "gyo-state-comp-facility-budget-001",
   "gyo-state-comp-facility-use-related-001",
   "gyo-state-comp-fire-liability-001",
-  "gyo-state-comp-objective-appearance-001"
+  "gyo-state-comp-objective-appearance-001",
+  "gyo-state-comp-designated-inspection-001",
+  "gyo-state-comp-acquittal-001",
+  "gyo-state-comp-prefectural-police-001"
  ],
  "22": [
   "gyo-local-designated-manager-001",
@@ -447,7 +455,8 @@
   "gyo-state-comp-facility-use-related-001",
   "gyo-state-comp-no-prior-cancel-001",
   "gyo-state-comp-public-facility-001",
-  "gyo-litigation-reason-substitution-001"
+  "gyo-litigation-reason-substitution-001",
+  "gyo-state-comp-designated-inspection-001"
  ],
  "26": [
   "gyo-act-school-discipline-review-001",

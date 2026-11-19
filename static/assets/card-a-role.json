@@ -93,6 +93,10 @@
   "gyo-act-tax-seizure-registration-001": "rule",
   "gyo-act-mayor-dual-agency-001": "rule",
   "gyo-litigation-takarazuka-duty-suit-001": "rule",
-  "gyo-litigation-reason-substitution-001": "rule"
+  "gyo-litigation-reason-substitution-001": "rule",
+  "gyo-state-comp-designated-inspection-001": "rule",
+  "gyo-state-comp-acquittal-001": "rule",
+  "gyo-state-comp-policy-judgment-001": "rule",
+  "gyo-state-comp-prefectural-police-001": "rule"
  }
 }
