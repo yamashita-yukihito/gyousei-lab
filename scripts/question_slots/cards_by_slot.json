@@ -562,7 +562,8 @@
   "min-security-pledge-001",
   "min-security-retention-lien-001",
   "min-security-retention-lien-transferee-001",
-  "min-security-statutory-superficies-same-owner-001"
+  "min-security-statutory-superficies-same-owner-001",
+  "min-security-subrogation-setoff-001"
  ],
  "31": [
   "min-obligation-setoff-attachment-001",

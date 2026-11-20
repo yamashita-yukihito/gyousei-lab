@@ -99,6 +99,7 @@
   "gyo-state-comp-policy-judgment-001": "rule",
   "gyo-state-comp-prefectural-police-001": "rule",
   "gyo-loss-administrative-property-revocation-001": "rule",
-  "min-family-conflict-of-interest-001": "application"
+  "min-family-conflict-of-interest-001": "application",
+  "min-security-subrogation-setoff-001": "rule"
  }
 }

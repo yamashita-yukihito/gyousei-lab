@@ -338,6 +338,10 @@
   "goukakudojyo_archive:639:choice:3": "その根を切除することはできず、Aにその根を切除させなければならない",
   "goukakudojyo_archive:639:choice:2": "Bは、自らその枝を切除することができる",
   "goukakudojyo_archive:639:choice:5": "その雨水が注がれることを受忍しなければならない",
-  "goukakudojyo_archive:220:choice:1": "Aは甲土地の所有権の登記を具備していなければならない"
+  "goukakudojyo_archive:220:choice:1": "Aは甲土地の所有権の登記を具備していなければならない",
+  "exam2026:q30:choice:1": "物上代位権を行使することはできない",
+  "exam2026:q30:choice:2": "以後Aは、本件債権に対する差押えにより本件抵当権に基づく物上代位権を行使することができない",
+  "exam2026:q30:choice:3": "Cが未だEに弁済していなければ",
+  "exam2026:q30:choice:4": "CはAの請求を拒むことができる"
  }
 }

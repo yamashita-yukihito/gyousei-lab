@@ -197,7 +197,7 @@
 - [暗] 動産売買の先取特権は、第三取得者に**引き渡したら**その動産には行使できない（333条）。引渡しには**占有改定も含む**。{min-security-movables-sale-preference-third-party-001}
 - [暗] 集合動産譲渡担保は、種類・場所・量的範囲で特定でき、**占有改定**で対抗要件を備える。後から入ってきた物にも及ぶ。{min-security-collective-movables-001}
 - [考] 法定地上権は、**抵当権設定の時に**土地の上に建物があり、土地と建物が同じ持ち主であることが要る。設定時の状態を信じた抵当権者を守るため。{min-security-statutory-superficies-same-owner-001}
-- [考] 物上代位は、お金が**払い渡される前に差し押さえる**（304条）。払われて混ざったら追えない。{min-security-subrogation-attachment-001}
+- [考★] 物上代位は、お金が**払い渡される前に差し押さえる**（304条）。払われて混ざったら追えない。{min-security-subrogation-attachment-001}
 - [考] 占有が不法行為で始まったら留置権は成立しない（295条2項）。ずるをして手に入れた物で相手を縛らせない。{min-security-retention-lien-001}
 - [考] 留置権は物権なので、物が転売されても**転得者に主張できる**。同時履行の抗弁権は債権なので契約の相手にだけ。{min-security-retention-lien-transferee-001}
 - [考] 抵当権者は不法占有者に妨害排除を請求できる。**自分へ直接明け渡せ**と言えるのは、所有者に適切な管理を期待できないときだけ。{min-security-mortgage-interference-001}
