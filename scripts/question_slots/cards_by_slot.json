@@ -546,7 +546,9 @@
   "min-property-registration-bad-faith-001",
   "min-property-removal-claim-registrant-001",
   "min-security-mortgage-interference-001",
-  "min-security-movables-sale-preference-third-party-001"
+  "min-security-movables-sale-preference-third-party-001",
+  "min-property-neighbor-branches-roots-001",
+  "min-property-neighbor-rules-001"
  ],
  "30": [
   "min-security-subrogation-attachment-001",

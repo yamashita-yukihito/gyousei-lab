@@ -47,6 +47,8 @@
         "min-property-registration-bad-faith-001",
         "min-property-prescription-registration-001",
         "min-property-co-ownership-claims-001",
+        "min-property-neighbor-branches-roots-001",
+        "min-property-neighbor-rules-001",
         "min-property-removal-claim-registrant-001",
         "min-property-possession-recovery-001",
         "min-security-retention-lien-001",

@@ -333,6 +333,11 @@
   "goukakudojyo_archive:104:choice:イ": "子の所有の不動産に抵当権を設定する行為は、利益相反行為にあたる",
   "goukakudojyo_archive:104:choice:ア": "数人の子の間の利害の対立が現実化しない限り",
   "goukakudojyo_archive:104:choice:ウ": "その子の成年に達した後の追認の有無にかかわらず無効である",
-  "goukakudojyo_archive:397:choice:2": "自己契約に該当しないので、その効果はAに帰属する"
+  "goukakudojyo_archive:397:choice:2": "自己契約に該当しないので、その効果はAに帰属する",
+  "exam2026:q29:choice:4": "根が境界を越えるときについても、同様である",
+  "goukakudojyo_archive:639:choice:3": "その根を切除することはできず、Aにその根を切除させなければならない",
+  "goukakudojyo_archive:639:choice:2": "Bは、自らその枝を切除することができる",
+  "goukakudojyo_archive:639:choice:5": "その雨水が注がれることを受忍しなければならない",
+  "goukakudojyo_archive:220:choice:1": "Aは甲土地の所有権の登記を具備していなければならない"
  }
 }
