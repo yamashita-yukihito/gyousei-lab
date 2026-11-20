@@ -2696,14 +2696,14 @@
    "break": {
     "kind": "reason",
     "where": "外国人の出入国・難民の認定・帰化の処分は、人権にかかわるかどうかに関係なく、行政手続法の適用除外です（3条1項10号）。",
-    "spot": "外国人の基本的人権にかかわるものであるから"
+    "spot": "人権に深くかかわる処分なので"
    }
   },
   "min-general-fraud-rescission-third-party-001": {
    "break": {
     "kind": "widen",
     "where": "善意無過失の第三者に対抗できないのは詐欺の取消しだけです（96条3項）。強迫の取消しは対抗できます。",
-    "spot": "それらの意思表示の取消しは"
+    "spot": "詐欺の場合と同じく"
    }
   },
   "min-general-declaration-arrival-001": {
@@ -2729,9 +2729,9 @@
   },
   "min-property-neighbor-branches-roots-001": {
    "break": {
-    "kind": "widen",
-    "where": "所有者に切除させるのは枝（233条1項）。根は土地の所有者が自分で切り取れます（4項）。",
-    "spot": "同様である"
+    "kind": "flip",
+    "where": "根は、土地の所有者が自分で切り取れます（233条4項）。竹木の所有者に切除させるのは枝のほうです（1項）。",
+    "spot": "切除することはできず"
    }
   },
   "min-property-neighbor-rules-001": {
