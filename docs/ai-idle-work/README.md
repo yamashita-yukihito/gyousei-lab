@@ -54,7 +54,7 @@ Antigravity が `AGENTS.md` を自動で読むかは確かめていないので�
    ほかのセッションの `【作業中 …】` が付いた項目と、そのセッションが触っているファイルには手を出さない
    （付けてから12時間以上たっていて、`LOG.md` にもその後の記録が無ければ、止まったものとみなして引き継いでよい）。
 3. **小さく区切って進める。** 1区切り（例：カード20枚、1ページ、1スクリプト）ごとに、
-   検証 → コミット → `LOG.md` に追記 → コミット、まで終えてから次へ進む。トークンがいつ切れてもよい形にする。
+   検証 → コミット → `LOG.md` に追記 → `scripts/build_idle_work_report.py --write` でまとめページを更新 → コミット、まで終えてから次へ進む。トークンがいつ切れてもよい形にする。
    **コミットの直前にも `git status` を見直し、自分が触っていないファイルに差分が増えていたら（途中で利用者が別の作業を始めた）、その回はそこで止めて `LOG.md` に書く。**
 4. **利用者に質問しない。** 迷ったら「やらない」側に倒し、`LOG.md` の「利用者に聞きたいこと」に書く。
 5. 区切りごとの検証は `AGENTS.md` §7 の基本確認（全テスト、`node --check`、`/health`）。
@@ -106,3 +106,5 @@ PYTHONDONTWRITEBYTECODE=1 /opt/homebrew/bin/python3.12 scripts/check_card_sync.p
 
 - **`cards_by_slot.json` の再生成**（`scripts/question_slots/build_cards_by_slot.py`）：
   頻出度監査正本を更新したあと、`build_cards_by_slot.py --write` と `build.py --write` を順に流す。
+- **自律作業のまとめページの更新**（`scripts/build_idle_work_report.py`）：
+  `LOG.md`・`TASKS.md`・`PROPOSAL_*.md` を更新したら、`PYTHONDONTWRITEBYTECODE=1 /opt/homebrew/bin/python3.12 scripts/build_idle_work_report.py --write` で `static/ai-idle-work/report.json` を書き出す。画面は `/services/gyousei-lab/ai-idle-work/`。

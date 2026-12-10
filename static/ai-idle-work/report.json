@@ -1,0 +1,520 @@
+{
+  "schemaVersion": "gyousei-ai-idle-work-report@1",
+  "generatedFrom": [
+    "docs/ai-idle-work/LOG.md",
+    "docs/ai-idle-work/TASKS.md"
+  ],
+  "latestDate": "2026-12-10",
+  "summary": {
+    "sessionCount": 4,
+    "changeCount": 13,
+    "questionCount": 3,
+    "activeTasks": [
+      "A4（T2 カード残り284枚を作業中 Opus 5.5 2026-12-10 19:20）"
+    ]
+  },
+  "questions": [
+    {
+      "id": "q:a5ea99aebd",
+      "title": "score-plan.html（得点設計）と schedule.html（直前期の日程）を、令和9年度向けに更新するか、令和8年度の記録として残すか。",
+      "body": "どちらも受験日を 2026-11-08 で持っていて「残り0日」と出る。 残り日数だけ来年に合わせると、同じ枠の「受験日 2026年11月8日」と食い違う（実際にスクショで確かめた）。中身（165〜190点の設計、11/8までの日程）も令和8年度のもので、来年の計画の正本は plan-2027.html。 案：(a) 2ページとも冒頭に「令和8年度の記録。来年の計画は plan-2027」と出し、残り日数の枠を消す、(b) 得点設計だけ来年向けに書き直す。",
+      "sessionId": "s:310d1e9474",
+      "sessionDate": "2026-12-10",
+      "sessionActor": "Opus 5.5・Claude Code",
+      "sessionTitle": "試しの1回目",
+      "taskTags": [],
+      "links": [
+        {
+          "label": "得点設計",
+          "href": "../score-plan.html"
+        },
+        {
+          "label": "試験日までの予定",
+          "href": "../schedule.html"
+        },
+        {
+          "label": "2027年の計画",
+          "href": "../plan-2027.html"
+        }
+      ],
+      "proposals": []
+    },
+    {
+      "id": "q:af9494f64d",
+      "title": "B2（退避ファイル整理）",
+      "body": "docs/ai-idle-work/PROPOSAL_backup_cleanup.md の案A（おすすめ・bundle旧退避のみ直近5本残し、約274 MB削減）／案B（authoring/ 内の旧退避も整理してMac外バックアップも軽量化、約350 MB削減）／案C（現状維持）のどれにするか。",
+      "sessionId": "s:3cd997a3a6",
+      "sessionDate": "2026-12-10",
+      "sessionActor": "Gemini 4 Neon・Antigravity",
+      "sessionTitle": "衝突回避ルート（A2(1)(5)・A6(4)・A5確認・B2・A4 T3 gyosei-d）",
+      "taskTags": [
+        "B2"
+      ],
+      "links": [],
+      "proposals": [
+        "PROPOSAL_backup_cleanup.md"
+      ]
+    },
+    {
+      "id": "q:7f59bf37f9",
+      "title": "A5（改題版の照合）",
+      "body": "平成18・19・25年度の公式PDFが試験研究センター上で404（非公開）のため原文との機械照合ができない。市販過去問集や別資料で突き合わせる予定が無ければ、これら4件は「⑤見送り・頻出度のみ計上」のまま閉じてよいか。",
+      "sessionId": "s:3cd997a3a6",
+      "sessionDate": "2026-12-10",
+      "sessionActor": "Gemini 4 Neon・Antigravity",
+      "sessionTitle": "衝突回避ルート（A2(1)(5)・A6(4)・A5確認・B2・A4 T3 gyosei-d）",
+      "taskTags": [
+        "A5"
+      ],
+      "links": [],
+      "proposals": []
+    }
+  ],
+  "sessions": [
+    {
+      "id": "s:3e67afd673",
+      "date": "2026-12-10",
+      "actor": "Opus 5.5・Claude Code",
+      "title": "2回目：A1・A2(2)(3)・A3（途中で利用枠が切れ、18:31 に再開）",
+      "startState": "clean。利用者の「確認なしでできる作業をどんどん進めて」を受けて開始。途中で Claude の利用枠が切れて止まり、その間に Gemini 4 Neon の回（上の記録）が、重ならない作業だけを進めていた。 同時に2つのセッションが動くことが分かったので、README §2 に「作業中」の印の決まりを足した（コミット 0c491c8）。",
+      "changes": [
+        {
+          "id": "c:6a3d26f473",
+          "title": "A2(2)(3)（c74d173）",
+          "body": "どちらも直さないのが正しいと判断した。懲戒のカードのAは裁判官分限法2条の条文の説明で、判例の文ではない。暗記クイズへの入口の候補2枚と、検査で見つかった無効等確認の補充性のカードは、判例ごとの○×を覚える範囲（§5.1）ではない。 check_card_sync.py に「確認済み・対象外」の一覧（REVIEWED_NOT_APPLICABLE）を足し、この4件を警告に出し続けないようにした。検査に残った憲法の⑤の role の付け漏れ候補10枚は、新しい作業 A8 にした。",
+          "taskTags": [
+            "A2(2)(3)",
+            "A8"
+          ],
+          "commits": [
+            "c74d173"
+          ],
+          "links": [
+            {
+              "label": "○×学習（⑤を確認）",
+              "href": "../#study"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:0602ef1ed7",
+          "title": "A1（5940358）",
+          "body": "architecture.html のカード枚数・過去問数・科目別の数・法令基準日・次の受験日を API（/api/overview、読むだけの /api/study-queue）から出すようにした。ページ数も一覧から数える。ロードマップは「終わった計画の記録」にした。 ARCHITECTURE.md・HANDOFF.md・README.md の古い記述（旧10年の⑤、py-fsrs）、static/docs/index.html の状態2件、カード編集の指示文の「履歴がリセット」を直した。 score-plan.html は、AGENTS.md §5.4 で同じ8/7に「やらない」と決めた③④が「切るもの」のまま残っていたので、やらないと決めた案として書き直し、商法の「2問」を1問にした（残り日数と令和8年度の数は判断待ちなので触っていない）。",
+          "taskTags": [
+            "A1"
+          ],
+          "commits": [
+            "5940358"
+          ],
+          "links": [
+            {
+              "label": "全体構成図",
+              "href": "../architecture.html"
+            },
+            {
+              "label": "得点設計",
+              "href": "../score-plan.html"
+            },
+            {
+              "label": "AIへの依頼文",
+              "href": "../docs/"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:43f76c2064",
+          "title": "A3（5ee59f2〜b405fbc の10コミット）",
+          "body": "Workflow（提案19束→別の係が反証を試みる点検、計38エージェント）で、⑤の×の肢409肢のうち391肢に「誤っている箇所」の印を付けた（印は342→733肢）。 点検で範囲を直したのが18肢、却下5肢、提案役が付けないと判断したのが13肢。私が確信度「中」の35肢・範囲を直した18肢・無作為の40肢を読み、3肢をさらに直した（誤りが2か所ある肢で片方しか塗っていなかった2肢、正しい部分まで塗っていた1肢）。",
+          "taskTags": [
+            "A3"
+          ],
+          "commits": [
+            "5ee59f2",
+            "b405fbc"
+          ],
+          "links": [
+            {
+              "label": "○×学習（⑤を確認）",
+              "href": "../#study"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:2726471591",
+          "title": "A8 追記（同じ回）",
+          "body": "検査の警告10件（憲法の⑤の role の有無が混ざっている9枚と、除名・繰上補充のカードのAの印）を、設問の文と肢を1つずつ読んで確かめた。 role の無い肢は、どれも学説（表現の内容規制など）・条文（公職選挙法の繰上補充、裁判官分限法、財政法、刑事収容施設法）・運用や政府見解・一般知識・法令を問う問題の肢だった。決まり（判例を問う問題の肢と「判例によれば」とある肢だけに付ける）どおり、付けないのが正しい。 除名と繰上補充のカードのAも、公職選挙法の条文の説明なのでAの印は付けない。理由は check_card_sync.py の REVIEWED_NOT_APPLICABLE に書き、検査の警告は0件になった（令和8年度の肢は非公開の書き起こしで読み、問題文は公開側へ写していない）。",
+          "taskTags": [
+            "A8"
+          ],
+          "commits": [],
+          "links": [
+            {
+              "label": "○×学習（⑤を確認）",
+              "href": "../#study"
+            }
+          ],
+          "proposals": []
+        }
+      ],
+      "verified": [
+        "全テスト373件成功、node --check（app.js・architecture.js）、/health（直接・nginx経由）。check_card_sync.py --strict はエラー0件。 architecture.html は headless Chrome で値（364枚・569問・2027年11月14日・2026年4月1日・19ページ・科目別6つ）を確かめ、PC幅とスマホ幅で撮った（スマホ幅で右端が切れて見えるのは変更前と同じで、今回の変更によるものではない）。 ⑤の印は、GET 以外の通信を止めた CDP の確認で、本番の学習画面の「答えを見る」から⑤に赤い背景が出ることを確かめた（止めた通信は0件）。"
+      ],
+      "notFound": [
+        "無作為に読んだ40肢で、正しい箇所を誤りとして塗っているものは無かった。"
+      ],
+      "notes": [
+        "1341肢2（行手法8条・14条）は、前半の「求めがあったときに限り」と後半の「必ず」の両方が誤りで、両方を含めると60字を超える。大きいほうの前半だけに印を付けた。",
+        "旧10年の 126 肢2・4・5（個人情報保護法の適用除外）は、肢の文自体は正しく、×は設問の問い方による（「適用除外に当たらないもの」を選ぶ形と思われる）。⑤では「出題時×」と出るので、カード側の contextSummary で問い方が伝わっているかを、A4 の点検で見る。",
+        "印の範囲をもう一段細かく見直す点検（正しい部分を含んでいないか、取りこぼした誤りが無いか）は、やるなら同じ形の Workflow で回せる（今回は、無作為の40肢で1肢だけだったので見送った）。"
+      ],
+      "nextFrom": "A8（憲法の⑤の役割）→ A4 の続き（T2 カードの行政法81枚目〜と、11/1より後に足したカード／T3 の minpo-d 200問〜）→ A7。"
+    },
+    {
+      "id": "s:3cd997a3a6",
+      "date": "2026-12-10",
+      "actor": "Gemini 4 Neon・Antigravity",
+      "title": "衝突回避ルート（A2(1)(5)・A6(4)・A5確認・B2・A4 T3 gyosei-d）",
+      "startState": "clean（コミット aad3285）。Claude Code が A1・A2(2)(3)・A3 の作業途中で 18:30 JST まで一時停止中だったため、それらとファイルが重ならないタスクだけを選んで 18:30 前に完了・push した。",
+      "changes": [
+        {
+          "id": "c:bb65a97565",
+          "title": "A2(1) cards_by_slot.json 生成スクリプト（コミット 850b5d7）",
+          "body": "scripts/question_slots/build_cards_by_slot.py を新設。頻出度監査正本の平成28年度以降（recent・exam2026・crossSubject）を正本とし、平成28年度以降に出題が無いカードだけ行政法のずれ枠（問11〜26）を除いた旧10年から補う規則で書き出した。欠けていた10枚がすべて入り（未出題5枚を除く全359枚）、手書き時に混ざった旧10年のずれ枠27件を整理。static/question-slots/index.html を再生成し、tests/test_question_slots.py に生成規則テストと監査正本一致テストを足し、docs/rules/exam-analysis.md にも手順を追記。",
+          "taskTags": [
+            "A2(1)"
+          ],
+          "commits": [
+            "850b5d7"
+          ],
+          "links": [
+            {
+              "label": "問番号ごとの出題傾向",
+              "href": "../question-slots/"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:7f328c9e47",
+          "title": "A2(5) カードと補助ファイルの検査スクリプト（コミット d70f2a7）",
+          "body": "scripts/check_card_sync.py（読み取り専用）と tests/test_check_card_sync.py を新設し、使い方を docs/ai-idle-work/README.md §6 に追記。既存テストが見ていない analysis.json のカードID・図参照、⑥の装飾記法漏れ、③の記事URL候補、card-a-role・憲法⑤の role・令和8年度⑤の note・MEMORIZE_ONLY・⑤の×の肢の印の漏れ候補を1本で一覧表示（--card で1枚単位の確認表も表示）。",
+          "taskTags": [
+            "A2(5)"
+          ],
+          "commits": [
+            "d70f2a7"
+          ],
+          "links": [
+            {
+              "label": "1問ずつの分析",
+              "href": "../exam-analysis-2026/"
+            },
+            {
+              "label": "○×学習（⑤を確認）",
+              "href": "../#study"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:2ec6536388",
+          "title": "A6(4) exam-result-2026.html の問1〜30のテーマ更新（コミット 05e6f48）",
+          "body": "本試験の分析（analysis.json）で確認済みの問1〜30の「（推定）」を外して実際のテーマを反映し、TARGETS と注記も合わせた（問31以降は推定のまま）。",
+          "taskTags": [
+            "A6(4)"
+          ],
+          "commits": [
+            "05e6f48"
+          ],
+          "links": [
+            {
+              "label": "令和8年度の結果",
+              "href": "../exam-result-2026.html"
+            },
+            {
+              "label": "1問ずつの分析",
+              "href": "../exam-analysis-2026/"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:7c25d5ad38",
+          "title": "A5 改題版の照合（公式PDF有無確認）",
+          "body": "手元の公式PDFは令和2〜7年のみ、試験研究センターの gyosei-shiken.or.jp/pdf/h18_mondai.pdf・h19_mondai.pdf・h25_mondai.pdf はいずれも HTTP 404（h30_mondai.pdf は 200）であることを確認。TASKS.md A5 の方針どおり照合を停止した。",
+          "taskTags": [
+            "A5"
+          ],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:cd23f16ea2",
+          "title": "B2 退避ファイルの整理案（コミット 3c02b42）",
+          "body": "docs/ai-idle-work/PROPOSAL_backup_cleanup.md を作成。gyousei-production.pre-*.json 全53本（311.6 MB）と、authoring/canonical・curation・backups 等を含む全205本（415.9 MB）を棚卸しし、3案（案A: bundle旧退避のみ直近5本残し／案B: Mac外バックアップを膨らませている authoring/ 内退避も整理／案C: 現状維持）を提示。削除は一切していない。",
+          "taskTags": [
+            "B2"
+          ],
+          "commits": [
+            "3c02b42"
+          ],
+          "links": [],
+          "proposals": [
+            "PROPOSAL_backup_cleanup.md"
+          ]
+        },
+        {
+          "id": "c:63d0c61f48",
+          "title": "A4 教材点検 T3 行政法演習D案 gyosei-d 全15章・120問（コミット 1d9faed）",
+          "body": "5並列で全120問と章ガイド・回答前図・リンク先カード整合を点検し、候補22件を理由を伏せた独立検証役＋e-Gov API v2（asof=2026-04-01）で再判定。両者一致した明確な誤り20件を scripts/drill_d/gy_*.py に反映し、build.py gyosei --write・export_text.py・docs/CLOUD_AUDIT_PROGRESS.md を更新した（○×反転0件、回答前図ネタバレ0件。2件は許容範囲の簡略化として据え置き）。",
+          "taskTags": [
+            "A4"
+          ],
+          "commits": [
+            "1d9faed"
+          ],
+          "links": [
+            {
+              "label": "行政法演習D",
+              "href": "../gyosei-d/"
+            }
+          ],
+          "proposals": []
+        }
+      ],
+      "verified": [
+        "全テスト 373件成功（所要約5.4秒）、/opt/homebrew/bin/node --check static/app.js 成功、curl http://127.0.0.1:8817/health・nginx経由 /health とも ok: true。",
+        "scripts/check_card_sync.py --strict でエラー0件（警告14件、令和8年度以外の⑤×肢の印未設定409肢）。",
+        "exam-result-2026.html のインラインJS構文確認＋headless Chrome で PC幅（1280×900）・スマホ幅（390×844）の描画確認（GETのみ）。",
+        "gyosei-d の図を変更した3章（第1・5・7章、計48 SVG）を headless Chrome＋scripts/drill_d/overlap.py で確認し重なり0件。",
+        "e-Gov 法令API v2（asof=2026-04-01）で行政手続法・行政不服審査法・行政事件訴訟法・国家賠償法・地方自治法（令和6年改正252条の26の5含む）・行政代執行法・国税通則法80/105条・関税法89条・土地収用法71条・都市計画法69/70条・道路法15/18条・憲法73条6号・国家行政組織法12条等を直接照合。"
+      ],
+      "notFound": [
+        "gyosei-d 全120問で○×の誤り・回答前図のネタバレは0件。第8章・第9章・第10章は全問・章メタ情報とも異常なし。"
+      ],
+      "notes": [],
+      "nextFrom": "Claude 側の A1・A2(2)(3)・A3 の完了状態を確認したうえで、A4 の続き（T2 行政法81枚目 gyo-aps-hearing-report-001〜、または T3 演習D案 minpo-d 200問〜）、もしくは B1（入口の整理の提案書作成）。"
+    },
+    {
+      "id": "s:310d1e9474",
+      "date": "2026-12-10",
+      "actor": "Opus 5.5・Claude Code",
+      "title": "試しの1回目",
+      "startState": "clean（フォルダを作ったコミットの直後）。利用者の依頼で Gemini 4 Neon を Opus と同じ扱いにした（README §3）。",
+      "changes": [
+        {
+          "id": "c:34f6005a67",
+          "title": "A6 合格道場の令和8年度ページ（コミット 67f2a00）",
+          "body": "問題ページができていた（queID＝1810＋問番号。60問とも題名で確認。解説は準備中）。 exam-links.json に令和8年問1〜57、非公開の出典の記録 exam2026:q1〜q30 に providerUrl（退避は related_question_source.pre-r8links-20261210.json）、 法律家の常識の過去問欄に令和8年問5肢2×。bundle を作り直して差し替えた。backlog『合格道場の公開待ち』の(1)〜(3)を済みにした。",
+          "taskTags": [
+            "A6"
+          ],
+          "commits": [
+            "67f2a00"
+          ],
+          "links": [
+            {
+              "label": "法律家の常識",
+              "href": "../simple-rules/"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:8a5ea08ba8",
+          "title": "A1(1) 残り日数",
+          "body": "score-plan.html を API の受験日（2027-11-14）から出す形に直したが、戻した（コミットしていない）。理由は下の「聞きたいこと」。",
+          "taskTags": [
+            "A1(1)"
+          ],
+          "commits": [],
+          "links": [
+            {
+              "label": "得点設計",
+              "href": "../score-plan.html"
+            }
+          ],
+          "proposals": []
+        }
+      ],
+      "verified": [
+        "全テスト369件成功、validate_card 問題0件、measure.py --check 食い違い0（判定できない肢が6→7。増えた1つは令和8年度でコーパスに無いため。正解2は分析の記録で確認）。 API で⑤の令和8年度の肢140本すべてに合格道場のURLが付いたこと、法律家の常識のページと本試験の分析ページで「令和8年問5」がリンクになることを、headless Chrome で確かめた（GETだけ）。"
+      ],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "A1 の(2)〜(6)（(1)は上の答え待ち）→ A2。"
+    },
+    {
+      "id": "s:ab0ddf66ba",
+      "date": "2026-12-10",
+      "actor": "Opus 5.5・Claude Code",
+      "title": "フォルダを作った",
+      "startState": "clean。Antigravity の残量は agy usage で、Gemini Models の週の枠が73%（2026-12-13 22:45 JSTに戻る）、Claude and GPT models の週の枠が100%。Claude（Pro）の残量はコマンドラインからは取れない。",
+      "changes": [
+        {
+          "id": "c:23231eee86",
+          "title": "このフォルダ（README.md・TASKS.md・LOG.md）を作り、AGENTS.md §1 に入口を1行足した。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "verified": [
+        "全テストの所要時間は約6秒（速くする対象ではない）。"
+      ],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "TASKS の A6（合格道場の公開確認）→ A1（古い表示の直し）。"
+    }
+  ],
+  "tasks": [
+    {
+      "group": "A",
+      "code": "A1",
+      "name": "古い表示の直し",
+      "status": "一部済",
+      "badges": [
+        "一部済 2026-12-10：(2)(3)(4)(6)と(5)の一部。(1)と(5)の残りは利用者の判断待ち（LOG の質問）"
+      ],
+      "active": null
+    },
+    {
+      "group": "A",
+      "code": "A2",
+      "name": "調査で見つかった小さな残り",
+      "status": "済",
+      "badges": [
+        "済 2026-12-10"
+      ],
+      "active": null
+    },
+    {
+      "group": "A",
+      "code": "A3",
+      "name": "⑤の×の肢の誤っている箇所",
+      "status": "済",
+      "badges": [
+        "済 2026-12-10：391肢に付け、18肢は付けないと決めた（理由は LOG）"
+      ],
+      "active": null
+    },
+    {
+      "group": "A",
+      "code": "A4",
+      "name": "教材の点検の続き（法令で確かめて誤りを潰す）",
+      "status": "作業中",
+      "badges": [
+        "一部済 2026-12-10：T3 gyosei-d 全15章・120問",
+        "T2 カード残り284枚を作業中 Opus 5.5 2026-12-10 19:20"
+      ],
+      "active": "T2 カード残り284枚を作業中 Opus 5.5 2026-12-10 19:20"
+    },
+    {
+      "group": "A",
+      "code": "A5",
+      "name": "改題版の照合",
+      "status": "停止",
+      "badges": [
+        "停止 2026-12-10：公式PDF非公開"
+      ],
+      "active": null
+    },
+    {
+      "group": "A",
+      "code": "A6",
+      "name": "合格道場の令和8年度ページ",
+      "status": "一部済",
+      "badges": [
+        "一部済 2026-12-10"
+      ],
+      "active": null
+    },
+    {
+      "group": "A",
+      "code": "A7",
+      "name": "来年のカード追加（Opusだけ。作業ツリーが clean のときだけ）",
+      "status": "未着手",
+      "badges": [],
+      "active": null
+    },
+    {
+      "group": "A",
+      "code": "A8",
+      "name": "憲法の⑤の役割（物差し／当てはめ）の付け漏れ",
+      "status": "済",
+      "badges": [
+        "済 2026-12-10：10件とも付けないのが正しいと確認。理由は check_card_sync.py の REVIEWED_NOT_APPLICABLE"
+      ],
+      "active": null
+    },
+    {
+      "group": "B",
+      "code": "B1",
+      "name": "入口の整理",
+      "status": "未着手",
+      "badges": [],
+      "active": null
+    },
+    {
+      "group": "B",
+      "code": "B2",
+      "name": "実行時データの退避ファイル",
+      "status": "案作成済",
+      "badges": [
+        "案作成済 2026-12-10：PROPOSAL_backup_cleanup.md"
+      ],
+      "active": null
+    },
+    {
+      "group": "B",
+      "code": "B3",
+      "name": "server.py の改善",
+      "status": "未着手",
+      "badges": [],
+      "active": null
+    }
+  ],
+  "proposals": {
+    "PROPOSAL_backup_cleanup.md": {
+      "file": "PROPOSAL_backup_cleanup.md",
+      "title": "提案 B2：実行時データの退避ファイル（pre-*）の整理案",
+      "summary": "稼働中の正本とは別に、差し替え前の保険として残った pre-* ファイルが 計205本・415.9 MB ある。",
+      "options": [
+        {
+          "heading": "案A（おすすめ）：bundle の旧退避だけ整理し、直近5本を残す",
+          "bullets": [
+            "残す：gyousei-production.pre-*.json の新しい5本（#49〜#53、約38 MB）と、それ以外の SQLite・authoring/・exam-2026/ はすべてそのまま。",
+            "ゴミ箱へ移す：#1〜#48 の48本（約273.7 MB 削減）。",
+            "利点：bundle は派生物なのでリスクがほぼゼロで、今回の backlog(7) の本体（312 MB）を一番安全に片付けられる。"
+          ]
+        },
+        {
+          "heading": "案B：案A に加えて、backup-private-data.sh を膨らませている authoring/ 内の古い退避も整理する",
+          "bullets": [
+            "追加で整理：",
+            "authoring/canonical/ の explanation_cards.pre-*.json（Git移行前の旧世代）と、古い related_question_source.pre-*（直近3本だけ残す）→ 約55 MB 削減",
+            "authoring/curation/card_frequency_2006_2025.pre-*（直近3本だけ残す）→ 約9 MB 削減",
+            "authoring/question_slots/work_q9/*.pre-q9.json（2本）→ 11.0 MB 削減",
+            "exam-2026/analysis/transcripts.pre-q*.json（10本・0.4 MB）→ 削除または backups/ へ移動（LAN配信対象外にする）",
+            "利点：合計 約350 MB 削減に加え、Mac外バックアップ（scripts/backup-private-data.sh）のアーカイブからも古い控えが消えて軽くなる。",
+            "注意：authoring/canonical/ と curation/ は非公開正本と同じフォルダにあるため、直近3世代は必ず残し、先に1回バックアップを取ってから行う。"
+          ]
+        },
+        {
+          "heading": "案C：現状維持（何もしない）",
+          "bullets": [
+            "合計約416 MB は Mac の容量に対して小さいため、当面は放置し、容量が気になったときにまとめて整理する。",
+            "ただし authoring/canonical と curation の退避が毎回のMac外バックアップに入る状態は続く。"
+          ]
+        }
+      ],
+      "sourcePath": "docs/ai-idle-work/PROPOSAL_backup_cleanup.md"
+    }
+  }
+}
