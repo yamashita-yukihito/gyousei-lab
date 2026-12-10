@@ -56,6 +56,20 @@ CARD_ID_IN_MD_RE = re.compile(r"[a-z]+-[a-z0-9-]+-\d{3}")
 MEMORIZE_KEYWORDS = ("処分性", "原告適格", "訴えの利益")
 FINANCE_ARTICLE_HINTS = ("ファイナンス", "財務省の資料", "財務省広報誌")
 
+# 警告を確かめて「対象外」と決めたもの。(check, カードID) → 判断の日付と理由。
+# ここに入れた組は警告の一覧から外し、件数だけを「確認済み・対象外」として出す。
+# 中身を直したら（Aを差し替えた、分野を変えた等）判断が変わりうるので、そのときは外して見直す。
+REVIEWED_NOT_APPLICABLE: dict[tuple[str, str], str] = {
+    ("card_a_role_candidate", "con-court-judge-discipline-001"):
+        "2026-12-10 Aは裁判官分限法2条（懲戒の種類）の条文の説明で、判例の文ではない（AGENTS.md §5：条文の説明だけのカードには付けない）",
+    ("memorize_only_candidate", "gyo-legislation-circular-nature-001"):
+        "2026-12-10 行政立法全体（法規命令と行政規則・委任命令・政令の罰則）の理解もの。判例の結論だけを覚える範囲（docs/rules/memorize-quiz.md §5.1）ではない",
+    ("memorize_only_candidate", "gyo-litigation-nonaction-period-001"):
+        "2026-12-10 出訴期間（行訴法14条・38条）の条文の論点。判例ごとの○×を覚える範囲（§5.1）ではない",
+    ("memorize_only_candidate", "gyo-litigation-invalidity-subsidiarity-001"):
+        "2026-12-10 無効等確認訴訟の原告適格・補充性（行訴法36条）の条文の要件。判例ごとの○×を覚える範囲（§5.1）ではない",
+}
+
 
 def data_root() -> Path:
     return Path(
@@ -317,12 +331,19 @@ def inspect_all(ctx: dict) -> dict:
             })
 
     missing_spots_by_subject = Counter(missing_spots_non_r8.values())
+    reviewed = []
+    for w in warnings:
+        reason = REVIEWED_NOT_APPLICABLE.get((w["check"], w["target"]))
+        if reason:
+            reviewed.append({**w, "reason": reason})
+    warnings = [w for w in warnings if (w["check"], w["target"]) not in REVIEWED_NOT_APPLICABLE]
     return {
         "cardCount": len(ctx["cards"]),
         "hasPrivateAudit": ctx["audit_map"] is not None,
         "hasPrivateRqs": ctx["rqs_choices"] is not None,
         "errors": errors,
         "warnings": warnings,
+        "reviewedNotApplicable": reviewed,
         "missingRelatedSpotsNonR8": {
             SUBJECT_LABELS.get(k, k): v for k, v in missing_spots_by_subject.most_common()
         },
@@ -454,6 +475,9 @@ def print_report(result: dict) -> None:
         print("\n[警告（確認・判断が要る候補）]")
         for w in result["warnings"]:
             print(f"  - [{w['check']}] {w['target']}: {w['message']}")
+    reviewed = result.get("reviewedNotApplicable") or []
+    if reviewed:
+        print(f"\n[確認済み・対象外として警告から外した候補] {len(reviewed)}件（理由は REVIEWED_NOT_APPLICABLE。--json で表示）")
     if result["hasPrivateRqs"]:
         total = result["missingRelatedSpotsNonR8Total"]
         breakdown = "・".join(f"{k}{v}" for k, v in result["missingRelatedSpotsNonR8"].items())

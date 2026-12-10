@@ -14,12 +14,12 @@
 - `ARCHITECTURE.md`・`README.md`・`HANDOFF.md` の古い記述も同じ作業で直す。`HANDOFF.md` 冒頭の日付つきの追記は作業の記録なので書き換えない。
 - `static/` のJS・CSSを変えたら `APP_VERSION` とクエリ版を上げ、PC幅とスマホ幅で画面を撮って確かめる（`AGENTS.md` §7）。
 
-### A2. 調査で見つかった小さな残り【(2)(3) 作業中 Opus 5.5 2026-12-10 18:40】
+### A2. 調査で見つかった小さな残り【済 2026-12-10】
 - backlog『調査で見つかった小さな残り』のうち次の4つ。(6)・(7) は B・C へ回した。
   - 【済 2026-12-10】(1) `cards_by_slot.json` を作るスクリプト（`scripts/question_slots/build_cards_by_slot.py`）。**本試験の分析もこのファイルを毎回直すので、作業ツリーにこのファイルの差分があれば触らない。**
     先に `docs/rules/exam-analysis.md` を読む。
-  - (2) `con-court-judge-discipline-001` の問題文（A）の印（`static/assets/card-a-role.json`）。`AGENTS.md` §5 の rule／application の定義で決める。
-  - (3) 暗記クイズへの入口の候補2枚。先に `docs/rules/memorize-quiz.md` を読み、条件に当たるものだけ `MEMORIZE_ONLY_CARD_IDS` へ足す。
+  - 【済 2026-12-10・対象外】(2) `con-court-judge-discipline-001` の問題文（A）の印（`static/assets/card-a-role.json`）。`AGENTS.md` §5 の rule／application の定義で決める。
+  - 【済 2026-12-10・対象外】(3) 暗記クイズへの入口の候補2枚。先に `docs/rules/memorize-quiz.md` を読み、条件に当たるものだけ `MEMORIZE_ONLY_CARD_IDS` へ足す。
   - 【済 2026-12-10】(5) カードと補助ファイル（card-hints・hitokoto・card-a-role・related-spots・監査正本・マップ・動画の回）のずれを一覧で出す検査スクリプト（`scripts/check_card_sync.py`）。
     今のテストで見ていないものだけを足す。本試験の分析でカードを足すときの漏れ確認にも使えるよう、`scripts/` に置いて使い方を `README.md`（このフォルダ）に書く。
 
@@ -49,6 +49,12 @@
 - 作る前に20年で2回以上出ているかを確かめる（`AGENTS.md` §5.3）。足りなければ作らず、`LOG.md` に回数と出典を書く。
 - `AGENTS.md` §5 の確認表を全部通す。**1回5枚まで**。作ったカードのIDとリンクを `LOG.md` に並べる（利用者があとで解いて確かめられるように）。
 - 本試験の分析と同じ正本を触るので、`git status` が clean でないときはやらない。
+
+### A8. 憲法の⑤の役割（物差し／当てはめ）の付け漏れ
+- `scripts/check_card_sync.py` の警告 `constitutional_rpq_role`（憲法のカードで、⑤に `role` が付いた肢と付いていない肢が混ざっている）と `card_a_role_candidate`。2026-12-10時点で10枚。
+- 決まりは `AGENTS.md` §5（⑤の `role`）：判例を問う問題の肢と、問題文に「判例によれば」とある肢だけに付ける。統治の条文・学説・時事の肢には付けない。
+  付いていないのが正しい肢もあるので、1肢ずつ問題文（設問）と肢を読んで決める。対象外と決めたものは `check_card_sync.py` の `REVIEWED_NOT_APPLICABLE` に理由つきで入れる。
+- 令和8年度の肢（`exam2026:`）は本試験の分析で足したもの。`role` を足すのはよいが、問題文を公開リポジトリへ写さない。
 
 ## B. 案まで作って、利用者が1回選ぶ
 
