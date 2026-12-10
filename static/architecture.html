@@ -6,17 +6,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#183a34">
   <title>全体構成図 | 行政書士 過去問ラボ</title>
-  <link rel="stylesheet" href="architecture.css?v=20260805-1">
+  <link rel="stylesheet" href="architecture.css?v=20261210-1">
 </head>
 <body>
   <a class="skip-link" href="#main-content">本文へ移動</a>
   <header class="architecture-hero">
     <div class="hero-inner">
-      <nav><a href="index.html">← 過去問ラボへ戻る</a><a href="study-guide.html">今日の学習の使い方</a><a href="score-plan.html">得点設計</a><span>構成図 2026-08-05版</span></nav>
+      <nav><a href="index.html">← 過去問ラボへ戻る</a><a href="study-guide.html">今日の学習の使い方</a><a href="score-plan.html">得点設計</a><span>構成図 2026-12-10版</span></nav>
       <p class="eyebrow">LIVING ARCHITECTURE</p>
-      <h1>3か月かけて育てる<br>行政書士の学習環境</h1>
-      <p class="lead">問題を解くたびに履歴がたまり、その履歴から苦手教材を作り、また解く。過去問も○×カードも全6科目がそろいました。ここからは、解いた履歴をもとに中身を厚くしていきます。<strong>主役は○×学習カード246枚で、過去問569問はおまけです。</strong>過去問は本番での聞かれ方を確かめ、カードの根拠（実際の肢）を示すために置いています。</p>
-      <div class="goal-strip"><div><span>受験日</span><strong>2026年11月8日</strong></div><div><span>法令基準日</span><strong>2026年4月1日</strong></div><div><span>得点目標</span><strong>165〜190点で上振れ狙い</strong></div></div>
+      <h1>解きながら育てる<br>行政書士の学習環境</h1>
+      <p class="lead">問題を解くたびに履歴がたまり、その履歴から苦手教材を作り、また解く。過去問も○×カードも全6科目がそろいました。ここからは、解いた履歴をもとに中身を厚くしていきます。<strong>主役は○×学習カード<span id="arch-card-total">—</span>枚で、過去問<span id="arch-question-total">—</span>問はおまけです。</strong>過去問は本番での聞かれ方を確かめ、カードの根拠（実際の肢）を示すために置いています。</p>
+      <div class="goal-strip"><div><span>次の受験日</span><strong id="arch-exam-date">—</strong></div><div><span>法令基準日</span><strong id="arch-law-as-of">—</strong></div><div><span>来年の計画</span><strong><a href="plan-2027.html">2027年の計画</a></strong></div></div>
     </div>
   </header>
 
@@ -71,11 +71,12 @@
         <article class="engine"><small>共通の学習エンジン</small><strong>問題表示・回答・正答率・習得除外</strong><span>全ページで同じカードIDと回答履歴を使用</span></article>
         <div class="branch" aria-hidden="true"></div>
         <div class="view-grid">
-          <article><strong>行政法</strong><span>過去問・○×カード掲載済み</span></article>
-          <article><strong>民法</strong><span>過去問110問・○×カードも追加済み</span></article>
-          <article><strong>商法・会社法</strong><span>商法総則・設立＋株式・機関・配当の24枚</span></article>
-          <article><strong>憲法</strong><span>人権14枚・統治7枚・総論3枚</span></article>
-          <article><strong>基礎法学</strong><span>問2枠に絞った12枚</span></article>
+          <article><strong>行政法</strong><span data-subject="administrative-law">—</span></article>
+          <article><strong>民法</strong><span data-subject="civil-law">—</span></article>
+          <article><strong>商法・会社法</strong><span><span data-subject="commercial-law">—</span>（商法総則・設立＋株式・機関・配当）</span></article>
+          <article><strong>憲法</strong><span><span data-subject="constitutional-law">—</span>（人権・統治・総論）</span></article>
+          <article><strong>基礎法学</strong><span><span data-subject="legal-foundations">—</span>（カードは問2の枠に絞った）</span></article>
+          <article><strong>基礎知識</strong><span><span data-subject="general-knowledge">—</span>（カードは法令系が中心）</span></article>
           <article><strong>全分野頻出</strong><span>横断演習</span></article>
           <article><strong>苦手・要観察</strong><span>実装済み・回答履歴から自動抽出</span></article>
           <article><strong>分野横断</strong><span>行政法と民法などを比較</span></article>
@@ -84,11 +85,11 @@
       </div>
     </section>
 
-    <section class="section">
+    <section class="section" id="standalone-pages">
       <div class="section-heading">
         <p class="kicker">STANDALONE PAGES</p>
-        <h2>engineに載せない、独立した11ページ</h2>
-        <p>共通エンジンに載せるほうが原則ですが、次の10は目的が違うので別ページにしています。記録はいずれもブラウザのlocalStorageで、○×学習の回答履歴とは混ぜません（通し演習だけは、終了時に解答を過去問の回答履歴へ、採点結果を追記型テーブル <code>mock_exam_results</code> へも保存します）。民法D案を実際の学習用とし、A・B・C案は比較素材として残します。</p>
+        <h2>engineに載せない、独立した<span id="standalone-count">—</span>ページ</h2>
+        <p>共通エンジンに載せるほうが原則ですが、次のページは目的が違うので別ページにしています（「ひとこと」と「読みのたすけ」はページではなく、ページをまたいで使う部品です）。記録はいずれもブラウザのlocalStorageで、○×学習の回答履歴とは混ぜません（通し演習だけは、終了時に解答を過去問の回答履歴へ、採点結果を追記型テーブル <code>mock_exam_results</code> へも保存します）。民法D案を実際の学習用とし、A・B・C案は比較素材として残します。</p>
       </div>
       <div class="view-grid">
         <article><strong><a href="minpo-a/">民法・固定配役ドリル（A案）</a></strong><span>1問1事例。役割で配役を固定し、事実だけの関係図を先に、答え入りの関係図を回答後に出す。16問</span></article>
@@ -105,8 +106,8 @@
         <article><strong><a href="written-patterns/">記述の型を読む</a></strong><span>記述式（問44〜46）を解かずに回答例を読むページ。やさしく言い換えた問題文、要素ごとに色分けした回答例、ポイントごとの迷いどころと部分点のねらい方を並べる。正本は同じフォルダの questions.json で、サーバーへは何も書かない。直近10年の30問。法改正で変わった問題は今の法律で書き、注記を出す</span></article>
         <article><strong><a href="numbers/">数字の覚え方</a></strong><span>期間・割合・人数・年齢・金額が20年分の過去問でどう問われたかを4つの型に分け、数字まで正確に覚えるもの（★）、どうなるかだけ覚えるもの、無いか要るかだけ覚えるもの、覚えないものに仕分けた。読むだけの静的ページで、図は同じフォルダのSVG</span></article>
         <article><strong><a href="reading-schema/">読めない文の読み方</a></strong><span>長い法律の文が頭に入らないときの読み方。スキーマ理論とトップダウン処理（先に「何の話か」の枠を作ると原文が読める）を、令和6年問15肢5の実例と本番・ふだんの手順にまとめた。読むだけの静的ページ</span></article>
-        <article><strong>ひとこと（assets/card-hitokoto.json）</strong><span>カードの問題文のすぐ下と暗記クイズの問の下に、ニュースや身近な場面でピンとくる柔らかい一言を出す（40字以内）。答えが分かる文なので、カードでは回答後か「解く前に答えを表示」のときだけ出す。全カードに1つずつ</span></article>
-        <article><strong>読みのたすけ（assets/plain-words.js）</strong><span>ラボ全体で共通の1本。難しい語に点線を付け、マウスを乗せている間だけ（スマホはタップで）やさしい言い換えを出す。回答した後は、過去問で狙われる言い回し（定義の写し・入れ替えの定番）に赤い下線を付ける。辞書は plain-words.json だけに持ち、各ページの文章は書き換えない</span></article>
+        <article class="component"><strong>ひとこと（assets/card-hitokoto.json）</strong><span>カードの問題文のすぐ下と暗記クイズの問の下に、ニュースや身近な場面でピンとくる柔らかい一言を出す（40字以内）。答えが分かる文なので、カードでは回答後か「解く前に答えを表示」のときだけ出す。全カードに1つずつ</span></article>
+        <article class="component"><strong>読みのたすけ（assets/plain-words.js）</strong><span>ラボ全体で共通の1本。難しい語に点線を付け、マウスを乗せている間だけ（スマホはタップで）やさしい言い換えを出す。回答した後は、過去問で狙われる言い回し（定義の写し・入れ替えの定番）に赤い下線を付ける。辞書は plain-words.json だけに持ち、各ページの文章は書き換えない</span></article>
         <article><strong><a href="simple-rules/">法律家の常識</a></strong><span>中身で考えて肢を切るための考え方を、試験全体と6科目に分けて集めた。言い切ってよいルールと、言い切るとだめなルールの表も同じページにある。割合は載せず、語の傾向は絞り込みテクニックに置く。内容は content.md だけに持つ。</span></article>
         <article><strong><a href="gyosei-map/">科目別マップ</a></strong><span>科目の全体を1枚の木にした一覧。<a href="minpo-map/">民法</a>・<a href="gyosei-map/">行政法</a>・<a href="kenpo-map/">憲法</a>・<a href="shoho-map/">商法・会社法</a>・<a href="kiso-map/">基礎法学</a>・<a href="chishiki-map/">基礎知識</a>の6枚。「隠して思い出す」で見出しから中身を言えるか確かめる。全項目に優先度（重点／抑えめ／捨て候補）を付け、重点だけに絞れる。全カードがどこかの枝に結ばれ、枝ごとに未習得カードと演習D案の章へ飛べる。画面は gyosei-map/app.js を共用し、内容は各科目の content.md だけに持つ</span></article>
         <article><strong><a href="memorize-map/">暗記と思考の仕分け</a></strong><span>論点を「覚える」と「その場で考える」に分けた箇条書き。内容は content.md だけに持ち、追記はそのファイルを直す。暗記の項目から学習カードへ飛んで解ける</span></article>
@@ -165,13 +166,13 @@
 
     <section class="section">
       <div class="section-heading">
-        <p class="kicker">THREE-MONTH ROADMAP</p>
-        <h2>11月までの育て方</h2>
-        <p>大量生成を一度に行わず、20〜30論点ずつ、実際に解いて確かめながら進めます。</p>
+        <p class="kicker">ROADMAP 2026（DONE）</p>
+        <h2>令和8年度（2026年11月8日）までの育て方（終わった計画の記録）</h2>
+        <p>令和8年度の試験までの3か月の計画で、終わっています。枚数などは当時のままです。来年（令和9年度）の計画は <a href="plan-2027.html">2027年の計画</a> にあります。当時は、大量生成を一度に行わず、20〜30論点ずつ、実際に解いて確かめながら進めました。</p>
       </div>
       <ol class="roadmap">
         <li><span>今〜8月初旬</span><strong>多科目化と弱点学習の土台</strong><p>全6科目569問、弱点snapshot、「苦手・要観察」ビューまで完了。</p></li>
-        <li class="current"><span>8月</span><strong>9月から学習を回す機能を作る</strong><p>全6科目246カードを掲載済みです。カードの大量追加より、押せば今日解く20〜30枚が出る「今日の学習」、90分の試験セッション、記述式の再回答を優先します。初見問題の取り置きは作りません。</p>
+        <li><span>8月</span><strong>9月から学習を回す機能を作る</strong><p>全6科目246カードを掲載済みです。カードの大量追加より、押せば今日解く20〜30枚が出る「今日の学習」、90分の試験セッション、記述式の再回答を優先します。初見問題の取り置きは作りません。</p>
           <p><strong>8月4日に決めた順番は A → B → C です。</strong></p>
           <ul>
             <li><strong>A 旧10年の本文読み（着手中）</strong> — 平成18〜27年度の未参照484問を読んで論点を束ね、20年で2回以上なのにカードが無いものを作ります。旧10年は科目名しかラベルが無いので、本文を読むしかありません。</li>
@@ -192,7 +193,7 @@
     </section>
   </main>
 
-  <footer>本人専用・行政書士 過去問ラボ　構成図 2026-08-02</footer>
-  <script src="architecture.js?v=20260803-8"></script>
+  <footer>本人専用・行政書士 過去問ラボ　構成図 2026-12-10</footer>
+  <script src="architecture.js?v=20261210-1"></script>
 </body>
 </html>

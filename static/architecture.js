@@ -2,6 +2,62 @@
   "use strict";
 
   document.addEventListener("DOMContentLoaded", loadInventory);
+  document.addEventListener("DOMContentLoaded", loadSummary);
+
+  // カード枚数・過去問数・法令基準日・次の受験日は手で書かず、APIから出す（AGENTS.md §7）。
+  // 2026-12-10まで、カード246枚・受験日2026-11-08がHTMLに書いてあり、古いまま残っていた。
+  async function loadSummary() {
+    countStandalonePages();
+    try {
+      const response = await fetch("api/overview", { cache: "no-store" });
+      const overview = await response.json();
+      if (!response.ok) throw new Error("overview HTTP " + response.status);
+      const summary = overview.summary || {};
+      setTextIfPresent("arch-card-total", count(summary.explanationCardCount));
+      setTextIfPresent("arch-question-total", count(summary.questionCount));
+      if (overview.bundle && overview.bundle.legalAsOf) {
+        setTextIfPresent("arch-law-as-of", japaneseDate(overview.bundle.legalAsOf));
+      }
+      const questions = summary.questionSubjectCounts || {};
+      const cards = summary.explanationCardSubjectCounts || {};
+      document.querySelectorAll("[data-subject]").forEach((node) => {
+        const id = node.dataset.subject;
+        node.textContent = "過去問" + count(questions[id]) + "問・○×カード" + count(cards[id]) + "枚";
+      });
+    } catch (error) {
+      console.warn(error);
+    }
+    try {
+      // 受験日の正本は study_queue.EXAM_AT。読むだけのAPI（回答履歴から毎回計算し、何も書かない）。
+      const response = await fetch("api/study-queue?limit=1&newLimit=0", { cache: "no-store" });
+      const queue = await response.json();
+      if (!response.ok || !queue.examAt) throw new Error("study-queue HTTP " + response.status);
+      setTextIfPresent("arch-exam-date", japaneseDate(queue.examAt));
+    } catch (error) {
+      console.warn(error);
+    }
+  }
+
+  // 独立したページの数は、一覧の項目を数えて出す（部品の「ひとこと」「読みのたすけ」は数えない）。
+  function countStandalonePages() {
+    const section = document.getElementById("standalone-pages");
+    const node = document.getElementById("standalone-count");
+    if (!section || !node) return;
+    node.textContent = section.querySelectorAll(".view-grid > article:not(.component)").length;
+  }
+
+  function japaneseDate(value) {
+    const date = new Date(value);
+    if (Number.isNaN(date.getTime())) return "—";
+    return new Intl.DateTimeFormat("ja-JP", {
+      timeZone: "Asia/Tokyo", year: "numeric", month: "long", day: "numeric"
+    }).format(date);
+  }
+
+  function setTextIfPresent(id, value) {
+    const node = document.getElementById(id);
+    if (node) node.textContent = value;
+  }
 
   async function loadInventory() {
     try {

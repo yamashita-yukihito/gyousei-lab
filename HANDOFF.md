@@ -119,6 +119,7 @@
 平成18〜27年度は取得元がURLも解説も出していないので、次の形に限って⑤へ出す。
 
 - ⑤の出典側の記録へ `sourceEra: "archive"` を立て、`providerUrl` と `officialQuestionUrl` を持たせない。
+  （2026-12-10注記：2026-10-24からは旧10年にも合格道場の問題ページのURLを入れている。`AGENTS.md` §5.3）
   **URLを省けるのは `sourceEra` が `archive` のときだけ**で、それ以外の年度は今までどおりURL必須である
   （`production_bundle.py` とテストの両方で担保）。
 - `examEvaluation` は当時の正解番号から、`currentEvaluation` は**e-Govの条文（2026-04-01）で確かめた**。
@@ -521,8 +522,9 @@ http://192.168.10.102:8080/services/gyousei-lab/
   `~/.local/share/yuki-services/gyousei-lab/authoring/all_subjects/`
 
 直近10年569問は本番の「過去問原文」「記述式」へ組み込み済み。旧10年570問は
-引き続き頻出度・論点探索の非公開編集資料としてだけ使う。取得元解説は本番bundleへ
-含めない。
+頻出度・論点探索の非公開編集資料として使うほか、e-Govで現行法の正誤を確かめた肢だけを
+カードの⑤へ出している（2026-08-03から。2026-10-24からは合格道場の問題ページへのリンクも付ける。
+`AGENTS.md` §5.3）。「過去問原文」タブには載せない。取得元解説は本番bundleへ含めない。
 
 年60問×20年なら理論上1,200問である。1,139問なのは、問58〜60の本文が著作権上の理由で20年分60問なく、2017年度問39が取得元の年度一覧にないため。行政法440問は全試験ではなく、行政法22問/年×20年である。
 
@@ -576,7 +578,8 @@ launchd: com.yuki.gyousei-lab
 | launchd設置先 | `~/Library/LaunchAgents/com.yuki.gyousei-lab.plist` |
 | nginx location | `/opt/homebrew/etc/nginx/locations/yuki-services.conf` |
 
-`server.py` はPython標準ライブラリだけで動き、仮想環境は不要。APIは `127.0.0.1:8817` だけで待ち受ける。
+`server.py` は標準ライブラリに加えて、「今日の学習」キューだけが py-fsrs を使う（版は `requirements-runtime.txt` で固定。
+Homebrew の python3.12 の `--user` へ入れてある）。仮想環境は不要。APIは `127.0.0.1:8817` だけで待ち受ける。
 
 既存deck IDは `administrative-law-frequent-10`。名前は行政法由来だが、回答履歴互換のため変更せず、将来の全科目もこのdeckへ追加する。
 

@@ -36,6 +36,7 @@ h1 { max-width: 850px; margin: 0; font-family: "Yu Mincho", "Hiragino Mincho Pro
 .goal-strip div { display: grid; gap: 2px; padding: 12px 16px; }
 .goal-strip div + div { border-left: 1px solid rgba(255,255,255,.15); }
 .goal-strip span { color: #bdd4ca; font-size: 10px; }
+.goal-strip a { color: #fff; text-decoration-color: rgba(255,255,255,.55); text-underline-offset: 3px; }
 
 main { width: min(1120px, calc(100% - 36px)); margin: auto; }
 .section { padding: 64px 0; border-bottom: 1px solid var(--line); }

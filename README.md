@@ -42,8 +42,9 @@
 - API待受: `127.0.0.1:8817`
 
 静的UIはnginxが直接配信し、`/services/gyousei-lab/api/`だけを
-標準ライブラリ製Python APIへ転送します。外部Pythonパッケージや仮想環境は
-必要ありません。
+Python製APIへ転送します。APIは標準ライブラリで動き、外部パッケージは「今日の学習」が使う
+py-fsrs だけです（版は `requirements-runtime.txt` で固定し、Homebrew の python3.12 の `--user` へ入れる）。
+仮想環境は必要ありません。
 
 ## データ
 
