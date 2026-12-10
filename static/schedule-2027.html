@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" type="image/svg+xml" href="assets/favicons/lab.svg">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183a34">
+  <title>令和9年度 試験日までの予定 | 行政書士 過去問ラボ</title>
+  <link rel="stylesheet" href="architecture.css?v=20261210-1">
+  <style>
+    .goal-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px;
+      max-width: 820px; margin-top: 20px; border: 1px solid rgba(255,255,255,.18);
+      border-radius: 12px; background: rgba(255,255,255,.18); overflow: hidden; }
+    .goal-strip div { padding: 12px 14px; background: rgba(0,0,0,.18); }
+    .goal-strip span { display: block; font-size: 11px; opacity: .78; }
+    .goal-strip strong { display: block; margin-top: 3px; font-size: 17px; }
+    .plain-table { width: 100%; min-width: 0; border-collapse: collapse; font-size: 14px; background: var(--paper); }
+    .plain-table th, .plain-table td { padding: 9px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    .plain-table thead th { background: var(--green-soft); font-size: 12px; white-space: nowrap; }
+    .plain-table tbody tr:last-child td { border-bottom: 0; }
+    .plain-table td.num, .plain-table th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .table-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+    .note-card { padding: 16px 18px; border: 1px solid var(--line); border-left: 4px solid var(--amber);
+      border-radius: 12px; background: #fffdf6; }
+    .note-card.ok { border-left-color: var(--green); background: var(--green-soft); }
+    .note-card.warn { border-left-color: #9b2c2c; background: #fdeaea; }
+    .note-card + .note-card { margin-top: 12px; }
+    .note-card h3 { margin: 0 0 6px; font-size: 15px; }
+    .note-card p, .note-card li { font-size: 14px; }
+    .note-card p { margin: 0; }
+    .note-card ul { margin: 4px 0 0; padding-left: 20px; }
+    .milestones { display: grid; gap: 12px; }
+    .ms { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 14px; padding: 16px 18px;
+      border: 1px solid var(--line); border-radius: 12px; background: var(--paper); }
+    .ms.highlight { border-left: 4px solid var(--amber); background: #fffcf3; }
+    .ms.current { border: 2px solid var(--green); box-shadow: var(--shadow); }
+    .ms.past { opacity: .62; }
+    .ms .period { font-weight: 900; font-size: 15px; color: var(--deep); line-height: 1.4; }
+    .ms .hours { display: block; margin-top: 4px; font-size: 13px; font-weight: 800; color: var(--muted); }
+    .ms .tag { display: inline-block; margin-top: 6px; padding: 2px 9px; border-radius: 999px;
+      font-size: 11.5px; font-weight: 800; background: var(--green-soft); color: var(--green); }
+    .ms.highlight .tag { background: var(--amber-soft); color: var(--amber); }
+    .ms .now-badge { display: inline-block; margin-left: 6px; padding: 2px 8px; border-radius: 999px;
+      background: var(--green); color: #fff; font-size: 11px; font-weight: 800; vertical-align: 1px; }
+    .ms h3 { margin: 0 0 6px; font-size: 16px; color: var(--deep); }
+    .ms p { margin: 0; font-size: 14px; line-height: 1.75; }
+    .ms ul { margin: 6px 0 0; padding-left: 1.2em; font-size: 13.5px; line-height: 1.75; }
+    .two-col { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    @media (max-width: 820px) {
+      .goal-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .ms { grid-template-columns: 1fr; gap: 8px; }
+      .two-col { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">本文へ移動</a>
+  <header class="architecture-hero">
+    <div class="hero-inner">
+      <nav>
+        <a href="index.html">← 過去問ラボへ戻る</a>
+        <a href="score-plan-2027.html">令和9年度の得点設計</a>
+        <a href="plan-2027.html">2027年の81時間計画</a>
+        <a href="study-guide.html">今日の学習の使い方</a>
+        <a href="schedule.html">令和8年度の予定（記録）</a>
+      </nav>
+      <p class="eyebrow">SCHEDULE 2027</p>
+      <h1>令和9年度 試験日までの予定</h1>
+      <p class="lead"><a href="plan-2027.html">2027年の81時間計画</a> を、時期ごとの実行カレンダーに落としたページです。<strong>春は理解もの、夏は肢別で穴さがし、秋は記述と会場模試、直前4週で暗記ものを一気に入れる</strong>流れで進めます（正式な試験日は7月ごろの公示で確定）。</p>
+      <div class="goal-strip">
+        <div><span>本試験（見込み）</span><strong id="exam-date-label">2027/11/14（日）</strong></div>
+        <div><span>残り</span><strong id="days-left">—</strong></div>
+        <div><span>いまの時期</span><strong id="current-phase">—</strong></div>
+        <div><span>年間予算</span><strong>81時間</strong></div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="kicker">TIMELINE</p>
+        <h2>試験日までの年間カレンダー（A〜D期＋見直し日）</h2>
+        <p>今日の日付（日本時間）に合わせて、いま該当する時期に「いまここ」の印が付きます。直前4週間（D期）の日ごとの詳細日程は、2027年10月中旬の会場模試のふり返り後に確定させます。</p>
+      </div>
+      <div class="milestones" id="milestones"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="kicker">PACE</p>
+        <h2>時期ごとの週あたりペースとラボの使い方</h2>
+      </div>
+      <div class="table-scroll">
+        <table class="plain-table">
+          <thead><tr><th>時期</th><th>期間</th><th class="num">時間</th><th>週ペース</th><th>主役にする道具</th></tr></thead>
+          <tbody>
+            <tr><td><strong>A 土台づくり</strong></td><td>2026/12〜2027/05</td><td class="num">18h</td><td>週50分ほど</td><td><a href="minpo-d/">民法演習D</a>（債権）・<a href="gyosei-d/">行政法演習D</a>（総論・行訴）・<a href="kenpo-d/">憲法演習D</a>（人権）・科目別マップ</td></tr>
+            <tr><td><strong>B 穴さがし</strong></td><td>2027/06〜2027/08</td><td class="num">19h</td><td>週1.5時間ほど</td><td>手元の肢別過去問集 → 間違えた論点の○×カードに戻る</td></tr>
+            <tr><td><strong>C 書く・慣れる</strong></td><td>2027/09〜10/17</td><td class="num">14h</td><td>週2時間ほど</td><td><a href="written-patterns/">記述の型</a>（40字を書く練習）・基礎知識の法令（法改正後）・会場模試1回</td></tr>
+            <tr><td><strong>D 直前期</strong></td><td>2027/10/18〜11/13</td><td class="num">30h</td><td>1日1時間ほど</td><td>○×学習「今日の学習」＋「苦手・要観察」・<a href="tools/">暗記クイズ</a>・<a href="numbers/">数字の覚え方</a>・<a href="mock-exam/">通し演習</a>1回</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="kicker">HEALTH &amp; EXAM DAY</p>
+        <h2>体調対策と本番3時間の運び方</h2>
+        <p>令和8年度は開始30分ごろからの体調不良で問43（8点）と最後の数問を落としました。知識と同じ優先度で準備します。</p>
+      </div>
+      <div class="two-col">
+        <div class="note-card warn">
+          <h3>本番までに済ませる体調対策</h3>
+          <ul>
+            <li><strong>2026年冬のうちに受診</strong>：試験中に動悸・吐き気・尿意が出て、教室を出ると治まった経過をそのまま相談する。</li>
+            <li><strong>2027年9〜10月に会場模試を1回</strong>：点数より「知らない人だらけの教室で3時間座れるか」と薬の効き目を確かめるのが目的。</li>
+            <li><strong>10月末〜11月頭に通し演習を1回</strong>：13:00〜16:00の本番時刻で、食事・カフェイン・トイレのタイミングまで同じ条件で試す。</li>
+          </ul>
+        </div>
+        <div class="note-card ok">
+          <h3>本番3時間（13:00〜16:00）の時間配分の目安</h3>
+          <ul>
+            <li><strong>商法・会社法は1問1分（計5分）</strong>：設立以外は形で解き、浮いた時間を法令択一へ回す。</li>
+            <li><strong>文章理解（問58〜60）を最後に残さない</strong>：令和8年度は時間不足で問60を落とした。基礎知識は頭が回るうちに片づける。</li>
+            <li><strong>直前1週間は新しい範囲を足さない</strong>：間違えた肢・苦手カード・行政三法の比較・数字の覚え方だけを回す。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer class="section">
+      <p class="return-arrow">
+        <a href="index.html">← 過去問ラボへ戻る</a>　
+        <a href="score-plan-2027.html">令和9年度の得点設計 →</a>　
+        <a href="plan-2027.html">81時間計画 →</a>　
+        <a href="schedule.html">令和8年度の直前日程（記録）</a>
+      </p>
+      <p style="color:var(--muted);font-size:13px">2026-12-11作成。受験日の基準はサーバー（<code>/api/study-queue</code>）から取得しています。令和8年度の直前日程（2026年10月20日〜11月8日）の記録は <a href="schedule.html">schedule.html</a> にそのまま残しています。</p>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var MILESTONES = [
+        {
+          id: "phase-a",
+          start: "2026-12-01",
+          end: "2027-05-31",
+          period: "2026/12 〜 2027/05",
+          hours: "18時間（週50分ほど）",
+          tag: "A 土台づくり",
+          title: "理解ものを先に固める（債権・行政法総論・行訴・憲法人権）",
+          body: "一度わかると崩れにくい分野を春までに理解します。あわせて冬のうちに体調面の受診と、令和8年度本試験の1問ずつの分析を完了させます。",
+          bullets: [
+            "民法・債権 5h（演習D案の債権の章で仕組みをつかむ）",
+            "行政法総論 3h・行政事件訴訟法 3h（訴訟の種類の選び方と要件）",
+            "憲法・人権 2h（審査の枠組み）・統治 1h・行審 1h・国賠 1h・物権 1h",
+            "令和8年度の問題の見直し 1h（本試験分析のまとめ）"
+          ]
+        },
+        {
+          id: "check-1",
+          start: "2027-05-25",
+          end: "2027-06-05",
+          period: "2027年5月末",
+          hours: "見直し日①",
+          tag: "チェックポイント",
+          highlight: true,
+          title: "A期のふり返り：仕組みを人に説明できるか",
+          body: "債権・行政法総論・行政事件訴訟法の仕組みを自分の言葉で説明できるか確認します。弱ければB期の肢別開始を1週遅らせて補強します。",
+          bullets: []
+        },
+        {
+          id: "phase-b",
+          start: "2027-06-01",
+          end: "2027-08-31",
+          period: "2027/06 〜 2027/08",
+          hours: "19時間（週1時間半ほど）",
+          tag: "B 穴さがし",
+          title: "肢別過去問で分野ごとに「取れない肢」をあぶり出す",
+          body: "7月ごろの試験公示で正式な試験日を確認します。知識が入った状態で肢別を解き、間違えた論点はラボのカードへ戻って潰します。",
+          bullets: [
+            "行政法 9h（行手1・行審2・行訴2・総論2・国賠損補2）",
+            "民法 6h（債権3・総則1・物権1・家族法1）",
+            "憲法 4h（人権3・統治1）"
+          ]
+        },
+        {
+          id: "check-2",
+          start: "2027-08-25",
+          end: "2027-09-05",
+          period: "2027年8月末",
+          hours: "見直し日②",
+          tag: "チェックポイント",
+          highlight: true,
+          title: "B期のふり返り：肢別の正答率7割未満へD期の時間を寄せる",
+          body: "分野別の正答率を見て、7割に届いていない分野へ直前期（D期）の時間を1〜2時間寄せます。",
+          bullets: []
+        },
+        {
+          id: "phase-c",
+          start: "2027-09-01",
+          end: "2027-10-17",
+          period: "2027/09 〜 10/17",
+          hours: "14時間（週2時間ほど）",
+          tag: "C 書く・最低限・慣れる",
+          title: "記述40字の練習、頻出の穴埋め、会場模試で本番環境を試す",
+          body: "4月1日時点の法改正が固まった時期に基礎知識の法令を入れます。会場模試を1回受け、教室で3時間座り切る条件を確かめます。",
+          bullets: [
+            "民法の記述 4h・行政法の記述 2h（条文の言葉・要件効果を40字で書く練習）",
+            "地方自治法（頻出だけ）2h・会社法の設立 1h・基礎知識の法令 2h",
+            "予備校の会場模試 3h（点数より体調・環境確認が目的）"
+          ]
+        },
+        {
+          id: "check-3",
+          start: "2027-10-12",
+          end: "2027-10-18",
+          period: "2027年10月中旬",
+          hours: "見直し日③",
+          tag: "チェックポイント",
+          highlight: true,
+          title: "会場模試のふり返りと直前4週間の詳細日程づくり",
+          body: "体調と時間配分をふり返り、直前期（D期）30時間の配り方を決め直します（令和8年度の schedule.html のような日別表をここで確定）。",
+          bullets: []
+        },
+        {
+          id: "phase-d",
+          start: "2027-10-18",
+          end: "2027-11-13",
+          period: "2027/10/18 〜 11/13",
+          hours: "30時間（1日1時間ほど）",
+          tag: "D 直前期",
+          highlight: true,
+          title: "暗記ものをカードで一気に入れる・通し演習1回",
+          body: "新しい参考書・新しい論点には手を出さず、ラボの「今日の学習」「苦手・要観察」「暗記クイズ」「数字の覚え方」で総ざらいします。",
+          bullets: [
+            "行政三法カード 9h（行手3・行審3・行訴3）・総論/国賠/自治 各1h",
+            "民法 6h（債権2・総則/物権/家族/記述 各1h）・憲法 5h（人権2・統治2・多肢1）",
+            "商法 1h・会社法設立 1h・基礎知識の法令 2h",
+            "通し演習 3h（10月末〜11月頭、13:00開始で本番どおり3時間）"
+          ]
+        },
+        {
+          id: "exam-day",
+          start: "2027-11-14",
+          end: "2027-11-14",
+          period: "2027/11/14（日）",
+          hours: "13:00 〜 16:00",
+          tag: "本試験（見込み）",
+          highlight: true,
+          title: "令和9年度 行政書士試験 本番",
+          body: "朝は「苦手・要観察」15分だけ。昼食・カフェイン・トイレ・解く順番はすべて会場模試と通し演習で試したとおりに運びます。",
+          bullets: []
+        }
+      ];
+
+      function el(tag, cls, text) {
+        var node = document.createElement(tag);
+        if (cls) node.className = cls;
+        if (text != null) node.textContent = text;
+        return node;
+      }
+
+      var todayJst = new Intl.DateTimeFormat("en-CA", {
+        timeZone: "Asia/Tokyo", year: "numeric", month: "2-digit", day: "2-digit"
+      }).format(new Date());
+
+      var host = document.getElementById("milestones");
+      var currentLabel = "準備中";
+      MILESTONES.forEach(function (m) {
+        var isCurrent = todayJst >= m.start && todayJst <= m.end;
+        var isPast = todayJst > m.end;
+        if (isCurrent && !m.id.startsWith("check-")) {
+          currentLabel = m.tag;
+        }
+        var card = el("article", "ms" + (m.highlight ? " highlight" : "") + (isCurrent ? " current" : "") + (isPast ? " past" : ""));
+        var left = el("div");
+        var periodEl = el("div", "period", m.period);
+        if (isCurrent) periodEl.appendChild(el("span", "now-badge", "いまここ"));
+        left.appendChild(periodEl);
+        left.appendChild(el("span", "tag", m.tag));
+        left.appendChild(el("span", "hours", m.hours));
+        card.appendChild(left);
+
+        var right = el("div");
+        right.appendChild(el("h3", null, m.title));
+        right.appendChild(el("p", null, m.body));
+        if (m.bullets && m.bullets.length) {
+          var ul = el("ul");
+          m.bullets.forEach(function (b) { ul.appendChild(el("li", null, b)); });
+          right.appendChild(ul);
+        }
+        card.appendChild(right);
+        host.appendChild(card);
+      });
+      document.getElementById("current-phase").textContent = currentLabel;
+
+      function applyExamDate(iso) {
+        var d = new Date(iso);
+        if (Number.isNaN(d.getTime())) return;
+        var days = Math.max(0, Math.ceil((d - new Date()) / 86400000));
+        document.getElementById("days-left").textContent = days + "日";
+        var formatted = new Intl.DateTimeFormat("ja-JP", {
+          timeZone: "Asia/Tokyo", year: "numeric", month: "numeric", day: "numeric", weekday: "short"
+        }).format(d);
+        document.getElementById("exam-date-label").textContent = formatted;
+      }
+
+      fetch("api/study-queue?limit=1&newLimit=0", { cache: "no-store", headers: { Accept: "application/json" } })
+        .then(function (res) {
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          return res.json();
+        })
+        .then(function (data) {
+          applyExamDate(data.examAt || "2027-11-14T16:00:00+09:00");
+        })
+        .catch(function () {
+          applyExamDate("2027-11-14T16:00:00+09:00");
+        });
+    })();
+  </script>
+</body>
+</html>

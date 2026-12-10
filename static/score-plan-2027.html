@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" type="image/svg+xml" href="assets/favicons/lab.svg">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183a34">
+  <title>令和9年度 得点設計 | 行政書士 過去問ラボ</title>
+  <link rel="stylesheet" href="architecture.css?v=20261210-1">
+  <style>
+    .score-table { width: 100%; border-collapse: collapse; font-size: 14px; background: var(--paper); }
+    .score-table th, .score-table td { padding: 9px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    .score-table thead th { background: var(--green-soft); font-size: 12px; letter-spacing: .04em; white-space: nowrap; }
+    .score-table tbody tr:last-child td { border-bottom: 0; }
+    .score-table td.num, .score-table th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .score-table tr.core td { background: #f2f8f5; }
+    .score-table tr.subtotal td { background: #f7faf8; font-weight: 800; border-top: 1.5px solid var(--line); }
+    .score-table tfoot td { padding: 10px 12px; border-top: 2px solid var(--deep); font-weight: 900; }
+    .table-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+    .note-card { padding: 18px 20px; border: 1px solid var(--line); border-left: 4px solid var(--amber);
+      border-radius: 12px; background: #fffdf6; }
+    .note-card.warn { border-left-color: #9b2c2c; background: #fdeaea; }
+    .note-card.ok { border-left-color: var(--green); background: var(--green-soft); }
+    .note-card + .note-card { margin-top: 12px; }
+    .note-card h3 { margin: 0 0 6px; font-size: 15px; }
+    .note-card p, .note-card li { margin: 0; font-size: 14px; }
+    .note-card ul { margin: 4px 0 0; padding-left: 1.2em; }
+    .note-card li + li { margin-top: 4px; }
+    .goal-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px;
+      max-width: 820px; margin-top: 20px; border: 1px solid rgba(255,255,255,.18);
+      border-radius: 12px; background: rgba(255,255,255,.18); overflow: hidden; }
+    .goal-strip div { padding: 12px 14px; background: rgba(0,0,0,.18); }
+    .goal-strip span { display: block; font-size: 11px; opacity: .78; }
+    .goal-strip strong { display: block; margin-top: 3px; font-size: 17px; }
+    .two-col { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    .live-strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; margin-top: 14px; }
+    .live-strip article { padding: 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); text-align: center; }
+    .live-strip span { display: block; color: var(--muted); font-size: 12px; }
+    .live-strip strong { display: block; margin-top: 4px; font-size: 24px; font-weight: 900; color: var(--deep); }
+    .subject-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+    .subject-grid article { padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); }
+    .subject-grid span { display: block; font-size: 12px; color: var(--muted); }
+    .subject-grid strong { display: block; margin-top: 2px; font-size: 16px; color: var(--deep); }
+    @media (max-width: 820px) {
+      .goal-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .two-col, .live-strip, .subject-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">本文へ移動</a>
+  <header class="architecture-hero">
+    <div class="hero-inner">
+      <nav>
+        <a href="index.html">← 過去問ラボへ戻る</a>
+        <a href="plan-2027.html">2027年の81時間計画</a>
+        <a href="schedule-2027.html">令和9年度の予定</a>
+        <a href="exam-result-2026.html">令和8年度の結果</a>
+        <a href="score-plan.html">令和8年度の得点設計（記録）</a>
+      </nav>
+      <p class="eyebrow">SCORE PLAN 2027</p>
+      <h1>記述抜き164〜198点で、下振れでも合格圏へ</h1>
+      <p class="lead">令和8年度の結果（記述抜き124点・合計見込み140〜156点）と <a href="plan-2027.html">2027年の81時間計画</a> をもとに組み直した、令和9年度（2027年11月14日見込み）向けの得点設計です。記述に頼り切らず、<strong>択一＋多肢選択＋基礎知識の下端164点＋記述16点＝180点</strong>を土台にします。</p>
+      <div class="goal-strip">
+        <div><span>受験日（見込み）</span><strong id="exam-date-label">2027年11月14日</strong></div>
+        <div><span>残り</span><strong id="days-left">—</strong></div>
+        <div><span>狙い（記述抜き）</span><strong>164〜198点</strong></div>
+        <div><span>合格ライン</span><strong>180点</strong></div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="kicker">RULE</p>
+        <h2>合格の3条件と令和9年度の余裕</h2>
+        <p>3つの基準はすべて独立しています。令和9年度は、記述抜きだけで足切りラインのすぐ上〜手前まで届かせる設計です。</p>
+      </div>
+      <div class="two-col">
+        <div class="note-card ok">
+          <h3>① 総得点 180点以上（300点満点）</h3>
+          <p>記述抜きで<strong>164〜198点</strong>を狙います。下端の164点でも、記述3問（60点）で<strong>16点</strong>（令和8年度の問44の行政法1問ぶん程度）取れれば180点に届きます。</p>
+        </div>
+        <div class="note-card ok">
+          <h3>② 法令等 122点以上（244点満点）</h3>
+          <p>記述抜き法令等で<strong>120〜142点</strong>を見込みます。下端でも記述で2点あれば足切りを越えるため、法令等の基準点は実質的に安全圏です。</p>
+        </div>
+        <div class="note-card ok">
+          <h3>③ 基礎知識 24点以上（56点満点／6問）</h3>
+          <p><strong>44〜56点（11〜14問）</strong>を狙います。令和8年度も0時間＋体調不良で36点（9/14）。法令4時間で1問以上底上げし、足切りに対する余裕を守ります。</p>
+        </div>
+        <div class="note-card warn">
+          <h3>④ 知識より先に「体調」で落とさない</h3>
+          <p>令和8年度は開始30分ごろからの体調不良で問43（8点）と最後の数問を落としました。受診と会場模試1回を計画に入れ、3時間座り切る条件を先に整えます。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="kicker">TARGET</p>
+        <h2>科目ごとの狙い（令和8年度実績 → 令和9年度）</h2>
+        <p>内訳は <a href="exam-result-2026.html">令和8年度の結果</a> の「分野ごとの今年の結果と来年の狙い」と <a href="plan-2027.html">81時間計画</a> にそろえています。<strong>1点の予測ではなく、下端〜上端の幅</strong>で持ちます。</p>
+      </div>
+      <div class="table-scroll">
+        <table class="score-table">
+          <thead>
+            <tr>
+              <th>科目・形式</th>
+              <th class="num">満点</th>
+              <th class="num">R8実績</th>
+              <th class="num">R9狙い</th>
+              <th class="num">勉強時間</th>
+              <th>取り方とぶれ方</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="core"><td>行政法 択一（19問）</td><td class="num">76</td><td class="num">36（9/19）</td><td class="num"><strong>56〜60</strong></td><td class="num">31h</td><td>総論1〜2・行手3・行審3・行訴3・国賠損補2・自治1・総合1。<strong>最重点の稼ぎ頭</strong></td></tr>
+            <tr class="core"><td>民法 択一（9問）</td><td class="num">36</td><td class="num">20（5/9）</td><td class="num"><strong>24〜28</strong></td><td class="num">17h</td><td>総則2・物権1・債権3・家族0〜1。債権10hで+1問上積み</td></tr>
+            <tr><td>憲法 択一（5問）</td><td class="num">20</td><td class="num">4（1/5）</td><td class="num"><strong>8〜16</strong></td><td class="num">11h</td><td>人権1〜2/3・統治1〜2/2。人権7h・統治4hで1/5から立て直す</td></tr>
+            <tr><td>商法・会社法（5問）</td><td class="num">20</td><td class="num">8（2/5）</td><td class="num"><strong>8〜12</strong></td><td class="num">3h</td><td>商法1/1＋会社法（設立）1〜2/4。設立以外は1問1分で形で解く</td></tr>
+            <tr><td>基礎法学（2問）</td><td class="num">8</td><td class="num">4（1/2）</td><td class="num"><strong>4</strong></td><td class="num">0h</td><td>範囲が広いため0時間。1/2で十分</td></tr>
+            <tr class="core"><td>多肢選択（3問・12空欄）</td><td class="num">24</td><td class="num">16（8/12）</td><td class="num"><strong>20〜22</strong></td><td class="num">1h</td><td>10〜11/12空欄。R8も問41・42は満点（問43は体調で0）</td></tr>
+            <tr class="core"><td>基礎知識（14問）</td><td class="num">56</td><td class="num">36（9/14）</td><td class="num"><strong>44〜56</strong></td><td class="num">4h</td><td>11〜14/14。法令（問52〜57）を4hで上積み、政経時事は0h。上端は運も要る</td></tr>
+            <tr class="subtotal"><td>記述抜き小計</td><td class="num">240</td><td class="num">124</td><td class="num">164〜198</td><td class="num">67h</td><td>法令等（記述抜き）120〜142点＋基礎知識44〜56点</td></tr>
+            <tr><td>記述式（行政1・民法2）</td><td class="num">60</td><td class="num">16〜32（見込）</td><td class="num"><strong>16〜32</strong></td><td class="num">7h</td><td>行政法2h＋民法5h（条文の要件・効果を書く練習）。下端164点なら記述16点で合格</td></tr>
+          </tbody>
+          <tfoot>
+            <tr><td>合計（見直し1h＋模試6h別）</td><td class="num">300</td><td class="num">140〜156</td><td class="num">180〜230</td><td class="num">81h</td><td>現実的な合格帯は<strong>180〜210点</strong>（全科目同時に上端は引かない前提）</td></tr>
+          </tfoot>
+        </table>
+      </div>
+      <div class="note-card ok" style="margin-top:14px">
+        <h3>令和8年度の得点設計（165〜190点）から何を変えたか</h3>
+        <ul>
+          <li><strong>上振れ頼みから、下端＋記述16点で180点に乗る設計へ</strong>：令和8年度は残り93日・約47時間の制約があり「上振れを引いたら合格」でした。令和9年度は1年かけて81時間（通算300時間）を使い、記述抜き自体を164〜198点まで押し上げます。</li>
+          <li><strong>手つかずだった失点源を埋める</strong>：行政法総論（6h）・憲法人権（7h）・民法債権（10h）・国家賠償/損失補償（4h）に厚く配分し、地方自治法（3h）と家族法（2h）も頻出だけ拾います。</li>
+          <li><strong>変えない方針</strong>：商法・会社法は設立だけ（ほかは1問1分）、過去問569問は周回しない、基礎知識の余裕を削らない、記述は「条文のキーワード・要件効果」に絞る。</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="kicker">LIVE CARDS</p>
+        <h2>いまの学習カード状況（APIから自動表示）</h2>
+        <p>カード枚数と今日のキューは手書きせず、稼働中のAPIからそのまま表示します（本試験の分析や自律作業でカードが増えても自動で追従します）。</p>
+      </div>
+      <div class="live-strip">
+        <article><span>いまの総カード数</span><strong id="live-total">—</strong></article>
+        <article><span>今日出す</span><strong id="live-selected">—</strong></article>
+        <article><span>期日ぎれ</span><strong id="live-due">—</strong></article>
+      </div>
+      <div class="subject-grid" id="subject-grid">
+        <article><span>行政法（112点）</span><strong data-subject="administrative-law">—</strong></article>
+        <article><span>民法（76点）</span><strong data-subject="civil-law">—</strong></article>
+        <article><span>基礎知識（56点）</span><strong data-subject="general-knowledge">—</strong></article>
+        <article><span>憲法（28点）</span><strong data-subject="constitutional-law">—</strong></article>
+        <article><span>商法・会社法（20点）</span><strong data-subject="commercial-law">—</strong></article>
+        <article><span>基礎法学（8点）</span><strong data-subject="legal-foundations">—</strong></article>
+      </div>
+      <p class="return-arrow" id="live-note">APIから最新件数を読み込んでいます…</p>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="kicker">DO NOT</p>
+        <h2>令和9年度でも揺り戻さないこと</h2>
+      </div>
+      <div class="two-col">
+        <div class="note-card warn">
+          <h3>商法・会社法を作り込まない</h3>
+          <p>会社法は問37の設立（2h）だけ。残りは1問1分で形で解き、浮いた時間を法令択一と記述へ回します。</p>
+        </div>
+        <div class="note-card warn">
+          <h3>過去問569問を周回しない</h3>
+          <p>主役は○×カード＋演習D案＋肢別過去問集（夏B期）。569問の過去問は本番での聞かれ方を確かめる参照用です。</p>
+        </div>
+        <div class="note-card">
+          <h3>基礎知識の余裕を削らない</h3>
+          <p>法令4時間は夏以降（C・D期）に4月1日基準の法改正を反映して固めます。足切り24点への余裕は絶対に削りません。</p>
+        </div>
+        <div class="note-card">
+          <h3>時間が足りなくなったら削る順番</h3>
+          <p>81時間を超えそうなら、物権 → 家族法 → 地方自治法の順に削ります。<strong>行政法の3法と民法の債権は削りません。</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="section">
+      <p class="return-arrow">
+        <a href="index.html">← 過去問ラボへ戻る</a>　
+        <a href="schedule-2027.html">令和9年度の予定 →</a>　
+        <a href="plan-2027.html">81時間計画 →</a>　
+        <a href="score-plan.html">令和8年度の得点設計（記録）</a>
+      </p>
+      <p style="color:var(--muted);font-size:13px">2026-12-11作成。受験日とカード枚数は <code>/api/study-queue</code>・<code>/api/overview</code> から取得しています。令和8年度の得点設計の記録は <a href="score-plan.html">score-plan.html</a> にそのまま残しています。</p>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      function $(id) { return document.getElementById(id); }
+
+      function fmtJapaneseDate(iso) {
+        var d = new Date(iso);
+        if (Number.isNaN(d.getTime())) return "2027年11月14日";
+        return new Intl.DateTimeFormat("ja-JP", {
+          timeZone: "Asia/Tokyo", year: "numeric", month: "long", day: "numeric"
+        }).format(d);
+      }
+
+      fetch("api/overview", { cache: "no-store", headers: { Accept: "application/json" } })
+        .then(function (res) {
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          return res.json();
+        })
+        .then(function (overview) {
+          var summary = overview.summary || {};
+          var counts = summary.explanationCardSubjectCounts || {};
+          if (summary.explanationCardCount != null) {
+            $("live-total").textContent = summary.explanationCardCount + "枚";
+          }
+          document.querySelectorAll("[data-subject]").forEach(function (el) {
+            var id = el.getAttribute("data-subject");
+            if (counts[id] != null) el.textContent = counts[id] + "枚";
+          });
+        })
+        .catch(function () {});
+
+      fetch("api/study-queue?limit=80&newLimit=12", { cache: "no-store", headers: { Accept: "application/json" } })
+        .then(function (res) {
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          return res.json();
+        })
+        .then(function (data) {
+          var examIso = data.examAt || "2027-11-14T16:00:00+09:00";
+          var examDate = new Date(examIso);
+          var days = Math.max(0, Math.ceil((examDate - new Date()) / 86400000));
+          $("exam-date-label").textContent = fmtJapaneseDate(examIso);
+          $("days-left").textContent = days + "日";
+
+          var c = data.counts || {};
+          if (c.eligible != null && $("live-total").textContent === "—") {
+            $("live-total").textContent = c.eligible + "枚";
+          }
+          $("live-selected").textContent = (c.selected != null ? c.selected : "—") + "枚";
+          $("live-due").textContent = (c.due != null ? c.due : "—") + "枚";
+
+          var total = c.eligible != null ? c.eligible : null;
+          var weeks = Math.max(1, Math.round(days / 7));
+          $("live-note").textContent = total == null
+            ? "試験日まで残り" + days + "日（約" + weeks + "週）。"
+            : "試験日まで残り" + days + "日（約" + weeks + "週）。対象カードは" + total
+              + "枚です。A〜C期は理解ものを演習D・肢別で固め、D期（直前4週）にカード総ざらいで仕上げます。";
+        })
+        .catch(function (error) {
+          $("live-note").textContent = "APIから最新件数を取得できませんでした（" + error.message + "）。";
+        });
+    })();
+  </script>
+</body>
+</html>

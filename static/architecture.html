@@ -12,7 +12,7 @@
   <a class="skip-link" href="#main-content">本文へ移動</a>
   <header class="architecture-hero">
     <div class="hero-inner">
-      <nav><a href="index.html">← 過去問ラボへ戻る</a><a href="study-guide.html">今日の学習の使い方</a><a href="score-plan.html">得点設計</a><a href="ai-idle-work/">自律作業のまとめ</a><span>構成図 2026-12-10版</span></nav>
+      <nav><a href="index.html">← 過去問ラボへ戻る</a><a href="study-guide.html">今日の学習の使い方</a><a href="score-plan-2027.html">令和9年度の得点設計</a><a href="schedule-2027.html">令和9年度の予定</a><a href="ai-idle-work/">自律作業のまとめ</a><span>構成図 2026-12-11版</span></nav>
       <p class="eyebrow">LIVING ARCHITECTURE</p>
       <h1>解きながら育てる<br>行政書士の学習環境</h1>
       <p class="lead">問題を解くたびに履歴がたまり、その履歴から苦手教材を作り、また解く。過去問も○×カードも全6科目がそろいました。ここからは、解いた履歴をもとに中身を厚くしていきます。<strong>主役は○×学習カード<span id="arch-card-total">—</span>枚で、過去問<span id="arch-question-total">—</span>問はおまけです。</strong>過去問は本番での聞かれ方を確かめ、カードの根拠（実際の肢）を示すために置いています。</p>
@@ -114,6 +114,7 @@
         <article><strong><a href="card-video/">カード動画</a></strong><span>学習カードを答えを見せたまま「問題文と○×→やさしい言い換え（B）→理由と覚え方」の順に流す16:9の動画（Cは画面だけ）。全カードを科目→分野の順に26本へ分け、1本が終わると次の回へ進む。VOICEVOX（冥鳴ひまり）の読み上げとスライドから scripts/card_video/ が自動で作り、動画は実行時データ側に置いて nginx の media/card-video/ で配る。見ても回答記録は付かず、迷ったカードはアプリで解く</span></article>
         <article><strong><a href="tools/">暗記クイズ</a></strong><span>2026年4月に作った暗記用のクイズ一式（元は GitHub の yamashita-yukihito/quiz）。中心は行政事件訴訟法の処分性・原告適格・狭義の訴えの利益で、ここは理解ではなく、どの事案が○でどの事案が×かを判例ごとに覚える方針。全部（quiz2.html、57問）、まとめ問を判例1つずつに分けたもの（quiz99.html、26問）、苦手だけ（quiz3.html）。ほかに結論だけを二択で反復する6セット（憲法の割合・数字の二択・講学上の分類・行政手続法・国家賠償法・違憲か合憲か）を data/*.json から scripts/tools_quiz/build.py で書き出し、関係するカードの上部から入口を出す。記録はこの端末のlocalStorageだけ</span></article>
         <article><strong><a href="ai-idle-work/">自律作業のまとめ</a></strong><span>余ったトークンでAIが進めた作業の「なにをどう変えたか」と「利用者への質問（判断待ち）」を1ページにまとめた一覧。正本は <code>docs/ai-idle-work/</code> の <code>LOG.md</code>・<code>TASKS.md</code>・<code>PROPOSAL_*.md</code> で、<code>scripts/build_idle_work_report.py --write</code> が <code>report.json</code> を書き出す。1件ずつ「読んだ」「確認した」のチェックを付けられ、記録はこの端末のlocalStorage（<code>gyousei-lab:aiIdleWorkRead:v1</code>）だけ</span></article>
+        <article><strong><a href="score-plan-2027.html">令和9年度の得点設計・予定</a></strong><span>令和9年度（2027年11月14日見込み）の<a href="score-plan-2027.html">得点設計</a>（記述抜き164〜198点、受験日とカード枚数はAPIから自動表示）と<a href="schedule-2027.html">試験日までの予定</a>（A〜D期と見直し日）。令和8年度の<a href="score-plan.html">得点設計</a>と<a href="schedule.html">直前日程</a>も記録としてそのまま残している</span></article>
       </div>
     </section>
 

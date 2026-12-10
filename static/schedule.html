@@ -5,8 +5,8 @@
   <link rel="icon" type="image/svg+xml" href="assets/favicons/lab.svg">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#183a34">
-  <title>試験日までの予定 | 行政書士 過去問ラボ</title>
-  <link rel="stylesheet" href="architecture.css?v=20260807-1">
+  <title>試験日までの予定（令和8年度の記録） | 行政書士 過去問ラボ</title>
+  <link rel="stylesheet" href="architecture.css?v=20261210-1">
   <style>
     .goal-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px;
       max-width: 760px; margin-top: 20px; border: 1px solid rgba(255,255,255,.18);
@@ -59,20 +59,27 @@
   <a class="skip-link" href="#main-content">本文へ移動</a>
   <header class="architecture-hero">
     <div class="hero-inner">
-      <nav><a href="index.html">← 過去問ラボへ戻る</a><a href="score-plan.html">得点設計</a><a href="study-guide.html">今日の学習の使い方</a><span>予定 2026-10-21版</span></nav>
-      <p class="eyebrow">SCHEDULE</p>
-      <h1>試験日までの予定</h1>
-      <p class="lead">通常日は<strong>5時間45分</strong>（休憩を除く）、試験までで<strong>約112時間</strong>です。<strong>毎朝ラボのカード、午前は行政法、午後は日替わりの第2科目、夜に解き直しと見直し</strong>という型で回します。10/30ごろにカードが一巡し、11/2からは間違えた肢だけを回す2周目、11/5からの直前3日は毎日13〜16時を本番と同じ3時間で通します。</p>
+      <nav><a href="index.html">← 過去問ラボへ戻る</a><a href="schedule-2027.html">令和9年度の予定 →</a><a href="plan-2027.html">2027年の計画</a><a href="score-plan.html">令和8年度の得点設計</a><span>令和8年度の記録（2026-10-21版）</span></nav>
+      <p class="eyebrow">SCHEDULE 2026（ARCHIVE）</p>
+      <h1>試験日までの予定（令和8年度の記録）</h1>
+      <p class="lead">令和8年度（2026年10月20日〜11月8日）の直前日程の記録です。通常日は<strong>5時間45分</strong>（休憩を除く）、試験までで<strong>約112時間</strong>の計画でした。来年（令和9年度）の予定は <a href="schedule-2027.html">令和9年度 試験日までの予定</a> を見てください。</p>
       <div class="goal-strip">
-        <div><span>本試験</span><strong>11/8（日）13:00</strong></div>
-        <div><span>残り</span><strong id="days-left">—</strong></div>
+        <div><span>本試験</span><strong>2026/11/8（日）</strong></div>
+        <div><span>状態</span><strong>受験済み</strong></div>
         <div><span>通常日</span><strong>5時間45分</strong></div>
-        <div><span>狙う幅</span><strong>165〜190点</strong></div>
+        <div><span>狙った幅</span><strong>165〜190点</strong></div>
       </div>
     </div>
   </header>
 
   <main id="main-content">
+
+    <section class="section">
+      <div class="note-card" style="border-left-color:var(--green);background:var(--green-soft)">
+        <h3>令和8年度（2026年10〜11月）の直前日程の記録です</h3>
+        <p>試験は終了しました（結果は <a href="exam-result-2026.html">令和8年度の本試験結果</a>）。来年（令和9年度・2027年11月14日見込み）の予定は <a href="schedule-2027.html">令和9年度 試験日までの予定（schedule-2027.html）</a> と <a href="plan-2027.html">2027年の81時間計画</a> にあります。</p>
+      </div>
+    </section>
 
     <section class="section">
       <div class="section-heading">
@@ -227,7 +234,7 @@
     </section>
 
     <footer class="section">
-      <p class="return-arrow"><a href="index.html">← 過去問ラボへ戻る</a>　<a href="score-plan.html">得点設計 →</a></p>
+      <p class="return-arrow"><a href="index.html">← 過去問ラボへ戻る</a>　<a href="schedule-2027.html">令和9年度の予定 →</a>　<a href="score-plan.html">令和8年度の得点設計 →</a></p>
       <p style="color:var(--muted);font-size:13px">2026-10-21に、Windows側で直した予定（本人の最新の指示）に合わせました。AI向けの同じ内容は <code>docs/STUDY_SCHEDULE.md</code> にあります。日程を変えたら、そちらと、このページの <code>DAYS</code> を同じ作業で直します。</p>
     </footer>
   </main>
@@ -269,21 +276,12 @@
         return node;
       }
 
-      // 日付は日本時間で判定する。端末のタイムゾーンに依存させない。
-      var todayJst = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Tokyo", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
-
-      var EXAM = new Date("2026-11-08T16:00:00+09:00");
-      var daysLeft = Math.max(0, Math.ceil((EXAM - new Date()) / 86400000));
-      document.getElementById("days-left").textContent = daysLeft + "日";
-
+      // 令和8年度の記録として全日を読みやすく表示する（2026-11-08 受験済み）。
       var root = document.getElementById("days");
-      var todayNode = null;
       DAYS.forEach(function (day) {
         var parts = day.d.split("-");
         var date = new Date(Date.UTC(+parts[0], +parts[1] - 1, +parts[2]));
         var card = el("article", "day " + day.type);
-        if (day.d === todayJst) { card.classList.add("today"); card.id = "today"; todayNode = card; }
-        else if (day.d < todayJst) card.classList.add("past");
 
         var head = el("div");
         head.appendChild(el("div", "date", (+parts[1]) + "/" + (+parts[2]) + "（" + WEEK[date.getUTCDay()] + "）"));
@@ -311,8 +309,6 @@
         card.appendChild(dl);
         root.appendChild(card);
       });
-
-      if (todayNode) document.getElementById("jump-today").hidden = false;
     })();
   </script>
 </body>

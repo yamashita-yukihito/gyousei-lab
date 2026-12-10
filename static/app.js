@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "20261210-1";
+  const APP_VERSION = "20261211-1";
   const API = "api";
   const PAGE_SIZE = 250;
   const MASTERY_SCORE = 3;
@@ -934,13 +934,13 @@
     if (!points) {
       host.replaceChildren(
         document.createTextNode("本試験300点満点。合格は総得点180点・法令等122点・基礎知識24点。"),
-        make("a", { href: "score-plan.html" }, "得点設計を見る")
+        make("a", { href: "score-plan-2027.html" }, "得点設計を見る")
       );
       return;
     }
     host.replaceChildren(
       document.createTextNode(points.total + "点 ＝ " + points.detail + "。"),
-      make("a", { href: "score-plan.html" }, "得点設計を見る")
+      make("a", { href: "score-plan-2027.html" }, "得点設計を見る")
     );
   }
 
