@@ -86,3 +86,19 @@ Antigravity が `AGENTS.md` を自動で読むかは確かめていないので�
   `TASKS.md` はそこから**AIだけで進められるもの**を選んで並べ、`kind` の名前で指すだけにする（本文を写さない）。
 - backlogの項目を全部終えたら、同じ作業で `analysis.json` のその項目を `done` にし、何をしたかを末尾に書き足す。一部だけ終えたら、本文の該当箇所に「→YYYY-MM-DD 済み」を足す。
 - 新しく見つけた「AIだけでできる作業」は `TASKS.md` へ、「利用者が決めないと進まない作業」はbacklogへ足す。
+
+## 6. 補助ツール
+
+- **カードと補助ファイルのずれ・漏れ候補の確認**（`scripts/check_card_sync.py`、読み取り専用）：
+  本試験の分析や自律作業でカードを足した・直した直後に、確認表の漏れや既存テストが見ない箇所（`analysis.json` の参照切れ、⑥の装飾記法漏れ、`card-a-role`・`MEMORIZE_ONLY`・⑤の×の肢の印の候補など）を1本で確かめる。
+
+```bash
+# 全体のずれと漏れ候補を一覧表示（エラーがあれば終了コード1）
+PYTHONDONTWRITEBYTECODE=1 /opt/homebrew/bin/python3.12 scripts/check_card_sync.py --strict
+
+# 特定のカード1枚（または複数枚）の確認表だけを表示
+PYTHONDONTWRITEBYTECODE=1 /opt/homebrew/bin/python3.12 scripts/check_card_sync.py --card <カードID>
+```
+
+- **`cards_by_slot.json` の再生成**（`scripts/question_slots/build_cards_by_slot.py`）：
+  頻出度監査正本を更新したあと、`build_cards_by_slot.py --write` と `build.py --write` を順に流す。
