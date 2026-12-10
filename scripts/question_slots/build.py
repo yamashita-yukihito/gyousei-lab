@@ -1,8 +1,10 @@
 """問番号ごとの出題傾向ページ（static/question-slots/index.html）を書き出す。
 
-正本は同じフォルダの slots_data.py（テーマと予想）と cards_by_slot.json（平成28年度以降の過去問を出典にしたカード）。
+正本は同じフォルダの slots_data.py（テーマと予想）と cards_by_slot.json
+（build_cards_by_slot.py --write で頻出度監査正本から書き出す）。
 過去問へのリンクは static/simple-rules/exam-links.json から引く。問題文は使わない。
 
+  /opt/homebrew/bin/python3.12 scripts/question_slots/build_cards_by_slot.py --write  # cards_by_slot.json を更新
   /opt/homebrew/bin/python3.12 scripts/question_slots/build.py          # 差分の確認だけ
   /opt/homebrew/bin/python3.12 scripts/question_slots/build.py --write  # 書き出す
 """
