@@ -18,7 +18,7 @@
 
 残量は次で見る（2026-12-10に確認）。
 
-- **Claude（20ドルのPro）**：Claude Code の対話画面で `/usage`。コマンドラインからは取れない（`claude --help` に該当するコマンドが無い）。
+- **Claude**：Claude Code の対話画面で `/usage`。コマンドラインからは取れない（`claude --help` に該当するコマンドが無い）。
 - **Google AI Pro**：ターミナルで `agy usage`（Antigravity CLI）。「Gemini Models」と「Claude and GPT models」の2つの枠が、週と5時間ごとに出る。
   **Antigravity からは Claude Opus 5.5 も選べ、こちらはGoogle側の枠を使う**（`agy models` に `claude-opus-5-5-high` がある）。
 
@@ -51,6 +51,7 @@ Antigravity が `AGENTS.md` を自動で読むかは確かめていないので�
 2. **`TASKS.md` の「A」から、上から順に1つ選ぶ。** 前の回の続きがあればそれを優先する。
 3. **小さく区切って進める。** 1区切り（例：カード20枚、1ページ、1スクリプト）ごとに、
    検証 → コミット → `LOG.md` に追記 → コミット、まで終えてから次へ進む。トークンがいつ切れてもよい形にする。
+   **コミットの直前にも `git status` を見直し、自分が触っていないファイルに差分が増えていたら（途中で利用者が別の作業を始めた）、その回はそこで止めて `LOG.md` に書く。**
 4. **利用者に質問しない。** 迷ったら「やらない」側に倒し、`LOG.md` の「利用者に聞きたいこと」に書く。
 5. 区切りごとの検証は `AGENTS.md` §7 の基本確認（全テスト、`node --check`、`/health`）。
    カードを直したら `AGENTS.md` §5 の「カードを足す・直すときの確認表」を全部通す。
