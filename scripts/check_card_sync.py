@@ -68,6 +68,28 @@ REVIEWED_NOT_APPLICABLE: dict[tuple[str, str], str] = {
         "2026-12-10 出訴期間（行訴法14条・38条）の条文の論点。判例ごとの○×を覚える範囲（§5.1）ではない",
     ("memorize_only_candidate", "gyo-litigation-invalidity-subsidiarity-001"):
         "2026-12-10 無効等確認訴訟の原告適格・補充性（行訴法36条）の条文の要件。判例ごとの○×を覚える範囲（§5.1）ではない",
+    # 憲法の⑤の role（AGENTS.md §5：判例を問う問題の肢と「判例によれば」とある肢だけに付ける）。
+    # 以下は、role の無い肢がどれも学説・条文・運用・一般知識・法令の問題の肢で、付けないのが正しいと確かめたもの（A8）。
+    ("constitutional_rpq_role", "con-exp-vagueness-001"):
+        "2026-12-10 令和2年問4肢1〜3は表現規制の学説（内容規制・内容中立規制・低価値表現）の説明で、判例の肢ではない",
+    ("constitutional_rpq_role", "con-hr-foreigner-local-vote-001"):
+        "2026-12-10 role の無い肢は、法令を問う問題（令和8年問2・平成18年問2）と地方自治法の直接請求・監査請求（平成19年問22・平成21年問22）の肢",
+    ("constitutional_rpq_role", "con-hr-foreigner-social-security-001"):
+        "2026-12-10 role の無い肢は、法令を問う問題（令和8年問2・平成18年問2）、一般知識（令和6年問50）、国家賠償法・情報公開法の条文の肢",
+    ("constitutional_rpq_role", "con-detainee-reading-001"):
+        "2026-12-10 令和元年問55エは基礎知識の通信の秘密（刑事収容施設法の信書の検査）の条文の肢",
+    ("constitutional_rpq_role", "con-dissolution-001"):
+        "2026-12-10 令和2年問6の肢1・3・4は解散の運用・政府見解、肢5は解散権の根拠の学説で、判例の肢は肢2だけ",
+    ("constitutional_rpq_role", "con-diet-party-list-expulsion-001"):
+        "2026-12-10 令和元年問3アは公職選挙法の繰上補充の条文の説明。判例（日本新党事件）の肢は令和8年問6の肢だけ",
+    ("card_a_role_candidate", "con-diet-party-list-expulsion-001"):
+        "2026-12-10 Aは公職選挙法の繰上補充の条文の説明で、判例の文ではない（AGENTS.md §5）",
+    ("constitutional_rpq_role", "con-court-judge-discipline-001"):
+        "2026-12-10 令和元年問7肢1・2と令和5年問5肢5は裁判官分限法・弾劾の制度（条文）の肢。判例の肢は令和4年問7肢5だけ",
+    ("constitutional_rpq_role", "con-finance-tax-legality-001"):
+        "2026-12-10 令和8年問7は文章の趣旨を問う問題で、肢2は財政法の仕組みの説明。判例の肢ではない",
+    ("constitutional_rpq_role", "con-academic-freedom-001"):
+        "2026-12-10 平成30年問4肢2は研究規制の法制度（罰則による規制の有無）の説明で、判例の肢ではない",
 }
 
 
