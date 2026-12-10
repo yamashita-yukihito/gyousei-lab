@@ -40,3 +40,26 @@
     残り日数だけ来年に合わせると、同じ枠の「受験日 2026年11月8日」と食い違う（実際にスクショで確かめた）。中身（165〜190点の設計、11/8までの日程）も令和8年度のもので、来年の計画の正本は `plan-2027.html`。
     案：(a) 2ページとも冒頭に「令和8年度の記録。来年の計画は plan-2027」と出し、残り日数の枠を消す、(b) 得点設計だけ来年向けに書き直す。
 - 次の回はここから：A1 の(2)〜(6)（(1)は上の答え待ち）→ A2。
+
+## 2026-12-10（Gemini 4 Neon・Antigravity）衝突回避ルート（A2(1)(5)・A6(4)・A5確認・B2・A4 T3 `gyosei-d`）
+
+- 開始時の状態：clean（コミット `aad3285`）。Claude Code が A1・A2(2)(3)・A3 の作業途中で 18:30 JST まで一時停止中だったため、それらとファイルが重ならないタスクだけを選んで 18:30 前に完了・push した。
+- やったこと：
+  - **A2(1) `cards_by_slot.json` 生成スクリプト**（コミット `850b5d7`）：`scripts/question_slots/build_cards_by_slot.py` を新設。頻出度監査正本の平成28年度以降（`recent`・`exam2026`・`crossSubject`）を正本とし、平成28年度以降に出題が無いカードだけ行政法のずれ枠（問11〜26）を除いた旧10年から補う規則で書き出した。欠けていた10枚がすべて入り（未出題5枚を除く全359枚）、手書き時に混ざった旧10年のずれ枠27件を整理。`static/question-slots/index.html` を再生成し、`tests/test_question_slots.py` に生成規則テストと監査正本一致テストを足し、`docs/rules/exam-analysis.md` にも手順を追記。
+  - **A2(5) カードと補助ファイルの検査スクリプト**（コミット `d70f2a7`）：`scripts/check_card_sync.py`（読み取り専用）と `tests/test_check_card_sync.py` を新設し、使い方を `docs/ai-idle-work/README.md` §6 に追記。既存テストが見ていない `analysis.json` のカードID・図参照、⑥の装飾記法漏れ、③の記事URL候補、`card-a-role`・憲法⑤の `role`・令和8年度⑤の `note`・`MEMORIZE_ONLY`・⑤の×の肢の印の漏れ候補を1本で一覧表示（`--card` で1枚単位の確認表も表示）。
+  - **A6(4) `exam-result-2026.html` の問1〜30のテーマ更新**（コミット `05e6f48`）：本試験の分析（`analysis.json`）で確認済みの問1〜30の「（推定）」を外して実際のテーマを反映し、`TARGETS` と注記も合わせた（問31以降は推定のまま）。
+  - **A5 改題版の照合（公式PDF有無確認）**：手元の公式PDFは令和2〜7年のみ、試験研究センターの `gyosei-shiken.or.jp/pdf/h18_mondai.pdf`・`h19_mondai.pdf`・`h25_mondai.pdf` はいずれも HTTP 404（`h30_mondai.pdf` は 200）であることを確認。`TASKS.md` A5 の方針どおり照合を停止した。
+  - **B2 退避ファイルの整理案**（コミット `3c02b42`）：`docs/ai-idle-work/PROPOSAL_backup_cleanup.md` を作成。`gyousei-production.pre-*.json` 全53本（311.6 MB）と、`authoring/canonical`・`curation`・`backups` 等を含む全205本（415.9 MB）を棚卸しし、3案（案A: bundle旧退避のみ直近5本残し／案B: Mac外バックアップを膨らませている `authoring/` 内退避も整理／案C: 現状維持）を提示。削除は一切していない。
+  - **A4 教材点検 T3 行政法演習D案 `gyosei-d` 全15章・120問**（コミット `1d9faed`）：5並列で全120問と章ガイド・回答前図・リンク先カード整合を点検し、候補22件を理由を伏せた独立検証役＋e-Gov API v2（`asof=2026-04-01`）で再判定。両者一致した明確な誤り20件を `scripts/drill_d/gy_*.py` に反映し、`build.py gyosei --write`・`export_text.py`・`docs/CLOUD_AUDIT_PROGRESS.md` を更新した（○×反転0件、回答前図ネタバレ0件。2件は許容範囲の簡略化として据え置き）。
+- 確かめたこと：
+  - 全テスト 373件成功（所要約5.4秒）、`/opt/homebrew/bin/node --check static/app.js` 成功、`curl http://127.0.0.1:8817/health`・nginx経由 `/health` とも `ok: true`。
+  - `scripts/check_card_sync.py --strict` でエラー0件（警告14件、令和8年度以外の⑤×肢の印未設定409肢）。
+  - `exam-result-2026.html` のインラインJS構文確認＋headless Chrome で PC幅（1280×900）・スマホ幅（390×844）の描画確認（GETのみ）。
+  - `gyosei-d` の図を変更した3章（第1・5・7章、計48 SVG）を headless Chrome＋`scripts/drill_d/overlap.py` で確認し重なり0件。
+  - e-Gov 法令API v2（`asof=2026-04-01`）で行政手続法・行政不服審査法・行政事件訴訟法・国家賠償法・地方自治法（令和6年改正252条の26の5含む）・行政代執行法・国税通則法80/105条・関税法89条・土地収用法71条・都市計画法69/70条・道路法15/18条・憲法73条6号・国家行政組織法12条等を直接照合。
+- 見つからなかったこと：
+  - `gyosei-d` 全120問で○×の誤り・回答前図のネタバレは0件。第8章・第9章・第10章は全問・章メタ情報とも異常なし。
+- 利用者に聞きたいこと：
+  - **B2（退避ファイル整理）**：`docs/ai-idle-work/PROPOSAL_backup_cleanup.md` の案A（おすすめ・bundle旧退避のみ直近5本残し、約274 MB削減）／案B（`authoring/` 内の旧退避も整理してMac外バックアップも軽量化、約350 MB削減）／案C（現状維持）のどれにするか。
+  - **A5（改題版の照合）**：平成18・19・25年度の公式PDFが試験研究センター上で404（非公開）のため原文との機械照合ができない。市販過去問集や別資料で突き合わせる予定が無ければ、これら4件は「⑤見送り・頻出度のみ計上」のまま閉じてよいか。
+- 次の回はここから：Claude 側の A1・A2(2)(3)・A3 の完了状態を確認したうえで、A4 の続き（T2 行政法81枚目 `gyo-aps-hearing-report-001`〜、または T3 演習D案 `minpo-d` 200問〜）、もしくは B1（入口の整理の提案書作成）。
