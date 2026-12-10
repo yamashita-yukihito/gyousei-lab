@@ -1,0 +1,88 @@
+# 余ったトークンでの自律作業（入口）
+
+- 作成日: 2026-12-10（利用者の依頼）
+- 目的: 利用者がAIをあまり使わなかった週に、余ったトークンでこのラボを少しずつ直す。
+  **利用者の確認を最低限にし、AIだけで完了できる作業を進める。**
+- 並行して、利用者は令和8年度の本試験の1問ずつ分析を2027年1月末ごろまで続ける（`docs/rules/exam-analysis.md`）。
+  こちらの作業はそれと**ぶつからない範囲**でだけ行う。
+
+このフォルダの3つのファイル：
+
+| ファイル | 中身 |
+|---|---|
+| `README.md`（これ） | 起動のしかた、動き方、やってはいけないこと |
+| `TASKS.md` | 作業の一覧（AIだけで完了できる／案まで作って利用者が1回選ぶ／やらない） |
+| `LOG.md` | 1回ごとの記録と、次の回がどこから始めるか（引き継ぎメモ） |
+
+## 1. 利用者が起動するとき
+
+残量は次で見る（2026-12-10に確認）。
+
+- **Claude（20ドルのPro）**：Claude Code の対話画面で `/usage`。コマンドラインからは取れない（`claude --help` に該当するコマンドが無い）。
+- **Google AI Pro**：ターミナルで `agy usage`（Antigravity CLI）。「Gemini Models」と「Claude and GPT models」の2つの枠が、週と5時間ごとに出る。
+  **Antigravity からは Claude Opus 5.5 も選べ、こちらはGoogle側の枠を使う**（`agy models` に `claude-opus-5-5-high` がある）。
+
+起動の例（どちらもこのディレクトリで）：
+
+```bash
+cd ~/dev/yuki-services/apps/gyousei-lab
+
+# Claude Code（Claudeの枠を使う）
+claude --model opus --effort high "docs/ai-idle-work/README.md を読んで、余りトークンの自律作業を進めて"
+
+# Antigravity で Opus（Googleの「Claude and GPT models」枠を使う）
+agy --model claude-opus-5-5-high -i "AGENTS.md と docs/ai-idle-work/README.md を最初に読んで、余りトークンの自律作業を進めて"
+
+# Antigravity で Gemini 4 Neon（Googleの「Gemini Models」枠を使う。法律の中身を扱わない作業だけ。§3）
+agy --model gemini-4-neon-high -i "AGENTS.md と docs/ai-idle-work/README.md を最初に読んで、余りトークンの自律作業を進めて。あなたはGeminiなので TASKS.md の『Gemini可』の作業だけ"
+```
+
+Antigravity が `AGENTS.md` を自動で読むかは確かめていないので、起動文で読ませる。
+許可の確認を減らすモード（Claude Code の `--permission-mode`、agy の `--mode`）は利用者が選ぶ。この文書では指定しない。
+
+## 2. AIの動き方
+
+1. **最初に確かめる。**
+   - `pwd`、`git status`、`git log --oneline -5`。
+   - **作業ツリーに未コミットの差分があれば、利用者か別のAIが作業中である。** その差分があるファイルには触らない。
+     `content/explanation_cards.json`・`static/assets/` の下・`static/exam-analysis-2026/` に差分があるときは、本試験の分析と重なるので、
+     その回は **読み取りだけの作業（調査・計測・LOGへの記録）** にする。
+   - `LOG.md` の最後の回の「次の回はここから」を読む。
+2. **`TASKS.md` の「A」から、上から順に1つ選ぶ。** 前の回の続きがあればそれを優先する。
+3. **小さく区切って進める。** 1区切り（例：カード20枚、1ページ、1スクリプト）ごとに、
+   検証 → コミット → `LOG.md` に追記 → コミット、まで終えてから次へ進む。トークンがいつ切れてもよい形にする。
+4. **利用者に質問しない。** 迷ったら「やらない」側に倒し、`LOG.md` の「利用者に聞きたいこと」に書く。
+5. 区切りごとの検証は `AGENTS.md` §7 の基本確認（全テスト、`node --check`、`/health`）。
+   カードを直したら `AGENTS.md` §5 の「カードを足す・直すときの確認表」を全部通す。
+6. **コミットとpush**：グローバルの決まりどおり、自分が変えたファイルだけを名前で `git add` してコミットし、pushしてよい。
+   ただし**このリポジトリはpublic**なので、push前に §4 の確認をする。
+
+## 3. モデルごとに任せる範囲
+
+- **Opus 5.5（Claude Code でも Antigravity でも）**：`TASKS.md` の全部。法律の中身（条文・判例・正誤）に触れる作業はOpusだけ。
+- **Gemini 4 Neon**：`TASKS.md` で「Gemini可」と書いたものだけ（古い表示の直し、スクリプト、テスト、計測）。
+  法律の中身（カードの本文、⑤、⑨、条文番号、判例）には触らない。
+  以前このMacのGeminiは、存在しない問IDや原文と一致しない引用を返した（2026-10-28）。新しいGeminiで同じかは確かめていないので、同じ扱いにする。
+  Geminiが書いた文は、元のファイルにその文が実在するかを機械で照合してからコミットする。
+
+## 4. やってはいけないこと（安全線）
+
+- **令和8年度の問題文を、Git管理のファイルへ入れない。** リポジトリはpublic。原文は非公開の書き起こしと⑤の出典の記録にだけ置く（`AGENTS.md` §5.3。2026-12-10のコミット `edf197a` がこの漏れの後始末だった）。
+  **push前に `git diff origin/main --stat` と差分本文を見て、令和8年度の肢の文、秘密、接続先、個人の情報が入っていないことを確かめる。**
+- **`static/` は保存した瞬間に本番へ出る**（nginxが直接配信）。試作や途中のファイルを置かない。JS・CSSを変えたら `APP_VERSION` とクエリ版も上げる（§7）。
+- **`server.py`・nginx・launchd・サービスの再起動は対象外。** `server.py` を変えると再起動が要り、グローバルの決まり（再起動は依頼されたときだけ）とぶつかる。直したほうがよいものは `LOG.md` に書くだけにする。
+  bundleの作り直しと差し替え（`AGENTS.md` §5・§6）は、カードを直す作業の一部なのでしてよい。
+- **`production.sqlite3` と回答履歴には書き込まない。** 画面の確認は `AGENTS.md` §7 のとおり、POSTを止めるか別ポート・一時DBで行う。
+- **○×（`correct`）を裏返す、条文・判例の結論を変える、Aを差し替える変更は、自律では確定しない。** e-Govで確かめたうえで `LOG.md` の「利用者に聞きたいこと」へ書くだけにする。
+  誤字・表示の崩れ・古い日付や件数・明らかな書き写しの誤りは直してよい。
+- **本試験の分析（`analysis.json` の `questions`、書き起こし、まだの問）は進めない。** 利用者の写真と考え方が要る。
+- **`AGENTS.md` で「蒸し返さない」と書かれた判断**（§4.1、§5.4、⑤の `choiceId`、rawId の扱いなど）に触れない。カードを減らさない（bundleの `--allow-shrink` を使わない）。
+- ファイルを消すときは `rm` ではなく `trash`。実行時データ（`~/.local/share/yuki-services/gyousei-lab/`）のファイルは消さない。
+- 消費のためだけの変更（文体の好みでの書き換え、中身の変わらない整形）をしない。点検して何も見つからなければ、見つからなかったと書く。それも成果である。
+
+## 5. 残作業の正本との関係
+
+- 利用者の残作業の正本は、これまでどおり `static/exam-analysis-2026/analysis.json` の `backlog` と各問の `status: "memo"`（`AGENTS.md` §1）。
+  `TASKS.md` はそこから**AIだけで進められるもの**を選んで並べ、`kind` の名前で指すだけにする（本文を写さない）。
+- backlogの項目を全部終えたら、同じ作業で `analysis.json` のその項目を `done` にし、何をしたかを末尾に書き足す。一部だけ終えたら、本文の該当箇所に「→YYYY-MM-DD 済み」を足す。
+- 新しく見つけた「AIだけでできる作業」は `TASKS.md` へ、「利用者が決めないと進まない作業」はbacklogへ足す。
