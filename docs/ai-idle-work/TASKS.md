@@ -2,12 +2,12 @@
 
 - 作成日: 2026-12-10。進め方と安全線は `README.md`。
 - 「backlog『◯◯』」は `static/exam-analysis-2026/analysis.json` の `backlog` の `kind` を指す。中身はそちらが正本なので、作業の前にそちらの本文を読む。
-- 「Gemini可」と書いていないものは Opus だけ。
+- どの作業も Opus と Gemini 4 Neon のどちらが進めてもよい（`README.md` §3）。
 - 作業を終えたら、ここの行頭に `【済 YYYY-MM-DD】` を付け、backlog側も直す（`README.md` §5）。一部だけなら、どこまで済んだかを `LOG.md` に書く。
 
 ## A. AIだけで完了できる（上から順に）
 
-### A1. 古い表示の直し（Gemini可）
+### A1. 古い表示の直し
 - backlog『古い表示の直し（日付・件数）』の(1)〜(6)。
 - 「残り◯日」は日付を書き換えるのではなく、サーバーが返す受験日から出す形にする。
 - `static/architecture.html` の件数は手で書き換えず、集計APIから表示する（`AGENTS.md` §7）。使えるAPIは `server.py` を読んで探す（`/api/overview`、`/api/data-inventory` など）。**`server.py` は変えない**。足りなければ `LOG.md` に書く。
@@ -16,11 +16,11 @@
 
 ### A2. 調査で見つかった小さな残り
 - backlog『調査で見つかった小さな残り』のうち次の4つ。(6)・(7) は B・C へ回した。
-  - (1) `cards_by_slot.json` を作るスクリプト（Gemini可）。**本試験の分析もこのファイルを毎回直すので、作業ツリーにこのファイルの差分があれば触らない。**
+  - (1) `cards_by_slot.json` を作るスクリプト。**本試験の分析もこのファイルを毎回直すので、作業ツリーにこのファイルの差分があれば触らない。**
     先に `docs/rules/exam-analysis.md` を読む。
   - (2) `con-court-judge-discipline-001` の問題文（A）の印（`static/assets/card-a-role.json`）。`AGENTS.md` §5 の rule／application の定義で決める。
   - (3) 暗記クイズへの入口の候補2枚。先に `docs/rules/memorize-quiz.md` を読み、条件に当たるものだけ `MEMORIZE_ONLY_CARD_IDS` へ足す。
-  - (5) カードと補助ファイル（card-hints・hitokoto・card-a-role・related-spots・監査正本・マップ・動画の回）のずれを一覧で出す検査スクリプト（Gemini可）。
+  - (5) カードと補助ファイル（card-hints・hitokoto・card-a-role・related-spots・監査正本・マップ・動画の回）のずれを一覧で出す検査スクリプト。
     今のテストで見ていないものだけを足す。本試験の分析でカードを足すときの漏れ確認にも使えるよう、`scripts/` に置いて使い方を `README.md`（このフォルダ）に書く。
 
 ### A3. ⑤の×の肢の誤っている箇所（残り約412肢）

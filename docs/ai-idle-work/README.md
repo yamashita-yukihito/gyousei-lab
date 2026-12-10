@@ -33,8 +33,8 @@ claude --model opus --effort high "docs/ai-idle-work/README.md を読んで、�
 # Antigravity で Opus（Googleの「Claude and GPT models」枠を使う）
 agy --model claude-opus-5-5-high -i "AGENTS.md と docs/ai-idle-work/README.md を最初に読んで、余りトークンの自律作業を進めて"
 
-# Antigravity で Gemini 4 Neon（Googleの「Gemini Models」枠を使う。法律の中身を扱わない作業だけ。§3）
-agy --model gemini-4-neon-high -i "AGENTS.md と docs/ai-idle-work/README.md を最初に読んで、余りトークンの自律作業を進めて。あなたはGeminiなので TASKS.md の『Gemini可』の作業だけ"
+# Antigravity で Gemini 4 Neon（Googleの「Gemini Models」枠を使う。Opusと同じ範囲。§3）
+agy --model gemini-4-neon-high -i "AGENTS.md と docs/ai-idle-work/README.md を最初に読んで、余りトークンの自律作業を進めて"
 ```
 
 Antigravity が `AGENTS.md` を自動で読むかは確かめていないので、起動文で読ませる。
@@ -60,11 +60,10 @@ Antigravity が `AGENTS.md` を自動で読むかは確かめていないので�
 
 ## 3. モデルごとに任せる範囲
 
-- **Opus 5.5（Claude Code でも Antigravity でも）**：`TASKS.md` の全部。法律の中身（条文・判例・正誤）に触れる作業はOpusだけ。
-- **Gemini 4 Neon**：`TASKS.md` で「Gemini可」と書いたものだけ（古い表示の直し、スクリプト、テスト、計測）。
-  法律の中身（カードの本文、⑤、⑨、条文番号、判例）には触らない。
-  以前このMacのGeminiは、存在しない問IDや原文と一致しない引用を返した（2026-10-28）。新しいGeminiで同じかは確かめていないので、同じ扱いにする。
-  Geminiが書いた文は、元のファイルにその文が実在するかを機械で照合してからコミットする。
+- **Opus 5.5 と Gemini 4 Neon は同じ扱い**（2026-12-10に利用者が決定。「Neonはハルシネーション率が下がったので、法律の中身も触らせてよい。同じ条件でいい」）。
+  どちらも `TASKS.md` の全部を進めてよい。
+- 以前このMacのGemini（Neonより前の版）は、存在しない問IDや原文と一致しない引用を返した（2026-10-28）。Neonにはこの制限を当てはめない。
+  ただし、どのモデルでも、条文・判例・過去問の引用は元のファイルやe-Govと照合してから書く、という決まりは同じ（§4）。
 
 ## 4. やってはいけないこと（安全線）
 
