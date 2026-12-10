@@ -7,14 +7,14 @@
 
 ## A. AIだけで完了できる（上から順に）
 
-### A1. 古い表示の直し
+### A1. 古い表示の直し【作業中 Opus 5.5 2026-12-10 18:40】
 - backlog『古い表示の直し（日付・件数）』の(1)〜(6)。
 - 「残り◯日」は日付を書き換えるのではなく、サーバーが返す受験日から出す形にする。
 - `static/architecture.html` の件数は手で書き換えず、集計APIから表示する（`AGENTS.md` §7）。使えるAPIは `server.py` を読んで探す（`/api/overview`、`/api/data-inventory` など）。**`server.py` は変えない**。足りなければ `LOG.md` に書く。
 - `ARCHITECTURE.md`・`README.md`・`HANDOFF.md` の古い記述も同じ作業で直す。`HANDOFF.md` 冒頭の日付つきの追記は作業の記録なので書き換えない。
 - `static/` のJS・CSSを変えたら `APP_VERSION` とクエリ版を上げ、PC幅とスマホ幅で画面を撮って確かめる（`AGENTS.md` §7）。
 
-### A2. 調査で見つかった小さな残り
+### A2. 調査で見つかった小さな残り【(2)(3) 作業中 Opus 5.5 2026-12-10 18:40】
 - backlog『調査で見つかった小さな残り』のうち次の4つ。(6)・(7) は B・C へ回した。
   - 【済 2026-12-10】(1) `cards_by_slot.json` を作るスクリプト（`scripts/question_slots/build_cards_by_slot.py`）。**本試験の分析もこのファイルを毎回直すので、作業ツリーにこのファイルの差分があれば触らない。**
     先に `docs/rules/exam-analysis.md` を読む。
@@ -23,7 +23,7 @@
   - 【済 2026-12-10】(5) カードと補助ファイル（card-hints・hitokoto・card-a-role・related-spots・監査正本・マップ・動画の回）のずれを一覧で出す検査スクリプト（`scripts/check_card_sync.py`）。
     今のテストで見ていないものだけを足す。本試験の分析でカードを足すときの漏れ確認にも使えるよう、`scripts/` に置いて使い方を `README.md`（このフォルダ）に書く。
 
-### A3. ⑤の×の肢の誤っている箇所（残り約412肢）
+### A3. ⑤の×の肢の誤っている箇所（残り409肢）【作業中 Opus 5.5 2026-12-10 18:40：Workflow で全409肢の提案と点検を実行中】
 - `analysis.json` の問ごとの `actions` にある `kind: "あとでやる"`（⑤の×の肢の残り412肢）。正本は `static/assets/related-spots.json`、決まりは `AGENTS.md` §5（⑤の肢の色）。
 - 憲法から（backlogの指定）。そのあと基礎法学 → 商法・会社法 → 基礎知識 → 民法 → 行政法の順。**1回50肢まで**で区切ってコミットする。
 - 1肢ずつ条文・判決と照らし、「どこが誤りか」を1か所に決められない肢は飛ばして `LOG.md` に書く。
