@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "20261112-1";
+  const APP_VERSION = "20261210-1";
   const API = "api";
   const PAGE_SIZE = 250;
   const MASTERY_SCORE = 3;
@@ -4938,7 +4938,8 @@
   function formatLabel(format) { return ({ regular: "択一式", multiple_blank: "多肢選択式", written: "記述式" })[format] || format; }
   function truthLabel(value) { return value === true ? "○ 正しい" : value === false ? "× 誤り" : ""; }
   function statusLabel(value) { return ({ confirmed: "現行法でも同じ", changed: "法改正等で変化", uncertain: "要確認" })[value] || value || "要確認"; }
-  function relationLabel(value) { return ({ same_rule: "同じルール", wording_variant: "聞き方違い", opposite_claim: "逆の言い方", exception: "原則と例外", contrast: "比べて覚える", same_topic: "同じテーマ" })[value] || value || "関連問題"; }
+  // 2026-12-10：condition など5種類に日本語名が無く、⑤に英語のまま出ていたので足した（application は役割の印「当てはめ（この事件の結論）」と紛れないよう「事例で問う」）。
+  function relationLabel(value) { return ({ same_rule: "同じルール", wording_variant: "聞き方違い", opposite_claim: "逆の言い方", exception: "原則と例外", contrast: "比べて覚える", same_topic: "同じテーマ", condition: "条件", comparison: "見比べる", application: "事例で問う", parallel_rule: "並ぶルール", related_case: "関連判例" })[value] || value || "関連問題"; }
   function evidenceFormatLabel(value) { return ({ combination: "組合せ問題の肢", multiple_blank: "多肢選択式", written: "記述式", blank: "空欄補充（正解の語を入れた文章）" })[value] || ""; }
   function runStatusLabel(value) { return ({ completed: "完了", rate_limited: "レート制限", claude_failed: "実行失敗", invalid_stream: "応答形式エラー", invalid_outer_json: "応答形式エラー" })[value] || value; }
   function tierRank(value) { return value === "strict" ? 0 : 1; }
