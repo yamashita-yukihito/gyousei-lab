@@ -4,11 +4,11 @@
     "docs/ai-idle-work/LOG.md",
     "docs/ai-idle-work/TASKS.md"
   ],
-  "latestDate": "2026-12-10",
+  "latestDate": "2026-12-11",
   "summary": {
-    "sessionCount": 4,
-    "changeCount": 13,
-    "questionCount": 3,
+    "sessionCount": 6,
+    "changeCount": 19,
+    "questionCount": 5,
     "activeTasks": [
       "A4（T2 は行政法・民法を 2026-12-10 に済み（T2-5）。基礎知識・憲法・商法・基礎法学の134枚を作業中 Opus 5.5 2026-12-11 00:40）"
     ]
@@ -25,11 +25,11 @@
       "taskTags": [],
       "links": [
         {
-          "label": "得点設計",
+          "label": "得点設計（令和8年度）",
           "href": "../score-plan.html"
         },
         {
-          "label": "試験日までの予定",
+          "label": "試験日までの予定（令和8年度）",
           "href": "../schedule.html"
         },
         {
@@ -68,9 +68,185 @@
       ],
       "links": [],
       "proposals": []
+    },
+    {
+      "id": "q:3b973f0be1",
+      "title": "種類債権の特定（401条2項）のカードを作るか。",
+      "body": "択一で問われたのは平成19年問31（もち米50キロの売買で、特定の前後の善管注意義務・危険・所有権の移転）の1問だけで、2回目は令和8年度の記述45。 「令和8年度は⑤に今年の肢を載せた問だけを数える」決まりでは記述式は数えられず、1回になる。利用者が頼んでいた2枚のうちの1枚なので、記述45を数えて作ってよいかを決めてほしい（作るなら、Aは平成19年問31の肢から選べる）。",
+      "sessionId": "s:1fd51cded7",
+      "sessionDate": "2026-12-10〜11",
+      "sessionActor": "Opus 5.5・Claude Code",
+      "sessionTitle": "3回目：A7・A4（T2 行政法・民法）・⑤の札（途中でまた利用枠が切れ、23:31 に再開）",
+      "taskTags": [],
+      "links": [],
+      "proposals": []
+    },
+    {
+      "id": "q:4206156fd2",
+      "title": "B2（退避ファイル整理）の案Bを実行してよいか",
+      "body": "案Aをおすすめにしていた理由は「案Aは再生成できる bundle 旧退避だけを触るため安全、案Bは非公開正本と同じ authoring/canonical/・curation/ にも触るため」だった。案Bは合計約350 MB 削減に加え、Mac外バックアップ（scripts/backup-private-data.sh）を膨らませている約80 MB の古い退避も減らせる利点がある。先に1回バックアップを取り、直近3世代を残したうえで trash で案Bを実行してよいか（PROPOSAL_backup_cleanup.md）。",
+      "sessionId": "s:d90b3a042a",
+      "sessionDate": "2026-12-11",
+      "sessionActor": "Gemini 4 Neon・Antigravity",
+      "sessionTitle": "A1完了（令和9年度版新設＋令和8年度アーカイブ）・A5改題照合・まとめページ日付範囲修正",
+      "taskTags": [
+        "B2"
+      ],
+      "links": [],
+      "proposals": [
+        "PROPOSAL_backup_cleanup.md"
+      ]
     }
   ],
   "sessions": [
+    {
+      "id": "s:d90b3a042a",
+      "date": "2026-12-11",
+      "actor": "Gemini 4 Neon・Antigravity",
+      "title": "A1完了（令和9年度版新設＋令和8年度アーカイブ）・A5改題照合・まとめページ日付範囲修正",
+      "startState": "clean（コミット 76ead38）。TASKS.md の A4 T2 残り134枚に Opus 5.5 の「作業中」印があるため、content/explanation_cards.json・非公開出典・bundle・CLOUD_AUDIT_PROGRESS.md には触れず、利用者の3件の指示（score-plan/schedule・B2・A5）とまとめページのパーサ修正だけを進めた。",
+      "changes": [
+        {
+          "id": "c:32db83ad72",
+          "title": "A1 完了：score-plan-2027.html・schedule-2027.html 新設と令和8年度版アーカイブ（コミット bec22ba）",
+          "body": "利用者の判断（「残しつつ来年用の新規ページも作る」）に合わせ、score-plan.html と schedule.html は令和8年度の記録（ARCHIVE、「状態: 受験済み」、令和9年度版への案内つき）として残し、新たに score-plan-2027.html（令和9年度 記述抜き164〜198点・81時間計画）と schedule-2027.html（4フェーズ年間カレンダー・現在フェーズ自動強調）を作成した。受験日・残り日数・カード枚数・科目別内訳は /api/study-queue と /api/overview から動的取得する。併せて index.html（タブ副題「11/8までの日程」→「2027/11/14までの予定」等）・app.js（APP_VERSION = \"20261211-1\"）・plan-2027.html・architecture.html・technique/index.html・study-guide.html のリンクと古い日付表記を更新し、backlog『古い表示の直し（日付・件数）』を done にした。",
+          "taskTags": [
+            "A1"
+          ],
+          "commits": [
+            "bec22ba"
+          ],
+          "links": [
+            {
+              "label": "全体構成図",
+              "href": "../architecture.html"
+            },
+            {
+              "label": "令和9年度の得点設計",
+              "href": "../score-plan-2027.html"
+            },
+            {
+              "label": "令和9年度の予定",
+              "href": "../schedule-2027.html"
+            },
+            {
+              "label": "得点設計（令和8年度）",
+              "href": "../score-plan.html"
+            },
+            {
+              "label": "試験日までの予定（令和8年度）",
+              "href": "../schedule.html"
+            },
+            {
+              "label": "2027年の計画",
+              "href": "../plan-2027.html"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:31339484ae",
+          "title": "A5 改題版5問の照合完了（反映は A4 T2 完了待ち）",
+          "body": "利用者の指示（「合格道場で見て。そこにもなかったら別の問題解説回答サイト」）に従い、平成18年問11・問16・問26、平成19年問11、平成25年問23の5問を合格道場・外部過去問解説サイト・e-Gov（asof=2026-04-01）で照合した。既存カードに該当する10肢のうち、7肢（平成18年問11 肢2・5、平成19年問11 肢1・3、平成18年問26 肢3・5、平成25年問23 肢5）は原文一致（isModified: false）、3肢（平成18年問16 肢1・2、平成25年問23 肢3）は法改正に伴う改題版（isModified: true、当時と現行で正誤一致）と確定した。A4 T2 が content/explanation_cards.json を作業中のため、⑤・非公開出典・related-spots.json・bundle への投入は T2 完了後に回した。",
+          "taskTags": [
+            "A4",
+            "A5"
+          ],
+          "commits": [],
+          "links": [
+            {
+              "label": "○×学習（⑤を確認）",
+              "href": "../#study"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:b28f360ad8",
+          "title": "まとめページ生成スクリプトの日付範囲見出し対応",
+          "body": "scripts/build_idle_work_report.py の SESSION_HEADING_RE が 2026-12-10〜11 のような日付範囲の見出しを取りこぼしていた不具合を修正し（Opus 5.5 の3回目と「種類債権の特定」の質問も report.json に正しく出るようになった）、score-plan-2027.html・schedule-2027.html の自動リンク規則と単体テスト（tests/test_ai_idle_work_page.py）を追加した。",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "令和9年度の得点設計",
+              "href": "../score-plan-2027.html"
+            },
+            {
+              "label": "令和9年度の予定",
+              "href": "../schedule-2027.html"
+            },
+            {
+              "label": "2027年の計画",
+              "href": "../plan-2027.html"
+            }
+          ],
+          "proposals": []
+        }
+      ],
+      "verified": [
+        "全テスト成功、node --check static/app.js static/ai-idle-work/app.js および新設HTMLのインラインJS構文チェック成功、/health（直接・nginx経由）とも ok: true。",
+        "headless Chrome（PC幅 1280×900・スマホ幅 390×844、GETのみ）で score-plan-2027.html・schedule-2027.html・score-plan.html・schedule.html・static/ai-idle-work/ の描画と動的API表示（2027年11月14日・カード枚数・科目別内訳・アーカイブ表示）を確認。",
+        "e-Gov 法令API v2（asof=2026-04-01）で行政手続法17〜19・29〜31条、行政不服審査法6・7条、地方自治法252条の19・252条の22・281条を照合。"
+      ],
+      "notFound": [
+        "A5 の対象10肢に、法改正で正誤が逆転した肢は無かった（平成18年問16 肢2の合格道場テキストには「達せい」の表記揺れあり）。"
+      ],
+      "notes": [],
+      "nextFrom": "A4 T2 完了後に A5 の10肢を⑤・非公開出典・related-spots.json・bundle へ反映し、analysis.json の Q11・Q15・Q17・Q24 の actions を done にする。B2 案Bの実行可否と種類債権の特定の判断が出たら反映する。"
+    },
+    {
+      "id": "s:1fd51cded7",
+      "date": "2026-12-10〜11",
+      "actor": "Opus 5.5・Claude Code",
+      "title": "3回目：A7・A4（T2 行政法・民法）・⑤の札（途中でまた利用枠が切れ、23:31 に再開）",
+      "startState": "clean。止まっている間に、まとめページ（static/ai-idle-work/、コミット 8a8dea2）が足されていたので、README の手順どおり LOG・TASKS を直したら build_idle_work_report.py --write を流すようにした。",
+      "changes": [
+        {
+          "id": "c:1db6ef0a59",
+          "title": "A7 併存的債務引受のカード（ff5895c）",
+          "body": "min-obligation-assumption-cumulative-001。Aは平成26年問32イ（債務者の意思に反しても、債権者と引受人の契約だけでできる＝○。470条2項）。 訂正文と覚え方に、債務者と引受人の契約なら債権者が引受人に承諾した時に効力（3項）、引受人は債務者と連帯（1項）を書いた（令和8年度の記述46の解答速報の要点と同じ）。 ⑤は平成26年問32ア・イ・ウと令和2年問31肢1〜3（条文で現行法の正誤を確認）。⑥は免責的債務引受との違い。頻度は2問で重要論点（記述46は数えない）。確認表（監査・ひとこと・民法マップ・動画の回・⑤の印・読みのたすけ・出題傾向・文書の枚数）を全部通し、bundle を作り直した（365枚・⑤1,357肢）。",
+          "taskTags": [
+            "A7"
+          ],
+          "commits": [
+            "ff5895c"
+          ],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:557f4c85f0",
+          "title": "⑤の関係の札（42956ad）",
+          "body": "condition など5種類（88か所）が英語のまま出ていたので、日本語名（条件・見比べる・事例で問う・並ぶルール・関連判例）を足した。app.js の版を上げた。",
+          "taskTags": [],
+          "commits": [
+            "42956ad"
+          ],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:c75e536112",
+          "title": "A4 T2-5（コミット件名に「点検 T2-5」）",
+          "body": "行政法の残り72枚と民法78枚を、点検役（15束）と理由を伏せた検証役の Workflow で点検した。指摘19件のうち、検証役も誤りとした17件と、表示だけの直し1件の計18か所を、条文と前後の文脈で確かめてから直した（○×の反転は0件）。 ⑨質問ノートの訂正が2件ある（gyo-written-r7-decision-defect-001 の6件目、min-obligation-assignment-restriction-001 の2件目。中身は docs/CLOUD_AUDIT_PROGRESS.md）。",
+          "taskTags": [
+            "A4"
+          ],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "verified": [
+        "全テスト376件成功、全カード検証0件、bundle の作り直し後に API で365枚と直した文を確認。新しいカードは GET 以外を止めた CDP で、⑤6肢・赤い印2か所・⑥・ひとこと・「条件」の札が出ることを確認（JS のエラー0件）。"
+      ],
+      "notFound": [
+        "民法の4束（40枚）と行政法の1束（11枚）は指摘0件だった。"
+      ],
+      "notes": [],
+      "nextFrom": "A4 の T2 残り134枚（基礎知識・憲法・商法・基礎法学、Workflow で実行中）の取り込み → T3（minpo-d 200問〜）。"
+    },
     {
       "id": "s:3e67afd673",
       "date": "2026-12-10",
@@ -113,7 +289,7 @@
               "href": "../architecture.html"
             },
             {
-              "label": "得点設計",
+              "label": "得点設計（令和8年度）",
               "href": "../score-plan.html"
             },
             {
@@ -334,7 +510,7 @@
           "commits": [],
           "links": [
             {
-              "label": "得点設計",
+              "label": "得点設計（令和8年度）",
               "href": "../score-plan.html"
             }
           ],
@@ -378,9 +554,9 @@
       "group": "A",
       "code": "A1",
       "name": "古い表示の直し",
-      "status": "一部済",
+      "status": "済",
       "badges": [
-        "一部済 2026-12-10：(2)(3)(4)(6)と(5)の一部。(1)と(5)の残りは利用者の判断待ち（LOG の質問）"
+        "済 2026-12-11：令和8年度版を記録として残し、令和9年度版 score-plan-2027.html・schedule-2027.html を新設して(1)〜(6)すべて完了"
       ],
       "active": null
     },
@@ -419,9 +595,9 @@
       "group": "A",
       "code": "A5",
       "name": "改題版の照合",
-      "status": "停止",
+      "status": "一部済",
       "badges": [
-        "停止 2026-12-10：公式PDF非公開"
+        "一部済 2026-12-11：5問・10肢を合格道場・他解説サイト・e-Govで照合済。⑤反映は A4 T2 の完了待ち"
       ],
       "active": null
     },

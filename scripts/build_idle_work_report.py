@@ -26,8 +26,10 @@ OUT_PATH = ROOT / "static" / "ai-idle-work" / "report.json"
 # 変更点・質問の本文に出てくる語から、ラボ内の関連画面へのリンクを自動で付ける。
 PAGE_LINK_RULES: list[tuple[re.Pattern[str], str, str]] = [
     (re.compile(r"architecture\.html"), "全体構成図", "../architecture.html"),
-    (re.compile(r"score-plan\.html"), "得点設計", "../score-plan.html"),
-    (re.compile(r"schedule\.html"), "試験日までの予定", "../schedule.html"),
+    (re.compile(r"score-plan-2027\.html"), "令和9年度の得点設計", "../score-plan-2027.html"),
+    (re.compile(r"schedule-2027\.html"), "令和9年度の予定", "../schedule-2027.html"),
+    (re.compile(r"score-plan\.html"), "得点設計（令和8年度）", "../score-plan.html"),
+    (re.compile(r"schedule\.html"), "試験日までの予定（令和8年度）", "../schedule.html"),
     (re.compile(r"plan-2027\.html"), "2027年の計画", "../plan-2027.html"),
     (re.compile(r"exam-result-2026\.html"), "令和8年度の結果", "../exam-result-2026.html"),
     (re.compile(r"exam-analysis-2026|analysis\.json"), "1問ずつの分析", "../exam-analysis-2026/"),
@@ -40,7 +42,9 @@ PAGE_LINK_RULES: list[tuple[re.Pattern[str], str, str]] = [
     (re.compile(r"related-spots|⑤の×の肢|⑤の令和8年度|⑤の `role`"), "○×学習（⑤を確認）", "../#study"),
 ]
 
-SESSION_HEADING_RE = re.compile(r"^##\s+(\d{4}-\d{2}-\d{2})（([^）]+)）\s*(.*)$")
+SESSION_HEADING_RE = re.compile(
+    r"^##\s+(\d{4}-\d{2}-\d{2}(?:[〜～-]\d{1,4}(?:-\d{1,2})*)?)（([^）]+)）\s*(.*)$"
+)
 TASK_CODE_RE = re.compile(r"(?<![A-Za-z0-9])([ABC]\d+(?:\(\d+\))*)")
 COMMIT_RE = re.compile(r"\b([0-9a-f]{7})\b")
 PROPOSAL_REF_RE = re.compile(r"(PROPOSAL_[A-Za-z0-9_-]+\.md)")

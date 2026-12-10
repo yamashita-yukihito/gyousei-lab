@@ -29,23 +29,25 @@ class AiIdleWorkReportTest(unittest.TestCase):
   - **`score-plan.html` の扱い**。案(a)記録として残す／案(b)来年向けに直す。
 - 次の回はここから：A2。
 
-## 2026-12-10（Gemini 4 Neon・Antigravity）2回目
+## 2026-12-10〜11（Gemini 4 Neon・Antigravity）2回目
 - 開始時の状態：clean。
 - やったこと：
-  - **B2 退避ファイルの整理案**（コミット def5678）：`PROPOSAL_sample.md` を作成した。
+  - **B2 退避ファイルの整理案**（コミット def5678）：`PROPOSAL_sample.md` と `score-plan-2027.html` を作成した。
 - 確かめたこと：確認済み。
 - 利用者に聞きたいこと：なし（前回と同じ）。
 - 次の回はここから：A4。
 """
         sessions, questions = builder.parse_log(sample)
         self.assertEqual(len(sessions), 2)
-        # 新しい回が先頭
+        # 新しい回が先頭（日付範囲の見出しも取りこぼさない）
+        self.assertEqual(sessions[0]["date"], "2026-12-10〜11")
         self.assertEqual(sessions[0]["title"], "2回目")
         self.assertEqual(sessions[1]["title"], "1回目")
         self.assertEqual(sessions[1]["changes"][0]["taskTags"], ["A1"])
         self.assertEqual(sessions[1]["changes"][0]["commits"], ["1234abc"])
         self.assertEqual(sessions[1]["changes"][0]["links"][0]["href"], "../architecture.html")
         self.assertEqual(sessions[0]["changes"][0]["proposals"], ["PROPOSAL_sample.md"])
+        self.assertEqual(sessions[0]["changes"][0]["links"][0]["href"], "../score-plan-2027.html")
         # 「なし（前回と同じ）」は質問として拾わない
         self.assertEqual(len(questions), 1)
         self.assertIn("score-plan.html", questions[0]["title"])

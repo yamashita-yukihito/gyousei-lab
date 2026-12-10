@@ -106,3 +106,19 @@
   - **種類債権の特定（401条2項）のカードを作るか。** 択一で問われたのは平成19年問31（もち米50キロの売買で、特定の前後の善管注意義務・危険・所有権の移転）の1問だけで、2回目は令和8年度の記述45。
     「令和8年度は⑤に今年の肢を載せた問だけを数える」決まりでは記述式は数えられず、1回になる。利用者が頼んでいた2枚のうちの1枚なので、記述45を数えて作ってよいかを決めてほしい（作るなら、Aは平成19年問31の肢から選べる）。
 - 次の回はここから：A4 の T2 残り134枚（基礎知識・憲法・商法・基礎法学、Workflow で実行中）の取り込み → T3（`minpo-d` 200問〜）。
+
+## 2026-12-11（Gemini 4 Neon・Antigravity）A1完了（令和9年度版新設＋令和8年度アーカイブ）・A5改題照合・まとめページ日付範囲修正
+
+- 開始時の状態：clean（コミット `76ead38`）。`TASKS.md` の A4 T2 残り134枚に Opus 5.5 の「作業中」印があるため、`content/explanation_cards.json`・非公開出典・bundle・`CLOUD_AUDIT_PROGRESS.md` には触れず、利用者の3件の指示（score-plan/schedule・B2・A5）とまとめページのパーサ修正だけを進めた。
+- やったこと：
+  - **A1 完了：`score-plan-2027.html`・`schedule-2027.html` 新設と令和8年度版アーカイブ**（コミット `bec22ba`）：利用者の判断（「残しつつ来年用の新規ページも作る」）に合わせ、`score-plan.html` と `schedule.html` は令和8年度の記録（`ARCHIVE`、「状態: 受験済み」、令和9年度版への案内つき）として残し、新たに `score-plan-2027.html`（令和9年度 記述抜き164〜198点・81時間計画）と `schedule-2027.html`（4フェーズ年間カレンダー・現在フェーズ自動強調）を作成した。受験日・残り日数・カード枚数・科目別内訳は `/api/study-queue` と `/api/overview` から動的取得する。併せて `index.html`（タブ副題「11/8までの日程」→「2027/11/14までの予定」等）・`app.js`（`APP_VERSION = "20261211-1"`）・`plan-2027.html`・`architecture.html`・`technique/index.html`・`study-guide.html` のリンクと古い日付表記を更新し、backlog『古い表示の直し（日付・件数）』を `done` にした。
+  - **A5 改題版5問の照合完了（反映は A4 T2 完了待ち）**：利用者の指示（「合格道場で見て。そこにもなかったら別の問題解説回答サイト」）に従い、平成18年問11・問16・問26、平成19年問11、平成25年問23の5問を合格道場・外部過去問解説サイト・e-Gov（`asof=2026-04-01`）で照合した。既存カードに該当する10肢のうち、7肢（平成18年問11 肢2・5、平成19年問11 肢1・3、平成18年問26 肢3・5、平成25年問23 肢5）は原文一致（`isModified: false`）、3肢（平成18年問16 肢1・2、平成25年問23 肢3）は法改正に伴う改題版（`isModified: true`、当時と現行で正誤一致）と確定した。A4 T2 が `content/explanation_cards.json` を作業中のため、⑤・非公開出典・`related-spots.json`・bundle への投入は T2 完了後に回した。
+  - **まとめページ生成スクリプトの日付範囲見出し対応**：`scripts/build_idle_work_report.py` の `SESSION_HEADING_RE` が `2026-12-10〜11` のような日付範囲の見出しを取りこぼしていた不具合を修正し（Opus 5.5 の3回目と「種類債権の特定」の質問も `report.json` に正しく出るようになった）、`score-plan-2027.html`・`schedule-2027.html` の自動リンク規則と単体テスト（`tests/test_ai_idle_work_page.py`）を追加した。
+- 確かめたこと：
+  - 全テスト成功、`node --check static/app.js static/ai-idle-work/app.js` および新設HTMLのインラインJS構文チェック成功、`/health`（直接・nginx経由）とも `ok: true`。
+  - headless Chrome（PC幅 1280×900・スマホ幅 390×844、GETのみ）で `score-plan-2027.html`・`schedule-2027.html`・`score-plan.html`・`schedule.html`・`static/ai-idle-work/` の描画と動的API表示（2027年11月14日・カード枚数・科目別内訳・アーカイブ表示）を確認。
+  - e-Gov 法令API v2（`asof=2026-04-01`）で行政手続法17〜19・29〜31条、行政不服審査法6・7条、地方自治法252条の19・252条の22・281条を照合。
+- 見つからなかったこと：A5 の対象10肢に、法改正で正誤が逆転した肢は無かった（平成18年問16 肢2の合格道場テキストには「達せい」の表記揺れあり）。
+- 利用者に聞きたいこと：
+  - **B2（退避ファイル整理）の案Bを実行してよいか**：案Aをおすすめにしていた理由は「案Aは再生成できる bundle 旧退避だけを触るため安全、案Bは非公開正本と同じ `authoring/canonical/`・`curation/` にも触るため」だった。案Bは合計約350 MB 削減に加え、Mac外バックアップ（`scripts/backup-private-data.sh`）を膨らませている約80 MB の古い退避も減らせる利点がある。先に1回バックアップを取り、直近3世代を残したうえで `trash` で案Bを実行してよいか（`PROPOSAL_backup_cleanup.md`）。
+- 次の回はここから：A4 T2 完了後に A5 の10肢を⑤・非公開出典・`related-spots.json`・bundle へ反映し、`analysis.json` の Q11・Q15・Q17・Q24 の `actions` を `done` にする。B2 案Bの実行可否と種類債権の特定の判断が出たら反映する。
