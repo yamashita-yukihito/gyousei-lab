@@ -3,11 +3,13 @@
 usage: python3 make_verify.py OUT.json FINDINGS.json [FINDINGS.json ...]
 Each item: id, location, the full field text with the flagged part wrapped in ⟦ ⟧, plus card A/correct context.
 """
+import os
 import json
 import sys
 from pathlib import Path
 
-REPO = Path("/home/user/gyousei-lab")
+# クラウドでは /home/user/gyousei-lab。Mac などでは、このファイルから2つ上（リポジトリの直下）を使う（2026-12-10）。
+REPO = Path(os.environ.get("GYOUSEI_REPO") or Path(__file__).resolve().parents[2])
 
 
 def get(node, path):

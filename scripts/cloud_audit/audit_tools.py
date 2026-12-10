@@ -7,11 +7,13 @@ usage:
   python3 audit_tools.py validate                  # card_edit.validate_card on all cards
   python3 audit_tools.py apply PATCH.json [--dry]  # apply [{card, path, old, new}] exact replacements
 """
+import os
 import json
 import sys
 from pathlib import Path
 
-REPO = Path("/home/user/gyousei-lab")
+# クラウドでは /home/user/gyousei-lab。Mac などでは、このファイルから2つ上（リポジトリの直下）を使う（2026-12-10）。
+REPO = Path(os.environ.get("GYOUSEI_REPO") or Path(__file__).resolve().parents[2])
 CARDS = REPO / "content" / "explanation_cards.json"
 sys.path.insert(0, str(REPO))
 

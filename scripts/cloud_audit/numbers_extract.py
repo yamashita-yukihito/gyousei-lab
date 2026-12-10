@@ -3,13 +3,15 @@
 usage: python3 numbers_extract.py OUT.json
 Each hit: {value, unit, norm, src, loc, ctx, articles}. `norm` normalizes 3ヶ月/3箇月/三箇月 -> 3か月, etc.
 """
+import os
 import glob
 import json
 import re
 import sys
 from pathlib import Path
 
-REPO = Path("/home/user/gyousei-lab")
+# クラウドでは /home/user/gyousei-lab。Mac などでは、このファイルから2つ上（リポジトリの直下）を使う（2026-12-10）。
+REPO = Path(os.environ.get("GYOUSEI_REPO") or Path(__file__).resolve().parents[2])
 KANJI = {"〇": 0, "一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9}
 
 

@@ -1,11 +1,13 @@
 """T1: search all study materials for amendment-sensitive terms; print per-term hits with context."""
+import os
 import glob
 import json
 import re
 import sys
 from pathlib import Path
 
-REPO = Path("/home/user/gyousei-lab")
+# クラウドでは /home/user/gyousei-lab。Mac などでは、このファイルから2つ上（リポジトリの直下）を使う（2026-12-10）。
+REPO = Path(os.environ.get("GYOUSEI_REPO") or Path(__file__).resolve().parents[2])
 TERMS = sys.argv[1:] or [
     "懲役", "禁錮", "禁固", "拘禁刑",
     "親権", "養育費", "財産分与", "離婚",

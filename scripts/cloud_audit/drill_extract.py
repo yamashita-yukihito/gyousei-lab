@@ -3,11 +3,13 @@
 usage: python3 drill_extract.py list               # all chapters in audit order
        python3 drill_extract.py <drill> <chapter-id> OUT.json
 """
+import os
 import json
 import sys
 from pathlib import Path
 
-REPO = Path("/home/user/gyousei-lab")
+# クラウドでは /home/user/gyousei-lab。Mac などでは、このファイルから2つ上（リポジトリの直下）を使う（2026-12-10）。
+REPO = Path(os.environ.get("GYOUSEI_REPO") or Path(__file__).resolve().parents[2])
 ORDER = ["gyosei-d", "minpo-d", "kenpo-d", "chishiki-d", "shoho-d", "kiso-d"]
 
 

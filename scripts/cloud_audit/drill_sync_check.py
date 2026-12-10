@@ -4,12 +4,14 @@ Builds chapters like build.py (modules + skip_notes + guides) and compares with 
 For minpo-d, compares the chapters made by mp_*.py (via minpo_extra.py's module list) only.
 usage: python3 drill_sync_check.py [gyosei kenpo shoho kiso chishiki minpo]
 """
+import os
 import importlib
 import json
 import sys
 from pathlib import Path
 
-REPO = Path("/home/user/gyousei-lab")
+# クラウドでは /home/user/gyousei-lab。Mac などでは、このファイルから2つ上（リポジトリの直下）を使う（2026-12-10）。
+REPO = Path(os.environ.get("GYOUSEI_REPO") or Path(__file__).resolve().parents[2])
 D = REPO / "scripts/drill_d"
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(D))
