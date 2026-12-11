@@ -209,6 +209,8 @@ class MinpoDTest(unittest.TestCase):
         self.assertIn("二重譲渡していません", questions["minpo-d-reg-006"]["currentScenario"])
         self.assertIn("二重譲渡していません", questions["minpo-d-reg-007"]["currentScenario"])
         self.assertIn("nobita", questions["minpo-d-sup-001"]["diagram"]["hiddenNodes"])
+        self.assertIn("nobita", questions["minpo-d-sup-002"]["diagram"]["hiddenNodes"])
+        self.assertIn("nobita", questions["minpo-d-sup-007"]["diagram"]["hiddenNodes"])
         self.assertNotIn(
             "nobita",
             {
@@ -220,6 +222,15 @@ class MinpoDTest(unittest.TestCase):
         self.assertIn("設定した時は更地", questions["minpo-d-sup-002"]["currentScenario"])
         self.assertFalse(questions["minpo-d-sup-002"]["answer"])
         self.assertTrue(questions["minpo-d-sup-007"]["answer"])
+        self.assertIn("nobita", questions["minpo-d-pr-007"]["diagram"]["nodeLabels"])
+        self.assertIn("shizuka", questions["minpo-d-reg-006"]["diagram"]["nodeLabels"])
+        self.assertIn("shizuka", questions["minpo-d-reg-007"]["diagram"]["nodeLabels"])
+        self.assertIn("shizuka", questions["minpo-d-tt-007"]["diagram"]["nodeLabels"])
+        self.assertIn("father", questions["minpo-d-inh-008"]["diagram"]["nodeLabels"])
+        self.assertNotIn("しずかにお金を借りておらず", questions["minpo-d-mtg-005"]["currentScenario"])
+        self.assertIn("最決平成12年4月14日", questions["minpo-d-mtg-005"]["explanation"]["rule"])
+        self.assertNotIn("売主の側に原因がある場合のためのもの", questions["minpo-d-sr-007"]["explanation"]["why"])
+        self.assertNotEqual("com-act-reward-custody-001", questions["minpo-d-wmd-007"].get("cardId"))
         self.assertIn("出木杉", questions["minpo-d-inh-002"]["currentScenario"])
         self.assertFalse(questions["minpo-d-inh-006"]["answer"])
         self.assertIn("全財産をドラえもんへ遺贈", questions["minpo-d-inh-007"]["currentScenario"])
