@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-12",
   "summary": {
-    "sessionCount": 25,
-    "changeCount": 109,
-    "highlightCount": 96,
+    "sessionCount": 26,
+    "changeCount": 123,
+    "highlightCount": 110,
     "minorCount": 6,
     "questionCount": 1,
     "resolvedQuestionCount": 5,
@@ -88,6 +88,230 @@
     }
   ],
   "highlights": [
+    {
+      "id": "c:d030b8889d",
+      "date": "2026-12-12",
+      "title": "要確認の「正当防衛（720条）」を確かめた。",
+      "summary": "「正当防衛・緊急避難・720条」と「防衛・危難・身を守る」で全体を検索し、720条を問うのは次の2問だけだった。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "要確認の「正当防衛（720条）」を確かめた。",
+          "body": "「正当防衛・緊急避難・720条」と「防衛・危難・身を守る」で全体を検索し、720条を問うのは次の2問だけだった。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:f8f15bf173",
+      "date": "2026-12-12",
+      "title": "記述の平成19年問45",
+      "summary": "鎖を外した犬から逃げてC宅の物を壊した。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "記述の平成19年問45",
+          "body": "鎖を外した犬から逃げてC宅の物を壊した。犬を放した飼い主の不法行為が危険のもとなので、720条1項の正当防衛。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:027e6d584a",
+      "date": "2026-12-12",
+      "title": "令和4年問34",
+      "summary": "肢3×（野生の熊）・肢4×（暴漢から逃げて窓を割るのは正当防衛）・肢5○（1項ただし書）。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "令和4年問34",
+          "body": "肢3×（野生の熊）・肢4×（暴漢から逃げて窓を割るのは正当防衛）・肢5○（1項ただし書）。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:da1e8fa61c",
+      "date": "2026-12-12",
+      "title": "カード min-tort-self-defense-necessity-001 を足した（375枚目・重要論点）。Aは令和4年問34肢4の原文（×）。",
+      "summary": "",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "カード min-tort-self-defense-necessity-001 を足した（375枚目・重要論点）。Aは令和4年問34肢4の原文（×）。",
+          "body": "",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:4590903867",
+      "date": "2026-12-12",
+      "title": "⑥は2つ付けた。",
+      "summary": "",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "⑥は2つ付けた。",
+          "body": "",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:ee1c971764",
+      "date": "2026-12-12",
+      "title": "刑法の区切り方（刑法では、第三者の物を壊して逃げるのは緊急避難）。",
+      "summary": "肢4のひっかけのもとになっている。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "刑法の区切り方（刑法では、第三者の物を壊して逃げるのは緊急避難）。",
+          "body": "肢4のひっかけのもとになっている。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:271bc0cab9",
+      "date": "2026-12-12",
+      "title": "行政法の即時強制（関連カード gyo-enforcement-immediate-compulsion-001）。",
+      "summary": "",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "行政法の即時強制（関連カード gyo-enforcement-immediate-compulsion-001）。",
+          "body": "",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:afc9f93ddb",
+      "date": "2026-12-12",
+      "title": "令和8年度",
+      "summary": "書き起こしの問10肢5と分析に「民法上の緊急避難」が出る。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "令和8年度",
+          "body": "書き起こしの問10肢5と分析に「民法上の緊急避難」が出る。ただし、即時強制の要件の誤りの材料で、720条の中身を問う肢ではない。⑤に載せず、数えていない（⑥で触れた）。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:8d5838784d",
+      "date": "2026-12-12",
+      "title": "読みのたすけ：",
+      "summary": "",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "読みのたすけ：",
+          "body": "",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:9e9e498de9",
+      "date": "2026-12-12",
+      "title": "「正当防衛」を足した。",
+      "summary": "",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "「正当防衛」を足した。",
+          "body": "",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:02bc5cf1da",
+      "date": "2026-12-12",
+      "title": "既にあった「緊急避難」の説明は刑法の意味に寄っていて、このカードの肢4を正しいと読ませてしまう。",
+      "summary": "民法の範囲（危険のもとの物そのものを壊した場合に限る）を添えた。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "既にあった「緊急避難」の説明は刑法の意味に寄っていて、このカードの肢4を正しいと読ませてしまう。",
+          "body": "民法の範囲（危険のもとの物そのものを壊した場合に限る）を添えた。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:229d049c72",
+      "date": "2026-12-12",
+      "title": "見つけた漏れ",
+      "summary": "docs/rules/plain-words.md には「辞書を変えたら、読み込む全ページの ?v= を上げる」とある。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "見つけた漏れ",
+          "body": "docs/rules/plain-words.md には「辞書を変えたら、読み込む全ページの ?v= を上げる」とある。ところが31ページとも 20261109-1 のままで、この放置の回を含めて、語を足しても版を上げていなかった。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:2af70e65e3",
+      "date": "2026-12-12",
+      "title": "31ページと暗記クイズの生成コード（scripts/tools_quiz/build.py）を 20261212-1 に上げた。それまでの追加分も、これでまとめて反映される。",
+      "summary": "",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "31ページと暗記クイズの生成コード（scripts/tools_quiz/build.py）を 20261212-1 に上げた。それまでの追加分も、これでまとめて反映される。",
+          "body": "",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:a414201599",
+      "date": "2026-12-12",
+      "title": "生成コードを書き出し直しても、版以外の差は出なかった。",
+      "summary": "",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "生成コードを書き出し直しても、版以外の差は出なかった。",
+          "body": "",
+          "commits": []
+        }
+      ]
+    },
     {
       "id": "c:8f794ee12c",
       "date": "2026-12-12",
@@ -1933,6 +2157,150 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:37356da407",
+      "date": "2026-12-12",
+      "actor": "Opus 5.5・Claude Code",
+      "title": "18回目：放置用の5回目 A9(2b) 要確認の正当防衛・緊急避難のカード",
+      "startState": "clean。05:29 の予約で始めた。作業中の印は無かった。エージェントは使っていない（書く前に advisor で1回点検した）。",
+      "changes": [
+        {
+          "id": "c:d030b8889d",
+          "title": "要確認の「正当防衛（720条）」を確かめた。",
+          "body": "「正当防衛・緊急避難・720条」と「防衛・危難・身を守る」で全体を検索し、720条を問うのは次の2問だけだった。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:f8f15bf173",
+          "title": "記述の平成19年問45",
+          "body": "鎖を外した犬から逃げてC宅の物を壊した。犬を放した飼い主の不法行為が危険のもとなので、720条1項の正当防衛。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:027e6d584a",
+          "title": "令和4年問34",
+          "body": "肢3×（野生の熊）・肢4×（暴漢から逃げて窓を割るのは正当防衛）・肢5○（1項ただし書）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:da1e8fa61c",
+          "title": "カード min-tort-self-defense-necessity-001 を足した（375枚目・重要論点）。Aは令和4年問34肢4の原文（×）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:4590903867",
+          "title": "⑥は2つ付けた。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:ee1c971764",
+          "title": "刑法の区切り方（刑法では、第三者の物を壊して逃げるのは緊急避難）。",
+          "body": "肢4のひっかけのもとになっている。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:271bc0cab9",
+          "title": "行政法の即時強制（関連カード gyo-enforcement-immediate-compulsion-001）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:afc9f93ddb",
+          "title": "令和8年度",
+          "body": "書き起こしの問10肢5と分析に「民法上の緊急避難」が出る。ただし、即時強制の要件の誤りの材料で、720条の中身を問う肢ではない。⑤に載せず、数えていない（⑥で触れた）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:8d5838784d",
+          "title": "読みのたすけ：",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:9e9e498de9",
+          "title": "「正当防衛」を足した。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:02bc5cf1da",
+          "title": "既にあった「緊急避難」の説明は刑法の意味に寄っていて、このカードの肢4を正しいと読ませてしまう。",
+          "body": "民法の範囲（危険のもとの物そのものを壊した場合に限る）を添えた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:229d049c72",
+          "title": "見つけた漏れ",
+          "body": "docs/rules/plain-words.md には「辞書を変えたら、読み込む全ページの ?v= を上げる」とある。ところが31ページとも 20261109-1 のままで、この放置の回を含めて、語を足しても版を上げていなかった。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:2af70e65e3",
+          "title": "31ページと暗記クイズの生成コード（scripts/tools_quiz/build.py）を 20261212-1 に上げた。それまでの追加分も、これでまとめて反映される。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:a414201599",
+          "title": "生成コードを書き出し直しても、版以外の差は出なかった。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "verified": [
+        "最初の全テストで、暗記クイズのページのテストが1件落ちた（生成コードの版が古いまま）。生成コードを直すと、377件すべて成功した。",
+        "check_card_sync.py もエラー・警告0件。",
+        "bundle を差し替えた（カード375・⑤1,394肢）。authoring のテスト173件も成功した。",
+        "本番の画面を、GET 以外の通信を止めて確かめた（⑤の3肢・印2つ・⑥2つ・ひとこと・辞書の新しい版、エラー0件）。"
+      ],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "A9(2b) の要確認の残り2論点。嫡出否認 → 書面によらない贈与（550条）。どちらも候補は記述1＋択一1。後の回で辞書に語を足したら、最後の回でもう一度 ?v= を上げる（31ページ＋scripts/tools_quiz/build.py）。"
+    },
     {
       "id": "s:d220aaffa0",
       "date": "2026-12-12",
