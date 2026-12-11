@@ -13384,13 +13384,13 @@
         "humanReview": "goukakudojyo-result-plus-egov-2026-04-01"
       },
       "frequency": {
-        "label": "重要論点",
-        "occurrences": 2,
-        "yearCount": 2,
+        "label": "繰り返し出題",
+        "occurrences": 3,
+        "yearCount": 3,
         "recentOccurrences": 1,
         "archiveOccurrences": 1,
         "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
-        "basis": "併存的債務引受（470条）を問う問題を集計"
+        "basis": "併存的債務引受（470条）を問う問題を集計（令和8年度の記述46を含む）"
       },
       "subjectId": "civil-law",
       "crossFieldComparisons": [
