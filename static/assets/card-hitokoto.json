@@ -375,6 +375,7 @@
   "min-general-prescription-ownership-intent-001": "借りて始めた（権原）か、持ち主らしくない（事情）か。**どちらか1つ**で足りる。",
   "min-obligation-monetary-debt-special-rules-001": "災害で振り込めなくても、**遅延損害金**は払う。お金に言い訳なし。",
   "min-contract-sale-earnest-money-001": "自分が準備を始めても、相手がまだなら**手付で解除できる**。",
-  "min-tort-self-defense-necessity-001": "暴漢から逃げて窓を割った→民法では**正当防衛**。緊急避難じゃない。"
+  "min-tort-self-defense-necessity-001": "暴漢から逃げて窓を割った→民法では**正当防衛**。緊急避難じゃない。",
+  "min-family-legitimacy-denial-action-001": "2014年の最高裁、DNAで他人でも**父子のまま**。外れるのは服役中など。"
  }
 }
