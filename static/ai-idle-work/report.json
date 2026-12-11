@@ -7,15 +7,36 @@
   ],
   "latestDate": "2026-12-11",
   "summary": {
-    "sessionCount": 17,
-    "changeCount": 59,
-    "highlightCount": 46,
+    "sessionCount": 18,
+    "changeCount": 60,
+    "highlightCount": 47,
     "minorCount": 6,
-    "questionCount": 0,
+    "questionCount": 1,
     "resolvedQuestionCount": 5,
     "activeTasks": []
   },
-  "openQuestions": [],
+  "openQuestions": [
+    {
+      "id": "q:3488456db1",
+      "date": "2026-12-11",
+      "actor": "Gemini 4 Neon・Antigravity",
+      "title": "B1（入口の整理）：メイン33タブと入口なし5ページをどう整理するか",
+      "points": [
+        "メイン画面に33タブが1列で並び、現役5ページ（本試験分析・R8結果・2027年計画等）への入口が無い",
+        "詳細と見取り図は PROPOSAL_entry_reorg.md に記載（既存URLはすべて維持）"
+      ],
+      "options": [
+        "案A（おすすめ）：上部7タブ＋入口ハブ新設",
+        "案B：トップを3グループ見出し付きに並べ替え",
+        "案C：現行33タブに入口ハブと不足5ページを追加"
+      ],
+      "detail": "docs/ai-idle-work/PROPOSAL_entry_reorg.md の案A（おすすめ・上部タブを毎日使う最小構成へ絞り入口ハブを新設）／案B（トップを用途別3グループへ整理）／案C（既存タブは維持し入口ハブと不足5ページだけ追加）のどれにするか。",
+      "links": [],
+      "proposals": [
+        "PROPOSAL_entry_reorg.md"
+      ]
+    }
+  ],
   "resolvedQuestions": [
     {
       "id": "q:a0f9af79cd",
@@ -67,6 +88,35 @@
     }
   ],
   "highlights": [
+    {
+      "id": "c:fa8ba141fc",
+      "date": "2026-12-11",
+      "title": "B1 入口の整理 提案書（docs/ai-idle-work/PROPOSAL_entry_reorg.md）",
+      "summary": "static/index.html の33タブと、メイン画面から直接開けない現役5ページ（exam-analysis-2026/・exam-result-2026.html・le…",
+      "links": [
+        {
+          "label": "2027年の計画",
+          "href": "../plan-2027.html"
+        },
+        {
+          "label": "令和8年度の結果",
+          "href": "../exam-result-2026.html"
+        },
+        {
+          "label": "1問ずつの分析",
+          "href": "../exam-analysis-2026/"
+        }
+      ],
+      "details": [
+        {
+          "date": "2026-12-11",
+          "actor": "Gemini 4 Neon・Antigravity",
+          "title": "B1 入口の整理 提案書（docs/ai-idle-work/PROPOSAL_entry_reorg.md）",
+          "body": "static/index.html の33タブと、メイン画面から直接開けない現役5ページ（exam-analysis-2026/・exam-result-2026.html・level-2026.html・plan-2027.html・memorize-map/）および旧R8アーカイブ2ページの現状を棚卸しし、3案（案A: 上部タブを最小構成＋入口ハブ新設／案B: トップ画面を3グループへ並べ替え／案C: 入口ハブ追加＋欠けた5ページをタブ追加）と見取り図をまとめた。画面ファイル自体は未変更。",
+          "commits": []
+        }
+      ]
+    },
     {
       "id": "c:76797c2966",
       "date": "2026-12-11",
@@ -1080,9 +1130,66 @@
       "taskTags": [],
       "links": [],
       "proposals": []
+    },
+    {
+      "id": "q:3488456db1",
+      "title": "B1（入口の整理）",
+      "body": "docs/ai-idle-work/PROPOSAL_entry_reorg.md の案A（おすすめ・上部タブを毎日使う最小構成へ絞り入口ハブを新設）／案B（トップを用途別3グループへ整理）／案C（既存タブは維持し入口ハブと不足5ページだけ追加）のどれにするか。",
+      "sessionId": "s:83e48746b5",
+      "sessionDate": "2026-12-11",
+      "sessionActor": "Gemini 4 Neon・Antigravity",
+      "sessionTitle": "B1 入口の整理 提案書を作成",
+      "taskTags": [
+        "B1"
+      ],
+      "links": [],
+      "proposals": [
+        "PROPOSAL_entry_reorg.md"
+      ]
     }
   ],
   "sessions": [
+    {
+      "id": "s:83e48746b5",
+      "date": "2026-12-11",
+      "actor": "Gemini 4 Neon・Antigravity",
+      "title": "B1 入口の整理 提案書を作成",
+      "startState": "clean（コミット cacffc8）。",
+      "changes": [
+        {
+          "id": "c:fa8ba141fc",
+          "title": "B1 入口の整理 提案書（docs/ai-idle-work/PROPOSAL_entry_reorg.md）",
+          "body": "static/index.html の33タブと、メイン画面から直接開けない現役5ページ（exam-analysis-2026/・exam-result-2026.html・level-2026.html・plan-2027.html・memorize-map/）および旧R8アーカイブ2ページの現状を棚卸しし、3案（案A: 上部タブを最小構成＋入口ハブ新設／案B: トップ画面を3グループへ並べ替え／案C: 入口ハブ追加＋欠けた5ページをタブ追加）と見取り図をまとめた。画面ファイル自体は未変更。",
+          "taskTags": [
+            "B1"
+          ],
+          "commits": [],
+          "links": [
+            {
+              "label": "2027年の計画",
+              "href": "../plan-2027.html"
+            },
+            {
+              "label": "令和8年度の結果",
+              "href": "../exam-result-2026.html"
+            },
+            {
+              "label": "1問ずつの分析",
+              "href": "../exam-analysis-2026/"
+            }
+          ],
+          "proposals": [
+            "PROPOSAL_entry_reorg.md"
+          ]
+        }
+      ],
+      "verified": [
+        "提案書の選択肢が build_idle_work_report.py で正しく読み込まれること、全テスト成功・/health 正常。"
+      ],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "A4 T4（ページをまたいだ矛盾の点検：まず全教材の数字台帳 docs/CLOUD_AUDIT_NUMBERS.md 作成）→ B3（server.py の改善案）。利用者が B1 の案を選んだら実装する。"
+    },
     {
       "id": "s:5f56ceddb6",
       "date": "2026-12-11",
@@ -2210,8 +2317,10 @@
       "group": "B",
       "code": "B1",
       "name": "入口の整理",
-      "status": "未着手",
-      "badges": [],
+      "status": "案作成済",
+      "badges": [
+        "案作成済 2026-12-11：PROPOSAL_entry_reorg.md"
+      ],
       "active": null
     },
     {
@@ -2268,6 +2377,52 @@
         }
       ],
       "sourcePath": "docs/ai-idle-work/PROPOSAL_backup_cleanup.md"
+    },
+    "PROPOSAL_entry_reorg.md": {
+      "file": "PROPOSAL_entry_reorg.md",
+      "title": "提案 B1：入口の整理（メイン画面33タブ＋入口のない5ページの整理案）",
+      "summary": "メイン画面（static/index.html）に 33個のタブ が1列に並び、毎日使う学習画面と保守・監査タブが混在しているうえ、令和8年度〜9年度にかけて増えた 現役5ページ にメイン画面からの直接の入口が無い。",
+      "options": [
+        {
+          "heading": "案A（おすすめ）：上部タブを「毎日使う最小構成」へ絞り、入口ハブ（static/hub.html）へ全ページを集約する",
+          "bullets": [
+            "概要：index.html 上部の横並びタブを「普段使う6タブ ＋ 全ページ入口ハブ」の7つに絞り、新設する入口ハブ（またはトップ案内ページ）に全ページを「目的・使う時期」の5区分で並べる。",
+            "見取り図（index.html 上部）：",
+            "[○×学習] [演習D案 ▼] [科目別マップ] [1問ずつの分析] [2027年の計画] [自律作業のまとめ] [すべてのページ（入口ハブ）]",
+            "入口ハブ（5区分）の構成：",
+            "① 毎日の学習：#study（○×学習）・study-guide.html（今日の学習の使い方）・演習D案6科目・card-video/・memorize-map/",
+            "② 振り返りと計画（R8→R9）：exam-analysis-2026/・exam-result-2026.html・level-2026.html・plan-2027.html・score-plan-2027.html・schedule-2027.html",
+            "③ 理解と暗記：gyosei-map/ ほか6科目マップ・simple-rules/・legal-doctrines/・case-phrases/・numbers/・written-patterns/・reading-schema/・technique/・tools/",
+            "④ 本番形式・傾向：mock-exam/・exam-practice/・question-slots/・#diagrams・#written",
+            "⑤ 保守・監査・旧記録：#quiz（過去問原文）・#cards（解説カード）・#claude（監査）・#similarity・#about・architecture.html・docs/・ai-idle-work/・旧R8記録",
+            "利点：トップの視認性が一気にすっきりし、新増設の5ページも1クリックで迷わず開ける。スマホでも横長タブバーの押しづらさが消える。",
+            "注意点：常用しない保守系タブ（過去問原文・解説カードなど）を開くときに1クリック多くなる（ただし #quiz 等URL直打ちは従来どおり可）。"
+          ]
+        },
+        {
+          "heading": "案B：index.html のタブバーを用途・時期別の「3グループ見出し付きタブ欄」に並べ替え、欠けている5ページも足す",
+          "bullets": [
+            "概要：別ページは作らず、index.html 上部のタブ領域を「① 毎日解く」「② 理解・暗記・演習」「③ 計画・分析・保守」の3段（または切替スイッチ付きグループ）に分けて全ページを並べる。",
+            "見取り図（index.html 上部）：",
+            "毎日：[○×学習] [演習D案6科目] [科目別マップ] [1問ずつの分析] [2027年の計画]",
+            "理解・直前：[暗記と思考] [法律家の常識] [法理] [判例] [数字] [記述の型] [読解] [テクニック] [暗記クイズ] [練習] [通し演習] [出題傾向] [動画]",
+            "分析・管理：[R8結果] [知識レベル] [得点設計] [予定] [過去問原文] [解説カード] [図] [記述] [監査] [類似] [構成図] [自律作業] [他]",
+            "利点：トップページだけで全画面へ直接飛べる。1クリック増えない。",
+            "注意点：タブ総数は約38個に増えるため、画面上部が広くなり、スマホではタブ欄だけで1画面近く埋まる。"
+          ]
+        },
+        {
+          "heading": "案C：入口ハブ（static/hub.html）だけ新設し、既存の33タブには「ハブ」と欠けた5ページを足すだけにする",
+          "bullets": [
+            "概要：既存のタブ配列を大きく変えず、先頭付近に すべてのページ（入口ハブ） ボタンを置き、不足していた5ページ（exam-analysis-2026/ 等）のタブだけを補う。",
+            "見取り図（index.html 上部）：",
+            "[○×学習] [入口ハブ（全体一覧）] [1問ずつの分析] [2027年の計画] ...（既存のタブが続く）",
+            "利点：これまでの操作感と見た目がほぼ変わらず、実装コストも最小。",
+            "注意点：33タブが約38タブに増えるため、「タブが多すぎる」点自体は解消しない。"
+          ]
+        }
+      ],
+      "sourcePath": "docs/ai-idle-work/PROPOSAL_entry_reorg.md"
     }
   }
 }
