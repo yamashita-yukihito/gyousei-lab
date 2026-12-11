@@ -760,6 +760,10 @@
   "goukakudojyo:1604:choice:3": "正当防衛が成立する",
   "goukakudojyo_archive:344:choice:3": "嫡出否認の訴えによらなければならない",
   "goukakudojyo_archive:643:choice:1": "終了した後であっても、Aは本件贈与を解除することができる",
-  "goukakudojyo_archive:643:choice:2": "作成日付、目的物、移転登記手続の期日および当事者の署名押印がされていなければならない"
+  "goukakudojyo_archive:643:choice:2": "作成日付、目的物、移転登記手続の期日および当事者の署名押印がされていなければならない",
+  "goukakudojyo_archive:644:choice:1": "Aに責任能力があることが必要である",
+  "goukakudojyo_archive:644:choice:2": "Aに事理弁識能力があることは必要でなく",
+  "goukakudojyo_archive:644:choice:3": "Bの過失を斟酌することはできない",
+  "goukakudojyo_archive:644:choice:4": "Aの疾患を斟酌することはできない"
  }
 }

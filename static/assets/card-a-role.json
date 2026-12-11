@@ -104,6 +104,7 @@
   "min-obligation-creditor-subrogation-specific-001": "rule",
   "min-general-apparent-agency-beyond-authority-001": "rule",
   "min-obligation-fraudulent-act-specific-claim-001": "rule",
-  "min-general-prescription-ownership-intent-001": "rule"
+  "min-general-prescription-ownership-intent-001": "rule",
+  "min-tort-comparative-negligence-001": "rule"
  }
 }
