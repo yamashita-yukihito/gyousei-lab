@@ -592,6 +592,7 @@
   "min-obligation-joint-notice-001",
   "min-contract-lessor-transfer-deposit-001",
   "min-contract-loan-for-use-rescission-001",
+  "min-contract-sale-earnest-money-001",
   "min-contract-sublease-mutual-termination-001",
   "min-contract-work-remuneration-timing-001",
   "min-general-mistake-gross-negligence-001",
@@ -737,6 +738,7 @@
  "45": [
   "min-obligation-assignment-restriction-001",
   "min-contract-nonconformity-remedy-001",
+  "min-contract-sale-earnest-money-001",
   "min-general-apparent-agency-beyond-authority-001",
   "min-general-capacity-demand-001",
   "min-general-third-party-fraud-duress-001",

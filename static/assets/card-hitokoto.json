@@ -373,6 +373,7 @@
   "min-obligation-fraudulent-act-revocation-effect-001": "取り戻したお金は、本人に戻さず**自分が受け取れる**。",
   "min-obligation-fraudulent-act-specific-claim-001": "登記で負けても、売主が**無資力**なら取り消せる。家は売主に戻るだけ。",
   "min-general-prescription-ownership-intent-001": "借りて始めた（権原）か、持ち主らしくない（事情）か。**どちらか1つ**で足りる。",
-  "min-obligation-monetary-debt-special-rules-001": "災害で振り込めなくても、**遅延損害金**は払う。お金に言い訳なし。"
+  "min-obligation-monetary-debt-special-rules-001": "災害で振り込めなくても、**遅延損害金**は払う。お金に言い訳なし。",
+  "min-contract-sale-earnest-money-001": "自分が準備を始めても、相手がまだなら**手付で解除できる**。"
  }
 }

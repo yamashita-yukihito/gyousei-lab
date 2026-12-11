@@ -121,6 +121,15 @@
       ]
     },
     {
+      "id": "min-04b",
+      "group": "民法",
+      "title": "民法 追加回　債権各論（その2）",
+      "description": "自律作業で足した債権各論のカード（第4回が16枚で埋まったため）。",
+      "cardIds": [
+        "min-contract-sale-earnest-money-001"
+      ]
+    },
+    {
       "id": "min-05",
       "group": "民法",
       "title": "民法 第5回　親族・相続",
