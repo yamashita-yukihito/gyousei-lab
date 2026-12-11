@@ -7,15 +7,13 @@
   ],
   "latestDate": "2026-12-11",
   "summary": {
-    "sessionCount": 16,
-    "changeCount": 54,
-    "highlightCount": 41,
+    "sessionCount": 17,
+    "changeCount": 59,
+    "highlightCount": 46,
     "minorCount": 6,
     "questionCount": 0,
     "resolvedQuestionCount": 5,
-    "activeTasks": [
-      "A4（Gemini 4 Neon・T3 残り4科目）"
-    ]
+    "activeTasks": []
   },
   "openQuestions": [],
   "resolvedQuestions": [
@@ -69,6 +67,98 @@
     }
   ],
   "highlights": [
+    {
+      "id": "c:76797c2966",
+      "date": "2026-12-11",
+      "title": "A4 T3 残り4科目の点検完了（T3 全6科目・56章・448問完了）",
+      "summary": "kenpo-d（80問）・chishiki-d（24問）・shoho-d（16問）・kiso-d（8問）の計128問を科目別の点検役＋理由を伏せた独立検証役＋e-Gov（asof…",
+      "links": [
+        {
+          "label": "憲法演習D",
+          "href": "../kenpo-d/"
+        }
+      ],
+      "details": [
+        {
+          "date": "2026-12-11",
+          "actor": "Gemini 4 Neon・Antigravity",
+          "title": "A4 T3 残り4科目の点検完了（T3 全6科目・56章・448問完了）（コミット 668b04c）",
+          "body": "kenpo-d（80問）・chishiki-d（24問）・shoho-d（16問）・kiso-d（8問）の計128問を科目別の点検役＋理由を伏せた独立検証役＋e-Gov（asof=2026-04-01）で点検し、両者一致した32件と T2-6 修正済カードとの表現統一2件（gs-002・表）の計34か所を Python 正本と JSON の両方で修正した。",
+          "commits": [
+            "668b04c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c:dac7d09207",
+      "date": "2026-12-11",
+      "title": "kenpo-d（19か所）",
+      "summary": "未使用ノード非表示（org/gian/suneo/member/emperor）、既定ラベル上書き（条例/裁判長/警察・検察/最高裁判所/耕作者等）、逆向き矢印（cb-008）…",
+      "links": [
+        {
+          "label": "憲法演習D",
+          "href": "../kenpo-d/"
+        }
+      ],
+      "details": [
+        {
+          "date": "2026-12-11",
+          "actor": "Gemini 4 Neon・Antigravity",
+          "title": "kenpo-d（19か所）",
+          "body": "未使用ノード非表示（org/gian/suneo/member/emperor）、既定ラベル上書き（条例/裁判長/警察・検察/最高裁判所/耕作者等）、逆向き矢印（cb-008）、決算経由矢印（fn-003）、君が代起立斉唱の間接的制約補足（rel-001）、衆議院先議権の限定明記（dt-002）、cardId 論点整合（ae-006 解除・ae-004 付与）。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:36579614c9",
+      "date": "2026-12-11",
+      "title": "chishiki-d（7か所）",
+      "summary": "改正前特定行政書士の文言統一（gs-002・表）、14条の2解散処分事由と対象枠修正（gs-007）、漏えい矢印反転（pi-003）、国の行政機関の明確化と文書保有矢印（rc-0…",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-11",
+          "actor": "Gemini 4 Neon・Antigravity",
+          "title": "chishiki-d（7か所）",
+          "body": "改正前特定行政書士の文言統一（gs-002・表）、14条の2解散処分事由と対象枠修正（gs-007）、漏えい矢印反転（pi-003）、国の行政機関の明確化と文書保有矢印（rc-001〜003, 005〜006）。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:ae30db83ae",
+      "date": "2026-12-11",
+      "title": "shoho-d（5か所）・kiso-d（3か所）",
+      "summary": "in-002 の cardId 論点不一致解除、33条10項の総額・市場価格以下要件補記、52条2項の本人免責除外、55条対会社責任限定、guides.py 取締役会設置会社の3…",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-11",
+          "actor": "Gemini 4 Neon・Antigravity",
+          "title": "shoho-d（5か所）・kiso-d（3か所）",
+          "body": "in-002 の cardId 論点不一致解除、33条10項の総額・市場価格以下要件補記、52条2項の本人免責除外、55条対会社責任限定、guides.py 取締役会設置会社の3人以上要件、kiso-d-law-001 公布主体修正・law-009 制定表記・law-005 該当規定ない通則法リンク削除。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:4ff5a5b890",
+      "date": "2026-12-11",
+      "title": "tests/test_drill_d.py に回帰テストを追加し、docs/CLOUD_AUDIT_PROGRESS.md を更新。",
+      "summary": "",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-11",
+          "actor": "Gemini 4 Neon・Antigravity",
+          "title": "tests/test_drill_d.py に回帰テストを追加し、docs/CLOUD_AUDIT_PROGRESS.md を更新。",
+          "body": "",
+          "commits": []
+        }
+      ]
+    },
     {
       "id": "c:25c7c3ed1e",
       "date": "2026-12-11",
@@ -993,6 +1083,82 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:5f56ceddb6",
+      "date": "2026-12-11",
+      "actor": "Gemini 4 Neon・Antigravity",
+      "title": "A4 T3 残り4科目（128問）完了で T3 全448問達成",
+      "startState": "clean（コミット cd577a8、その後コミット 668b04c で本体を修正・push 済み）。",
+      "changes": [
+        {
+          "id": "c:76797c2966",
+          "title": "A4 T3 残り4科目の点検完了（T3 全6科目・56章・448問完了）（コミット 668b04c）",
+          "body": "kenpo-d（80問）・chishiki-d（24問）・shoho-d（16問）・kiso-d（8問）の計128問を科目別の点検役＋理由を伏せた独立検証役＋e-Gov（asof=2026-04-01）で点検し、両者一致した32件と T2-6 修正済カードとの表現統一2件（gs-002・表）の計34か所を Python 正本と JSON の両方で修正した。",
+          "taskTags": [
+            "A4"
+          ],
+          "commits": [
+            "668b04c"
+          ],
+          "links": [
+            {
+              "label": "憲法演習D",
+              "href": "../kenpo-d/"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:dac7d09207",
+          "title": "kenpo-d（19か所）",
+          "body": "未使用ノード非表示（org/gian/suneo/member/emperor）、既定ラベル上書き（条例/裁判長/警察・検察/最高裁判所/耕作者等）、逆向き矢印（cb-008）、決算経由矢印（fn-003）、君が代起立斉唱の間接的制約補足（rel-001）、衆議院先議権の限定明記（dt-002）、cardId 論点整合（ae-006 解除・ae-004 付与）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "憲法演習D",
+              "href": "../kenpo-d/"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:36579614c9",
+          "title": "chishiki-d（7か所）",
+          "body": "改正前特定行政書士の文言統一（gs-002・表）、14条の2解散処分事由と対象枠修正（gs-007）、漏えい矢印反転（pi-003）、国の行政機関の明確化と文書保有矢印（rc-001〜003, 005〜006）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:ae30db83ae",
+          "title": "shoho-d（5か所）・kiso-d（3か所）",
+          "body": "in-002 の cardId 論点不一致解除、33条10項の総額・市場価格以下要件補記、52条2項の本人免責除外、55条対会社責任限定、guides.py 取締役会設置会社の3人以上要件、kiso-d-law-001 公布主体修正・law-009 制定表記・law-005 該当規定ない通則法リンク削除。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:4ff5a5b890",
+          "title": "tests/test_drill_d.py に回帰テストを追加し、docs/CLOUD_AUDIT_PROGRESS.md を更新。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "verified": [
+        "全テスト377件成功、check_card_sync.py --strict エラー0・警告0、図を変更した13章・208 SVG すべて headless Chrome＋overlap.py で重なり0件、/health 正常。"
+      ],
+      "notFound": [
+        "残り4科目・全128問で○×の誤り・回答前図ネタバレは0件。憲法・基礎知識・基礎法学の cardId に大きな齟齬はなかった（kenpo-d-ae-006 のみ調整）。kenpo-d 第6章（社会権・選挙権）は指摘0件。"
+      ],
+      "notes": [],
+      "nextFrom": "B1（入口の整理の提案書作成）→ A4 T4（ページをまたいだ矛盾の点検）。"
+    },
     {
       "id": "s:b16e8055ba",
       "date": "2026-12-11",
@@ -1986,13 +2152,11 @@
       "group": "A",
       "code": "A4",
       "name": "教材の点検の続き（法令で確かめて誤りを潰す）",
-      "status": "作業中",
+      "status": "一部済",
       "badges": [
-        "一部済 2026-12-11：T3 gyosei-d（120問）・minpo-d（200問）",
-        "T2（学習カード全366枚の点検）済 2026-12-11：T2-5〜T2-7 で計46か所を直した（○×の反転0件）。記録は docs/CLOUD_AUDIT_PROGRESS.md",
-        "T3 残り4科目（kenpo-d・chishiki-d・shoho-d・kiso-d 計128問）を作業中 Gemini 4 Neon 2026-12-11 16:05"
+        "一部済 2026-12-11：T2（学習カード全366枚の点検）済（T2-5〜T2-7 で計46か所、○×反転0）／T3（演習D案全6科目・56章・448問の点検）済（gyosei-d 20件・minpo-d 40件・kenpo〜kiso 34件の計94か所、○×反転0）。記録は docs/CLOUD_AUDIT_PROGRESS.md"
       ],
-      "active": "T3 残り4科目（kenpo-d・chishiki-d・shoho-d・kiso-d 計128問）を作業中 Gemini 4 Neon 2026-12-11 16:05"
+      "active": null
     },
     {
       "group": "A",
