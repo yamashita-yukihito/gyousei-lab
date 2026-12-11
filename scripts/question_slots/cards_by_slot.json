@@ -623,7 +623,8 @@
   "min-property-stolen-goods-recovery-001",
   "min-tort-comparative-negligence-001",
   "min-tort-self-defense-necessity-001",
-  "min-tort-structure-owner-001"
+  "min-tort-structure-owner-001",
+  "min-tort-supervisor-liability-001"
  ],
  "35": [
   "min-family-adoption-types-001",
@@ -640,7 +641,8 @@
   "min-inheritance-renunciation-effect-001",
   "min-inheritance-renunciation-registration-001",
   "min-inheritance-will-revocation-001",
-  "min-property-co-ownership-claims-001"
+  "min-property-co-ownership-claims-001",
+  "min-tort-supervisor-liability-001"
  ],
  "36": [
   "com-act-agency-nondisclosure-001",
