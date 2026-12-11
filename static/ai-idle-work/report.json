@@ -5,11 +5,11 @@
     "docs/ai-idle-work/TASKS.md",
     "docs/ai-idle-work/digest.json"
   ],
-  "latestDate": "2026-12-11",
+  "latestDate": "2026-12-12",
   "summary": {
-    "sessionCount": 18,
-    "changeCount": 60,
-    "highlightCount": 47,
+    "sessionCount": 19,
+    "changeCount": 70,
+    "highlightCount": 57,
     "minorCount": 6,
     "questionCount": 1,
     "resolvedQuestionCount": 5,
@@ -88,6 +88,166 @@
     }
   ],
   "highlights": [
+    {
+      "id": "c:7e7b63ee05",
+      "date": "2026-12-12",
+      "title": "候補の択一を読み直すと、形式的当事者訴訟は6問だった。",
+      "summary": "",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "候補の択一を読み直すと、形式的当事者訴訟は6問だった。",
+          "body": "",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:72301ab632",
+      "date": "2026-12-12",
+      "title": "平成19年問19ア（○）、平成21年問18肢1（○・4条前段の定義）、平成23年問16（収用裁決への不服の争い方）、平成24年問44（記述）。",
+      "summary": "",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "平成19年問19ア（○）、平成21年問18肢1（○・4条前段の定義）、平成23年問16（収用裁決への不服の争い方）、平成24年問44（記述）。",
+          "body": "",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:3bcda08d56",
+      "date": "2026-12-12",
+      "title": "平成28年問21肢4（×）。",
+      "summary": "候補一覧には無かった。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "平成28年問21肢4（×）。",
+          "body": "候補一覧には無かった。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:e3c2557044",
+      "date": "2026-12-12",
+      "title": "令和7年問18肢3（×・14条1項は準用されない）。",
+      "summary": "出訴期間をカードで教えるので数えた。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "令和7年問18肢3（×・14条1項は準用されない）。",
+          "body": "出訴期間をカードで教えるので数えた。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:fd3b091317",
+      "date": "2026-12-12",
+      "title": "カード gyo-litigation-formal-party-action-001 を足した（369枚目）。",
+      "summary": "",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "カード gyo-litigation-formal-party-action-001 を足した（369枚目）。",
+          "body": "",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:a4fc276830",
+      "date": "2026-12-12",
+      "title": "Aは平成28年問21肢4の原文（×）。",
+      "summary": "頻度は6問で頻出。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "Aは平成28年問21肢4の原文（×）。",
+          "body": "頻度は6問で頻出。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:a05c33a809",
+      "date": "2026-12-12",
+      "title": "頻出なので、行政法マップの「形式的当事者訴訟 [重点]」に結び（それまでカードが無かった）、暗記と思考の仕分けに★の行を足した。",
+      "summary": "",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "頻出なので、行政法マップの「形式的当事者訴訟 [重点]」に結び（それまでカードが無かった）、暗記と思考の仕分けに★の行を足した。",
+          "body": "",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:2eff6aba95",
+      "date": "2026-12-12",
+      "title": "条文（行訴法4条・11条・39〜41条、土地収用法133条）は e-Gov（2026-04-01）で確かめた。",
+      "summary": "",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "条文（行訴法4条・11条・39〜41条、土地収用法133条）は e-Gov（2026-04-01）で確かめた。",
+          "body": "",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:73f29b169a",
+      "date": "2026-12-12",
+      "title": "⑤に8肢を載せた。",
+      "summary": "旧10年の3問は記録から作った。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "⑤に8肢を載せた。",
+          "body": "旧10年の3問は記録から作った。×の4肢に誤っている箇所の印を付けた（令和7年問18肢3は既にあったので上書きしていない）。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:397acc753b",
+      "date": "2026-12-12",
+      "title": "小さな残り",
+      "summary": "既存の実質的当事者訴訟のカードは、平成23年問16（丸ごと収用裁決の問題）も数えている。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "小さな残り",
+          "body": "既存の実質的当事者訴訟のカードは、平成23年問16（丸ごと収用裁決の問題）も数えている。外しても最頻出のままなので触っていない。",
+          "commits": []
+        }
+      ]
+    },
     {
       "id": "c:fa8ba141fc",
       "date": "2026-12-11",
@@ -1149,6 +1309,113 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:aeaa4841d5",
+      "date": "2026-12-12",
+      "actor": "Opus 5.5・Claude Code",
+      "title": "12回目：A9(2b) 形式的当事者訴訟のカード",
+      "startState": "clean（44dc306。Gemini の T3 完了と B1 の提案書のあと）。00:36 開始（前の回と同じ5時間枠の続き）。エージェントは使っていない。",
+      "changes": [
+        {
+          "id": "c:7e7b63ee05",
+          "title": "候補の択一を読み直すと、形式的当事者訴訟は6問だった。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:72301ab632",
+          "title": "平成19年問19ア（○）、平成21年問18肢1（○・4条前段の定義）、平成23年問16（収用裁決への不服の争い方）、平成24年問44（記述）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:3bcda08d56",
+          "title": "平成28年問21肢4（×）。",
+          "body": "候補一覧には無かった。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:e3c2557044",
+          "title": "令和7年問18肢3（×・14条1項は準用されない）。",
+          "body": "出訴期間をカードで教えるので数えた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:fd3b091317",
+          "title": "カード gyo-litigation-formal-party-action-001 を足した（369枚目）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:a4fc276830",
+          "title": "Aは平成28年問21肢4の原文（×）。",
+          "body": "頻度は6問で頻出。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:a05c33a809",
+          "title": "頻出なので、行政法マップの「形式的当事者訴訟 [重点]」に結び（それまでカードが無かった）、暗記と思考の仕分けに★の行を足した。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:2eff6aba95",
+          "title": "条文（行訴法4条・11条・39〜41条、土地収用法133条）は e-Gov（2026-04-01）で確かめた。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:73f29b169a",
+          "title": "⑤に8肢を載せた。",
+          "body": "旧10年の3問は記録から作った。×の4肢に誤っている箇所の印を付けた（令和7年問18肢3は既にあったので上書きしていない）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:397acc753b",
+          "title": "小さな残り",
+          "body": "既存の実質的当事者訴訟のカードは、平成23年問16（丸ごと収用裁決の問題）も数えている。外しても最頻出のままなので触っていない。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "verified": [
+        "全テスト377件が成功した（頻出カードのマップ・仕分けのテストを含む）。check_card_sync.py もエラー・警告0件。",
+        "bundle を作り直して差し替えた（カード369・⑤1,381肢）。authoring のテスト173件も成功した。",
+        "本番の画面を、GET 以外の通信を止めて確かめた（⑤の8肢・×の印・⑥の2件・ひとこと）。"
+      ],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "詐害行為取消権。論点を2つに分ける。 - (1) 取消しで何を請求できるか（平成25年問30肢4・5＋記述 平成26年問45）。この回のうちに進める。 - (2) 特定物の債権者による取消し（平成20年問32肢5・平成28年問32肢4）。平成20年の肢は代物弁済の場面で、今の法律では424条の3の要件が加わるので、⑤に載せず数にだけ入れる。"
+    },
     {
       "id": "s:83e48746b5",
       "date": "2026-12-11",
