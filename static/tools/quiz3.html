@@ -245,6 +245,6 @@ function getWeightedRandomQuestion() {
             fetch("details/quiz99-news.json?v=20261108-1").then((res) => res.json()).then((data) => { Object.assign(NEWS, data || {}); }).catch(() => {}),
         ]).then(() => showQuestion(questionFromUrl()));
     </script>
-  <script src="../assets/plain-words.js?v=20261212-5"></script>
+  <script src="../assets/plain-words.js?v=20261212-6"></script>
 </body>
 </html>
