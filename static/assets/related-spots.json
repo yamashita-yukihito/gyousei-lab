@@ -758,6 +758,8 @@
   "goukakudojyo_archive:282:choice:2": "手付倍返しによる解除を主張することはできない",
   "goukakudojyo:1604:choice:4": "緊急避難が成立する",
   "goukakudojyo:1604:choice:3": "正当防衛が成立する",
-  "goukakudojyo_archive:344:choice:3": "嫡出否認の訴えによらなければならない"
+  "goukakudojyo_archive:344:choice:3": "嫡出否認の訴えによらなければならない",
+  "goukakudojyo_archive:643:choice:1": "終了した後であっても、Aは本件贈与を解除することができる",
+  "goukakudojyo_archive:643:choice:2": "作成日付、目的物、移転登記手続の期日および当事者の署名押印がされていなければならない"
  }
 }
