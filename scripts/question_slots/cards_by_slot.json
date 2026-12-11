@@ -517,6 +517,7 @@
   "min-property-good-faith-acquisition-001",
   "min-family-conflict-of-interest-001",
   "min-general-agency-defect-001",
+  "min-general-apparent-agency-beyond-authority-001",
   "min-general-disappearance-declaration-001",
   "min-general-third-party-fraud-duress-001",
   "min-general-unauthorized-agency-demand-001",
@@ -729,6 +730,7 @@
  "45": [
   "min-obligation-assignment-restriction-001",
   "min-contract-nonconformity-remedy-001",
+  "min-general-apparent-agency-beyond-authority-001",
   "min-general-capacity-demand-001",
   "min-general-third-party-fraud-duress-001",
   "min-general-unauthorized-agency-succession-001",
