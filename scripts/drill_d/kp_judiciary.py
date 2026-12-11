@@ -203,5 +203,5 @@ CHAPTER["questions"] = [
        "章の比較表で、司法のルールを確かめる。"),
       [E("憲法77条")],
       ["令和7年問7肢4", "平成26年問7肢4"],
-      hidden=["party", "group", "public"], labels={"judge": "下級裁判所"}),
+      hidden=["party", "group", "public"], labels={"court": "最高裁判所", "judge": "下級裁判所"}),
 ]

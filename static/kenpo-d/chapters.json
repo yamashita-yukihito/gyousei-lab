@@ -154,7 +154,8 @@
      "answer": true,
      "diagram": {
       "hiddenNodes": [
-       "nobita"
+       "nobita",
+       "org"
       ],
       "nodeLabels": {},
       "edges": [
@@ -1183,7 +1184,8 @@
      "diagram": {
       "hiddenNodes": [],
       "nodeLabels": {
-       "gian": "都（定数を条例で定める）"
+       "gian": "都（定数を条例で定める）",
+       "law": "問題の条例の規定"
       },
       "edges": [
        {
@@ -1348,10 +1350,12 @@
      "answer": false,
      "diagram": {
       "hiddenNodes": [
+       "gian",
        "suneo",
        "money"
       ],
       "nodeLabels": {
+       "nobita": "謝罪広告を命じられた人",
        "dekisugi": "裁判所（謝罪広告を命じた）"
       },
       "edges": [
@@ -1379,7 +1383,7 @@
       "protectWho": "名誉を傷つけられた被害者",
       "why": "謝罪広告は、内心からの謝罪を求めるものではなく、名誉を回復するための方法です。屈辱的・苦役的な内容でなければ、思想・良心の自由（19条）を侵すとはいえません。",
       "ifOpposite": "名誉を回復する手段が一つ失われ、被害者の救済が弱まります。",
-      "legalSense": "君が代のピアノ伴奏や起立斉唱を命じる職務命令も、思想・良心の自由を直ちに制約するものではないとして合憲とされている。",
+      "legalSense": "君が代のピアノ伴奏命令（最判平成19年2月27日）や起立斉唱命令（最判平成23年5月30日）も合憲とされている（起立斉唱命令は思想・良心の自由への間接的な制約になる面を認めつつ、必要性・合理性があるとした）。",
       "minimum": "陳謝の程度の謝罪広告の強制＝合憲",
       "next": "19条が守る「思想・良心」は、体系だった世界観に限られるか。"
      },
@@ -1411,7 +1415,9 @@
        "suneo",
        "money"
       ],
-      "nodeLabels": {},
+      "nodeLabels": {
+       "nobita": "個人的な人生観を持つ市民"
+      },
       "edges": [
        {
         "from": "gian",
@@ -2094,7 +2100,9 @@
      "statement": "表現行為の事前差止めは原則として許されないが、表現内容が真実でないか、専ら公益を図る目的でないことが明白で、被害者が重大で著しく回復困難な損害を被るおそれがあるときは、例外的に許される。",
      "answer": true,
      "diagram": {
-      "hiddenNodes": [],
+      "hiddenNodes": [
+       "gian"
+      ],
       "nodeLabels": {},
       "edges": [
        {
@@ -2226,16 +2234,15 @@
      "diagram": {
       "hiddenNodes": [
        "suneo",
-       "gian",
        "work"
       ],
       "nodeLabels": {
        "nobita": "一般の傍聴人",
-       "dekisugi": "裁判長"
+       "gian": "裁判長"
       },
       "edges": [
        {
-        "from": "dekisugi",
+        "from": "gian",
         "to": "nobita",
         "label": "一般傍聴人のメモを禁止",
         "style": "bold"
@@ -2245,7 +2252,7 @@
      "answerEdges": [
       {
        "from": "dekisugi",
-       "to": "nobita",
+       "to": "gian",
        "label": "合理性を欠くとはいえない（ただしメモは尊重に値する）",
        "style": "answer-no"
       }
@@ -2293,7 +2300,9 @@
        "suneo",
        "work"
       ],
-      "nodeLabels": {},
+      "nodeLabels": {
+       "nobita": "選挙運動をする人"
+      },
       "edges": [
        {
         "from": "gian",
@@ -2781,7 +2790,9 @@
      "statement": "憲法22条1項が保障するのは職業選択の自由だけで、選んだ職業をどう営むかという職業活動の自由は、22条1項の保障には含まれない。",
      "answer": false,
      "diagram": {
-      "hiddenNodes": [],
+      "hiddenNodes": [
+       "suneo"
+      ],
       "nodeLabels": {},
       "edges": [
        {
@@ -2824,6 +2835,7 @@
        "url": "https://laws.e-gov.go.jp/law/321CONSTITUTION?occasion_date=20260401"
       }
      ],
+     "cardId": "con-econ-occupation-001",
      "examRefs": [
       "令和4年問4肢1",
       "平成26年問4肢2"
@@ -2842,7 +2854,9 @@
      "statement": "この規制は、中小企業の保護という社会経済政策のための積極的な規制なので、立法府の判断が裁量を逸脱し、著しく不合理であることが明白な場合に限って違憲となり、本件規制は合憲である。",
      "answer": true,
      "diagram": {
-      "hiddenNodes": [],
+      "hiddenNodes": [
+       "suneo"
+      ],
       "nodeLabels": {},
       "edges": [
        {
@@ -2904,7 +2918,9 @@
      "statement": "インターネット専業の事業者にとっては職業選択の自由そのものの制限を意味するので、許可制と同様に、規制の必要性・合理性を厳格に審査しなければならない。",
      "answer": false,
      "diagram": {
-      "hiddenNodes": [],
+      "hiddenNodes": [
+       "suneo"
+      ],
       "nodeLabels": {},
       "edges": [
        {
@@ -2947,7 +2963,6 @@
        "url": "https://laws.e-gov.go.jp/law/321CONSTITUTION?occasion_date=20260401"
       }
      ],
-     "cardId": "con-econ-occupation-001",
      "examRefs": [
       "令和4年問4肢3"
      ]
@@ -2966,8 +2981,12 @@
      "statement": "ため池の破損や決壊の原因になる堤の使用行為は、憲法でも民法でも適法な財産権の行使として保障されていないので、条例で禁止・処罰しても憲法や法律に反しない。",
      "answer": true,
      "diagram": {
-      "hiddenNodes": [],
-      "nodeLabels": {},
+      "hiddenNodes": [
+       "suneo"
+      ],
+      "nodeLabels": {
+       "nobita": "堤で耕作する人"
+      },
       "edges": [
        {
         "from": "gian",
@@ -3030,8 +3049,12 @@
      "statement": "憲法29条2項は、財産権の内容を条例で定めることを禁じているが、財産権の行使を条例で規制することは許される。",
      "answer": false,
      "diagram": {
-      "hiddenNodes": [],
-      "nodeLabels": {},
+      "hiddenNodes": [
+       "suneo"
+      ],
+      "nodeLabels": {
+       "nobita": "財産権を持つ人"
+      },
       "edges": [
        {
         "from": "gian",
@@ -3825,7 +3848,8 @@
      "diagram": {
       "hiddenNodes": [
        "cabinet",
-       "court"
+       "court",
+       "member"
       ],
       "nodeLabels": {},
       "edges": [
@@ -3846,7 +3870,7 @@
      "answerEdges": [
       {
        "from": "lower",
-       "to": "member",
+       "to": "upper",
        "label": "出席議員の3分の2以上で再可決→法律",
        "style": "answer-yes"
       }
@@ -3923,7 +3947,7 @@
       "protectWho": "国の財政を止めない必要",
       "why": "予算が成立しないと国の仕事が止まってしまうので、法律案より衆議院の優越を強くし、再可決なしで決着させます。",
       "ifOpposite": "参議院が反対すれば、国の予算がいつまでも決まらなくなります。",
-      "legalSense": "予算は衆議院に先議権がある（60条1項）。条約の承認（61条）・首相の指名（67条2項、10日）も同じ形。両院協議会は必ず開く。",
+      "legalSense": "両院協議会で不一致なら衆議院の議決が国会の議決になる形は、条約の承認（61条・30日）や首相の指名（67条2項・10日）も同じで、両院協議会は必ず開く。なお、衆議院の先議権があるのは予算だけ（60条1項。条約・首相指名にはない）。",
       "minimum": "予算＝両院協議会で不一致なら衆議院の議決が国会の議決（再可決不要）",
       "next": "議員は、国会の会期中ならどんな場合でも逮捕されないか。"
      },
@@ -3956,7 +3980,9 @@
        "cabinet",
        "upper"
       ],
-      "nodeLabels": {},
+      "nodeLabels": {
+       "court": "警察・捜査機関"
+      },
       "edges": [
        {
         "from": "member",
@@ -3965,9 +3991,9 @@
         "style": "solid"
        },
        {
-        "from": "member",
-        "to": "court",
-        "label": "院外で現行犯",
+        "from": "court",
+        "to": "member",
+        "label": "院外の現行犯を発見",
         "style": "bold"
        }
       ]
@@ -4563,7 +4589,9 @@
        "diet",
        "emperor"
       ],
-      "nodeLabels": {},
+      "nodeLabels": {
+       "court": "検察"
+      },
       "edges": [
        {
         "from": "court",
@@ -4875,8 +4903,8 @@
         "style": "bold"
        },
        {
-        "from": "court",
-        "to": "diet",
+        "from": "diet",
+        "to": "court",
         "label": "解散の有効性を争う訴え",
         "style": "dashed"
        }
@@ -5495,6 +5523,7 @@
        "public"
       ],
       "nodeLabels": {
+       "court": "最高裁判所",
        "judge": "下級裁判所"
       },
       "edges": [
@@ -5796,8 +5825,14 @@
      "answerEdges": [
       {
        "from": "audit",
+       "to": "cabinet",
+       "label": "毎年すべてを検査して報告",
+       "style": "answer-no"
+      },
+      {
+       "from": "cabinet",
        "to": "diet",
-       "label": "会計検査院の検査→内閣が報告とともに国会に提出",
+       "label": "次年度に検査報告とともに国会へ提出",
        "style": "answer-no"
       }
      ],
@@ -6034,7 +6069,8 @@
      "diagram": {
       "hiddenNodes": [
        "cabinet",
-       "audit"
+       "audit",
+       "emperor"
       ],
       "nodeLabels": {},
       "edges": [
@@ -6055,7 +6091,7 @@
      "answerEdges": [
       {
        "from": "people",
-       "to": "emperor",
+       "to": "diet",
        "label": "根本原理は改正できない（通説）",
        "style": "answer-yes"
       }

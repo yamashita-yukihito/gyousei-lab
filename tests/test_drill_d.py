@@ -265,6 +265,37 @@ class OtherDrillLegalBoundaryTest(unittest.TestCase):
             if chapter["id"] in {"diet", "cabinet", "judiciary", "finance-amendment"}:
                 self.assertEqual([], chapter["castIds"], chapter["id"])
 
+        # T3-other（kenpo/chishiki/shoho/kiso）で修正した箇所が戻らないこと
+        kenpo_qs = questions(load("kenpo-d"))
+        self.assertIn("org", kenpo_qs["kenpo-d-hr-001"]["diagram"]["hiddenNodes"])
+        self.assertIn("law", kenpo_qs["kenpo-d-eq-008"]["diagram"]["nodeLabels"])
+        self.assertIn("gian", kenpo_qs["kenpo-d-rel-001"]["diagram"]["hiddenNodes"])
+        self.assertIn("nobita", kenpo_qs["kenpo-d-rel-001"]["diagram"]["nodeLabels"])
+        self.assertIn("間接的な制約", kenpo_qs["kenpo-d-rel-001"]["explanation"]["legalSense"])
+        self.assertIn("gian", kenpo_qs["kenpo-d-ex-003"]["diagram"]["hiddenNodes"])
+        self.assertEqual("con-econ-occupation-001", kenpo_qs["kenpo-d-ae-004"].get("cardId"))
+        self.assertIsNone(kenpo_qs["kenpo-d-ae-006"].get("cardId"))
+        self.assertIn("member", kenpo_qs["kenpo-d-dt-001"]["diagram"]["hiddenNodes"])
+        self.assertIn("court", kenpo_qs["kenpo-d-dt-003"]["diagram"]["nodeLabels"])
+        self.assertIn("court", kenpo_qs["kenpo-d-cb-003"]["diagram"]["nodeLabels"])
+        self.assertIn("emperor", kenpo_qs["kenpo-d-fn-007"]["diagram"]["hiddenNodes"])
+
+        chishiki_qs = questions(load("chishiki-d"))
+        self.assertIn("行政書士が作成した書類", chishiki_qs["chishiki-d-gs-002"]["explanation"]["summary"])
+        self.assertNotIn("自ら作成した書類", chishiki_qs["chishiki-d-gs-002"]["explanation"]["summary"])
+        self.assertIn("行政書士法", chishiki_qs["chishiki-d-gs-007"]["statement"])
+        self.assertIn("gian", chishiki_qs["chishiki-d-rc-001"]["diagram"]["nodeLabels"])
+
+        shoho_data = load("shoho-d")
+        shoho_qs = questions(shoho_data)
+        self.assertIsNone(shoho_qs["shoho-d-in-002"].get("cardId"))
+        organs_ch = next(c for c in shoho_data["chapters"] if c["id"] == "organs")
+        self.assertTrue(any("3人以上" in item for item in organs_ch["guide"]["items"]))
+
+        kiso_qs = questions(load("kiso-d"))
+        self.assertNotIn("国会は新しい法律を作り、公布しました", kiso_qs["kiso-d-law-001"]["currentScenario"])
+        self.assertEqual([], kiso_qs["kiso-d-law-005"]["legalBasis"])
+
 
 if __name__ == "__main__":
     unittest.main()
