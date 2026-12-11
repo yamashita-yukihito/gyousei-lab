@@ -755,6 +755,8 @@
   "goukakudojyo:1598:choice:2": "他主占有権原に基づくものであることを証明しない限り",
   "goukakudojyo_archive:278:choice:1": "他主占有事情の立証では足りず",
   "goukakudojyo:1541:choice:イ": "弁護士費用その他取立てに要した費用等を債務不履行による損害の賠償として請求することができる",
-  "goukakudojyo_archive:282:choice:2": "手付倍返しによる解除を主張することはできない"
+  "goukakudojyo_archive:282:choice:2": "手付倍返しによる解除を主張することはできない",
+  "goukakudojyo:1604:choice:4": "緊急避難が成立する",
+  "goukakudojyo:1604:choice:3": "正当防衛が成立する"
  }
 }
