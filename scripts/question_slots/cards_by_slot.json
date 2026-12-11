@@ -574,6 +574,7 @@
   "min-obligation-assumption-cumulative-001",
   "min-obligation-creditor-subrogation-specific-001",
   "min-obligation-guarantee-prescription-001",
+  "min-obligation-monetary-debt-special-rules-001",
   "min-obligation-oral-tender-001",
   "min-obligation-substitute-performance-001",
   "min-property-good-faith-acquisition-001",
@@ -607,6 +608,7 @@
   "min-contract-loan-for-use-rescission-001",
   "min-contract-nonconformity-remedy-001",
   "min-contract-termination-minor-breach-001",
+  "min-obligation-monetary-debt-special-rules-001",
   "min-security-retention-lien-001",
   "min-tort-employer-liability-recourse-001"
  ],
