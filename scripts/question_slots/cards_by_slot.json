@@ -567,6 +567,7 @@
   "min-contract-termination-minor-breach-001",
   "min-obligation-assignment-restriction-001",
   "min-obligation-assumption-cumulative-001",
+  "min-obligation-creditor-subrogation-specific-001",
   "min-obligation-guarantee-prescription-001",
   "min-obligation-oral-tender-001",
   "min-obligation-substitute-performance-001",
@@ -737,6 +738,7 @@
   "min-security-subrogation-attachment-001"
  ],
  "46": [
+  "min-obligation-creditor-subrogation-specific-001",
   "min-contract-negotiorum-gestio-useful-expenses-001",
   "min-contract-nonconformity-remedy-001",
   "min-family-divorce-property-001",

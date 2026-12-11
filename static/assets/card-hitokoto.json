@@ -366,6 +366,7 @@
   "min-property-neighbor-rules-001": "自然の水は受け入れる。**屋根の雨水**は押しつけない。",
   "min-security-subrogation-setoff-001": "登記の後の貸し借りで、**抵当権者の取り分**は消せない。",
   "min-obligation-assumption-cumulative-001": "借りた本人が嫌がっても、**一緒に払う人**は増やせる。",
-  "min-obligation-generic-specification-001": "どの米が自分の物かは、**箱に詰めて**から決まる。"
+  "min-obligation-generic-specification-001": "どの米が自分の物かは、**箱に詰めて**から決まる。",
+  "min-obligation-creditor-subrogation-specific-001": "借りた土地に勝手に塀。大家が動かないなら、大家の「**どけて**」を代わりに言える。"
  }
 }
