@@ -749,6 +749,8 @@
   "goukakudojyo:1231:choice:4": "収用委員会の所属する都道府県を被告として、裁決の取消しの訴えを提起する必要がある",
   "goukakudojyo_archive:266:choice:1": "B市を被告とする形式的当事者訴訟となる",
   "goukakudojyo_archive:266:choice:3": "A県を被告として、損失補償を増額する裁決を求める義務付け訴訟を提起すべきこととなる",
-  "goukakudojyo_archive:266:choice:5": "B市が出訴することは許されない"
+  "goukakudojyo_archive:266:choice:5": "B市が出訴することは許されない",
+  "goukakudojyo_archive:160:choice:5": "直接自己への引渡しを求めることはできない",
+  "goukakudojyo_archive:160:choice:4": "総債権者の総債権額のうち自己が配当により弁済を受けるべき割合額でのみ取り消すことができる"
  }
 }

@@ -369,6 +369,7 @@
   "min-obligation-generic-specification-001": "どの米が自分の物かは、**箱に詰めて**から決まる。",
   "min-obligation-creditor-subrogation-specific-001": "借りた土地に勝手に塀。大家が動かないなら、大家の「**どけて**」を代わりに言える。",
   "min-general-apparent-agency-beyond-authority-001": "「本人です」となりすました代理人。信じて当然なら、**本人が責任**を負う。",
-  "gyo-litigation-formal-party-action-001": "補償金でもめたら、相手は**払う側**。額を決めた県は被告じゃない。"
+  "gyo-litigation-formal-party-action-001": "補償金でもめたら、相手は**払う側**。額を決めた県は被告じゃない。",
+  "min-obligation-fraudulent-act-revocation-effect-001": "取り戻したお金は、本人に戻さず**自分が受け取れる**。"
  }
 }
