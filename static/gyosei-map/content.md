@@ -365,5 +365,5 @@
   - 金銭債権の時効 :: 5年で消滅し、援用は要らず、放棄もできない（236条。国は会計法）。公立病院の診療費は民法 {gyo-local-money-claim-prescription-001}
 - 公の施設 @gyosei-d/local-structure
   - 利用関係 :: 正当な理由なく拒めない。不当な差別的取扱いの禁止 {gyo-local-public-facility-use-001}
-  - 指定管理者 :: 条例で定め、指定には議会の議決が要る。法人その他の団体 {gyo-local-designated-manager-001}
+  - 指定管理者 [重点] :: 条例で定め、指定には議会の議決が要る。期間を定めて指定する。法人その他の団体 {gyo-local-designated-manager-001}
   - 給水契約の拒否 :: 指導要綱に従わないだけでは「正当の理由」にならない（武蔵野マンション） {gyo-local-water-supply-refusal-001}
