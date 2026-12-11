@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-11",
   "summary": {
-    "sessionCount": 9,
-    "changeCount": 26,
-    "highlightCount": 13,
+    "sessionCount": 10,
+    "changeCount": 27,
+    "highlightCount": 14,
     "minorCount": 6,
     "questionCount": 0,
     "resolvedQuestionCount": 5,
@@ -69,6 +69,29 @@
     }
   ],
   "highlights": [
+    {
+      "id": "c:56eed98df9",
+      "date": "2026-12-11",
+      "title": "A4 T3 民法演習D案 minpo-d 全25章・200問の条文・判例点検",
+      "summary": "5並列点検役＋理由を伏せた独立検証役＋e-Gov（asof=2026-04-01、令和6年家族法改正含む）で全200問を点検し、両者一致した40か所（条文・判例・解説15、関係図…",
+      "links": [
+        {
+          "label": "民法演習D",
+          "href": "../minpo-d/"
+        }
+      ],
+      "details": [
+        {
+          "date": "2026-12-11",
+          "actor": "Gemini 4 Neon・Antigravity",
+          "title": "A4 T3 民法演習D案 minpo-d 全25章・200問の条文・判例点検（コミット a2e7064）",
+          "body": "5並列点検役＋理由を伏せた独立検証役＋e-Gov（asof=2026-04-01、令和6年家族法改正含む）で全200問を点検し、両者一致した40か所（条文・判例・解説15、関係図のラベル・非表示・矢印向き18、cardId 論点不一致7）を修正した。○×の反転・回答前図ネタバレ・令和6年改正との矛盾はいずれも0件。static/minpo-d/chapters.json・scripts/drill_d/mp_transfer_security.py・static/docs/drill-d/minpo-*.md・tests/test_minpo_d.py・docs/CLOUD_AUDIT_PROGRESS.md を更新。",
+          "commits": [
+            "a2e7064"
+          ]
+        }
+      ]
+    },
     {
       "id": "c:d844d0159a",
       "date": "2026-12-11",
@@ -528,6 +551,41 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:725943ee31",
+      "date": "2026-12-11",
+      "actor": "Gemini 4 Neon・Antigravity",
+      "title": "A4 T3 民法演習D案 minpo-d 全25章・200問を点検",
+      "startState": "clean（コミット 1cc5f01）。Opus 5.5 が A4 T2 残り134枚（カード）を作業中だったため、カード正本・bundle に触れない T3 演習D案の minpo-d（25章・200問）を作業中にして進めた（A6 の合格道場・令和8年度解説は「解説準備中」のまま確認済み）。",
+      "changes": [
+        {
+          "id": "c:56eed98df9",
+          "title": "A4 T3 民法演習D案 minpo-d 全25章・200問の条文・判例点検（コミット a2e7064）",
+          "body": "5並列点検役＋理由を伏せた独立検証役＋e-Gov（asof=2026-04-01、令和6年家族法改正含む）で全200問を点検し、両者一致した40か所（条文・判例・解説15、関係図のラベル・非表示・矢印向き18、cardId 論点不一致7）を修正した。○×の反転・回答前図ネタバレ・令和6年改正との矛盾はいずれも0件。static/minpo-d/chapters.json・scripts/drill_d/mp_transfer_security.py・static/docs/drill-d/minpo-*.md・tests/test_minpo_d.py・docs/CLOUD_AUDIT_PROGRESS.md を更新。",
+          "taskTags": [
+            "A4"
+          ],
+          "commits": [
+            "a2e7064"
+          ],
+          "links": [
+            {
+              "label": "民法演習D",
+              "href": "../minpo-d/"
+            }
+          ],
+          "proposals": []
+        }
+      ],
+      "verified": [
+        "全テスト377件成功、check_card_sync.py --strict エラー0・警告0、minpo_extra.py 誤り0、図を変更した12章・192 SVG すべて headless Chrome＋overlap.py で重なり0件。令和7年譲渡担保法は e-Gov 附則1条で 2026-04-01 時点未施行を確認。"
+      ],
+      "notFound": [
+        "minpo-d 全200問で○×の誤り・回答前図ネタバレ・令和6年家族法改正との矛盾は0件。9章（第1・2・3・6・7・13.5・19・21・23章）は指摘0件。"
+      ],
+      "notes": [],
+      "nextFrom": "A4 T3 残り4科目（kenpo-d 80問・chishiki-d 24問・shoho-d 16問・kiso-d 8問、計128問）の点検 → B1（入口の整理 提案書）。"
+    },
     {
       "id": "s:1b8b6ff925",
       "date": "2026-12-11",
@@ -1133,8 +1191,9 @@
       "name": "教材の点検の続き（法令で確かめて誤りを潰す）",
       "status": "作業中",
       "badges": [
-        "一部済 2026-12-10：T3 gyosei-d 全15章・120問",
-        "T2 は行政法・民法を 2026-12-10 に済み（T2-5）。基礎知識・憲法・商法・基礎法学の134枚を作業中 Opus 5.5 2026-12-11 15:40（6束を1束ずつ順番に回す Workflow。同時に動くのは1エージェントだけ）"
+        "一部済 2026-12-11：T3 gyosei-d（120問）・minpo-d（200問）",
+        "T2 は行政法・民法を 2026-12-10 に済み（T2-5）。基礎知識・憲法・商法・基礎法学の134枚を作業中 Opus 5.5 2026-12-11 15:40（6束を1束ずつ順番に回す Workflow。同時に動くのは1エージェントだけ）",
+        "T3 残り4科目（kenpo-d・chishiki-d・shoho-d・kiso-d 計128問）を作業中 Gemini 4 Neon 2026-12-11 16:05"
       ],
       "active": "T2 は行政法・民法を 2026-12-10 に済み（T2-5）。基礎知識・憲法・商法・基礎法学の134枚を作業中 Opus 5.5 2026-12-11 15:40（6束を1束ずつ順番に回す Workflow。同時に動くのは1エージェントだけ）"
     },
