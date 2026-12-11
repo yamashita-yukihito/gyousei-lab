@@ -102,6 +102,7 @@
   "min-family-conflict-of-interest-001": "application",
   "min-security-subrogation-setoff-001": "rule",
   "min-obligation-creditor-subrogation-specific-001": "rule",
-  "min-general-apparent-agency-beyond-authority-001": "rule"
+  "min-general-apparent-agency-beyond-authority-001": "rule",
+  "min-obligation-fraudulent-act-specific-claim-001": "rule"
  }
 }
