@@ -7,17 +7,30 @@
   ],
   "latestDate": "2026-12-11",
   "summary": {
-    "sessionCount": 7,
-    "changeCount": 21,
-    "highlightCount": 8,
+    "sessionCount": 8,
+    "changeCount": 23,
+    "highlightCount": 10,
     "minorCount": 6,
-    "questionCount": 1,
+    "questionCount": 2,
     "resolvedQuestionCount": 3,
     "activeTasks": [
-      "A4（Opus 5.5・基礎知識・憲法・商法・基礎法学の134枚）"
+      "A4（T2 は行政法・民法を 2026-12-10 に済み（T2…）"
     ]
   },
   "openQuestions": [
+    {
+      "id": "q:a0f9af79cd",
+      "date": "2026-12-11",
+      "actor": "Opus 5.5・Claude Code",
+      "title": "T2 の残り134枚（基礎知識49・憲法44・商法28・基礎法学13）を、Workflow（点検役＋理由を伏せた検証役、約25エージェント）で再開してよいか。",
+      "points": [
+        "前半150枚では約280万トークンを使った。"
+      ],
+      "options": [],
+      "detail": "前半150枚では約280万トークンを使った。Antigravity のセッションが同じ束で進めてもよい。",
+      "links": [],
+      "proposals": []
+    },
     {
       "id": "q:3b973f0be1",
       "date": "2026-12-10〜11",
@@ -73,6 +86,40 @@
     }
   ],
   "highlights": [
+    {
+      "id": "c:bdc023d4df",
+      "date": "2026-12-11",
+      "title": "A5 の反映",
+      "summary": "別セッションが照合を済ませた旧10年の5問・10肢を⑤へ入れた。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-11",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "A5 の反映（9b3fd79）",
+          "body": "別セッションが照合を済ませた旧10年の5問・10肢を⑤へ入れた。入れた先は頻度監査がその問をすでに数えているカード7枚（聴聞の参加人・資料の閲覧・主宰者、再審査請求、出入国の適用除外、書証と訴えの利益、理由の差替え、指定都市の区）で、監査の数は変わらない。 改題版3肢（平成18年問16肢1・2、平成25年問23肢3）は isModified: true・textVersion: provider_archive_amended。×の5肢に誤っている箇所の印を付けた。「ひとこと」に書いた条文（行手法17〜19・31条、行審法6条1項・7条、自治法281条・1条の3・2条1項・252条の20）は e-Gov で確認した。",
+          "commits": [
+            "9b3fd79"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c:25e6c1445c",
+      "date": "2026-12-11",
+      "title": "TASKS の A4（T2 残り134枚）から作業中の印を外した。",
+      "summary": "どのセッションが進めてもよい。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-11",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "TASKS の A4（T2 残り134枚）から作業中の印を外した。",
+          "body": "どのセッションが進めてもよい。",
+          "commits": []
+        }
+      ]
+    },
     {
       "id": "h:b2-cleanup",
       "date": "2026-12-11",
@@ -435,9 +482,60 @@
       "proposals": [
         "PROPOSAL_backup_cleanup.md"
       ]
+    },
+    {
+      "id": "q:a0f9af79cd",
+      "title": "T2 の残り134枚（基礎知識49・憲法44・商法28・基礎法学13）を、Workflow（点検役＋理由を伏せた検証役、約25エージェント）で再開してよいか。",
+      "body": "前半150枚では約280万トークンを使った。Antigravity のセッションが同じ束で進めてもよい。",
+      "sessionId": "s:f991b823e5",
+      "sessionDate": "2026-12-11",
+      "sessionActor": "Opus 5.5・Claude Code",
+      "sessionTitle": "4回目：A5 の反映",
+      "taskTags": [],
+      "links": [],
+      "proposals": []
     }
   ],
   "sessions": [
+    {
+      "id": "s:f991b823e5",
+      "date": "2026-12-11",
+      "actor": "Opus 5.5・Claude Code",
+      "title": "4回目：A5 の反映",
+      "startState": "clean（10553e5）。前回の T2 残り134枚の Workflow は、セッションの切り替わりで止まり、再開できなかった。Ultracode が切れていたので、確認なしでは再開していない。",
+      "changes": [
+        {
+          "id": "c:bdc023d4df",
+          "title": "A5 の反映（9b3fd79）",
+          "body": "別セッションが照合を済ませた旧10年の5問・10肢を⑤へ入れた。入れた先は頻度監査がその問をすでに数えているカード7枚（聴聞の参加人・資料の閲覧・主宰者、再審査請求、出入国の適用除外、書証と訴えの利益、理由の差替え、指定都市の区）で、監査の数は変わらない。 改題版3肢（平成18年問16肢1・2、平成25年問23肢3）は isModified: true・textVersion: provider_archive_amended。×の5肢に誤っている箇所の印を付けた。「ひとこと」に書いた条文（行手法17〜19・31条、行審法6条1項・7条、自治法281条・1条の3・2条1項・252条の20）は e-Gov で確認した。",
+          "taskTags": [
+            "A5"
+          ],
+          "commits": [
+            "9b3fd79"
+          ],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:25e6c1445c",
+          "title": "TASKS の A4（T2 残り134枚）から作業中の印を外した。",
+          "body": "どのセッションが進めてもよい。",
+          "taskTags": [
+            "A4"
+          ],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "verified": [
+        "全カード検証0件、全テスト376件成功。bundle を作り直して差し替えた（カード365・⑤1,367肢）。API で改題版の印（modified）と合格道場へのリンクを確認した。"
+      ],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "A4 の T2 残り134枚（上の判断しだい）→ T3（minpo-d 200問〜）。種類債権の特定は判断待ち。"
+    },
     {
       "id": "s:440f9a8532",
       "date": "2026-12-11",
@@ -961,17 +1059,17 @@
       "status": "作業中",
       "badges": [
         "一部済 2026-12-10：T3 gyosei-d 全15章・120問",
-        "T2 は行政法・民法を 2026-12-10 に済み（T2-5）。基礎知識・憲法・商法・基礎法学の134枚を作業中 Opus 5.5 2026-12-11 00:40"
+        "T2 は行政法・民法を 2026-12-10 に済み（T2-5）。基礎知識・憲法・商法・基礎法学の134枚は未点検（Opus の Workflow がセッションの切り替わりで止まった。作業中の印は外したので、どのセッションが進めてもよい。10枚ずつの束は非公開の idle_work/audit_t2_20261210/batches/b16〜b28.json、点検済みの80枚の一覧は同じ場所の already_audited_80.json）"
       ],
-      "active": "T2 は行政法・民法を 2026-12-10 に済み（T2-5）。基礎知識・憲法・商法・基礎法学の134枚を作業中 Opus 5.5 2026-12-11 00:40"
+      "active": "T2 は行政法・民法を 2026-12-10 に済み（T2-5）。基礎知識・憲法・商法・基礎法学の134枚は未点検（Opus の Workflow がセッションの切り替わりで止まった。作業中の印は外したので、どのセッションが進めてもよい。10枚ずつの束は非公開の idle_work/audit_t2_20261210/batches/b16〜b28.json、点検済みの80枚の一覧は同じ場所の already_audited_80.json）"
     },
     {
       "group": "A",
       "code": "A5",
       "name": "改題版の照合",
-      "status": "一部済",
+      "status": "済",
       "badges": [
-        "一部済 2026-12-11：5問・10肢を合格道場・他解説サイト・e-Govで照合済。⑤反映は A4 T2 の完了待ち"
+        "済 2026-12-11：5問・10肢を照合し（別セッション）、⑤へ反映した（Opus、コミット 9b3fd79）"
       ],
       "active": null
     },
