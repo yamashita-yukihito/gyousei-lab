@@ -735,6 +735,11 @@
   "goukakudojyo:1354:choice:3": "どのような事務がこれに該当するかについて、例示列挙されている",
   "goukakudojyo:1339:choice:1": "一般法である民法および借家法（当時）が、特別法である公営住宅法およびこれに基づく条例に優先して適用される",
   "goukakudojyo_archive:101:choice:ウ": "それぞれ等しい割合で分割債務を負う",
-  "goukakudojyo_archive:101:choice:ア": "債権者と引受人のみの契約でなすことはできず、債務者（原債務者）を含む三者間の契約でしなければならない"
+  "goukakudojyo_archive:101:choice:ア": "債権者と引受人のみの契約でなすことはできず、債務者（原債務者）を含む三者間の契約でしなければならない",
+  "goukakudojyo_archive:561:choice:5": "処分がなされるまでの間",
+  "goukakudojyo_archive:501:choice:1": "当事者と行政庁との合議によってなされる",
+  "goukakudojyo_archive:566:choice:1": "第三者機関に再審査請求できる2審制が原則として取られている",
+  "goukakudojyo_archive:566:choice:2": "取消訴訟でも争うことはできない",
+  "goukakudojyo_archive:576:choice:3": "訴えの利益は消滅する"
  }
 }

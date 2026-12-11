@@ -1046,6 +1046,11 @@
           "choiceId": "exam2026:q26:choice:3",
           "relation": "contrast",
           "note": "令和8年度問26肢3（×）。退去強制の手続を刑事手続とし、行政事件訴訟法の適用がないとした最高裁判例は無い。行政手続法・行政不服審査法では外れても、退去強制令書の発付は取消訴訟で争える。"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:566:choice:2",
+          "relation": "contrast",
+          "note": "平成18年問16肢2（×。法改正に合わせた改題版）。行政不服審査法7条で審査請求ができない処分（外国人の出入国、刑事施設での収容の目的を達成するための処分など）でも、取消訴訟では争える。"
         }
       ],
       "review": {
@@ -4448,6 +4453,16 @@
           "choiceId": "exam2026:q11:choice:2",
           "relation": "opposite_claim",
           "note": "令和8年度の問11肢2（×）。第三者の利益を害するおそれがあるときでも閲覧を拒めない、とした誤り。そのとき（その他正当な理由があるとき）は拒める（18条1項後段）。"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:561:choice:5",
+          "relation": "wording_variant",
+          "note": "平成18年問11肢5（×）。閲覧できるのは、聴聞の通知の時から聴聞が終結する時まで（18条1項）。処分がされる時までではない。弁明の機会の付与に閲覧の権利が無い点は正しい（31条は18条を準用しない）。"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:501:choice:3",
+          "relation": "condition",
+          "note": "平成19年問11肢3（○）。行政庁は、第三者の利益を害するおそれがあるときその他正当な理由があるときは、閲覧を拒める（18条1項後段）。"
         }
       ],
       "review": {
@@ -4641,6 +4656,11 @@
           "choiceId": "exam2026:q11:choice:5",
           "relation": "opposite_claim",
           "note": "令和8年度の問11肢5（×）。利害関係を有する者は主宰者の許可を得ることなく参加できる、とした誤り。主宰者が求めるか、許可したときに参加する（17条1項）。"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:561:choice:2",
+          "relation": "opposite_claim",
+          "note": "平成18年問11肢2（○）。このカードのAの正しい形。聴聞には利害関係人が参加できる（17条）が、弁明の機会の付与には参加人の制度が無い（31条は17条を準用しない）。"
         }
       ],
       "review": {
@@ -4742,6 +4762,11 @@
           "choiceId": "exam2026:q11:choice:4",
           "relation": "wording_variant",
           "note": "令和8年度の問11肢4（×）。令和元年問12のアとほぼ同じ文。事案の処理に直接関与した職員を外すのは行政不服審査法の審理員（9条2項1号）で、聴聞の主宰者には無い。"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:501:choice:1",
+          "relation": "opposite_claim",
+          "note": "平成19年問11肢1（×）。主宰者は、当事者と行政庁の合議で決めるのではなく、行政庁が指名する職員その他政令で定める者（19条1項）。"
         }
       ],
       "review": {
@@ -5538,6 +5563,11 @@
           "choiceId": "goukakudojyo_archive:504:choice:3",
           "relation": "same_topic",
           "note": "平成19年問14肢3（×）。再審査請求は手続に参加できなかった第三者のための制度ではなく、再審査請求期間の定めもある（62条）。"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:566:choice:1",
+          "relation": "wording_variant",
+          "note": "平成18年問16肢1（×。法改正に合わせた改題版）。再審査請求ができるのは、法律に「再審査請求をすることができる」旨の定めがあるときだけ（6条1項）。2審制が原則ではない。"
         }
       ],
       "review": {
@@ -23701,6 +23731,11 @@
         {
           "choiceId": "goukakudojyo_archive:447:choice:5",
           "relation": "opposite_claim"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:576:choice:3",
+          "relation": "opposite_claim",
+          "note": "平成18年問26肢3（×）。このカードのAの逆。文書が取消訴訟に書証として出されても、不開示決定の取消しを求める訴えの利益は消えない（最判平14.2.28）。"
         }
       ],
       "review": {
@@ -32933,6 +32968,16 @@
           "choiceId": "exam2026:q24:choice:5",
           "relation": "same_topic",
           "note": "令和8年度の問24肢5（○。答え）。区長は、市長の補助機関である職員をもって充てる（252条の20第4項）。"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:153:choice:5",
+          "relation": "contrast",
+          "note": "平成25年問23肢5（○）。都の区（特別区）は特別地方公共団体で、法人格がある（281条1項・1条の3第3項・2条1項）。指定都市の区（行政区）には法人格が無い。"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:153:choice:3",
+          "relation": "same_topic",
+          "note": "平成25年問23肢3（○。法改正に合わせた改題版）。大都市等の特例は、指定都市と中核市の2つ。区（行政区）を置けるのは指定都市だけ（252条の20）。"
         }
       ],
       "review": {
@@ -36513,6 +36558,11 @@
           "choiceId": "exam2026:q17:choice:5",
           "relation": "wording_variant",
           "note": "令和8年度の問17肢5（○）。通知文書で非公開理由を具体的に書いていても、取消訴訟で別の理由を主張することも許される。"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:576:choice:5",
+          "relation": "same_rule",
+          "note": "平成18年問26肢5（○）。不開示決定の通知書に書いた理由と別の理由を、取消訴訟で主張することも許される（最判平11.11.19）。"
         }
       ],
       "review": {
