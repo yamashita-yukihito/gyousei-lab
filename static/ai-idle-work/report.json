@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-12",
   "summary": {
-    "sessionCount": 19,
-    "changeCount": 70,
-    "highlightCount": 57,
+    "sessionCount": 20,
+    "changeCount": 79,
+    "highlightCount": 66,
     "minorCount": 6,
     "questionCount": 1,
     "resolvedQuestionCount": 5,
@@ -88,6 +88,150 @@
     }
   ],
   "highlights": [
+    {
+      "id": "c:3626338048",
+      "date": "2026-12-12",
+      "title": "詐害行為取消権の候補を読み直し、論点を2つに分けた。",
+      "summary": "",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "詐害行為取消権の候補を読み直し、論点を2つに分けた。",
+          "body": "",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:c2046c807c",
+      "date": "2026-12-12",
+      "title": "(1) 取消しで何を請求できるか",
+      "summary": "平成25年問30（肢4・5）と平成26年問45（記述）の2問。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "(1) 取消しで何を請求できるか",
+          "body": "平成25年問30（肢4・5）と平成26年問45（記述）の2問。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:fd50cac9fa",
+      "date": "2026-12-12",
+      "title": "(2) 特定物の債権者による取消し",
+      "summary": "平成20年問32肢5と平成28年問32肢4の2問。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "(2) 特定物の債権者による取消し",
+          "body": "平成20年問32肢5と平成28年問32肢4の2問。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:e830edfc07",
+      "date": "2026-12-12",
+      "title": "(1) のカード min-obligation-fraudulent-act-revocation-effect-001 を足した（370枚目）。",
+      "summary": "",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "(1) のカード min-obligation-fraudulent-act-revocation-effect-001 を足した（370枚目）。",
+          "body": "",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:9559acb4b1",
+      "date": "2026-12-12",
+      "title": "Aは平成25年問30肢5の原文（×",
+      "summary": "金銭なら直接自己への引渡しを求められない）。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "Aは平成25年問30肢5の原文（×",
+          "body": "金銭なら直接自己への引渡しを求められない）。頻度は2問で重要論点。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:9f412e1161",
+      "date": "2026-12-12",
+      "title": "平成25年問30は、相続放棄のカードも肢2で数えている（別の論点なので、それぞれのカードで数えてよい）。",
+      "summary": "",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "平成25年問30は、相続放棄のカードも肢2で数えている（別の論点なので、それぞれのカードで数えてよい）。",
+          "body": "",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:0da5e2f645",
+      "date": "2026-12-12",
+      "title": "条文（民法424条・424条の3・424条の5〜424条の9）は e-Gov（2026-04-01）で確かめた。",
+      "summary": "",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "条文（民法424条・424条の3・424条の5〜424条の9）は e-Gov（2026-04-01）で確かめた。",
+          "body": "",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:08ebd1c8c2",
+      "date": "2026-12-12",
+      "title": "平成26年問45の模範解答の「価格賠償」は、今の条文では価額の償還（424条の6第1項）だと書き添えた。",
+      "summary": "",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "平成26年問45の模範解答の「価格賠償」は、今の条文では価額の償還（424条の6第1項）だと書き添えた。",
+          "body": "",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:8e3fb2123d",
+      "date": "2026-12-12",
+      "title": "民法マップでは、詐害行為取消権（捨て候補）の下に子の項目を足した。",
+      "summary": "2問なので親の印のまま。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "民法マップでは、詐害行為取消権（捨て候補）の下に子の項目を足した。",
+          "body": "2問なので親の印のまま。",
+          "commits": []
+        }
+      ]
+    },
     {
       "id": "c:7e7b63ee05",
       "date": "2026-12-12",
@@ -1309,6 +1453,104 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:e92f9c3c42",
+      "date": "2026-12-12",
+      "actor": "Opus 5.5・Claude Code",
+      "title": "13回目：A9(2b) 詐害行為取消権で何を請求できるか",
+      "startState": "clean（12回目の記録のコミットのあと）。同じ5時間枠の続き。エージェントは使っていない。",
+      "changes": [
+        {
+          "id": "c:3626338048",
+          "title": "詐害行為取消権の候補を読み直し、論点を2つに分けた。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:c2046c807c",
+          "title": "(1) 取消しで何を請求できるか",
+          "body": "平成25年問30（肢4・5）と平成26年問45（記述）の2問。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:fd50cac9fa",
+          "title": "(2) 特定物の債権者による取消し",
+          "body": "平成20年問32肢5と平成28年問32肢4の2問。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:e830edfc07",
+          "title": "(1) のカード min-obligation-fraudulent-act-revocation-effect-001 を足した（370枚目）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:9559acb4b1",
+          "title": "Aは平成25年問30肢5の原文（×",
+          "body": "金銭なら直接自己への引渡しを求められない）。頻度は2問で重要論点。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:9f412e1161",
+          "title": "平成25年問30は、相続放棄のカードも肢2で数えている（別の論点なので、それぞれのカードで数えてよい）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:0da5e2f645",
+          "title": "条文（民法424条・424条の3・424条の5〜424条の9）は e-Gov（2026-04-01）で確かめた。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:08ebd1c8c2",
+          "title": "平成26年問45の模範解答の「価格賠償」は、今の条文では価額の償還（424条の6第1項）だと書き添えた。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:8e3fb2123d",
+          "title": "民法マップでは、詐害行為取消権（捨て候補）の下に子の項目を足した。",
+          "body": "2問なので親の印のまま。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "verified": [
+        "全テスト377件が成功した。check_card_sync.py もエラー・警告0件。",
+        "bundle を作り直して差し替えた（カード370・⑤1,383肢）。authoring のテスト173件も成功した。",
+        "本番の画面を、GET 以外の通信を止めて確かめた（⑤の2肢・×の印・⑥・ひとこと、エラー0件）。"
+      ],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "- (2) 特定物の債権者による取消しのカード（TASKS の A9(2b) に未着手として書いた）。 - A9(2b) の有力候補はこれで最後。そのあとは TASKS のほかの作業へ進む。"
+    },
     {
       "id": "s:aeaa4841d5",
       "date": "2026-12-12",
