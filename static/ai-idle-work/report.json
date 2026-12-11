@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-12",
   "summary": {
-    "sessionCount": 20,
-    "changeCount": 79,
-    "highlightCount": 66,
+    "sessionCount": 21,
+    "changeCount": 80,
+    "highlightCount": 67,
     "minorCount": 6,
     "questionCount": 1,
     "resolvedQuestionCount": 5,
@@ -88,6 +88,22 @@
     }
   ],
   "highlights": [
+    {
+      "id": "c:8bba615759",
+      "date": "2026-12-12",
+      "title": "追記",
+      "summary": "同時に、TASKS の A7 の「次は遺留分」を直した（遺留分は §5.3 で作らないと決まっている。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "追記",
+          "body": "同時に、TASKS の A7 の「次は遺留分」を直した（遺留分は §5.3 で作らないと決まっている。無人の回が作ってしまわないように）。",
+          "commits": []
+        }
+      ]
+    },
     {
       "id": "c:3626338048",
       "date": "2026-12-12",
@@ -1454,6 +1470,30 @@
   ],
   "sessions": [
     {
+      "id": "s:663429d8ad",
+      "date": "2026-12-12",
+      "actor": "Opus 5.5・Claude Code",
+      "title": "放置して続ける設定（利用者の決定）",
+      "startState": "",
+      "changes": [
+        {
+          "id": "c:8bba615759",
+          "title": "追記",
+          "body": "同時に、TASKS の A7 の「次は遺留分」を直した（遺留分は §5.3 で作らないと決まっている。無人の回が作ってしまわないように）。",
+          "taskTags": [
+            "A7"
+          ],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": ""
+    },
+    {
       "id": "s:e92f9c3c42",
       "date": "2026-12-12",
       "actor": "Opus 5.5・Claude Code",
@@ -2801,7 +2841,7 @@
       "name": "来年のカード追加（作業ツリーが clean のときだけ）",
       "status": "一部済",
       "badges": [
-        "一部済 2026-12-11：利用者が頼んだ2枚（併存的債務引受・種類債権の特定）を足した。次は遺留分"
+        "一部済 2026-12-11：利用者が頼んだ2枚（併存的債務引受・種類債権の特定）を足した。遺留分は作らない（記述式を数えても1回。AGENTS.md §5.3、2026-12-11に数え直した）。次は優先1（憲法の人権・民法の債権・行政法総論）から、20年で2回以上出ている論点"
       ],
       "active": null
     },
@@ -2847,6 +2887,14 @@
       "group": "B",
       "code": "B3",
       "name": "server.py の改善",
+      "status": "未着手",
+      "badges": [],
+      "active": null
+    },
+    {
+      "group": "B",
+      "code": "B4",
+      "name": "Gemini（Antigravity）との交代",
       "status": "未着手",
       "badges": [],
       "active": null

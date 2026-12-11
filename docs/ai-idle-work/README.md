@@ -109,3 +109,37 @@ PYTHONDONTWRITEBYTECODE=1 /opt/homebrew/bin/python3.12 scripts/check_card_sync.p
 - **自律作業のまとめページの更新**（`scripts/build_idle_work_report.py`）：
   `LOG.md`・`TASKS.md`・`PROPOSAL_*.md` を更新したら、`PYTHONDONTWRITEBYTECODE=1 /opt/homebrew/bin/python3.12 scripts/build_idle_work_report.py --write` で `static/ai-idle-work/report.json` を書き出す。画面は `/services/gyousei-lab/ai-idle-work/`。
   `docs/ai-idle-work/digest.json` は回答済み質問の整理と過去の変更の短い要約を持つ任意ファイル。新しく `LOG.md` に足した変更や質問は、`digest.json` を触らなくても自動で先頭へ短く表示される。
+
+## 7. 放置して続けるとき（自動再開）
+
+**2026-12-12に利用者が決定**（「トークン使い切るまでやったら、リセット後にまた自動で再開する機能あるよね？12時間くらい放置するからその間ずっと作業が続くようにできない？」）。
+その日の決定は、週の枠は期限まで使ってよい・追加の使用量（extra usage）は無効・範囲はカード作り＋そのほかの作業（案まで）・Claude だけ（Gemini との交代は TASKS の B4 に案として残す）。
+
+- **Claude Code（ターミナル版）には、使い切ったあと自動で再開する公式の機能は無い**（2026-12-12に確かめた。版 2.1.345）。
+  デスクトップアプリに「自動で続ける」チェックができたという記事（[DevX、2026年8月](https://www.devx.com/daily-news/claude-code-adds-automatic-usage-resumption/)）はあるが、公式の文書では確かめられなかった。
+- 代わりに、**背景で動いているセッションに、繰り返しの予約（CronCreate。毎時7分・27分・47分）を入れる**。予約は「Claude Code が動いていて手が空いているとき」に届く（[公式の文書](https://code.claude.com/docs/en/scheduled-tasks.md)）。使い切っている間は届いても失敗し、枠が戻ったあとの最初の1回で再開する見込み。
+- 分かっている弱点：
+  - **上限に達したところでプロセスごと止まった報告がある**（[#80037](https://github.com/anthropics/claude-code/issues/80037)、デスクトップ版 2.1.71）。そうなると予約も消える。新しいセッションで「docs/ai-idle-work/README.md §7 の手順で、放置用の予約を入れて再開して（期限は◯時）」と頼めば戻せる。
+  - 予約はセッションの中にだけある（ディスクに残らない）。セッションを終えると消える。
+  - **使い切っている間は、予約を消すにも Claude が要る**（[#85292](https://github.com/anthropics/claude-code/issues/85292)）。期限を過ぎても、使い切っていれば予約が残り、次に動けた最初の1回で消える。すぐ止めたいときはジョブごと止める。
+  - 週の上限に届くと、週のリセットまで何も進まない（本試験の分析にも使えない）。残量は `/usage`（対話画面）でしか見られない。
+  - **追加の使用量が有効だと、上限のあとも従量課金で続くおそれがある。** 有効なら入れない。
+- Mac は電源につなぎ、蓋を開けたままにする（2026-12-12はスリープしない設定〔caffeinate〕を確かめた）。
+- 入れる前に、2〜3分後に1回だけ届く試験の予約で、届くことを確かめる。
+- 予約の文面（期限と決定は、その回に合わせて書き換える）：
+
+```text
+【放置用の予約：gyousei-lab の自律作業】
+期限：2026-12-12 16:00 JST。利用者の決定（2026-12-12 04:10ごろ）：週の枠は期限まで使ってよい／追加の使用量（extra usage）は無効／範囲はカード作り＋そのほかの作業（案まで）／Claude だけ（Gemini は使わない）。
+作業場所は ~/dev/yuki-services/apps/gyousei-lab。決まりは AGENTS.md と docs/ai-idle-work/README.md（§7 がこの予約の説明）。
+
+毎回この順で進め、1回に1作業（調べた結果カードにしないで終わった作業なら2つまで）でターンを終える。
+1. `date` を見る。期限を過ぎていたら、CronList でこの予約を探して CronDelete で消す。LOG.md にまとめを書いてコミット・push し、PushNotification で一言知らせ、利用者向けの最終報告（AGENTS.md §10 の5項目）を書いて終える。新しい作業は始めない。
+2. `git status --short` を単独で見て、TASKS.md の「（放置用）」の作業中の印を探す。
+   - 印があり、差分がその作業のものなら、前回が途中で切れている。戻さずに先へ進めて仕上げる。カードのスクリプトは二度流さない。docs.py の履歴行と LOG の追記は、git diff に既にあれば飛ばす。⑤の出典と頻度の監査は git の外なので、印に書いた控えと見比べて確かめる。検証が通らなければ戻さず、予約を CronDelete で消し、LOG と PushNotification で知らせて止まる。`--allow-shrink` は付けない。
+   - 印が無いのに差分がある、またはほかのセッションの作業中の印があるなら、利用者か別のAIの作業。何も触らず、予約を消し、LOG に書いて止まる。
+3. TASKS.md と LOG.md の最後の「次の回はここから」を読み、次の1作業を選ぶ。順番：A9(2b) の詐害行為取消権の残り1枚 → A9(2b) の要確認6論点（1つずつ過去問を読み、2回以上ならカード、足りなければ LOG に回数と出典）→ A7（遺留分は作らない。優先1の論点で2回以上のもの）→ B3 など案までの作業。
+4. 選んだ項目に【作業中 Opus 5.5 YYYY-MM-DD HH:MM（放置用）：カードID・控えの名前】を付けてコミット・push してから始める。カードは AGENTS.md §5 の確認表を全部通し、令和8年度の書き起こしと分析も grep する。検証（validate・tests・ship・画面）→ 自分が変えたファイルだけをコミット・push → LOG・TASKS・まとめページ → コミット・push まで終えたら、このターンを終える。
+5. してはいけないこと：server.py を変える（B3 は案まで）／B1 に触る（利用者の選択待ち）／API・nginx の再起動／本番 SQLite への書き込み／`--allow-shrink`／サブエージェントを2つ以上同時に使う／利用者に質問する（迷ったら LOG の「利用者に聞きたいこと」へ）。public リポジトリなので、push 前に秘密・接続先・令和8年度の問題文が入っていないことを確かめる。
+6. PushNotification は、異常で止まったときと、期限の最後の1回だけ。
+```
