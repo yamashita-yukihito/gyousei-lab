@@ -751,6 +751,8 @@
   "goukakudojyo_archive:266:choice:3": "A県を被告として、損失補償を増額する裁決を求める義務付け訴訟を提起すべきこととなる",
   "goukakudojyo_archive:266:choice:5": "B市が出訴することは許されない",
   "goukakudojyo_archive:160:choice:5": "直接自己への引渡しを求めることはできない",
-  "goukakudojyo_archive:160:choice:4": "総債権者の総債権額のうち自己が配当により弁済を受けるべき割合額でのみ取り消すことができる"
+  "goukakudojyo_archive:160:choice:4": "総債権者の総債権額のうち自己が配当により弁済を受けるべき割合額でのみ取り消すことができる",
+  "goukakudojyo:1598:choice:2": "他主占有権原に基づくものであることを証明しない限り",
+  "goukakudojyo_archive:278:choice:1": "他主占有事情の立証では足りず"
  }
 }

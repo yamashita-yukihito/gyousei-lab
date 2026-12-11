@@ -371,6 +371,7 @@
   "min-general-apparent-agency-beyond-authority-001": "「本人です」となりすました代理人。信じて当然なら、**本人が責任**を負う。",
   "gyo-litigation-formal-party-action-001": "補償金でもめたら、相手は**払う側**。額を決めた県は被告じゃない。",
   "min-obligation-fraudulent-act-revocation-effect-001": "取り戻したお金は、本人に戻さず**自分が受け取れる**。",
-  "min-obligation-fraudulent-act-specific-claim-001": "登記で負けても、売主が**無資力**なら取り消せる。家は売主に戻るだけ。"
+  "min-obligation-fraudulent-act-specific-claim-001": "登記で負けても、売主が**無資力**なら取り消せる。家は売主に戻るだけ。",
+  "min-general-prescription-ownership-intent-001": "借りて始めた（権原）か、持ち主らしくない（事情）か。**どちらか1つ**で足りる。"
  }
 }
