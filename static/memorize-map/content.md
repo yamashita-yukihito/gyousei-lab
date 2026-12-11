@@ -99,6 +99,7 @@
 - [暗★] 原告適格は処分の名宛人に限らない（9条「法律上の利益を有する者」）。新潟空港訴訟で周辺住民は○。{gyo-litigation-standing-001}
 - [暗★] 無効等確認訴訟は、**現在の法律関係に関する訴えで目的を達せない**ときだけ使える（補充性、36条）。{gyo-litigation-invalidity-subsidiarity-001}
 - [暗★] 実質的当事者訴訟は、処分を消すのではなく**公法上の権利関係を直接争う**訴え（国籍の確認、公法上の給付の請求など。4条）。{gyo-litigation-substantive-party-action-001}
+- [暗★] 収用の**補償金の額**を争うのは**形式的当事者訴訟**（4条前段）。被告は**起業者**（起業者が訴えるときは土地所有者）で、収用委員会の都道府県ではない。期間は裁決書の送達から**6か月**（土地収用法133条）。行訴法14条は準用されない。{gyo-litigation-formal-party-action-001}
 - [暗★] 訴訟参加は、第三者（22条）も行政庁（23条）も、**申立てでも職権でも**できる。{gyo-litigation-intervention-001}
 - [暗★] 審査請求を先にするかは**原則自由**（8条）。前置を定めた法律があるときだけ必要。{gyo-litigation-review-prerequisite-001}
 - [暗★] 処分性の結論：用途地域の指定は×、土地区画整理事業計画の決定は○、保育所廃止条例は○、病院開設中止の勧告は○。{gyo-litigation-zoning-001} {gyo-litigation-land-readjustment-plan-001} {gyo-litigation-nursery-ordinance-001} {gyo-litigation-medical-recommendation-001}

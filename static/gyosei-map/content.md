@@ -233,7 +233,7 @@
     - 差止め訴訟 :: 処分がされようとしているとき。重大な損害と補充性
     - 義務付け・差止めの出訴期間 [重点] :: ない {gyo-litigation-no-filing-period-001}
   - 当事者訴訟
-    - 形式的当事者訴訟 [重点] :: 処分を争うが、当事者どうしで争う（収用の補償金の増減） @gyosei-d/suit-other
+    - 形式的当事者訴訟 [重点] :: 処分を争うが、当事者どうしで争う（収用の補償金の増減） {gyo-litigation-formal-party-action-001} @gyosei-d/suit-other
     - 実質的当事者訴訟 :: 公法上の法律関係の確認など（在外日本人選挙権） {gyo-litigation-substantive-party-action-001}
   - 客観訴訟（法律に定めがあるときだけ） [重点] {gyo-litigation-objective-suits-001}
     - 民衆訴訟 :: 自分の利益と関係なく、選挙人・住民として（住民訴訟・選挙訴訟）
