@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-12",
   "summary": {
-    "sessionCount": 24,
-    "changeCount": 103,
-    "highlightCount": 90,
+    "sessionCount": 25,
+    "changeCount": 109,
+    "highlightCount": 96,
     "minorCount": 6,
     "questionCount": 1,
     "resolvedQuestionCount": 5,
@@ -88,6 +88,102 @@
     }
   ],
   "highlights": [
+    {
+      "id": "c:8f794ee12c",
+      "date": "2026-12-12",
+      "title": "要確認の「解約手付（557条）」を確かめた。",
+      "summary": "全体の検索で「手付」が出るのは、記述の平成18年問45と平成23年問32の2問だけで、どちらも「相手方が履行に着手するまで」の論点だった。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "要確認の「解約手付（557条）」を確かめた。",
+          "body": "全体の検索で「手付」が出るのは、記述の平成18年問45と平成23年問32の2問だけで、どちらも「相手方が履行に着手するまで」の論点だった。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:aa85f8a52a",
+      "date": "2026-12-12",
+      "title": "カード min-contract-sale-earnest-money-001 を足した（374枚目・重要論点）。",
+      "summary": "",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "カード min-contract-sale-earnest-money-001 を足した（374枚目・重要論点）。",
+          "body": "",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:e0121fb54c",
+      "date": "2026-12-12",
+      "title": "Aは平成23年問32肢2の原文（×",
+      "summary": "自分が履行に着手したら、未着手の相手方にも手付で解除できない）。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "Aは平成23年問32肢2の原文（×",
+          "body": "自分が履行に着手したら、未着手の相手方にも手付で解除できない）。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:aa638e3fa1",
+      "date": "2026-12-12",
+      "title": "平成23年問32は「妥当でないもの」を選ぶ問題で、肢2は今の557条1項ただし書でも誤りのまま。",
+      "summary": "",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "平成23年問32は「妥当でないもの」を選ぶ問題で、肢2は今の557条1項ただし書でも誤りのまま。",
+          "body": "",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:485d839e17",
+      "date": "2026-12-12",
+      "title": "カード動画の第4回（債権各論）が16枚で満杯だったので、追加回 min-04b（民法 追加回 債権各論（その2））を作った。",
+      "summary": "",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "カード動画の第4回（債権各論）が16枚で満杯だったので、追加回 min-04b（民法 追加回 債権各論（その2））を作った。",
+          "body": "",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:217c85de3e",
+      "date": "2026-12-12",
+      "title": "令和8年度の書き起こしと分析には、この論点は出ていない。",
+      "summary": "",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "令和8年度の書き起こしと分析には、この論点は出ていない。",
+          "body": "",
+          "commits": []
+        }
+      ]
+    },
     {
       "id": "c:84eb7a918f",
       "date": "2026-12-12",
@@ -1837,6 +1933,77 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:d220aaffa0",
+      "date": "2026-12-12",
+      "actor": "Opus 5.5・Claude Code",
+      "title": "17回目：放置用の4回目 A9(2b) 要確認の解約手付のカード",
+      "startState": "clean。05:09 の予約で始めた。作業中の印は無かった。エージェントは使っていない。",
+      "changes": [
+        {
+          "id": "c:8f794ee12c",
+          "title": "要確認の「解約手付（557条）」を確かめた。",
+          "body": "全体の検索で「手付」が出るのは、記述の平成18年問45と平成23年問32の2問だけで、どちらも「相手方が履行に着手するまで」の論点だった。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:aa85f8a52a",
+          "title": "カード min-contract-sale-earnest-money-001 を足した（374枚目・重要論点）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:e0121fb54c",
+          "title": "Aは平成23年問32肢2の原文（×",
+          "body": "自分が履行に着手したら、未着手の相手方にも手付で解除できない）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:aa638e3fa1",
+          "title": "平成23年問32は「妥当でないもの」を選ぶ問題で、肢2は今の557条1項ただし書でも誤りのまま。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:485d839e17",
+          "title": "カード動画の第4回（債権各論）が16枚で満杯だったので、追加回 min-04b（民法 追加回 債権各論（その2））を作った。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:217c85de3e",
+          "title": "令和8年度の書き起こしと分析には、この論点は出ていない。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "verified": [
+        "全テスト377件が成功した。check_card_sync.py もエラー・警告0件。",
+        "bundle を差し替えた（カード374・⑤1,391肢）。authoring のテスト173件も成功した。",
+        "本番の画面を、GET 以外の通信を止めて確かめた（⑤の1肢と印・⑥・ひとこと、エラー0件）。"
+      ],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "A9(2b) の要確認の残り3論点。正当防衛（720条）→ 嫡出否認 → 書面によらない贈与（550条）。どれも候補は記述1＋択一1。"
+    },
     {
       "id": "s:9206eb9705",
       "date": "2026-12-12",
