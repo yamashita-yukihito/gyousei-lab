@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-12",
   "summary": {
-    "sessionCount": 23,
-    "changeCount": 94,
-    "highlightCount": 81,
+    "sessionCount": 24,
+    "changeCount": 103,
+    "highlightCount": 90,
     "minorCount": 6,
     "questionCount": 1,
     "resolvedQuestionCount": 5,
@@ -88,6 +88,150 @@
     }
   ],
   "highlights": [
+    {
+      "id": "c:84eb7a918f",
+      "date": "2026-12-12",
+      "title": "要確認の「金銭債務の特則（419条）」を確かめた。",
+      "summary": "候補の択一4問（令和2年問31・平成20年問33・平成26年問35・平成30年問31）は「金銭債務」の語が出るだけで、419条を問うていなかった。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "要確認の「金銭債務の特則（419条）」を確かめた。",
+          "body": "候補の択一4問（令和2年問31・平成20年問33・平成26年問35・平成30年問31）は「金銭債務」の語が出るだけで、419条を問うていなかった。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:95b01133c0",
+      "date": "2026-12-12",
+      "title": "全体を「法定利率・約定利率・遅延損害金・不可抗力」で検索し直すと、次の2問が419条を問うていた。",
+      "summary": "記述の平成19年問46と合わせて3問で、繰り返し出題になる。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "全体を「法定利率・約定利率・遅延損害金・不可抗力」で検索し直すと、次の2問が419条を問うていた。",
+          "body": "記述の平成19年問46と合わせて3問で、繰り返し出題になる。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:c5995b8e3c",
+      "date": "2026-12-12",
+      "title": "令和3年問31（組合せ）",
+      "summary": "ア○（損害の証明不要）・イ×（弁護士費用は請求できない）・ウ○（不可抗力でも免れない）。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "令和3年問31（組合せ）",
+          "body": "ア○（損害の証明不要）・イ×（弁護士費用は請求できない）・ウ○（不可抗力でも免れない）。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:58ebef42b9",
+      "date": "2026-12-12",
+      "title": "令和4年問33",
+      "summary": "肢3・4（1項の約定利率と基準時）。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "令和4年問33",
+          "body": "肢3・4（1項の約定利率と基準時）。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:d9f4a07489",
+      "date": "2026-12-12",
+      "title": "カード min-obligation-monetary-debt-special-rules-001 を足した（373枚目）。",
+      "summary": "",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "カード min-obligation-monetary-debt-special-rules-001 を足した（373枚目）。",
+          "body": "",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:674d8e6438",
+      "date": "2026-12-12",
+      "title": "Aは令和3年問31ウの原文（○）。",
+      "summary": "肢の当事者は設問の A・B だが、肢の中に残代金・期限・災害が書いてあり、肢だけで読めるので原文のまま使った。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "Aは令和3年問31ウの原文（○）。",
+          "body": "肢の当事者は設問の A・B だが、肢の中に残代金・期限・災害が書いてあり、肢だけで読めるので原文のまま使った。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:edad1eac93",
+      "date": "2026-12-12",
+      "title": "⑥は、一般の債務不履行（415条1項ただし書）との違い。",
+      "summary": "415条の一般のカードが無いので、relatedCardId は付けていない。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "⑥は、一般の債務不履行（415条1項ただし書）との違い。",
+          "body": "415条の一般のカードが無いので、relatedCardId は付けていない。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:0de52a6206",
+      "date": "2026-12-12",
+      "title": "学習の型は memorize（419条の3つの特則を覚える論点）。",
+      "summary": "",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "学習の型は memorize（419条の3つの特則を覚える論点）。",
+          "body": "",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:9d1fc519e8",
+      "date": "2026-12-12",
+      "title": "令和8年度の書き起こしと分析には、この論点は出ていない。",
+      "summary": "",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "令和8年度の書き起こしと分析には、この論点は出ていない。",
+          "body": "",
+          "commits": []
+        }
+      ]
+    },
     {
       "id": "c:7ad3e449e2",
       "date": "2026-12-12",
@@ -1693,6 +1837,104 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:9206eb9705",
+      "date": "2026-12-12",
+      "actor": "Opus 5.5・Claude Code",
+      "title": "16回目：放置用の3回目 A9(2b) 要確認の419条 → 金銭債務の特則のカード",
+      "startState": "clean。04:49 の予約で始めた。作業中の印は無かった。エージェントは使っていない。",
+      "changes": [
+        {
+          "id": "c:84eb7a918f",
+          "title": "要確認の「金銭債務の特則（419条）」を確かめた。",
+          "body": "候補の択一4問（令和2年問31・平成20年問33・平成26年問35・平成30年問31）は「金銭債務」の語が出るだけで、419条を問うていなかった。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:95b01133c0",
+          "title": "全体を「法定利率・約定利率・遅延損害金・不可抗力」で検索し直すと、次の2問が419条を問うていた。",
+          "body": "記述の平成19年問46と合わせて3問で、繰り返し出題になる。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:c5995b8e3c",
+          "title": "令和3年問31（組合せ）",
+          "body": "ア○（損害の証明不要）・イ×（弁護士費用は請求できない）・ウ○（不可抗力でも免れない）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:58ebef42b9",
+          "title": "令和4年問33",
+          "body": "肢3・4（1項の約定利率と基準時）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:d9f4a07489",
+          "title": "カード min-obligation-monetary-debt-special-rules-001 を足した（373枚目）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:674d8e6438",
+          "title": "Aは令和3年問31ウの原文（○）。",
+          "body": "肢の当事者は設問の A・B だが、肢の中に残代金・期限・災害が書いてあり、肢だけで読めるので原文のまま使った。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:edad1eac93",
+          "title": "⑥は、一般の債務不履行（415条1項ただし書）との違い。",
+          "body": "415条の一般のカードが無いので、relatedCardId は付けていない。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:0de52a6206",
+          "title": "学習の型は memorize（419条の3つの特則を覚える論点）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:9d1fc519e8",
+          "title": "令和8年度の書き起こしと分析には、この論点は出ていない。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "verified": [
+        "全テスト377件が成功した。check_card_sync.py もエラー・警告0件。",
+        "bundle を差し替えた（カード373・⑤1,390肢）。authoring のテスト173件も成功した。",
+        "本番の画面を、GET 以外の通信を止めて確かめた（⑤の5肢・×の肢の印・⑥・ひとこと、エラー0件）。"
+      ],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "A9(2b) の要確認の残り4論点。解約手付（557条）→ 正当防衛（720条）→ 嫡出否認 → 書面によらない贈与（550条）。どれも候補は記述1＋択一1。"
+    },
     {
       "id": "s:09e35f063f",
       "date": "2026-12-12",
