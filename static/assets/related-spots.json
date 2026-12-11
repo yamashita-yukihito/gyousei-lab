@@ -740,6 +740,9 @@
   "goukakudojyo_archive:501:choice:1": "当事者と行政庁との合議によってなされる",
   "goukakudojyo_archive:566:choice:1": "第三者機関に再審査請求できる2審制が原則として取られている",
   "goukakudojyo_archive:566:choice:2": "取消訴訟でも争うことはできない",
-  "goukakudojyo_archive:576:choice:3": "訴えの利益は消滅する"
+  "goukakudojyo_archive:576:choice:3": "訴えの利益は消滅する",
+  "goukakudojyo_archive:521:choice:5": "目的物が特定される前でも、特約がなければ、A・B間の売買契約をした時に移転する",
+  "goukakudojyo_archive:521:choice:3": "Bは他から「もち米」を再調達して引き渡す義務はない",
+  "goukakudojyo_archive:521:choice:4": "上等な「もち米」"
  }
 }
