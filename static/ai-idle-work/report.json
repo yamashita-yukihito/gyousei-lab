@@ -7,49 +7,32 @@
   ],
   "latestDate": "2026-12-11",
   "summary": {
-    "sessionCount": 8,
-    "changeCount": 23,
-    "highlightCount": 10,
+    "sessionCount": 9,
+    "changeCount": 26,
+    "highlightCount": 13,
     "minorCount": 6,
-    "questionCount": 2,
-    "resolvedQuestionCount": 3,
+    "questionCount": 0,
+    "resolvedQuestionCount": 5,
     "activeTasks": [
-      "A4（T2 は行政法・民法を 2026-12-10 に済み（T2…）"
+      "A4（Opus 5.5・基礎知識・憲法・商法・基礎法学の134枚）"
     ]
   },
-  "openQuestions": [
+  "openQuestions": [],
+  "resolvedQuestions": [
     {
       "id": "q:a0f9af79cd",
-      "date": "2026-12-11",
-      "actor": "Opus 5.5・Claude Code",
-      "title": "T2 の残り134枚（基礎知識49・憲法44・商法28・基礎法学13）を、Workflow（点検役＋理由を伏せた検証役、約25エージェント）で再開してよいか。",
-      "points": [
-        "前半150枚では約280万トークンを使った。"
-      ],
-      "options": [],
-      "detail": "前半150枚では約280万トークンを使った。Antigravity のセッションが同じ束で進めてもよい。",
-      "links": [],
-      "proposals": []
+      "title": "T2（学習カードの点検）の残り134枚を再開するか",
+      "decision": "再開してよい。ただし20ドルのプランなので、同時に多くのエージェントを動かさず、残量を意識して進める → 6束を1束ずつ順番に回す形（同時に1エージェント、全体で最大12）で再開した。",
+      "decidedAt": "2026-12-11",
+      "links": []
     },
     {
       "id": "q:3b973f0be1",
-      "date": "2026-12-10〜11",
-      "actor": "Opus 5.5・Claude Code",
-      "title": "「種類債権の特定（401条2項）」のカードを作るか",
-      "points": [
-        "択一での出題は平成19年問31の1問だけ（2回目は令和8年度の記述45）",
-        "いまの決まりでは記述式を回数に数えないため、1問扱いになる"
-      ],
-      "options": [
-        "作る（記述45を2回目として数えて追加）",
-        "作らない（択一1問のみなので見送る）"
-      ],
-      "detail": "択一で問われたのは平成19年問31（もち米50キロの売買で、特定の前後の善管注意義務・危険・所有権の移転）の1問だけで、2回目は令和8年度の記述45。 「令和8年度は⑤に今年の肢を載せた問だけを数える」決まりでは記述式は数えられず、1回になる。利用者が頼んでいた2枚のうちの1枚なので、記述45を数えて作ってよいかを決めてほしい（作るなら、Aは平成19年問31の肢から選べる）。",
-      "links": [],
-      "proposals": []
-    }
-  ],
-  "resolvedQuestions": [
+      "title": "種類債権の特定のカードを作るか",
+      "decision": "作ってよい。記述式は基本的に出題回数に含めてよく、このプロジェクト全体の決まりにする → AGENTS.md §5.3 に書き、カード（min-obligation-generic-specification-001）を足した。",
+      "decidedAt": "2026-12-11",
+      "links": []
+    },
     {
       "id": "q:7f59bf37f9",
       "title": "A5：改題版5問の原文照合をどうするか",
@@ -86,6 +69,54 @@
     }
   ],
   "highlights": [
+    {
+      "id": "c:d844d0159a",
+      "date": "2026-12-11",
+      "title": "記述式も出題回数に数える決まり（AGENTS.md §5.3、docs/rules/exam-analysis.md）",
+      "summary": "令和8年度の記述式は、監査正本の exam2026Written に書けば exam2026 の数に入るよう、非公開の取り込み道具（question_slots/common/l…",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-11",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "記述式も出題回数に数える決まり（AGENTS.md §5.3、docs/rules/exam-analysis.md）",
+          "body": "令和8年度の記述式は、監査正本の exam2026Written に書けば exam2026 の数に入るよう、非公開の取り込み道具（question_slots/common/lib.py の audit。変更前は lib.py.pre-written-20261211）を直した。 併存的債務引受のカードに記述46を足して、重要論点（2問）から繰り返し出題（3問）にした。遺留分のカードもこの決定で作れる対象になったので、TASKS に A9 として足した。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:53c66f10fa",
+      "date": "2026-12-11",
+      "title": "種類債権の特定のカード（min-obligation-generic-specification-001）",
+      "summary": "Aは平成19年問31肢5（もち米50キロの所有権は特定の前でも契約の時に移る＝×）。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-11",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "種類債権の特定のカード（min-obligation-generic-specification-001）",
+          "body": "Aは平成19年問31肢5（もち米50キロの所有権は特定の前でも契約の時に移る＝×）。頻度は平成19年問31と記述45の2問で重要論点。確認表を全部通し、bundle を作り直した（366枚・⑤1,371肢）。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:c5f7947c42",
+      "date": "2026-12-11",
+      "title": "T2 の再開",
+      "summary": "残り134枚を6束（20〜28枚）にまとめ直し、1束ずつ順番に点検役→（指摘があれば）検証役を回す Workflow にした（同時に動くのは常に1エージェント、全体で最大12）。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-11",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "T2 の再開",
+          "body": "残り134枚を6束（20〜28枚）にまとめ直し、1束ずつ順番に点検役→（指摘があれば）検証役を回す Workflow にした（同時に動くのは常に1エージェント、全体で最大12）。結果は1束ごとに非公開の idle_work/audit_t2_20261210/findings・verdicts に保存される。実行中。",
+          "commits": []
+        }
+      ]
+    },
     {
       "id": "c:bdc023d4df",
       "date": "2026-12-11",
@@ -497,6 +528,50 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:1b8b6ff925",
+      "date": "2026-12-11",
+      "actor": "Opus 5.5・Claude Code",
+      "title": "5回目：記述式を数える決まり・種類債権の特定・T2 の再開",
+      "startState": "clean（11324bf）。利用者の答え：(1) T2 は再開してよいが、20ドルのプランなので、同時に多くのエージェントを動かさず、残量を意識して進める。(2) 種類債権の特定のカードは作ってよい。記述式は基本的に数に含めてよく、このプロジェクト全体の決まりにする。",
+      "changes": [
+        {
+          "id": "c:d844d0159a",
+          "title": "記述式も出題回数に数える決まり（AGENTS.md §5.3、docs/rules/exam-analysis.md）",
+          "body": "令和8年度の記述式は、監査正本の exam2026Written に書けば exam2026 の数に入るよう、非公開の取り込み道具（question_slots/common/lib.py の audit。変更前は lib.py.pre-written-20261211）を直した。 併存的債務引受のカードに記述46を足して、重要論点（2問）から繰り返し出題（3問）にした。遺留分のカードもこの決定で作れる対象になったので、TASKS に A9 として足した。",
+          "taskTags": [
+            "A9"
+          ],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:53c66f10fa",
+          "title": "種類債権の特定のカード（min-obligation-generic-specification-001）",
+          "body": "Aは平成19年問31肢5（もち米50キロの所有権は特定の前でも契約の時に移る＝×）。頻度は平成19年問31と記述45の2問で重要論点。確認表を全部通し、bundle を作り直した（366枚・⑤1,371肢）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:c5f7947c42",
+          "title": "T2 の再開",
+          "body": "残り134枚を6束（20〜28枚）にまとめ直し、1束ずつ順番に点検役→（指摘があれば）検証役を回す Workflow にした（同時に動くのは常に1エージェント、全体で最大12）。結果は1束ごとに非公開の idle_work/audit_t2_20261210/findings・verdicts に保存される。実行中。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "verified": [
+        "全テスト377件成功、全カード検証0件、bundle 作り直し後に API で366枚を確認。種類債権の特定のカードは GET 以外を止めた CDP で、⑤4肢・赤い印3か所・⑥・ひとことを確認（JS のエラー0件）。"
+      ],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "T2 の結果（c1〜c6）の取り込み → A9（遺留分のカード、記述式60問の当てはめ）→ T3（minpo-d 200問〜）。"
+    },
     {
       "id": "s:f991b823e5",
       "date": "2026-12-11",
@@ -1059,9 +1134,9 @@
       "status": "作業中",
       "badges": [
         "一部済 2026-12-10：T3 gyosei-d 全15章・120問",
-        "T2 は行政法・民法を 2026-12-10 に済み（T2-5）。基礎知識・憲法・商法・基礎法学の134枚は未点検（Opus の Workflow がセッションの切り替わりで止まった。作業中の印は外したので、どのセッションが進めてもよい。10枚ずつの束は非公開の idle_work/audit_t2_20261210/batches/b16〜b28.json、点検済みの80枚の一覧は同じ場所の already_audited_80.json）"
+        "T2 は行政法・民法を 2026-12-10 に済み（T2-5）。基礎知識・憲法・商法・基礎法学の134枚を作業中 Opus 5.5 2026-12-11 15:40（6束を1束ずつ順番に回す Workflow。同時に動くのは1エージェントだけ）"
       ],
-      "active": "T2 は行政法・民法を 2026-12-10 に済み（T2-5）。基礎知識・憲法・商法・基礎法学の134枚は未点検（Opus の Workflow がセッションの切り替わりで止まった。作業中の印は外したので、どのセッションが進めてもよい。10枚ずつの束は非公開の idle_work/audit_t2_20261210/batches/b16〜b28.json、点検済みの80枚の一覧は同じ場所の already_audited_80.json）"
+      "active": "T2 は行政法・民法を 2026-12-10 に済み（T2-5）。基礎知識・憲法・商法・基礎法学の134枚を作業中 Opus 5.5 2026-12-11 15:40（6束を1束ずつ順番に回す Workflow。同時に動くのは1エージェントだけ）"
     },
     {
       "group": "A",
@@ -1089,7 +1164,7 @@
       "name": "来年のカード追加（作業ツリーが clean のときだけ）",
       "status": "一部済",
       "badges": [
-        "一部済 2026-12-10：併存的債務引受を足した。種類債権の特定は利用者の判断待ち（LOG）"
+        "一部済 2026-12-11：利用者が頼んだ2枚（併存的債務引受・種類債権の特定）を足した。次は遺留分"
       ],
       "active": null
     },
@@ -1101,6 +1176,14 @@
       "badges": [
         "済 2026-12-10：10件とも付けないのが正しいと確認。理由は check_card_sync.py の REVIEWED_NOT_APPLICABLE"
       ],
+      "active": null
+    },
+    {
+      "group": "A",
+      "code": "A9",
+      "name": "記述式も出題回数に数える決まりの当てはめ（2026-12-11に利用者が決定）",
+      "status": "未着手",
+      "badges": [],
       "active": null
     },
     {

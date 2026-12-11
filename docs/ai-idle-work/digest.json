@@ -23,6 +23,18 @@
       "title": "A5：改題版5問の原文照合をどうするか",
       "decision": "合格道場・外部解説サイト・e-Gov で5問10肢を照合し、⑤と bundle へ反映済み（9b3fd79）。",
       "decidedAt": "2026-12-11"
+    },
+    "q:a0f9af79cd": {
+      "group": "t2-resume",
+      "title": "T2（学習カードの点検）の残り134枚を再開するか",
+      "decision": "再開してよい。ただし20ドルのプランなので、同時に多くのエージェントを動かさず、残量を意識して進める → 6束を1束ずつ順番に回す形（同時に1エージェント、全体で最大12）で再開した。",
+      "decidedAt": "2026-12-11"
+    },
+    "q:3b973f0be1": {
+      "group": "generic-obligation-card",
+      "title": "種類債権の特定のカードを作るか",
+      "decision": "作ってよい。記述式は基本的に出題回数に含めてよく、このプロジェクト全体の決まりにする → AGENTS.md §5.3 に書き、カード（min-obligation-generic-specification-001）を足した。",
+      "decidedAt": "2026-12-11"
     }
   },
   "questionOverrides": {
