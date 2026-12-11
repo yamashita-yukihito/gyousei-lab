@@ -1,0 +1,181 @@
+{
+  "resolvedQuestions": {
+    "q:a5ea99aebd": {
+      "group": "r9-score-schedule",
+      "title": "得点設計・日程ページの扱い（令和8年度／令和9年度）",
+      "decision": "令和8年度版は記録として残し、令和9年度版（score-plan-2027.html・schedule-2027.html）を新設済み。",
+      "decidedAt": "2026-12-11"
+    },
+    "q:af9494f64d": {
+      "group": "b2-cleanup",
+      "title": "B2：実行時データの退避ファイル整理（案A／案B／案C）",
+      "decision": "案Bを選択 → 作業前バックアップ（121 MB）取得後、不要な pre-* 181本（352 MB）を trash で整理済み。",
+      "decidedAt": "2026-12-11"
+    },
+    "q:4206156fd2": {
+      "group": "b2-cleanup",
+      "title": "B2：実行時データの退避ファイル整理（案A／案B／案C）",
+      "decision": "案Bを選択 → 作業前バックアップ（121 MB）取得後、不要な pre-* 181本（352 MB）を trash で整理済み。",
+      "decidedAt": "2026-12-11"
+    },
+    "q:7f59bf37f9": {
+      "group": "a5-amended",
+      "title": "A5：改題版5問の原文照合をどうするか",
+      "decision": "合格道場・外部解説サイト・e-Gov で5問10肢を照合し、⑤と bundle へ反映済み（9b3fd79）。",
+      "decidedAt": "2026-12-11"
+    }
+  },
+  "questionOverrides": {
+    "q:3b973f0be1": {
+      "title": "「種類債権の特定（401条2項）」のカードを作るか",
+      "points": [
+        "択一での出題は平成19年問31の1問だけ（2回目は令和8年度の記述45）",
+        "いまの決まりでは記述式を回数に数えないため、1問扱いになる"
+      ],
+      "options": [
+        "作る（記述45を2回目として数えて追加）",
+        "作らない（択一1問のみなので見送る）"
+      ],
+      "links": []
+    }
+  },
+  "highlights": [
+    {
+      "id": "h:b2-cleanup",
+      "date": "2026-12-11",
+      "title": "退避ファイル181本（352 MB）を案Bで整理した",
+      "summary": "先に Mac 外バックアップ（121 MB）を取得し、不要な pre-* をゴミ箱へ移動。直近世代と SQLite・正本はそのまま。",
+      "links": [],
+      "sourceChangeIds": [
+        "c:abc65e12ff",
+        "c:cd23f16ea2"
+      ]
+    },
+    {
+      "id": "h:r9-score-schedule",
+      "date": "2026-12-11",
+      "title": "令和9年度の得点設計・年間予定を新設した",
+      "summary": "令和8年度版は記録として保存。受験日・残り日数・カード枚数はすべて API 連動へ統一しました。",
+      "links": [
+        {
+          "label": "令和9年度の得点設計",
+          "href": "../score-plan-2027.html"
+        },
+        {
+          "label": "令和9年度の予定",
+          "href": "../schedule-2027.html"
+        },
+        {
+          "label": "全体構成図",
+          "href": "../architecture.html"
+        }
+      ],
+      "sourceChangeIds": [
+        "c:32db83ad72",
+        "c:0602ef1ed7",
+        "c:8a5ea08ba8"
+      ]
+    },
+    {
+      "id": "h:a5-amended-check",
+      "date": "2026-12-11",
+      "title": "改題版5問（10肢）を照合し、⑤へ反映した",
+      "summary": "原文一致7肢・改題版3肢を照合し、⑤と赤い印・bundle へ反映済み（⑤1,367肢、コミット 9b3fd79）。",
+      "links": [
+        {
+          "label": "○×学習で確認",
+          "href": "../#study"
+        }
+      ],
+      "sourceChangeIds": [
+        "c:31339484ae",
+        "c:7c25d5ad38"
+      ]
+    },
+    {
+      "id": "h:card-cumulative-assumption",
+      "date": "2026-12-10〜11",
+      "title": "新カード追加：併存的債務引受（470条）",
+      "summary": "カード全365枚に。Aは平成26年問32イ（○）、⑤6肢・⑥免責的債務引受との比較つき。",
+      "links": [
+        {
+          "label": "このカードを開く",
+          "href": "../?cardIds=min-obligation-assumption-cumulative-001#study"
+        }
+      ],
+      "sourceChangeIds": [
+        "c:1db6ef0a59"
+      ]
+    },
+    {
+      "id": "h:card-audit-gyo-min",
+      "date": "2026-12-10〜11",
+      "title": "行政法・民法カード150枚を条文点検（18か所修正）",
+      "summary": "○×の変更は0件。条文根拠や具体例の誤り18か所と、⑨質問ノートの訂正2件を直しました。",
+      "links": [],
+      "sourceChangeIds": [
+        "c:c75e536112"
+      ]
+    },
+    {
+      "id": "h:r5-spots-and-labels",
+      "date": "2026-12-10〜11",
+      "title": "⑤の×の肢391本に赤印＋英語の札を日本語化",
+      "summary": "誤っている箇所の赤背景を計733肢に拡大。英語のままだった関係の札5種も日本語に変更。",
+      "links": [
+        {
+          "label": "○×学習で確認",
+          "href": "../#study"
+        }
+      ],
+      "sourceChangeIds": [
+        "c:43f76c2064",
+        "c:557f4c85f0"
+      ]
+    },
+    {
+      "id": "h:gyosei-d-audit",
+      "date": "2026-12-10",
+      "title": "行政法演習D案（全120問）を条文点検（20か所修正）",
+      "summary": "○×の変更・回答前ネタバレ・図の重なりは0件。条文や解説の細かな誤り20か所を直しました。",
+      "links": [
+        {
+          "label": "行政法演習D",
+          "href": "../gyosei-d/"
+        }
+      ],
+      "sourceChangeIds": [
+        "c:63d0c61f48"
+      ]
+    },
+    {
+      "id": "h:r8-links-and-slots",
+      "date": "2026-12-10",
+      "title": "令和8年度の合格道場リンク＋問1〜30のテーマ確定＋出題傾向を補充",
+      "summary": "⑤の令和8年度140肢にURLを付与。結果ページの問1〜30を確定テーマへ更新し、出題傾向の抜け10枚も補充。",
+      "links": [
+        {
+          "label": "令和8年度の結果",
+          "href": "../exam-result-2026.html"
+        },
+        {
+          "label": "問番号ごとの出題傾向",
+          "href": "../question-slots/"
+        }
+      ],
+      "sourceChangeIds": [
+        "c:34f6005a67",
+        "c:2ec6536388",
+        "c:bb65a97565"
+      ]
+    }
+  ],
+  "minorChangeIds": [
+    "c:c8a1d4412d",
+    "c:b28f360ad8",
+    "c:6a3d26f473",
+    "c:2726471591",
+    "c:7f328c9e47",
+    "c:23231eee86"
+  ]
+}

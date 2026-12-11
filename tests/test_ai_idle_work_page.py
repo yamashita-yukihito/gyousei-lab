@@ -39,7 +39,6 @@ class AiIdleWorkReportTest(unittest.TestCase):
 """
         sessions, questions = builder.parse_log(sample)
         self.assertEqual(len(sessions), 2)
-        # 新しい回が先頭（日付範囲の見出しも取りこぼさない）
         self.assertEqual(sessions[0]["date"], "2026-12-10〜11")
         self.assertEqual(sessions[0]["title"], "2回目")
         self.assertEqual(sessions[1]["title"], "1回目")
@@ -48,7 +47,6 @@ class AiIdleWorkReportTest(unittest.TestCase):
         self.assertEqual(sessions[1]["changes"][0]["links"][0]["href"], "../architecture.html")
         self.assertEqual(sessions[0]["changes"][0]["proposals"], ["PROPOSAL_sample.md"])
         self.assertEqual(sessions[0]["changes"][0]["links"][0]["href"], "../score-plan-2027.html")
-        # 「なし（前回と同じ）」は質問として拾わない
         self.assertEqual(len(questions), 1)
         self.assertIn("score-plan.html", questions[0]["title"])
         self.assertEqual(questions[0]["links"][0]["href"], "../score-plan.html")
@@ -57,6 +55,62 @@ class AiIdleWorkReportTest(unittest.TestCase):
         sessions2, questions2 = builder.parse_log(sample)
         self.assertEqual(sessions[0]["changes"][0]["id"], sessions2[0]["changes"][0]["id"])
         self.assertEqual(questions[0]["id"], questions2[0]["id"])
+
+    def test_apply_digest_curates_and_auto_promotes_new_items(self) -> None:
+        sample = """# 記録
+---
+## 2026-12-10（Opus 5.5・Claude Code）1回目
+- やったこと：
+  - **A1 古い表示**（1234abc）：説明A。
+  - **雑用**：裏方の整備。
+- 利用者に聞きたいこと：
+  - **古い質問**：決めたいこと。
+
+## 2026-12-12（Opus 5.5・Claude Code）新しい回
+- やったこと：
+  - **A4 残り134枚を点検**（fedcba9）：憲法・商法など134枚を点検して5か所直した。○×の変更は0件だった。
+- 利用者に聞きたいこと：
+  - **新しい質問**：判断してほしい内容がある。詳しい経緯はここに続く。
+"""
+        sessions, questions = builder.parse_log(sample)
+        old_q_id = questions[0]["id"]
+        old_a1_id = sessions[1]["changes"][0]["id"]
+        old_minor_id = sessions[1]["changes"][1]["id"]
+        new_a4_id = sessions[0]["changes"][0]["id"]
+
+        digest = {
+            "resolvedQuestions": {
+                old_q_id: {"group": "g1", "title": "古い質問", "decision": "決定済み", "decidedAt": "2026-12-11"}
+            },
+            "highlights": [
+                {
+                    "id": "h:a1",
+                    "date": "2026-12-10",
+                    "title": "古い表示を直した",
+                    "summary": "1行の要約。",
+                    "links": [],
+                    "sourceChangeIds": [old_a1_id],
+                }
+            ],
+            "minorChangeIds": [old_minor_id],
+        }
+        open_q, resolved_q, highlights, minors = builder.apply_digest(sessions, questions, digest)
+
+        # 古い質問は回答済みへ、新しい質問は自動で openQuestions へ
+        self.assertEqual(len(resolved_q), 1)
+        self.assertEqual(resolved_q[0]["decision"], "決定済み")
+        self.assertEqual(len(open_q), 1)
+        self.assertEqual(open_q[0]["title"], "新しい質問")
+
+        # digest 未登録の新しい変更は自動で highlights 先頭へ短縮表示される
+        self.assertEqual(len(highlights), 2)
+        self.assertEqual(highlights[0]["id"], new_a4_id)
+        self.assertEqual(highlights[0]["title"], "A4 残り134枚を点検")
+        self.assertEqual(highlights[0]["summary"], "憲法・商法など134枚を点検して5か所直した。")
+        self.assertEqual(highlights[1]["id"], "h:a1")
+
+        # minor は分離される
+        self.assertEqual([m["id"] for m in minors], [old_minor_id])
 
     def test_parse_tasks_and_proposals(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
@@ -75,14 +129,14 @@ class AiIdleWorkReportTest(unittest.TestCase):
 ### A2. 小さな残り【済 2026-12-10】
 ### A4. 教材点検【T2 作業中 Opus 5.5 2026-12-10 19:20】
 ## B. 案まで作って選ぶ
-- **B2. 退避ファイル**【案作成済 2026-12-10：`PROPOSAL_demo.md`】：説明
+- **B2. 退避ファイル**【済 2026-12-11：案B実行】：説明
 """
         tasks = builder.parse_tasks(tasks_md)
         by_code = {t["code"]: t for t in tasks}
         self.assertEqual(by_code["A1"]["status"], "一部済")
         self.assertEqual(by_code["A2"]["status"], "済")
         self.assertEqual(by_code["A4"]["status"], "作業中")
-        self.assertEqual(by_code["B2"]["status"], "案作成済")
+        self.assertEqual(by_code["B2"]["status"], "済")
 
     def test_static_page_assets_and_report_schema(self) -> None:
         page_dir = ROOT / "static" / "ai-idle-work"
@@ -90,10 +144,13 @@ class AiIdleWorkReportTest(unittest.TestCase):
         app_js = page_dir / "app.js"
         report = json.loads((page_dir / "report.json").read_text(encoding="utf-8"))
 
-        self.assertEqual(report["schemaVersion"], "gyousei-ai-idle-work-report@1")
-        self.assertGreaterEqual(len(report["sessions"]), 1)
-        self.assertGreaterEqual(len(report["questions"]), 1)
+        self.assertEqual(report["schemaVersion"], "gyousei-ai-idle-work-report@2")
+        self.assertGreaterEqual(len(report["highlights"]), 1)
+        self.assertIn("openQuestions", report)
+        self.assertIn("resolvedQuestions", report)
+        self.assertIn("minorChanges", report)
         self.assertIn("app.js?v=", index_html)
+        self.assertIn('data-filter="unread" aria-pressed="true"', index_html)
         self.assertIn('href="ai-idle-work/"', (ROOT / "static" / "index.html").read_text(encoding="utf-8"))
         self.assertIn('href="ai-idle-work/"', (ROOT / "static" / "architecture.html").read_text(encoding="utf-8"))
 

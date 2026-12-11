@@ -108,3 +108,4 @@ PYTHONDONTWRITEBYTECODE=1 /opt/homebrew/bin/python3.12 scripts/check_card_sync.p
   頻出度監査正本を更新したあと、`build_cards_by_slot.py --write` と `build.py --write` を順に流す。
 - **自律作業のまとめページの更新**（`scripts/build_idle_work_report.py`）：
   `LOG.md`・`TASKS.md`・`PROPOSAL_*.md` を更新したら、`PYTHONDONTWRITEBYTECODE=1 /opt/homebrew/bin/python3.12 scripts/build_idle_work_report.py --write` で `static/ai-idle-work/report.json` を書き出す。画面は `/services/gyousei-lab/ai-idle-work/`。
+  `docs/ai-idle-work/digest.json` は回答済み質問の整理と過去の変更の短い要約を持つ任意ファイル。新しく `LOG.md` に足した変更や質問は、`digest.json` を触らなくても自動で先頭へ短く表示される。

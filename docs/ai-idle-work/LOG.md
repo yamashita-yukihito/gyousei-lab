@@ -122,3 +122,13 @@
 - 利用者に聞きたいこと：
   - **B2（退避ファイル整理）の案Bを実行してよいか**：案Aをおすすめにしていた理由は「案Aは再生成できる bundle 旧退避だけを触るため安全、案Bは非公開正本と同じ `authoring/canonical/`・`curation/` にも触るため」だった。案Bは合計約350 MB 削減に加え、Mac外バックアップ（`scripts/backup-private-data.sh`）を膨らませている約80 MB の古い退避も減らせる利点がある。先に1回バックアップを取り、直近3世代を残したうえで `trash` で案Bを実行してよいか（`PROPOSAL_backup_cleanup.md`）。
 - 次の回はここから：A4 T2 完了後に A5 の10肢を⑤・非公開出典・`related-spots.json`・bundle へ反映し、`analysis.json` の Q11・Q15・Q17・Q24 の `actions` を `done` にする。B2 案Bの実行可否と種類債権の特定の判断が出たら反映する。
+
+## 2026-12-11（Gemini 4 Neon・Antigravity）B2 案B 実行・まとめページの短文化
+
+- 開始時の状態：clean（コミット `10553e5`）。A4 T2 の「作業中」印が残っており、利用者からも「A5 は Claude が終わってから」と指示があったため、カード正本・bundle には触れず B2 案B の実行とまとめページの作り直しだけを行った。
+- やったこと：
+  - **B2 退避ファイルの案B実行**：先に `scripts/backup-private-data.sh` で作業前バックアップ（121 MB、`quick_check=ok`）を Windows 共有へ取得したうえで、不要な `pre-*` 計 **181本・351.83 MB**（bundle 旧世代48本・Git移行前カード36本・`related_question_source` 旧47本・頻度監査旧38本・`work_q9` 2本・`transcripts` 旧10本）を `trash` でゴミ箱へ移した。直近世代（bundle 5本・`related_question_source` 3本・頻度監査 3本）と SQLite・正本はすべて保持。
+  - **まとめページ（`static/ai-idle-work/`）の短文化・未確認優先UI**：利用者の依頼に合わせ、既定の絞り込みを「未確認だけ」へ変更し、回答済みの質問・裏方の整備・作業一覧を折りたたみに退避した。`docs/ai-idle-work/digest.json` を新設し、判断待ちの質問は「要点2行＋選択肢」、変更点は「1トピック1枚・1行要約（詳細は折りたたみ）」に圧縮した。今後の `LOG.md` 追記は `digest.json` を触らなくても自動で先頭へ短縮表示される。
+- 確かめたこと：全テスト成功、`node --check static/ai-idle-work/app.js` 成功、`/health`（直接・nginx経由）とも `ok: true`、headless Chrome（PC幅・スマホ幅）で未確認フィルタ・チェック・元に戻す動作を確認。
+- 利用者に聞きたいこと：なし（Opus 5.5 からの「種類債権の特定（401条2項）」の質問のみ判断待ち）。
+- 次の回はここから：A4 T2 完了後に A5 の10肢を⑤へ反映。種類債権の特定の判断が出たら A7 を進める。

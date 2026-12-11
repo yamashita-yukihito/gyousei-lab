@@ -1,6 +1,8 @@
 """自律作業のまとめページ（static/ai-idle-work/）用の report.json を生成する。
 
 正本は docs/ai-idle-work/ の LOG.md・TASKS.md・PROPOSAL_*.md（いずれも公開Git管理下）。
+任意で docs/ai-idle-work/digest.json があれば、質問の回答済み整理と変更点の短い要約を重ねる。
+digest.json に載っていない新しい回の記録は、自動で先頭へ短縮表示される。
 非公開データや令和8年度の問題文は一切読まない。
 
 使い方:
@@ -21,6 +23,7 @@ ROOT = Path(__file__).resolve().parents[1]
 IDLE_DIR = ROOT / "docs" / "ai-idle-work"
 LOG_PATH = IDLE_DIR / "LOG.md"
 TASKS_PATH = IDLE_DIR / "TASKS.md"
+DIGEST_PATH = IDLE_DIR / "digest.json"
 OUT_PATH = ROOT / "static" / "ai-idle-work" / "report.json"
 
 # 変更点・質問の本文に出てくる語から、ラボ内の関連画面へのリンクを自動で付ける。
@@ -59,6 +62,25 @@ def _clean_md_inline(text: str) -> str:
     """表示用の素の文字列へ整える（太字・バッククォート記号を外す）。"""
     s = re.sub(r"\*\*([^*]+)\*\*", r"\1", text)
     s = re.sub(r"`([^`]+)`", r"\1", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def _shorten_sentence(text: str, max_chars: int = 95) -> str:
+    """長文を最初の1文（または上限文字数）へ短くまとめる。"""
+    s = _clean_md_inline(text)
+    if not s:
+        return ""
+    first = s.split("。", 1)[0].strip()
+    if first and len(first) + 1 <= max_chars:
+        return first + ("。" if "。" in s else "")
+    if len(s) <= max_chars:
+        return s
+    return s[: max_chars - 1].rstrip("、,・ ") + "…"
+
+
+def _strip_commit_parens(title: str) -> str:
+    """見出し末尾の（コミット abc1234）等を外して読みやすくする。"""
+    s = re.sub(r"（(?:コミット\s*)?[0-9a-f]{7}(?:[〜～-][0-9a-f]{7})?[^）]*）", "", title)
     return re.sub(r"\s+", " ", s).strip()
 
 
@@ -115,7 +137,6 @@ def _parse_bullet_block(lines: list[str]) -> list[str]:
 
 def parse_log(text: str) -> tuple[list[dict], list[dict]]:
     """LOG.md をセッション一覧と質問一覧へパースする。"""
-    # 先頭のテンプレート例（--- より前）を飛ばす
     if "\n---\n" in text:
         body_text = text.split("\n---\n", 1)[1]
     else:
@@ -145,7 +166,6 @@ def parse_log(text: str) -> tuple[list[dict], list[dict]]:
         date_str, actor, title = hm.group(1), _clean_md_inline(hm.group(2)), _clean_md_inline(hm.group(3))
         session_id = _stable_id("s", heading)
 
-        # トップレベル項目（"- " で始まる行）ごとに分割
         fields: list[tuple[str, str, list[str]]] = []
         for line in lines:
             if line.startswith("- "):
@@ -189,7 +209,6 @@ def parse_log(text: str) -> tuple[list[dict], list[dict]]:
                         "proposals": sorted(set(PROPOSAL_REF_RE.findall(full_raw))),
                     })
             elif "追記" in key:
-                # 例: "**A8 追記（同じ回）**"
                 full_raw = f"**{key}**：" + " ".join([inline_val] + [s.strip() for s in sub_lines if s.strip()]).strip()
                 item_title, item_body = _extract_title_and_body(full_raw)
                 item_id = _stable_id("c", f"{heading}\n{item_title}")
@@ -204,8 +223,15 @@ def parse_log(text: str) -> tuple[list[dict], list[dict]]:
                 })
             elif key == "確かめたこと":
                 if inline_val:
-                    verified.append(_clean_md_inline(" ".join([inline_val] + [s.strip() for s in sub_lines if s.strip() and not s.strip().startswith("- ")])))
-                verified.extend(_clean_md_inline(x) for x in _parse_bullet_block([s for s in sub_lines if s.strip().startswith("- ") or not inline_val]))
+                    verified.append(
+                        _clean_md_inline(
+                            " ".join([inline_val] + [s.strip() for s in sub_lines if s.strip() and not s.strip().startswith("- ")])
+                        )
+                    )
+                verified.extend(
+                    _clean_md_inline(x)
+                    for x in _parse_bullet_block([s for s in sub_lines if s.strip().startswith("- ") or not inline_val])
+                )
                 verified = [v for v in verified if v]
             elif key == "見つからなかったこと":
                 if inline_val and not inline_val.startswith("なし"):
@@ -254,7 +280,6 @@ def parse_log(text: str) -> tuple[list[dict], list[dict]]:
             "nextFrom": next_from,
         })
 
-    # 表示は新しい回が上
     sessions.reverse()
     return sessions, questions
 
@@ -265,6 +290,21 @@ def _extract_status_badges(heading: str) -> tuple[str, list[str], str | None]:
     clean_title = re.sub(r"【[^】]+】", "", heading).strip()
     active = next((b for b in badges if "作業中" in b), None)
     return _clean_md_inline(clean_title), badges, active
+
+
+def _shorten_active_task(code: str, active_text: str) -> str:
+    """作業中表示を短い1行へ整える。"""
+    m_actor = re.search(r"(Opus\s*[\d.]+|Gemini\s*[\d.]*\s*Neon)", active_text)
+    actor = m_actor.group(1) if m_actor else ""
+    m_rem = re.search(r"([^。]+?を作業中)", active_text)
+    if m_rem:
+        scope = m_rem.group(1).replace("を作業中", "").strip()
+        if len(scope) > 28:
+            scope = re.sub(r"（[^）]+）", "", scope).strip()
+        if len(scope) > 28:
+            scope = scope[:27] + "…"
+        return f"{code}（{actor + '・' if actor else ''}{scope}）"
+    return f"{code}（{_shorten_sentence(active_text, 30)}）"
 
 
 def parse_tasks(text: str) -> list[dict]:
@@ -315,10 +355,10 @@ def parse_tasks(text: str) -> list[dict]:
                 status = "未着手"
                 if active:
                     status = "作業中"
-                elif any("案作成済" in b for b in badges):
-                    status = "案作成済"
                 elif any(b.startswith("済") for b in badges):
                     status = "済"
+                elif any("案作成済" in b for b in badges):
+                    status = "案作成済"
                 tasks.append({
                     "group": "B",
                     "code": code,
@@ -341,7 +381,6 @@ def parse_proposals(idle_dir: Path) -> dict[str, dict]:
             if line.startswith("# "):
                 title = _clean_md_inline(line[2:])
                 break
-        # 最初の「## 1.」節のまとめ1文と、選択肢（### 案...）を抜き出す
         summary_lines: list[str] = []
         in_sec1 = False
         options: list[dict] = []
@@ -377,27 +416,174 @@ def parse_proposals(idle_dir: Path) -> dict[str, dict]:
     return proposals
 
 
+def apply_digest(
+    sessions: list[dict],
+    questions: list[dict],
+    digest: dict | None,
+) -> tuple[list[dict], list[dict], list[dict], list[dict]]:
+    """LOG由来の生データに digest.json の短い要約・回答済み整理を重ねる。
+
+    digest.json に載っていない新しい質問や変更は、自動で短い要約を付けて先頭に出す。
+    戻り値: (open_questions, resolved_questions, highlights, minor_changes)
+    """
+    d = digest or {}
+    resolved_map: dict[str, dict] = d.get("resolvedQuestions", {})
+    q_overrides: dict[str, dict] = d.get("questionOverrides", {})
+    curated_highlights: list[dict] = d.get("highlights", [])
+    minor_ids: set[str] = set(d.get("minorChangeIds", []))
+
+    # 1) 質問を「いま返事が必要」と「回答済み」に分ける
+    open_questions: list[dict] = []
+    resolved_questions: list[dict] = []
+    seen_resolved_groups: set[str] = set()
+
+    for q in questions:
+        qid = q["id"]
+        if qid in resolved_map:
+            res = resolved_map[qid]
+            group_key = res.get("group") or qid
+            if group_key in seen_resolved_groups:
+                continue
+            seen_resolved_groups.add(group_key)
+            resolved_questions.append({
+                "id": qid,
+                "title": res.get("title") or q["title"],
+                "decision": res.get("decision", "対応済み"),
+                "decidedAt": res.get("decidedAt", ""),
+                "links": res.get("links") if res.get("links") is not None else q.get("links", []),
+            })
+            continue
+
+        ov = q_overrides.get(qid, {})
+        points = ov.get("points")
+        if points is None:
+            short = _shorten_sentence(q["body"], 100)
+            points = [short] if short and short != q["title"] else []
+        open_questions.append({
+            "id": qid,
+            "date": q["sessionDate"],
+            "actor": q["sessionActor"],
+            "title": ov.get("title") or q["title"],
+            "points": points,
+            "options": ov.get("options", []),
+            "detail": q["body"] if q["body"] != q["title"] else "",
+            "links": ov.get("links") if ov.get("links") is not None else q.get("links", [])[:3],
+            "proposals": ov.get("proposals") if ov.get("proposals") is not None else q.get("proposals", []),
+        })
+
+    # 新しい質問が上
+    open_questions.reverse()
+    resolved_questions.reverse()
+
+    # 2) 全変更を ID で引けるようにする（sessions は新しい順）
+    change_by_id: dict[str, dict] = {}
+    ordered_raw_changes: list[dict] = []
+    for s in sessions:
+        for c in s.get("changes", []):
+            entry = {
+                "id": c["id"],
+                "date": s["date"],
+                "actor": s["actor"],
+                "title": c["title"],
+                "body": c["body"],
+                "taskTags": c.get("taskTags", []),
+                "commits": c.get("commits", []),
+                "links": c.get("links", []),
+                "proposals": c.get("proposals", []),
+            }
+            change_by_id[c["id"]] = entry
+            ordered_raw_changes.append(entry)
+
+    covered_ids: set[str] = set()
+    curated_out: list[dict] = []
+    for h in curated_highlights:
+        src_ids = [cid for cid in h.get("sourceChangeIds", []) if cid in change_by_id]
+        covered_ids.update(src_ids)
+        details = [
+            {
+                "date": change_by_id[cid]["date"],
+                "actor": change_by_id[cid]["actor"],
+                "title": change_by_id[cid]["title"],
+                "body": change_by_id[cid]["body"],
+                "commits": change_by_id[cid]["commits"],
+            }
+            for cid in src_ids
+        ]
+        curated_out.append({
+            "id": h["id"],
+            "date": h.get("date") or (details[0]["date"] if details else ""),
+            "title": h["title"],
+            "summary": h["summary"],
+            "links": h.get("links", []),
+            "details": details,
+        })
+
+    # digest.json 未登録の新しい変更は、自動で先頭に短縮カードとして追加する
+    auto_new_highlights: list[dict] = []
+    minor_changes: list[dict] = []
+    for raw in ordered_raw_changes:
+        cid = raw["id"]
+        if cid in covered_ids:
+            continue
+        if cid in minor_ids:
+            minor_changes.append({
+                "id": cid,
+                "date": raw["date"],
+                "title": _strip_commit_parens(raw["title"]),
+                "summary": _shorten_sentence(raw["body"], 80),
+            })
+            continue
+        auto_new_highlights.append({
+            "id": cid,
+            "date": raw["date"],
+            "title": _strip_commit_parens(raw["title"]),
+            "summary": _shorten_sentence(raw["body"], 90),
+            "links": raw["links"][:3],
+            "details": [{
+                "date": raw["date"],
+                "actor": raw["actor"],
+                "title": raw["title"],
+                "body": raw["body"],
+                "commits": raw["commits"],
+            }],
+        })
+
+    highlights = auto_new_highlights + curated_out
+    return open_questions, resolved_questions, highlights, minor_changes
+
+
 def build_report(idle_dir: Path = IDLE_DIR) -> dict:
     log_text = (idle_dir / "LOG.md").read_text(encoding="utf-8")
     tasks_text = (idle_dir / "TASKS.md").read_text(encoding="utf-8")
+    digest_file = idle_dir / "digest.json"
+    digest = json.loads(digest_file.read_text(encoding="utf-8")) if digest_file.is_file() else None
+
     sessions, questions = parse_log(log_text)
     tasks = parse_tasks(tasks_text)
     proposals = parse_proposals(idle_dir)
+    open_questions, resolved_questions, highlights, minor_changes = apply_digest(sessions, questions, digest)
 
     latest_date = sessions[0]["date"] if sessions else ""
     active_tasks = [t for t in tasks if t.get("active")]
     total_changes = sum(len(s["changes"]) for s in sessions)
 
     return {
-        "schemaVersion": "gyousei-ai-idle-work-report@1",
-        "generatedFrom": ["docs/ai-idle-work/LOG.md", "docs/ai-idle-work/TASKS.md"],
+        "schemaVersion": "gyousei-ai-idle-work-report@2",
+        "generatedFrom": ["docs/ai-idle-work/LOG.md", "docs/ai-idle-work/TASKS.md", "docs/ai-idle-work/digest.json"],
         "latestDate": latest_date,
         "summary": {
             "sessionCount": len(sessions),
             "changeCount": total_changes,
-            "questionCount": len(questions),
-            "activeTasks": [f"{t['code']}（{t['active']}）" for t in active_tasks],
+            "highlightCount": len(highlights),
+            "minorCount": len(minor_changes),
+            "questionCount": len(open_questions),
+            "resolvedQuestionCount": len(resolved_questions),
+            "activeTasks": [_shorten_active_task(t["code"], t["active"]) for t in active_tasks],
         },
+        "openQuestions": open_questions,
+        "resolvedQuestions": resolved_questions,
+        "highlights": highlights,
+        "minorChanges": minor_changes,
         "questions": questions,
         "sessions": sessions,
         "tasks": tasks,
@@ -421,7 +607,8 @@ def main(argv: list[str] | None = None) -> int:
         s = report["summary"]
         print(
             f"wrote {OUT_PATH} "
-            f"(sessions={s['sessionCount']}, changes={s['changeCount']}, questions={s['questionCount']})"
+            f"(open_q={s['questionCount']}, resolved_q={s['resolvedQuestionCount']}, "
+            f"highlights={s['highlightCount']}, minor={s['minorCount']}, sessions={s['sessionCount']})"
         )
         return 0
 

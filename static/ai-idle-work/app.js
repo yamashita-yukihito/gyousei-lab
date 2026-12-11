@@ -4,7 +4,9 @@
   const STORAGE_KEY = "gyousei-lab:aiIdleWorkRead:v1";
   let report = null;
   let readMap = {};
-  let currentFilter = "all";
+  let currentFilter = "unread";
+  let lastAction = null;
+  let undoTimer = null;
 
   document.addEventListener("DOMContentLoaded", init);
 
@@ -29,8 +31,8 @@
   }
 
   function showStorageWarning() {
-    const el = document.getElementById("storage-warn");
-    if (el) el.hidden = false;
+    const elNode = document.getElementById("storage-warn");
+    if (elNode) elNode.hidden = false;
   }
 
   function isRead(id) {
@@ -45,20 +47,9 @@
     }
   }
 
-  function formatStamp(iso) {
-    if (!iso) return "";
-    const d = new Date(iso);
-    if (Number.isNaN(d.getTime())) return "";
-    const parts = new Intl.DateTimeFormat("ja-JP", {
-      timeZone: "Asia/Tokyo",
-      month: "numeric",
-      day: "numeric",
-      hour: "2-digit",
-      minute: "2-digit",
-      hour12: false,
-    }).formatToParts(d);
-    const get = (type) => (parts.find((p) => p.type === type) || {}).value || "";
-    return `${get("month")}/${get("day")} ${get("hour")}:${get("minute")}`;
+  function shortDate(dateStr) {
+    if (!dateStr) return "";
+    return dateStr.replace(/^\d{4}-/, "").replace(/-0?/g, "/").replace(/^0/, "");
   }
 
   function el(tag, attrs, ...children) {
@@ -86,10 +77,24 @@
     return node;
   }
 
-  function makeCheckButton(id, unreadLabel, readLabel) {
+  function showUndo(id, title, prevChecked) {
+    const toast = document.getElementById("undo-toast");
+    const msg = document.getElementById("undo-msg");
+    if (!toast || !msg) return;
+    lastAction = { id, prevChecked };
+    const clipped = title.length > 22 ? title.slice(0, 21) + "…" : title;
+    msg.textContent = prevChecked ? `「${clipped}」を未確認に戻しました` : `「${clipped}」を確認済みにしました`;
+    toast.hidden = false;
+    if (undoTimer) window.clearTimeout(undoTimer);
+    undoTimer = window.setTimeout(() => {
+      toast.hidden = true;
+      lastAction = null;
+    }, 6000);
+  }
+
+  function makeCheckButton(id, title) {
     const checked = isRead(id);
-    const stamp = checked ? formatStamp(readMap[id]) : "";
-    const btn = el(
+    return el(
       "button",
       {
         type: "button",
@@ -97,16 +102,16 @@
         "aria-pressed": checked ? "true" : "false",
         "data-read-id": id,
         onClick: () => {
-          setRead(id, !isRead(id));
+          const prev = isRead(id);
+          setRead(id, !prev);
           saveReadMap();
           renderAll();
+          showUndo(id, title, prev);
         },
       },
       el("span", { className: "box", "aria-hidden": "true" }, checked ? "✓" : ""),
-      el("span", null, checked ? readLabel : unreadLabel),
-      stamp ? el("span", { className: "read-at" }, `(${stamp})`) : null
+      el("span", null, checked ? "確認済み" : "確認した")
     );
-    return btn;
   }
 
   function makeLinkRow(links) {
@@ -114,39 +119,27 @@
     return el(
       "div",
       { className: "link-row" },
-      ...links.map((lk) =>
-        el("a", { className: "link-chip", href: lk.href }, `${lk.label} を開く →`)
-      )
+      ...links.map((lk) => el("a", { className: "link-chip", href: lk.href }, `${lk.label} →`))
     );
   }
 
-  function makeProposalBox(proposalFile) {
-    const p = report && report.proposals ? report.proposals[proposalFile] : null;
-    if (!p) return null;
-    const bodyChildren = [];
-    if (p.summary) {
-      bodyChildren.push(el("p", { className: "proposal-summary" }, p.summary));
-    }
-    for (const opt of p.options || []) {
-      bodyChildren.push(
-        el(
-          "div",
-          { className: "proposal-opt" },
-          el("h4", null, opt.heading),
-          opt.bullets && opt.bullets.length
-            ? el("ul", null, ...opt.bullets.map((b) => el("li", null, b)))
-            : null
-        )
+  function makeDetailsBox(details, summaryText) {
+    if (!details || !details.length) return null;
+    const items = details.map((d) => {
+      const commits = d.commits && d.commits.length ? ` [${d.commits.join(", ")}]` : "";
+      const head = `${shortDate(d.date)} ${d.title}${commits}`;
+      return el(
+        "li",
+        null,
+        el("strong", null, head),
+        d.body && d.body !== d.title ? el("div", null, d.body) : null
       );
-    }
-    bodyChildren.push(
-      el("p", { className: "session-sub", style: "margin-top:8px" }, `全文ファイル：${p.sourcePath}`)
-    );
+    });
     return el(
       "details",
-      { className: "proposal-box" },
-      el("summary", null, `提案書の中身を開く：${p.title}`),
-      ...bodyChildren
+      { className: "more-box" },
+      el("summary", null, summaryText || "くわしく見る"),
+      el("ul", { className: "more-list" }, ...items)
     );
   }
 
@@ -156,197 +149,149 @@
     return true;
   }
 
-  function renderStats() {
-    const questions = report.questions || [];
-    const allChanges = (report.sessions || []).flatMap((s) => s.changes || []);
-    const unreadQ = questions.filter((q) => !isRead(q.id)).length;
-    const unreadC = allChanges.filter((c) => !isRead(c.id)).length;
+  function setText(id, text) {
+    const node = document.getElementById(id);
+    if (node) node.textContent = text;
+  }
 
-    setText("hero-updated", report.latestDate ? `最終記録 ${report.latestDate}` : "記録なし");
-    setText("stat-questions", `未確認 ${unreadQ} / ${questions.length}件`);
-    setText("stat-changes", `未読 ${unreadC} / ${allChanges.length}件`);
+  function renderStats() {
+    const openQs = report.openQuestions || [];
+    const highlights = report.highlights || [];
+    const unreadQ = openQs.filter((q) => !isRead(q.id)).length;
+    const unreadH = highlights.filter((h) => !isRead(h.id)).length;
+
+    setText("hero-updated", report.latestDate ? `更新 ${shortDate(report.latestDate)}` : "");
+    setText("stat-questions", unreadQ === 0 ? `0件（全${openQs.length}件確認済）` : `${unreadQ}件`);
+    setText("stat-changes", unreadH === 0 ? `0件（全${highlights.length}件確認済）` : `${unreadH} / ${highlights.length}件`);
     const activeList = (report.summary && report.summary.activeTasks) || [];
     setText("stat-active", activeList.length ? activeList.join("／") : "なし");
-    setText("stat-sessions", `${(report.sessions || []).length}回`);
 
     const qPill = document.getElementById("questions-pill");
     if (qPill) {
-      qPill.textContent = unreadQ === 0 ? `すべて確認済み（${questions.length}件）` : `未確認 ${unreadQ}件`;
+      qPill.textContent = unreadQ === 0 ? "すべて確認済み" : `残り ${unreadQ}件`;
       qPill.className = "count-pill" + (unreadQ === 0 ? " all-done" : "");
     }
     const cPill = document.getElementById("changes-pill");
     if (cPill) {
-      cPill.textContent = unreadC === 0 ? `すべて既読（${allChanges.length}件）` : `未読 ${unreadC}件`;
-      cPill.className = "count-pill" + (unreadC === 0 ? " all-done" : "");
+      cPill.textContent = unreadH === 0 ? "すべて確認済み" : `未確認 ${unreadH}件`;
+      cPill.className = "count-pill" + (unreadH === 0 ? " all-done" : "");
     }
   }
 
-  function renderQuestions() {
+  function renderOpenQuestions() {
     const container = document.getElementById("questions-list");
-    const questions = (report.questions || []).filter((q) => matchesFilter(q.id));
-    if (!questions.length) {
+    const allOpen = report.openQuestions || [];
+    const visible = allOpen.filter((q) => matchesFilter(q.id));
+
+    if (!visible.length) {
+      const isAllDone = currentFilter === "unread" && allOpen.length > 0;
       const msg =
-        currentFilter === "unread"
-          ? "未確認の質問はありません。"
-          : currentFilter === "read"
-            ? "確認済みの質問はまだありません。"
-            : "いま判断待ちの質問はありません。";
-      container.replaceChildren(el("div", { className: "empty-msg" }, msg));
+        allOpen.length === 0
+          ? "いま返事が要る質問はありません。"
+          : currentFilter === "unread"
+            ? "返事が要る質問はすべて確認済みです。"
+            : "確認済みの質問はまだありません。";
+      container.replaceChildren(
+        el("div", { className: "empty-msg" + (isAllDone || allOpen.length === 0 ? " done-msg" : "") }, msg)
+      );
       return;
     }
 
-    const nodes = questions.map((q) => {
+    const cards = visible.map((q) => {
       const read = isRead(q.id);
-      const meta = el(
-        "div",
-        { className: "item-meta" },
-        el("span", { className: "tag actor" }, `${q.sessionDate}・${q.sessionActor}`),
-        ...(q.taskTags || []).map((t) => el("span", { className: "tag" }, t))
-      );
-      const head = el(
+      const top = el(
         "div",
         { className: "item-top" },
-        el("div", { className: "item-head-main" }, meta, el("h3", { className: "item-title" }, q.title)),
-        makeCheckButton(q.id, "確認した", "確認済み")
+        el(
+          "div",
+          { className: "item-main" },
+          el(
+            "h3",
+            { className: "item-title" },
+            q.date ? el("span", { className: "item-date" }, shortDate(q.date)) : null,
+            q.title
+          )
+        ),
+        makeCheckButton(q.id, q.title)
       );
-      const children = [head];
-      if (q.body && q.body !== q.title) {
-        children.push(el("p", { className: "item-body" }, q.body));
+
+      const children = [top];
+      if (q.points && q.points.length) {
+        children.push(el("ul", { className: "q-points" }, ...q.points.map((pt) => el("li", null, pt))));
+      }
+      if (q.options && q.options.length) {
+        children.push(
+          el(
+            "div",
+            { className: "q-options" },
+            el("span", { className: "q-opt-label" }, "選択肢："),
+            ...q.options.map((opt) => el("span", { className: "q-opt-chip" }, opt))
+          )
+        );
       }
       const links = makeLinkRow(q.links);
       if (links) children.push(links);
-      for (const pf of q.proposals || []) {
-        const box = makeProposalBox(pf);
-        if (box) children.push(box);
+      if (q.detail) {
+        children.push(
+          el(
+            "details",
+            { className: "more-box" },
+            el("summary", null, "もとのメモを見る"),
+            el("ul", { className: "more-list" }, el("li", null, q.detail))
+          )
+        );
       }
       return el("article", { className: "item-card question-card" + (read ? " is-read" : "") }, ...children);
     });
-    container.replaceChildren(...nodes);
+    container.replaceChildren(...cards);
   }
 
-  function renderSessions() {
-    const container = document.getElementById("sessions-list");
-    const renderedSessions = [];
+  function renderHighlights() {
+    const container = document.getElementById("highlights-list");
+    const allItems = report.highlights || [];
+    const visible = allItems.filter((h) => matchesFilter(h.id));
 
-    for (const session of report.sessions || []) {
-      const allItems = session.changes || [];
-      const visibleItems = allItems.filter((c) => matchesFilter(c.id));
-      if (!visibleItems.length) continue;
-
-      const allReadInSession = allItems.length > 0 && allItems.every((c) => isRead(c.id));
-      const unreadInSession = allItems.filter((c) => !isRead(c.id)).length;
-
-      const batchBtn = el(
-        "button",
-        {
-          type: "button",
-          className: "check-btn",
-          "aria-pressed": allReadInSession ? "true" : "false",
-          onClick: () => {
-            const target = !allReadInSession;
-            for (const c of allItems) {
-              setRead(c.id, target);
-            }
-            saveReadMap();
-            renderAll();
-          },
-        },
-        el("span", { className: "box", "aria-hidden": "true" }, allReadInSession ? "✓" : ""),
-        el("span", null, allReadInSession ? "この回は既読" : `この回をまとめて読んだ（残り${unreadInSession}）`)
-      );
-
-      const head = el(
-        "div",
-        { className: "session-head" },
-        el(
-          "div",
-          null,
-          el(
-            "div",
-            { className: "item-meta" },
-            el("span", { className: "tag actor" }, `${session.date}・${session.actor}`),
-            el("span", { className: "session-sub" }, `変更 ${allItems.length}件`)
-          ),
-          el("h3", null, session.title || "自律作業")
-        ),
-        batchBtn
-      );
-
-      const cards = visibleItems.map((c) => {
-        const read = isRead(c.id);
-        const meta = el(
-          "div",
-          { className: "item-meta" },
-          ...(c.taskTags || []).map((t) => el("span", { className: "tag" }, t)),
-          ...(c.commits || []).map((h) => el("span", { className: "tag commit" }, h))
-        );
-        const top = el(
-          "div",
-          { className: "item-top" },
-          el("div", { className: "item-head-main" }, (c.taskTags.length || c.commits.length) ? meta : null, el("h4", { className: "item-title" }, c.title)),
-          makeCheckButton(c.id, "読んだ", "既読")
-        );
-        const bodyNodes = [top];
-        if (c.body && c.body !== c.title) {
-          bodyNodes.push(el("p", { className: "item-body" }, c.body));
-        }
-        const links = makeLinkRow(c.links);
-        if (links) bodyNodes.push(links);
-        for (const pf of c.proposals || []) {
-          const box = makeProposalBox(pf);
-          if (box) bodyNodes.push(box);
-        }
-        return el("article", { className: "item-card change-card" + (read ? " is-read" : "") }, ...bodyNodes);
-      });
-
-      const blockChildren = [head, el("div", { className: "card-list" }, ...cards)];
-
-      // 検証・気づき・引き継ぎは折りたたみで収納
-      const hasDetails =
-        (session.verified && session.verified.length) ||
-        (session.notFound && session.notFound.length) ||
-        (session.notes && session.notes.length) ||
-        session.nextFrom;
-      if (hasDetails) {
-        const detailNodes = [el("summary", null, "確かめたこと・気づき・次の回への引き継ぎを見る")];
-        if (session.verified && session.verified.length) {
-          detailNodes.push(
-            el("h4", null, "確かめたこと"),
-            el("ul", null, ...session.verified.map((v) => el("li", null, v)))
-          );
-        }
-        if (session.notFound && session.notFound.length) {
-          detailNodes.push(
-            el("h4", null, "異常が見つからなかった範囲"),
-            el("ul", null, ...session.notFound.map((v) => el("li", null, v)))
-          );
-        }
-        if (session.notes && session.notes.length) {
-          detailNodes.push(
-            el("h4", null, "気づいたこと（直していない）"),
-            el("ul", null, ...session.notes.map((v) => el("li", null, v)))
-          );
-        }
-        if (session.nextFrom) {
-          detailNodes.push(el("h4", null, "次の回はここから"), el("p", null, session.nextFrom));
-        }
-        blockChildren.push(el("details", { className: "session-details" }, ...detailNodes));
-      }
-
-      renderedSessions.push(el("section", { className: "session-block" }, ...blockChildren));
-    }
-
-    if (!renderedSessions.length) {
+    if (!visible.length) {
+      const isAllDone = currentFilter === "unread" && allItems.length > 0;
       const msg =
         currentFilter === "unread"
-          ? "未読の変更点はありません。すべて読み終わっています。"
+          ? "未確認の変更はありません。すべて確認済みです。"
           : currentFilter === "read"
-            ? "既読にした変更点はまだありません。"
+            ? "確認済みの変更はまだありません。"
             : "変更の記録がありません。";
-      container.replaceChildren(el("div", { className: "empty-msg" }, msg));
+      container.replaceChildren(
+        el("div", { className: "empty-msg" + (isAllDone ? " done-msg" : "") }, msg)
+      );
       return;
     }
-    container.replaceChildren(...renderedSessions);
+
+    const cards = visible.map((h) => {
+      const read = isRead(h.id);
+      const top = el(
+        "div",
+        { className: "item-top" },
+        el(
+          "div",
+          { className: "item-main" },
+          el(
+            "h3",
+            { className: "item-title" },
+            h.date ? el("span", { className: "item-date" }, shortDate(h.date)) : null,
+            h.title
+          ),
+          h.summary ? el("p", { className: "item-summary" }, h.summary) : null
+        ),
+        makeCheckButton(h.id, h.title)
+      );
+
+      const children = [top];
+      const links = makeLinkRow(h.links);
+      if (links) children.push(links);
+      const detailsBox = makeDetailsBox(h.details, "くわしく見る");
+      if (detailsBox) children.push(detailsBox);
+      return el("article", { className: "item-card change-card" + (read ? " is-read" : "") }, ...children);
+    });
+    container.replaceChildren(...cards);
   }
 
   function statusClass(status) {
@@ -366,39 +311,73 @@
     }
   }
 
-  function renderTasks() {
-    const body = document.getElementById("tasks-body");
-    const rows = (report.tasks || []).map((t) =>
-      el(
-        "tr",
-        null,
-        el("td", { className: "code" }, t.code),
-        el("td", null, el("span", { className: statusClass(t.status) }, t.status)),
-        el("td", null, t.name),
-        el("td", { className: "session-sub" }, (t.badges || []).join(" ／ ") || "—")
-      )
-    );
-    body.replaceChildren(...rows);
+  function renderFolded() {
+    const resolved = report.resolvedQuestions || [];
+    setText("resolved-summary", `回答済みの質問（${resolved.length}件）`);
+    const resolvedList = document.getElementById("resolved-list");
+    if (resolvedList) {
+      resolvedList.replaceChildren(
+        ...resolved.map((r) =>
+          el(
+            "li",
+            null,
+            el("span", { className: "done-tag" }, r.decidedAt ? `${shortDate(r.decidedAt)} 決定` : "決定済"),
+            el("strong", null, r.title),
+            el("div", null, r.decision)
+          )
+        )
+      );
+    }
+
+    const minors = report.minorChanges || [];
+    setText("minor-summary", `裏方の整備・対象外の確認（確認不要・${minors.length}件）`);
+    const minorList = document.getElementById("minor-list");
+    if (minorList) {
+      minorList.replaceChildren(
+        ...minors.map((m) =>
+          el(
+            "li",
+            null,
+            m.date ? el("span", { className: "item-date" }, shortDate(m.date)) : null,
+            el("strong", null, m.title),
+            m.summary ? el("div", null, m.summary) : null
+          )
+        )
+      );
+    }
+
+    const tasks = report.tasks || [];
+    const doneCount = tasks.filter((t) => t.status === "済").length;
+    setText("tasks-summary", `作業一覧（完了 ${doneCount} / ${tasks.length}件）`);
+    const tbody = document.getElementById("tasks-body");
+    if (tbody) {
+      tbody.replaceChildren(
+        ...tasks.map((t) =>
+          el(
+            "tr",
+            null,
+            el("td", { className: "code" }, t.code),
+            el("td", null, el("span", { className: statusClass(t.status) }, t.status)),
+            el("td", null, t.name)
+          )
+        )
+      );
+    }
   }
 
   function renderAll() {
     if (!report) return;
     renderStats();
-    renderQuestions();
-    renderSessions();
-    renderTasks();
-  }
-
-  function setText(id, text) {
-    const node = document.getElementById(id);
-    if (node) node.textContent = text;
+    renderOpenQuestions();
+    renderHighlights();
+    renderFolded();
   }
 
   function bindToolbar() {
     const filterButtons = document.querySelectorAll(".filter-btn");
     filterButtons.forEach((btn) => {
       btn.addEventListener("click", () => {
-        currentFilter = btn.dataset.filter || "all";
+        currentFilter = btn.dataset.filter || "unread";
         filterButtons.forEach((b) =>
           b.setAttribute("aria-pressed", b === btn ? "true" : "false")
         );
@@ -411,12 +390,12 @@
       markAllBtn.addEventListener("click", () => {
         if (!report) return;
         const ids = [
-          ...(report.questions || []).map((q) => q.id),
-          ...(report.sessions || []).flatMap((s) => (s.changes || []).map((c) => c.id)),
+          ...(report.openQuestions || []).map((q) => q.id),
+          ...(report.highlights || []).map((h) => h.id),
         ];
         const unread = ids.filter((id) => !isRead(id));
         if (!unread.length) return;
-        if (!window.confirm(`未読の ${unread.length} 件をすべて既読にしますか？`)) return;
+        if (!window.confirm(`未確認の ${unread.length} 件をすべて確認済みにしますか？`)) return;
         for (const id of unread) setRead(id, true);
         saveReadMap();
         renderAll();
@@ -427,9 +406,22 @@
     if (resetBtn) {
       resetBtn.addEventListener("click", () => {
         if (!Object.keys(readMap).length) return;
-        if (!window.confirm("「読んだ」「確認した」のチェックをすべて外しますか？")) return;
+        if (!window.confirm("確認済みのチェックをすべて外しますか？")) return;
         readMap = {};
         saveReadMap();
+        renderAll();
+      });
+    }
+
+    const undoBtn = document.getElementById("undo-btn");
+    if (undoBtn) {
+      undoBtn.addEventListener("click", () => {
+        if (!lastAction) return;
+        setRead(lastAction.id, lastAction.prevChecked);
+        saveReadMap();
+        const toast = document.getElementById("undo-toast");
+        if (toast) toast.hidden = true;
+        lastAction = null;
         renderAll();
       });
     }
@@ -447,7 +439,7 @@
       const errBox = document.getElementById("load-error");
       if (errBox) {
         errBox.hidden = false;
-        errBox.textContent = "自律作業のまとめデータ（report.json）を読み込めませんでした。";
+        errBox.textContent = "まとめデータ（report.json）を読み込めませんでした。";
       }
       console.warn(error);
     }

@@ -5,102 +5,117 @@
   <link rel="icon" type="image/svg+xml" href="../assets/favicons/lab.svg">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#183a34">
-  <title>自律作業のまとめ（変更点と判断待ち） | 行政書士 過去問ラボ</title>
+  <title>自律作業のまとめ | 行政書士 過去問ラボ</title>
   <link rel="stylesheet" href="../architecture.css?v=20261210-1">
   <style>
-    .goal-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px;
-      max-width: 920px; margin-top: 20px; border: 1px solid rgba(255,255,255,.18);
-      border-radius: 12px; background: rgba(255,255,255,.18); overflow: hidden; }
-    .goal-strip div { padding: 12px 14px; background: rgba(0,0,0,.18); }
+    .architecture-hero { padding: 24px 20px 22px; }
+    .architecture-hero h1 { font-size: clamp(22px, 3vw, 28px); margin: 6px 0 6px; }
+    .architecture-hero .lead { font-size: 14px; max-width: 680px; margin: 0; opacity: .9; }
+    .goal-strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px;
+      max-width: 720px; margin-top: 14px; border: 1px solid rgba(255,255,255,.18);
+      border-radius: 10px; background: rgba(255,255,255,.18); overflow: hidden; }
+    .goal-strip div { padding: 10px 12px; background: rgba(0,0,0,.18); }
     .goal-strip span { display: block; font-size: 11px; opacity: .78; }
-    .goal-strip strong { display: block; margin-top: 3px; font-size: 17px; line-height: 1.35; }
+    .goal-strip strong { display: block; margin-top: 2px; font-size: 15px; line-height: 1.35; }
+    main { max-width: 820px; margin: 0 auto; padding: 0 18px 40px; }
     .toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
-      gap: 10px 14px; padding: 12px 16px; border: 1px solid var(--line); border-radius: 12px;
-      background: var(--paper); margin-top: 18px; }
-    .filter-group { display: flex; flex-wrap: wrap; gap: 8px; }
-    .filter-btn { padding: 7px 14px; border: 1px solid var(--line); border-radius: 999px;
-      background: #fff; color: var(--ink); font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; }
+      gap: 10px 14px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 12px;
+      background: var(--paper); margin-top: 16px; position: sticky; top: 8px; z-index: 10;
+      box-shadow: 0 4px 16px rgba(24,58,52,.07); }
+    .filter-group { display: flex; flex-wrap: wrap; gap: 6px; }
+    .filter-btn { padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px;
+      background: #fff; color: var(--ink); font: inherit; font-size: 13.5px; font-weight: 800; cursor: pointer; }
     .filter-btn[aria-pressed="true"] { background: var(--deep); border-color: var(--deep); color: #fff; }
-    .bulk-group { display: flex; flex-wrap: wrap; gap: 8px; }
-    .ghost-btn { padding: 6px 12px; border: 1px solid var(--line); border-radius: 8px;
-      background: #fff; color: var(--muted); font: inherit; font-size: 12.5px; font-weight: 700; cursor: pointer; }
+    .bulk-group { display: flex; flex-wrap: wrap; gap: 6px; }
+    .ghost-btn { padding: 5px 10px; border: 1px solid var(--line); border-radius: 8px;
+      background: #fff; color: var(--muted); font: inherit; font-size: 12px; font-weight: 700; cursor: pointer; }
     .ghost-btn:hover { border-color: var(--deep); color: var(--deep); }
     .ghost-btn.danger:hover { border-color: #b42318; color: #b42318; }
     .storage-warn { margin-top: 12px; padding: 10px 14px; border-radius: 10px;
       border: 1px solid #e7c97a; background: #fff8e6; color: #6e4e08; font-size: 13px; }
-    .count-pill { display: inline-block; margin-left: 8px; padding: 2px 10px; border-radius: 999px;
-      background: var(--amber-soft); color: var(--amber); font-size: 12.5px; font-weight: 800; vertical-align: middle; }
+    .block { margin-top: 22px; }
+    .block-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
+    .block-head h2 { margin: 0; font-size: 18px; color: var(--deep); }
+    .count-pill { display: inline-block; padding: 2px 10px; border-radius: 999px;
+      background: var(--amber-soft); color: var(--amber); font-size: 12px; font-weight: 800; }
     .count-pill.all-done { background: #dff1e6; color: #17603f; }
-    .card-list { display: grid; gap: 12px; }
-    .item-card { padding: 16px 18px; border: 1px solid var(--line); border-radius: 12px;
-      background: var(--paper); transition: background-color .15s, border-color .15s, opacity .15s; }
-    .item-card.question-card { border-left: 5px solid var(--amber); background: #fffdf6; }
+    .card-list { display: grid; gap: 10px; }
+    .item-card { padding: 13px 15px; border: 1px solid var(--line); border-radius: 12px;
+      background: var(--paper); transition: background-color .15s, border-color .15s; }
+    .item-card.question-card { border-left: 5px solid var(--amber); background: #fffdf5; }
     .item-card.change-card { border-left: 4px solid var(--green); }
     .item-card.is-read { border-left-color: #93b5a4; background: #f6faf7; }
     .item-card.is-read .item-title,
-    .item-card.is-read .item-body { color: #54645d; }
-    .item-top { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px 14px; }
-    .item-head-main { flex: 1 1 260px; min-width: 0; }
-    .item-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 6px; font-size: 12px; color: var(--muted); }
-    .tag { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 800;
-      background: var(--green-soft); color: var(--deep); }
-    .tag.commit { background: #eef2f0; color: #475750; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 600; }
-    .tag.actor { background: #eef3fb; color: #2b4e77; }
-    .item-title { margin: 0; font-size: 16px; line-height: 1.5; color: var(--deep); }
-    .item-body { margin: 8px 0 0; font-size: 14.5px; line-height: 1.8; color: var(--ink); }
-    .check-btn { display: inline-flex; align-items: center; gap: 7px; flex-shrink: 0;
-      min-height: 36px; padding: 6px 13px; border: 1.5px solid var(--green); border-radius: 999px;
+    .item-card.is-read .item-summary,
+    .item-card.is-read .q-points { color: #5b6b64; }
+    .item-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; }
+    .item-main { flex: 1 1 auto; min-width: 0; }
+    .item-date { display: inline-block; margin-right: 6px; padding: 1px 7px; border-radius: 999px;
+      background: #eef3f0; color: #475b53; font-size: 11.5px; font-weight: 700; vertical-align: 1px; }
+    .item-title { margin: 0; font-size: 15.5px; line-height: 1.45; color: var(--deep); }
+    .item-summary { margin: 6px 0 0; font-size: 14px; line-height: 1.65; color: var(--ink); }
+    .q-points { margin: 8px 0 0; padding-left: 1.2em; font-size: 14px; line-height: 1.65; color: var(--ink); }
+    .q-points li + li { margin-top: 2px; }
+    .q-options { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 9px; font-size: 13px; }
+    .q-opt-label { font-weight: 800; color: var(--amber); }
+    .q-opt-chip { display: inline-block; padding: 3px 9px; border-radius: 8px;
+      background: #fff; border: 1px solid #e5d2a2; color: var(--ink); font-weight: 700; }
+    .check-btn { display: inline-flex; align-items: center; gap: 6px; flex-shrink: 0;
+      min-height: 34px; padding: 5px 12px; border: 1.5px solid var(--green); border-radius: 999px;
       background: #fff; color: var(--deep); font: inherit; font-size: 13px; font-weight: 800; cursor: pointer; }
     .check-btn:hover { background: var(--green-soft); }
     .check-btn[aria-pressed="true"] { background: #1f775b; border-color: #1f775b; color: #fff; }
     .check-btn .box { display: inline-flex; align-items: center; justify-content: center;
-      width: 18px; height: 18px; border-radius: 5px; border: 1.5px solid currentColor; font-size: 12px; line-height: 1; }
-    .check-btn[aria-pressed="true"] .box { background: rgba(255,255,255,.2); border-color: #fff; }
-    .read-at { display: inline-block; font-size: 11.5px; font-weight: 600; opacity: .88; }
-    .link-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
-    .link-chip { display: inline-flex; align-items: center; gap: 4px; padding: 4px 11px;
+      width: 16px; height: 16px; border-radius: 4px; border: 1.5px solid currentColor; font-size: 11px; line-height: 1; }
+    .check-btn[aria-pressed="true"] .box { background: rgba(255,255,255,.22); border-color: #fff; }
+    .link-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .link-chip { display: inline-flex; align-items: center; padding: 3px 10px;
       border: 1px solid #c5d7cf; border-radius: 8px; background: #fff; color: var(--deep);
-      font-size: 13px; font-weight: 700; text-decoration: none; }
+      font-size: 12.5px; font-weight: 700; text-decoration: none; }
     .link-chip:hover { background: var(--green-soft); border-color: var(--green); }
-    .proposal-box { margin-top: 12px; padding: 10px 14px; border: 1px dashed #d4c496;
-      border-radius: 10px; background: #fff; }
-    .proposal-box summary { cursor: pointer; font-weight: 800; font-size: 13.5px; color: var(--deep); }
-    .proposal-summary { margin: 8px 0 6px; font-size: 13.5px; color: var(--ink); }
-    .proposal-opt { margin-top: 10px; padding: 10px 12px; border-radius: 8px; background: #f8faf8; border: 1px solid var(--line); }
-    .proposal-opt h4 { margin: 0 0 4px; font-size: 14px; color: var(--deep); }
-    .proposal-opt ul { margin: 4px 0 0; padding-left: 1.25em; font-size: 13.5px; line-height: 1.75; }
-    .session-block { margin-top: 18px; padding: 18px 20px; border: 1px solid var(--line);
-      border-radius: 14px; background: #fafcfa; }
-    .session-block:first-child { margin-top: 0; }
-    .session-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
-      gap: 10px 14px; padding-bottom: 12px; margin-bottom: 14px; border-bottom: 1px solid var(--line); }
-    .session-head h3 { margin: 4px 0 0; font-size: 17px; color: var(--deep); }
-    .session-sub { font-size: 12.5px; color: var(--muted); }
-    .session-details { margin-top: 12px; padding: 10px 14px; border: 1px solid var(--line);
-      border-radius: 10px; background: #fff; font-size: 13.5px; }
-    .session-details summary { cursor: pointer; font-weight: 800; color: var(--muted); }
-    .session-details h4 { margin: 10px 0 4px; font-size: 13px; color: var(--deep); }
-    .session-details ul { margin: 4px 0 0; padding-left: 1.25em; line-height: 1.75; }
-    .session-details p { margin: 4px 0 0; line-height: 1.75; }
-    .table-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); }
-    .task-table { width: 100%; border-collapse: collapse; font-size: 14px; }
-    .task-table th, .task-table td { padding: 9px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
-    .task-table thead th { background: var(--green-soft); font-size: 12px; white-space: nowrap; }
+    .more-box { margin-top: 8px; font-size: 12.5px; color: var(--muted); }
+    .more-box summary { cursor: pointer; font-weight: 700; list-style: none; display: inline-flex; align-items: center; gap: 4px; }
+    .more-box summary::-webkit-details-marker { display: none; }
+    .more-box summary::before { content: "▸"; font-size: 11px; }
+    .more-box[open] summary::before { content: "▾"; }
+    .more-list { margin: 6px 0 0; padding: 8px 10px 8px 22px; border-radius: 8px;
+      background: #f5f8f6; border: 1px solid var(--line); color: var(--ink); line-height: 1.65; }
+    .more-list li + li { margin-top: 6px; }
+    .fold-group { display: grid; gap: 10px; margin-top: 26px; }
+    .fold-box { border: 1px solid var(--line); border-radius: 12px; background: var(--paper); padding: 11px 14px; }
+    .fold-box summary { cursor: pointer; font-weight: 800; font-size: 14px; color: var(--deep); }
+    .fold-list { margin: 10px 0 0; padding: 0; list-style: none; display: grid; gap: 8px; font-size: 13.5px; }
+    .fold-list li { padding: 8px 10px; border-radius: 8px; background: #f8faf8; border: 1px solid var(--line); line-height: 1.6; }
+    .fold-list strong { color: var(--deep); }
+    .done-tag { display: inline-block; margin-right: 6px; padding: 1px 7px; border-radius: 999px;
+      background: #dff1e6; color: #17603f; font-size: 11px; font-weight: 800; }
+    .table-scroll { overflow-x: auto; margin-top: 10px; border: 1px solid var(--line); border-radius: 10px; }
+    .task-table { width: 100%; border-collapse: collapse; font-size: 13px; background: #fff; }
+    .task-table th, .task-table td { padding: 7px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    .task-table thead th { background: var(--green-soft); font-size: 11.5px; white-space: nowrap; }
     .task-table td.code { font-weight: 900; white-space: nowrap; color: var(--deep); }
-    .status-badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 12px; font-weight: 800; white-space: nowrap; }
+    .status-badge { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 11.5px; font-weight: 800; white-space: nowrap; }
     .status-done { background: #dff1e6; color: #17603f; }
     .status-partial { background: #e6f0fb; color: #24528a; }
     .status-active { background: #fff0c7; color: #7c5200; border: 1px solid #e6c366; }
     .status-proposal { background: #f1e8fb; color: #5b318a; }
     .status-stopped { background: #eceff1; color: #54626b; }
     .status-todo { background: #fff; color: var(--muted); border: 1px solid var(--line); }
-    .empty-msg { padding: 18px; border: 1px dashed var(--line); border-radius: 12px;
-      background: #fff; color: var(--muted); text-align: center; font-size: 14px; }
-    .page-foot { padding: 24px 0 40px; color: var(--muted); font-size: 12.5px; line-height: 1.75; }
-    @media (max-width: 820px) {
-      .goal-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .session-block { padding: 14px; }
-      .item-card { padding: 14px; }
+    .empty-msg { padding: 14px 16px; border: 1px dashed var(--line); border-radius: 10px;
+      background: #fff; color: var(--muted); font-size: 13.5px; }
+    .empty-msg.done-msg { border-style: solid; border-color: #b7dcc7; background: #f2faf5; color: #17603f; font-weight: 700; }
+    .undo-toast { position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); z-index: 50;
+      display: flex; align-items: center; gap: 12px; padding: 10px 14px; border-radius: 999px;
+      background: #183a34; color: #fff; font-size: 13px; font-weight: 700;
+      box-shadow: 0 8px 24px rgba(0,0,0,.22); max-width: calc(100vw - 24px); }
+    .undo-toast[hidden] { display: none; }
+    .undo-toast button { padding: 4px 10px; border: 1px solid rgba(255,255,255,.5); border-radius: 999px;
+      background: transparent; color: #fff; font: inherit; font-size: 12.5px; font-weight: 800; cursor: pointer; }
+    .page-foot { margin-top: 22px; color: var(--muted); font-size: 12px; line-height: 1.7; }
+    @media (max-width: 680px) {
+      .goal-strip { grid-template-columns: 1fr; }
+      .item-top { flex-direction: column; }
+      .check-btn { align-self: flex-end; }
     }
   </style>
 </head>
@@ -109,20 +124,18 @@
   <header class="architecture-hero">
     <div class="hero-inner">
       <nav>
-        <a href="../index.html">← 過去問ラボへ戻る</a>
+        <a href="../index.html">← ラボへ戻る</a>
         <a href="../architecture.html">全体構成図</a>
         <a href="../exam-analysis-2026/">1問ずつの分析</a>
         <a href="../plan-2027.html">2027年の計画</a>
         <span id="hero-updated">読込中…</span>
       </nav>
-      <p class="eyebrow">AI IDLE WORK LOG</p>
-      <h1>自律作業のまとめ（変更点と判断待ち）</h1>
-      <p class="lead">余ったトークンでAIが進めた作業の<strong>「私に聞きたいこと」</strong>と<strong>「なにをどう変えたか」</strong>を1ページにまとめています。確認した項目にチェックを付けると、新しく増えた未読だけを残して追いかけられます。</p>
+      <h1>自律作業のまとめ</h1>
+      <p class="lead">返事が要ることと、見ておきたい変更だけを短く並べています。終わったら「確認した」を押すと一覧から消えます。</p>
       <div class="goal-strip">
-        <div><span>私に聞きたいこと</span><strong id="stat-questions">—</strong></div>
-        <div><span>変更点の確認</span><strong id="stat-changes">—</strong></div>
+        <div><span>いま返事が必要</span><strong id="stat-questions">—</strong></div>
+        <div><span>未確認の変更</span><strong id="stat-changes">—</strong></div>
         <div><span>いま作業中</span><strong id="stat-active">—</strong></div>
-        <div><span>自律作業の回数</span><strong id="stat-sessions">—</strong></div>
       </div>
     </div>
   </header>
@@ -131,60 +144,70 @@
     <div id="storage-warn" class="storage-warn" hidden>このブラウザでは localStorage に保存できないため、ページを閉じるとチェックが消えます。</div>
     <div id="load-error" class="storage-warn" hidden></div>
 
-    <div class="toolbar" role="region" aria-label="表示の絞り込みと一括操作">
-      <div class="filter-group" role="group" aria-label="既読・未読の絞り込み">
-        <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">すべて</button>
-        <button type="button" class="filter-btn" data-filter="unread" aria-pressed="false">未読だけ</button>
-        <button type="button" class="filter-btn" data-filter="read" aria-pressed="false">既読だけ</button>
+    <div class="toolbar" role="region" aria-label="絞り込みと一括操作">
+      <div class="filter-group" role="group" aria-label="表示の切り替え">
+        <button type="button" class="filter-btn" data-filter="unread" aria-pressed="true">未確認だけ</button>
+        <button type="button" class="filter-btn" data-filter="all" aria-pressed="false">すべて</button>
+        <button type="button" class="filter-btn" data-filter="read" aria-pressed="false">確認済み</button>
       </div>
       <div class="bulk-group">
-        <button type="button" id="mark-all-read" class="ghost-btn">未読をすべて既読にする</button>
-        <button type="button" id="reset-read" class="ghost-btn danger">チェックを全部外す</button>
+        <button type="button" id="mark-all-read" class="ghost-btn">残りを全部確認済みにする</button>
+        <button type="button" id="reset-read" class="ghost-btn danger">リセット</button>
       </div>
     </div>
 
-    <section class="section" id="questions-section">
-      <div class="section-heading">
-        <p class="kicker">QUESTIONS FOR YOU</p>
-        <h2>私に聞きたいこと（判断待ち）<span id="questions-pill" class="count-pill">—</span></h2>
-        <p>AIだけでは決めない項目です。選択肢を読んで判断が決まったら、チャットで指示してください。読んだ印としてチェックを付けられます。</p>
+    <section class="block" id="questions-section">
+      <div class="block-head">
+        <h2>いま返事が必要</h2>
+        <span id="questions-pill" class="count-pill">—</span>
       </div>
       <div id="questions-list" class="card-list">
-        <div class="empty-msg">読み込んでいます…</div>
+        <div class="empty-msg">読み込み中…</div>
       </div>
     </section>
 
-    <section class="section" id="changes-section">
-      <div class="section-heading">
-        <p class="kicker">WHAT CHANGED</p>
-        <h2>なにをどう変えたか（新しい順）<span id="changes-pill" class="count-pill">—</span></h2>
-        <p>自律作業の回ごとに、変更内容と関連ページへのリンクを並べています。1件ずつでも、1回分まとめてでも「読んだ」を付けられます。</p>
+    <section class="block" id="highlights-section">
+      <div class="block-head">
+        <h2>確認してほしい変更</h2>
+        <span id="changes-pill" class="count-pill">—</span>
       </div>
-      <div id="sessions-list">
-        <div class="empty-msg">読み込んでいます…</div>
+      <div id="highlights-list" class="card-list">
+        <div class="empty-msg">読み込み中…</div>
       </div>
     </section>
 
-    <section class="section" id="tasks-section">
-      <div class="section-heading">
-        <p class="kicker">TASK STATUS</p>
-        <h2>自律作業の一覧と進捗</h2>
-        <p><code>docs/ai-idle-work/TASKS.md</code> の A（AIだけで完了）・B（案まで作って選ぶ）の現在地です。</p>
-      </div>
-      <div class="table-scroll">
-        <table class="task-table">
-          <thead><tr><th>番号</th><th>状態</th><th>作業名</th><th>メモ</th></tr></thead>
-          <tbody id="tasks-body"></tbody>
-        </table>
-      </div>
+    <section class="fold-group" aria-label="確認不要・過去の記録">
+      <details class="fold-box" id="resolved-box">
+        <summary id="resolved-summary">回答済みの質問</summary>
+        <ul id="resolved-list" class="fold-list"></ul>
+      </details>
+
+      <details class="fold-box" id="minor-box">
+        <summary id="minor-summary">裏方の整備・対象外の確認（確認不要）</summary>
+        <ul id="minor-list" class="fold-list"></ul>
+      </details>
+
+      <details class="fold-box" id="tasks-box">
+        <summary id="tasks-summary">作業一覧（TASKS.md の進捗）</summary>
+        <div class="table-scroll">
+          <table class="task-table">
+            <thead><tr><th>番号</th><th>状態</th><th>作業名</th></tr></thead>
+            <tbody id="tasks-body"></tbody>
+          </table>
+        </div>
+      </details>
     </section>
 
     <p class="page-foot">
-      正本は <code>docs/ai-idle-work/LOG.md</code>・<code>TASKS.md</code>・<code>PROPOSAL_*.md</code> で、<code>scripts/build_idle_work_report.py --write</code> が <code>report.json</code> を書き出します。<br>
-      「読んだ」「確認した」のチェックは、このブラウザの <code>localStorage</code>（<code>gyousei-lab:aiIdleWorkRead:v1</code>）だけに保存します。本番SQLite（<code>production.sqlite3</code>）と学習履歴には書き込みません。
+      チェックはこのブラウザの <code>localStorage</code> だけに保存します（SQLite・学習履歴には書き込みません）。
     </p>
   </main>
 
-  <script src="app.js?v=20261210-1" defer></script>
+  <div id="undo-toast" class="undo-toast" role="status" aria-live="polite" hidden>
+    <span id="undo-msg"></span>
+    <button type="button" id="undo-btn">元に戻す</button>
+  </div>
+
+  <script src="app.js?v=20261211-1" defer></script>
 </body>
 </html>
