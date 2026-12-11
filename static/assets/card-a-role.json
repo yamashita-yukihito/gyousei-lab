@@ -107,6 +107,7 @@
   "min-general-prescription-ownership-intent-001": "rule",
   "min-tort-comparative-negligence-001": "rule",
   "min-tort-supervisor-liability-001": "rule",
-  "con-soc-labor-union-control-001": "rule"
+  "con-soc-labor-union-control-001": "rule",
+  "con-soc-public-worker-strike-001": "rule"
  }
 }

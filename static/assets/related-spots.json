@@ -766,6 +766,9 @@
   "goukakudojyo_archive:644:choice:3": "Bの過失を斟酌することはできない",
   "goukakudojyo_archive:644:choice:4": "Aの疾患を斟酌することはできない",
   "goukakudojyo:1365:choice:4": "当然に法定の監督義務者として責任を負う",
-  "goukakudojyo_archive:197:choice:1": "統制違反者として処分することも許される"
+  "goukakudojyo_archive:197:choice:1": "統制違反者として処分することも許される",
+  "goukakudojyo_archive:197:choice:3": "違法性が強い争議行為に対し、争議行為に通常随伴しない態様で行われる場合に限られる",
+  "goukakudojyo_archive:197:choice:4": "これを規制することは許されない",
+  "goukakudojyo_archive:197:choice:5": "懲戒処分を行うことは許されない"
  }
 }
