@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-12",
   "summary": {
-    "sessionCount": 26,
-    "changeCount": 123,
-    "highlightCount": 110,
+    "sessionCount": 27,
+    "changeCount": 134,
+    "highlightCount": 121,
     "minorCount": 6,
     "questionCount": 1,
     "resolvedQuestionCount": 5,
@@ -88,6 +88,182 @@
     }
   ],
   "highlights": [
+    {
+      "id": "c:1c31614e40",
+      "date": "2026-12-12",
+      "title": "要確認の「嫡出否認（2022年改正後の規定で）」を確かめた。",
+      "summary": "全体を「嫡出・否認・772〜777条・推定され」で検索した。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "要確認の「嫡出否認（2022年改正後の規定で）」を確かめた。",
+          "body": "全体を「嫡出・否認・772〜777条・推定され」で検索した。嫡出否認の訴えの使い分け・相手方・期間を問うのは、平成22年問34（肢2〜5）と、記述の平成27年問46の2問だった。ほかの当たりは、別の意味の「推定」「否認」や、憲法の非嫡出子の問題だった。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:279e54ba07",
+      "date": "2026-12-12",
+      "title": "カード min-family-legitimacy-denial-action-001 を足した（376枚目・重要論点）。中身は令和4年改正（2024年4月施行）後の条文で書いた。",
+      "summary": "",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "カード min-family-legitimacy-denial-action-001 を足した（376枚目・重要論点）。中身は令和4年改正（2024年4月施行）後の条文で書いた。",
+          "body": "",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:fccf9c59eb",
+      "date": "2026-12-12",
+      "title": "Aは平成22年問34肢3の原文（×）。",
+      "summary": "夫の服役中に懐胎した子は推定が及ばないので、親子関係不存在確認の訴えで争える。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "Aは平成22年問34肢3の原文（×）。",
+          "body": "夫の服役中に懐胎した子は推定が及ばないので、親子関係不存在確認の訴えで争える。改正の前も後も誤り。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:c46decf835",
+      "date": "2026-12-12",
+      "title": "同じ問の次の肢は⑤に載せていない（現行法での正誤が当時と同じとは言えないため）。",
+      "summary": "肢2・肢4は、ひっかけの欄で説明した。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "同じ問の次の肢は⑤に載せていない（現行法での正誤が当時と同じとは言えないため）。",
+          "body": "肢2・肢4は、ひっかけの欄で説明した。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:a691be81ef",
+      "date": "2026-12-12",
+      "title": "肢2",
+      "summary": "婚姻後150日で生まれた子。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "肢2",
+          "body": "婚姻後150日で生まれた子。いまは772条1項後段で夫の子と推定される。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:a7b74ef240",
+      "date": "2026-12-12",
+      "title": "肢4",
+      "summary": "嫡出否認の訴えの期間1年。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "肢4",
+          "body": "嫡出否認の訴えの期間1年。いまは777条1号で3年。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:f75d61da10",
+      "date": "2026-12-12",
+      "title": "肢5",
+      "summary": "特別代理人。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "肢5",
+          "body": "特別代理人。775条2項の書きぶりが変わり、未成年後見人がいる場合を条文だけでは言い切れない。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:12f7a22d74",
+      "date": "2026-12-12",
+      "title": "平成22年問34は、肢1で既に認知のカード（min-family-acknowledgement-effect-001）にも数えている。肢が違うので、両方に数えた。⑥でそのカードと結んだ。",
+      "summary": "",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "平成22年問34は、肢1で既に認知のカード（min-family-acknowledgement-effect-001）にも数えている。肢が違うので、両方に数えた。⑥でそのカードと結んだ。",
+          "body": "",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:ab81376c68",
+      "date": "2026-12-12",
+      "title": "平成27年問46の当時の模範解答は「1年以内」。",
+      "summary": "いまの条文では3年であることを、例の欄に書いた。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "平成27年問46の当時の模範解答は「1年以内」。",
+          "body": "いまの条文では3年であることを、例の欄に書いた。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:e379c1fbe4",
+      "date": "2026-12-12",
+      "title": "読みのたすけに「嫡出否認」「親子関係不存在確認」を足した。",
+      "summary": "前の回の引き継ぎどおり、この回の中で31ページと scripts/tools_quiz/build.py の版を 20261212-2 に上げた。",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "読みのたすけに「嫡出否認」「親子関係不存在確認」を足した。",
+          "body": "前の回の引き継ぎどおり、この回の中で31ページと scripts/tools_quiz/build.py の版を 20261212-2 に上げた。書き出し直しても、版以外の差は出なかった。",
+          "commits": []
+        }
+      ]
+    },
+    {
+      "id": "c:5e9c5efc58",
+      "date": "2026-12-12",
+      "title": "令和8年度の書き起こしと分析には、嫡出・否認・親子関係は出ていない。",
+      "summary": "",
+      "links": [],
+      "details": [
+        {
+          "date": "2026-12-12",
+          "actor": "Opus 5.5・Claude Code",
+          "title": "令和8年度の書き起こしと分析には、嫡出・否認・親子関係は出ていない。",
+          "body": "",
+          "commits": []
+        }
+      ]
+    },
     {
       "id": "c:d030b8889d",
       "date": "2026-12-12",
@@ -2157,6 +2333,122 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:a799cef291",
+      "date": "2026-12-12",
+      "actor": "Opus 5.5・Claude Code",
+      "title": "19回目：放置用の6回目 A9(2b) 要確認の嫡出否認のカード",
+      "startState": "clean。05:49 の予約で始めた。作業中の印は無かった。エージェントは使っていない。",
+      "changes": [
+        {
+          "id": "c:1c31614e40",
+          "title": "要確認の「嫡出否認（2022年改正後の規定で）」を確かめた。",
+          "body": "全体を「嫡出・否認・772〜777条・推定され」で検索した。嫡出否認の訴えの使い分け・相手方・期間を問うのは、平成22年問34（肢2〜5）と、記述の平成27年問46の2問だった。ほかの当たりは、別の意味の「推定」「否認」や、憲法の非嫡出子の問題だった。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:279e54ba07",
+          "title": "カード min-family-legitimacy-denial-action-001 を足した（376枚目・重要論点）。中身は令和4年改正（2024年4月施行）後の条文で書いた。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:fccf9c59eb",
+          "title": "Aは平成22年問34肢3の原文（×）。",
+          "body": "夫の服役中に懐胎した子は推定が及ばないので、親子関係不存在確認の訴えで争える。改正の前も後も誤り。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:c46decf835",
+          "title": "同じ問の次の肢は⑤に載せていない（現行法での正誤が当時と同じとは言えないため）。",
+          "body": "肢2・肢4は、ひっかけの欄で説明した。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:a691be81ef",
+          "title": "肢2",
+          "body": "婚姻後150日で生まれた子。いまは772条1項後段で夫の子と推定される。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:a7b74ef240",
+          "title": "肢4",
+          "body": "嫡出否認の訴えの期間1年。いまは777条1号で3年。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:f75d61da10",
+          "title": "肢5",
+          "body": "特別代理人。775条2項の書きぶりが変わり、未成年後見人がいる場合を条文だけでは言い切れない。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:12f7a22d74",
+          "title": "平成22年問34は、肢1で既に認知のカード（min-family-acknowledgement-effect-001）にも数えている。肢が違うので、両方に数えた。⑥でそのカードと結んだ。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:ab81376c68",
+          "title": "平成27年問46の当時の模範解答は「1年以内」。",
+          "body": "いまの条文では3年であることを、例の欄に書いた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:e379c1fbe4",
+          "title": "読みのたすけに「嫡出否認」「親子関係不存在確認」を足した。",
+          "body": "前の回の引き継ぎどおり、この回の中で31ページと scripts/tools_quiz/build.py の版を 20261212-2 に上げた。書き出し直しても、版以外の差は出なかった。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:5e9c5efc58",
+          "title": "令和8年度の書き起こしと分析には、嫡出・否認・親子関係は出ていない。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "verified": [
+        "全テスト377件が成功した。check_card_sync.py もエラー・警告0件。",
+        "bundle を差し替えた（カード376・⑤1,395肢）。authoring のテスト173件も成功した。",
+        "本番の画面を、GET 以外の通信を止めて確かめた（⑤の1肢と印・現行法で再確認済みの印・⑥・ひとこと・辞書の新しい版、エラー0件）。"
+      ],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "A9(2b) の要確認の残り1論点、書面によらない贈与（550条）。候補は記述1＋択一1。辞書（plain-words.json）を変えた回は、その回のカードのコミットの中で版を上げる（次は 20261212-3。31ページ＋scripts/tools_quiz/build.py を sed で直す → scripts/tools_quiz/build.py --write → 全テスト）。"
+    },
     {
       "id": "s:37356da407",
       "date": "2026-12-12",
