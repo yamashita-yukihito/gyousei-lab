@@ -794,6 +794,8 @@
   "goukakudojyo_archive:560:choice:1": "当該行政行為が違法になされたことを理由に",
   "goukakudojyo_archive:560:choice:2": "行政行為の職権取消にあたる",
   "goukakudojyo_archive:560:choice:3": "任命行為の職権取消にあたる",
-  "goukakudojyo:1278:choice:4": "4号による「認可の取消し」"
+  "goukakudojyo:1278:choice:4": "4号による「認可の取消し」",
+  "goukakudojyo:1758:choice:3": "当該処分を取り消すことができる",
+  "goukakudojyo:1459:choice:5": "裁決庁自らの判断で取り消すことを妨げない"
  }
 }

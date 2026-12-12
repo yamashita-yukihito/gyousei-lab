@@ -113,6 +113,7 @@
   "gyo-act-police-inspection-001": "rule",
   "gyo-act-public-right-succession-001": "application",
   "gyo-act-illegality-succession-001": "rule",
-  "gyo-act-ex-officio-cancellation-001": "rule"
+  "gyo-act-ex-officio-cancellation-001": "rule",
+  "gyo-act-non-alterability-001": "rule"
  }
 }
