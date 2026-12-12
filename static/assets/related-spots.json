@@ -769,6 +769,10 @@
   "goukakudojyo_archive:197:choice:1": "統制違反者として処分することも許される",
   "goukakudojyo_archive:197:choice:3": "違法性が強い争議行為に対し、争議行為に通常随伴しない態様で行われる場合に限られる",
   "goukakudojyo_archive:197:choice:4": "これを規制することは許されない",
-  "goukakudojyo_archive:197:choice:5": "懲戒処分を行うことは許されない"
+  "goukakudojyo_archive:197:choice:5": "懲戒処分を行うことは許されない",
+  "goukakudojyo:1580:choice:4": "取得した資料をその後に犯則事件の証拠として利用することは認められない",
+  "goukakudojyo_archive:456:choice:5": "捜査のための手段として行使することも許される",
+  "goukakudojyo_archive:79:choice:エ": "事前に裁判官の許可を得ることが必要とされている",
+  "goukakudojyo_archive:456:choice:2": "法律に明らかに規定しておかなければならない"
  }
 }
