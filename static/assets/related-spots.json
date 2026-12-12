@@ -777,6 +777,8 @@
   "goukakudojyo_archive:456:choice:3": "強制にわたることがあったとしても許される",
   "goukakudojyo_archive:79:choice:イ": "相手方への強制にわたるものであっても適法である",
   "goukakudojyo:1580:choice:1": "所持品検査を行うことができると規定されており",
-  "goukakudojyo:1580:choice:2": "走行の外観上不審な車両に限って"
+  "goukakudojyo:1580:choice:2": "走行の外観上不審な車両に限って",
+  "goukakudojyo:1580:choice:3": "調査の日時、場所、目的等の項目を事前に通知しなければならないとされている",
+  "goukakudojyo_archive:456:choice:1": "行政手続法の定めるところに従って行われなければならない"
  }
 }
