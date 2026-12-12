@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "20261211-1";
+  const APP_VERSION = "20261212-1";
   const API = "api";
   const PAGE_SIZE = 250;
   const MASTERY_SCORE = 3;
@@ -1890,6 +1890,7 @@
     "gyo-litigation-nursery-ordinance-001",
     "gyo-litigation-land-readjustment-plan-001",
     "gyo-litigation-zoning-001",
+    "gyo-litigation-road-designation-001",
     "gyo-litigation-medical-recommendation-001",
     "gyo-litigation-standing-001",
     "gyo-litigation-interest-after-effect-001",

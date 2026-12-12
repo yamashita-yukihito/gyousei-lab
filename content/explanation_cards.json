@@ -102,6 +102,7 @@
         "gyo-litigation-nursery-ordinance-001",
         "gyo-litigation-land-readjustment-plan-001",
         "gyo-litigation-zoning-001",
+        "gyo-litigation-road-designation-001",
         "gyo-local-audit-one-resident-001",
         "gyo-aps-refusal-reason-001",
         "gyo-aps-grant-no-reason-001",
@@ -7187,6 +7188,105 @@
         "行政処分"
       ],
       "learningType": "memorize"
+    },
+    {
+      "id": "gyo-litigation-road-designation-001",
+      "category": "行政法",
+      "topic": "行政事件訴訟法",
+      "subtopic": "処分性：二項道路（みなし道路）の指定は、一括指定の方法でされた場合でも、個別の土地についてその本来的な効果として具体的な私権制限を発生させ、個人の権利義務に対して直接影響を与えるので、抗告訴訟の対象となる行政処分に当たる（最判平14.1.17）",
+      "clusterId": "gyo-litigation-road-designation",
+      "variants": {
+        "a": "%%行政庁%%が建築基準法に基づいて、いわゆる**みなし道路**を__告示により一括して指定する__行為は、特定の土地について個別具体的な指定をしたものではなく、一般的基準の定立を目的としたものにすぎず、告示による建築制限等の制限の発生を認めることができないので、抗告訴訟の対象となる行政処分には==当たらない==。",
+        "b": "役所が、古くからある幅4m未満の細い道を、「この条件に当てはまる道は道路とみなす」と告示でまとめて指定したとします。この指定は、特定の土地を一つ一つ選んだものではなく、一般的な基準を決めただけなので、道に面した土地の持ち主に建築の制限が生じるとはいえず、裁判で取消しを求められる「処分」には==当たらない==。",
+        "bCasual": "用語からほどきます。\n\n・**みなし道路**（二項道路）：幅4m未満の古い道でも、特定行政庁が指定すれば「道路」とみなされるもの（建築基準法42条2項）。\n・**一括指定**：一本一本の道を指定するのでなく、条件を決めて告示でまとめて指定するやり方。\n\nみなし道路の一括指定は、一般的な基準を決めただけで、抗告訴訟の対象となる行政処分には==当たらない==。",
+        "bCasualStyle": "用語からほどく",
+        "c": "みなし道路の一括指定は、一般的基準の定立にすぎず、抗告訴訟の対象となる処分に==当たらない=="
+      },
+      "correct": false,
+      "correction": "**誤り**です。判例は、二項道路（みなし道路）の指定は、一括指定の方法でされた場合でも、__個別の土地__についてその本来的な効果として**具体的な私権制限**を発生させ、個人の権利義務に対して直接影響を与えるので、抗告訴訟の対象となる行政処分に==当たる==としました@@（最判平14.1.17）@@。",
+      "memoryPoint": "みなし道路の**一括指定**→個別の土地に具体的な私権制限→処分に==当たる==@@（最判平14.1.17）@@。用途地域の指定→一般的抽象的な制限→処分に==当たらない==@@（最判昭57.4.22）@@",
+      "explanations": {
+        "normal": "**二項道路**（みなし道路）の指定は、一括指定でも処分に==当たる==@@（最判平14.1.17）@@。道に面した個別の土地に、建物を建てられない部分ができる（具体的な私権制限）からです。",
+        "deepDive": {
+          "background": "一括指定でも、道に面した土地の持ち主は、指定によって建て方を縛られる。だから処分に当たる。",
+          "trap": "「一般的基準の定立にすぎない」「直ちに具体的な私権制限が生じない」という理由で、処分に当たらないとする肢が×（@@令和5年問19@@肢2・@@平成23年問26@@ウ）。",
+          "example": "幅3mの古い道が指定されると、中心線から2mの線が道路の境界線になり、道に面した土地の端に家を建てられなくなる。"
+        },
+        "commonSense": "「まとめて決めた」かどうかではなく、自分の土地に具体的な制限がかかるかで見る。"
+      },
+      "legalBasis": [
+        {
+          "label": "建築基準法42条2項（みなし道路）・44条1項（道路内の建築制限）（2026年4月1日基準）",
+          "url": "https://laws.e-gov.go.jp/law/325AC0000000201?occasion_date=20260401"
+        },
+        {
+          "label": "行政事件訴訟法3条2項（処分の取消しの訴え。2026年4月1日基準）",
+          "url": "https://laws.e-gov.go.jp/law/337AC0000000139?occasion_date=20260401"
+        }
+      ],
+      "sourceRefs": [
+        {
+          "rawId": "goukakudojyo:1649",
+          "choiceNumber": "2",
+          "relationship": "provider-explanation-primary"
+        }
+      ],
+      "relatedPastQuestions": [
+        {
+          "choiceId": "goukakudojyo:1649:choice:2",
+          "relation": "same_rule",
+          "note": "令和5年問19肢2（×）。このカードのAそのもの。一括指定でも個別の土地に具体的な私権制限が生じるので、処分に当たる（最判平14.1.17）。"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:276:choice:ウ",
+          "relation": "wording_variant",
+          "note": "平成23年問26ウ（×）。一括指定では直ちに具体的な私権制限が生じないから処分に当たらない、とした同じ誤り。"
+        },
+        {
+          "choiceId": "goukakudojyo:1229:choice:2",
+          "relation": "opposite_claim",
+          "note": "平成28年問19肢2（○）。一括指定でも、個別の土地に本来的な効果として具体的な私権制限を発生させ、個人の権利義務に直接影響を与える（最判平14.1.17）。"
+        },
+        {
+          "choiceId": "goukakudojyo:1355:choice:3",
+          "relation": "opposite_claim",
+          "note": "平成30年問25肢3（○）。一括指定でも個別の土地に具体的な私権制限を発生させるので、抗告訴訟の対象となる行政処分に当たる。"
+        }
+      ],
+      "review": {
+        "currentLawStatus": "egov-verified-2026-04-01",
+        "humanReview": "goukakudojyo-result-plus-egov-2026-04-01"
+      },
+      "frequency": {
+        "label": "繰り返し出題",
+        "occurrences": 4,
+        "yearCount": 4,
+        "recentOccurrences": 3,
+        "archiveOccurrences": 1,
+        "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
+        "basis": "二項道路（みなし道路）の一括指定の処分性（最判平14.1.17）を問う問題を集計"
+      },
+      "subjectId": "administrative-law",
+      "crossFieldComparisons": [
+        {
+          "id": "cross-01",
+          "comparedCategory": "行政法",
+          "comparedTopic": "処分性：用途地域の指定",
+          "title": "二項道路の一括指定は処分、用途地域の指定は処分ではない",
+          "explanation": "用途地域の指定（工業地域の指定など）は、地域内の不特定多数の者に対する一般的抽象的な権利制限にすぎないので、処分に当たりません（最判昭57.4.22）。二項道路の指定は、告示でまとめてされても、道に面した個別の土地について具体的な私権制限を生じさせるので、処分に当たります（最判平14.1.17）。",
+          "memoryCue": "地域のみんなに同じ一般的な制限→処分ではない（用途地域）。個別の土地に具体的な制限→処分（二項道路）。",
+          "relatedCardId": "gyo-litigation-zoning-001"
+        }
+      ],
+      "evidenceHighlights": [
+        "一括指定",
+        "一括して指定",
+        "個別の土地",
+        "具体的な私権制限"
+      ],
+      "figures": [],
+      "learningType": "memorize",
+      "learnerQa": []
     },
     {
       "id": "gyo-local-audit-one-resident-001",

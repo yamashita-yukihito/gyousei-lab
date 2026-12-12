@@ -249,7 +249,7 @@
 - 取消訴訟の訴訟要件 [重要] @gyosei-d/suit-gate
   - 処分性 [重要] [処分性の暗記ドリル](../tools/quiz3.html)
     - 判断基準 :: 公権力性・直接具体的に権利義務を形成・確定・外部への効果
-    - あり :: 保育所廃止条例、土地区画整理事業計画、病院開設中止の勧告 {gyo-litigation-nursery-ordinance-001} {gyo-litigation-land-readjustment-plan-001} {gyo-litigation-medical-recommendation-001}
+    - あり :: 保育所廃止条例、土地区画整理事業計画、病院開設中止の勧告、二項道路の一括指定 {gyo-litigation-nursery-ordinance-001} {gyo-litigation-land-readjustment-plan-001} {gyo-litigation-medical-recommendation-001} {gyo-litigation-road-designation-001}
     - なし [重点] :: 用途地域の指定（一般的抽象的）、通達 {gyo-litigation-zoning-001}
   - 原告適格 [重要] {gyo-litigation-standing-001}
     - 基準 :: 「法律上の利益を有する者」＝法律上保護された利益説（9条1項）

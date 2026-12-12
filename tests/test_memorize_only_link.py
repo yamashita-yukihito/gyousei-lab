@@ -15,7 +15,7 @@ class MemorizeOnlyLinkTest(unittest.TestCase):
         block = re.search(r"MEMORIZE_ONLY_CARD_IDS = new Set\(\[(.*?)\]\)", app, re.S)
         self.assertIsNotNone(block)
         ids = re.findall(r'"([^"]+)"', block.group(1))
-        self.assertEqual(len(ids), 7)
+        self.assertEqual(len(ids), 8)
         cards = json.loads((ROOT / "content" / "explanation_cards.json").read_text(encoding="utf-8"))["items"]
         by_id = {c["id"]: c for c in cards}
         for card_id in ids:
