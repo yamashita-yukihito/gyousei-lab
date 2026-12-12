@@ -773,6 +773,10 @@
   "goukakudojyo:1580:choice:4": "取得した資料をその後に犯則事件の証拠として利用することは認められない",
   "goukakudojyo_archive:456:choice:5": "捜査のための手段として行使することも許される",
   "goukakudojyo_archive:79:choice:エ": "事前に裁判官の許可を得ることが必要とされている",
-  "goukakudojyo_archive:456:choice:2": "法律に明らかに規定しておかなければならない"
+  "goukakudojyo_archive:456:choice:2": "法律に明らかに規定しておかなければならない",
+  "goukakudojyo_archive:456:choice:3": "強制にわたることがあったとしても許される",
+  "goukakudojyo_archive:79:choice:イ": "相手方への強制にわたるものであっても適法である",
+  "goukakudojyo:1580:choice:1": "所持品検査を行うことができると規定されており",
+  "goukakudojyo:1580:choice:2": "走行の外観上不審な車両に限って"
  }
 }
