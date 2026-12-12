@@ -35,20 +35,126 @@
       "title": "種類債権の特定のカードを作るか",
       "decision": "作ってよい。記述式は基本的に出題回数に含めてよく、このプロジェクト全体の決まりにする → AGENTS.md §5.3 に書き、カード（min-obligation-generic-specification-001）を足した。",
       "decidedAt": "2026-12-11"
+    },
+    "q:29e6d29111": {
+      "group": "asahi-memorize-only",
+      "title": "朝日訴訟のカードを「暗記だけ」の扱いにするか（取り下げ）",
+      "decision": "AIの判断（12/12）：今のまま（理解もの）にします。「暗記だけ」の扱い（解説を短くし、学習画面に暗記クイズへの入口を出す）の7枚はどれも行政事件訴訟法のカードで、このカードは行政総論のカードです。令和4年問8は理由（社会保障的か国家補償的か）まで問うています。変えたいときだけ言ってください。",
+      "decidedAt": "2026-12-12",
+      "links": [
+        {
+          "label": "カードを開く",
+          "href": "../?cardIds=gyo-act-public-right-succession-001#study"
+        }
+      ]
     }
   },
   "questionOverrides": {
     "q:3488456db1": {
-      "title": "B1（入口の整理）：メイン33タブと入口なし5ページをどう整理するか",
+      "title": "B1（入口の整理）：メイン画面のタブをどう整理しますか（試作のスクショあり）",
       "points": [
-        "メイン画面に33タブが1列で並び、現役5ページ（本試験分析・R8結果・2027年計画等）への入口が無い",
-        "詳細と見取り図は PROPOSAL_entry_reorg.md に記載（既存URLはすべて維持）"
+        "今はタブが33個あり、スマホではタブだけで画面がほぼ埋まります。令和8〜9年度に増えた5ページ（1問ずつの分析・令和8年度の結果・知識レベル・2027年の計画・暗記と思考）には、メイン画面からの入口がありません。",
+        "どの案でも、今のURL（#quiz など）はそのまま開けます。"
       ],
       "options": [
-        "案A（おすすめ）：上部7タブ＋入口ハブ新設",
-        "案B：トップを3グループ見出し付きに並べ替え",
-        "案C：現行33タブに入口ハブと不足5ページを追加"
+        "案A（おすすめ）：上部のタブを7つに絞り、残りは「すべてのページ」から開く（使う回数の少ない画面は1クリック増える）",
+        "案B：38個を3つのグループに分けて並べる（スマホではタブが画面1つ分を超える）",
+        "案C：今の33個に6個を足す（見た目はほぼ今のまま。タブの多さは変わらない）"
       ],
+      "gallery": [
+        {
+          "label": "今（タブ33個）",
+          "images": [
+            {
+              "src": "b1/current-pc.png",
+              "alt": "今のメイン画面のタブ（PC幅）",
+              "caption": "PC幅",
+              "kind": "pc"
+            },
+            {
+              "src": "b1/current-sp.png",
+              "alt": "今のメイン画面のタブ（スマホ幅）",
+              "caption": "スマホ幅",
+              "kind": "sp"
+            }
+          ]
+        },
+        {
+          "label": "案A（おすすめ）：上部は7つ。残りは「すべてのページ」へ",
+          "images": [
+            {
+              "src": "b1/A-pc.png",
+              "alt": "案Aのタブ（PC幅）",
+              "caption": "PC幅",
+              "kind": "pc"
+            },
+            {
+              "src": "b1/A-open-pc.png",
+              "alt": "案Aで「演習D案▼」を開いたところ（PC幅）",
+              "caption": "PC幅・「演習D案▼」を開いたところ",
+              "kind": "pc"
+            },
+            {
+              "src": "b1/A-sp.png",
+              "alt": "案Aのタブ（スマホ幅）",
+              "caption": "スマホ幅",
+              "kind": "sp"
+            }
+          ]
+        },
+        {
+          "label": "案A・案Cで新しく作る「すべてのページ」（全40ページを目的で5つに分ける）",
+          "images": [
+            {
+              "src": "b1/hub-pc.png",
+              "alt": "すべてのページ（PC幅）",
+              "caption": "PC幅",
+              "kind": "pc"
+            },
+            {
+              "src": "b1/hub-sp.png",
+              "alt": "すべてのページ（スマホ幅）",
+              "caption": "スマホ幅",
+              "kind": "sp"
+            }
+          ]
+        },
+        {
+          "label": "案B：3つのグループ（毎日／理解・直前／分析・管理）で38個",
+          "images": [
+            {
+              "src": "b1/B-pc.png",
+              "alt": "案Bのタブ（PC幅）",
+              "caption": "PC幅",
+              "kind": "pc"
+            },
+            {
+              "src": "b1/B-sp.png",
+              "alt": "案Bのタブ（スマホ幅）",
+              "caption": "スマホ幅",
+              "kind": "sp"
+            }
+          ]
+        },
+        {
+          "label": "案C：今の33個に「すべてのページ」と5ページを足して39個",
+          "images": [
+            {
+              "src": "b1/C-pc.png",
+              "alt": "案Cのタブ（PC幅）",
+              "caption": "PC幅",
+              "kind": "pc"
+            },
+            {
+              "src": "b1/C-sp.png",
+              "alt": "案Cのタブ（スマホ幅）",
+              "caption": "スマホ幅",
+              "kind": "sp"
+            }
+          ]
+        }
+      ],
+      "galleryNote": "どれも試作です（本番の画面は変えていません）。点線は新しく足すタブ、タブより下の枠は、選んだ画面が出る場所です。画像を押すと大きく開きます。",
       "links": []
     },
     "q:3b973f0be1": {
@@ -66,21 +172,10 @@
   },
   "highlights": [
     {
-      "id": "h:b2-cleanup",
-      "date": "2026-12-11",
-      "title": "退避ファイル181本（352 MB）を案Bで整理した",
-      "summary": "先に Mac 外バックアップ（121 MB）を取得し、不要な pre-* をゴミ箱へ移動。直近世代と SQLite・正本はそのまま。",
-      "links": [],
-      "sourceChangeIds": [
-        "c:abc65e12ff",
-        "c:cd23f16ea2"
-      ]
-    },
-    {
       "id": "h:r9-score-schedule",
       "date": "2026-12-11",
-      "title": "令和9年度の得点設計・年間予定を新設した",
-      "summary": "令和8年度版は記録として保存。受験日・残り日数・カード枚数はすべて API 連動へ統一しました。",
+      "title": "令和9年度の得点設計と予定のページを作った",
+      "summary": "数字と日程は、AIが令和8年度版から引き直したものです。自分の感覚と合わないところがあれば言ってください。",
       "links": [
         {
           "label": "令和9年度の得点設計",
@@ -89,118 +184,28 @@
         {
           "label": "令和9年度の予定",
           "href": "../schedule-2027.html"
-        },
-        {
-          "label": "全体構成図",
-          "href": "../architecture.html"
         }
-      ],
-      "sourceChangeIds": [
-        "c:32db83ad72",
-        "c:0602ef1ed7",
-        "c:8a5ea08ba8"
       ]
     },
     {
-      "id": "h:a5-amended-check",
+      "id": "h:corrections-since-1210",
       "date": "2026-12-11",
-      "title": "改題版5問（10肢）を照合し、⑤へ反映した",
-      "summary": "原文一致7肢・改題版3肢を照合し、⑤と赤い印・bundle へ反映済み（⑤1,367肢、コミット 9b3fd79）。",
+      "title": "前からあるカード6枚の「正しい形で覚えると」を直した",
+      "summary": "条文の番号や数字（簡易裁判所のカードは「2」→「3」など）が、前に覚えた形と違います。○×の答えは変わっていません。",
       "links": [
         {
-          "label": "○×学習で確認",
-          "href": "../#study"
+          "label": "6枚をまとめて開く",
+          "href": "../?cardIds=gyo-aps-immigration-exemption-001,com-inc-special-items-001,leg-appeal-court-001,leg-summary-court-001,gk-gen-party-fund-001,gyo-loss-administrative-property-revocation-001#study"
         }
-      ],
-      "sourceChangeIds": [
-        "c:31339484ae",
-        "c:7c25d5ad38"
-      ]
-    },
-    {
-      "id": "h:card-cumulative-assumption",
-      "date": "2026-12-10〜11",
-      "title": "新カード追加：併存的債務引受（470条）",
-      "summary": "カード全365枚に。Aは平成26年問32イ（○）、⑤6肢・⑥免責的債務引受との比較つき。",
-      "links": [
-        {
-          "label": "このカードを開く",
-          "href": "../?cardIds=min-obligation-assumption-cumulative-001#study"
-        }
-      ],
-      "sourceChangeIds": [
-        "c:1db6ef0a59"
-      ]
-    },
-    {
-      "id": "h:card-audit-gyo-min",
-      "date": "2026-12-10〜11",
-      "title": "行政法・民法カード150枚を条文点検（18か所修正）",
-      "summary": "○×の変更は0件。条文根拠や具体例の誤り18か所と、⑨質問ノートの訂正2件を直しました。",
-      "links": [],
-      "sourceChangeIds": [
-        "c:c75e536112"
-      ]
-    },
-    {
-      "id": "h:r5-spots-and-labels",
-      "date": "2026-12-10〜11",
-      "title": "⑤の×の肢391本に赤印＋英語の札を日本語化",
-      "summary": "誤っている箇所の赤背景を計733肢に拡大。英語のままだった関係の札5種も日本語に変更。",
-      "links": [
-        {
-          "label": "○×学習で確認",
-          "href": "../#study"
-        }
-      ],
-      "sourceChangeIds": [
-        "c:43f76c2064",
-        "c:557f4c85f0"
-      ]
-    },
-    {
-      "id": "h:gyosei-d-audit",
-      "date": "2026-12-10",
-      "title": "行政法演習D案（全120問）を条文点検（20か所修正）",
-      "summary": "○×の変更・回答前ネタバレ・図の重なりは0件。条文や解説の細かな誤り20か所を直しました。",
-      "links": [
-        {
-          "label": "行政法演習D",
-          "href": "../gyosei-d/"
-        }
-      ],
-      "sourceChangeIds": [
-        "c:63d0c61f48"
-      ]
-    },
-    {
-      "id": "h:r8-links-and-slots",
-      "date": "2026-12-10",
-      "title": "令和8年度の合格道場リンク＋問1〜30のテーマ確定＋出題傾向を補充",
-      "summary": "⑤の令和8年度140肢にURLを付与。結果ページの問1〜30を確定テーマへ更新し、出題傾向の抜け10枚も補充。",
-      "links": [
-        {
-          "label": "令和8年度の結果",
-          "href": "../exam-result-2026.html"
-        },
-        {
-          "label": "問番号ごとの出題傾向",
-          "href": "../question-slots/"
-        }
-      ],
-      "sourceChangeIds": [
-        "c:34f6005a67",
-        "c:2ec6536388",
-        "c:bb65a97565"
       ]
     }
   ],
-  "minorChangeIds": [
-    "c:c8a1d4412d",
-    "c:b28f360ad8",
-    "c:6a3d26f473",
-    "c:2726471591",
-    "c:7f328c9e47",
-    "c:23231eee86"
-  ]
+  "addedCardsExtra": {
+    "2026-12-10〜11": [
+      "min-obligation-assumption-cumulative-001"
+    ],
+    "2026-12-11": [
+      "min-obligation-generic-specification-001"
+    ]
+  }
 }

@@ -51,6 +51,11 @@ SESSION_HEADING_RE = re.compile(
 TASK_CODE_RE = re.compile(r"(?<![A-Za-z0-9])([ABC]\d+(?:\(\d+\))*)")
 COMMIT_RE = re.compile(r"\b([0-9a-f]{7})\b")
 PROPOSAL_REF_RE = re.compile(r"(PROPOSAL_[A-Za-z0-9_-]+\.md)")
+# 「カード `gyo-act-legal-reservation-001` を足した」の形から、その回に足したカードを拾う（2026-12-12）
+ADDED_CARD_RE = re.compile(r"カード\s*`?([a-z][a-z0-9]*(?:-[a-z0-9]+)*-\d{3})`?\s*を足した")
+CARD_ID_IN_TICKS_RE = re.compile(r"`([a-z][a-z0-9]*(?:-[a-z0-9]+)*-\d{3})`")
+NASHI_RE = re.compile(r"^なし(?:[。．\s（(]|$)")
+CARDS_PATH = ROOT / "content" / "explanation_cards.json"
 
 
 def _stable_id(prefix: str, key: str) -> str:
@@ -92,6 +97,18 @@ def _detect_links(text: str) -> list[dict[str, str]]:
             seen_hrefs.add(href)
             links.append({"label": label, "href": href})
     return links
+
+
+def _card_links(text: str) -> list[dict[str, str]]:
+    """本文に `カードID` があれば、カードを開くリンクを1本にまとめて作る。"""
+    ids: list[str] = []
+    for cid in CARD_ID_IN_TICKS_RE.findall(text):
+        if cid not in ids:
+            ids.append(cid)
+    if not ids:
+        return []
+    label = "カードを開く" if len(ids) == 1 else f"{len(ids)}枚をまとめて開く"
+    return [{"label": label, "href": "../?cardIds=" + ",".join(ids) + "#study"}]
 
 
 def _extract_title_and_body(raw: str) -> tuple[str, str]:
@@ -179,6 +196,7 @@ def parse_log(text: str) -> tuple[list[dict], list[dict]]:
                 fields[-1][2].append(line)
 
         changes: list[dict] = []
+        confirms: list[dict] = []
         verified: list[str] = []
         not_found: list[str] = []
         notes: list[str] = []
@@ -244,6 +262,22 @@ def parse_log(text: str) -> tuple[list[dict], list[dict]]:
             elif key == "次の回はここから":
                 joined = " ".join([inline_val] + [s.strip() for s in sub_lines if s.strip()]).strip()
                 next_from = _clean_md_inline(joined)
+            elif key == "確認してほしいこと":
+                # 利用者に見てほしいことだけを書く欄（1回に0〜1件。README §6）。「なし」なら何も出さない
+                raw_cs: list[str] = []
+                if inline_val and not NASHI_RE.match(inline_val):
+                    raw_cs.append(inline_val)
+                raw_cs.extend(_parse_bullet_block(sub_lines))
+                for raw_c in raw_cs:
+                    if NASHI_RE.match(raw_c.strip()):
+                        continue
+                    c_title, c_body = _extract_title_and_body(raw_c)
+                    confirms.append({
+                        "id": _stable_id("k", f"{heading}\n{c_title}"),
+                        "title": c_title,
+                        "why": c_body,
+                        "links": (_detect_links(raw_c) + _card_links(raw_c))[:3],
+                    })
             elif key == "利用者に聞きたいこと":
                 raw_qs: list[str] = []
                 if inline_val and not re.match(r"^なし(?:[。．\s（(]|$)", inline_val):
@@ -267,6 +301,11 @@ def parse_log(text: str) -> tuple[list[dict], list[dict]]:
                         "proposals": sorted(set(PROPOSAL_REF_RE.findall(raw_q))),
                     })
 
+        added_cards: list[str] = []
+        for m_card in ADDED_CARD_RE.finditer("\n".join(lines)):
+            if m_card.group(1) not in added_cards:
+                added_cards.append(m_card.group(1))
+
         sessions.append({
             "id": session_id,
             "date": date_str,
@@ -274,6 +313,8 @@ def parse_log(text: str) -> tuple[list[dict], list[dict]]:
             "title": title,
             "startState": start_state,
             "changes": changes,
+            "confirms": confirms,
+            "addedCards": added_cards,
             "verified": verified,
             "notFound": not_found,
             "notes": notes,
@@ -420,17 +461,21 @@ def apply_digest(
     sessions: list[dict],
     questions: list[dict],
     digest: dict | None,
+    known_card_ids: set[str] | None = None,
 ) -> tuple[list[dict], list[dict], list[dict], list[dict]]:
-    """LOG由来の生データに digest.json の短い要約・回答済み整理を重ねる。
+    """LOG由来の生データに digest.json を重ね、ページに出すものだけを選ぶ。
 
-    digest.json に載っていない新しい質問や変更は、自動で短い要約を付けて先頭に出す。
-    戻り値: (open_questions, resolved_questions, highlights, minor_changes)
+    2026-12-12に利用者の依頼で作り直した（「確認事項の数が膨大すぎる。確認しなくていいようなことはここに入れなくて良い」）。
+    「確認してほしいこと」（highlights）に入れるのは次の3つだけ。LOG の「やったこと」の箇条書きは自動では入れない。
+      1. digest.json の highlights（手で選んだもの）
+      2. LOG の各回の「確認してほしいこと：」欄（1回に0〜1件）
+      3. その日に AI が足したカード（日ごとに1件にまとめ、全部を開くリンクを1本付ける）
+    戻り値: (open_questions, resolved_questions, highlights, minor_changes)。minor_changes は互換のために残した空の一覧。
     """
     d = digest or {}
     resolved_map: dict[str, dict] = d.get("resolvedQuestions", {})
     q_overrides: dict[str, dict] = d.get("questionOverrides", {})
     curated_highlights: list[dict] = d.get("highlights", [])
-    minor_ids: set[str] = set(d.get("minorChangeIds", []))
 
     # 1) 質問を「いま返事が必要」と「回答済み」に分ける
     open_questions: list[dict] = []
@@ -466,6 +511,8 @@ def apply_digest(
             "title": ov.get("title") or q["title"],
             "points": points,
             "options": ov.get("options", []),
+            "gallery": ov.get("gallery", []),
+            "galleryNote": ov.get("galleryNote", ""),
             "detail": q["body"] if q["body"] != q["title"] else "",
             "links": ov.get("links") if ov.get("links") is not None else q.get("links", [])[:3],
             "proposals": ov.get("proposals") if ov.get("proposals") is not None else q.get("proposals", []),
@@ -475,81 +522,50 @@ def apply_digest(
     open_questions.reverse()
     resolved_questions.reverse()
 
-    # 2) 全変更を ID で引けるようにする（sessions は新しい順）
-    change_by_id: dict[str, dict] = {}
-    ordered_raw_changes: list[dict] = []
+    # 2) 確認してほしいこと
+    highlights: list[dict] = []
+    for h in curated_highlights:
+        highlights.append({
+            "id": h["id"],
+            "date": h.get("date", ""),
+            "title": h["title"],
+            "summary": h.get("summary", ""),
+            "links": h.get("links", []),
+        })
     for s in sessions:
-        for c in s.get("changes", []):
-            entry = {
+        for c in s.get("confirms", []):
+            highlights.append({
                 "id": c["id"],
                 "date": s["date"],
-                "actor": s["actor"],
                 "title": c["title"],
-                "body": c["body"],
-                "taskTags": c.get("taskTags", []),
-                "commits": c.get("commits", []),
+                "summary": c.get("why", ""),
                 "links": c.get("links", []),
-                "proposals": c.get("proposals", []),
-            }
-            change_by_id[c["id"]] = entry
-            ordered_raw_changes.append(entry)
-
-    covered_ids: set[str] = set()
-    curated_out: list[dict] = []
-    for h in curated_highlights:
-        src_ids = [cid for cid in h.get("sourceChangeIds", []) if cid in change_by_id]
-        covered_ids.update(src_ids)
-        details = [
-            {
-                "date": change_by_id[cid]["date"],
-                "actor": change_by_id[cid]["actor"],
-                "title": change_by_id[cid]["title"],
-                "body": change_by_id[cid]["body"],
-                "commits": change_by_id[cid]["commits"],
-            }
-            for cid in src_ids
-        ]
-        curated_out.append({
-            "id": h["id"],
-            "date": h.get("date") or (details[0]["date"] if details else ""),
-            "title": h["title"],
-            "summary": h["summary"],
-            "links": h.get("links", []),
-            "details": details,
-        })
-
-    # digest.json 未登録の新しい変更は、自動で先頭に短縮カードとして追加する
-    auto_new_highlights: list[dict] = []
-    minor_changes: list[dict] = []
-    for raw in ordered_raw_changes:
-        cid = raw["id"]
-        if cid in covered_ids:
-            continue
-        if cid in minor_ids:
-            minor_changes.append({
-                "id": cid,
-                "date": raw["date"],
-                "title": _strip_commit_parens(raw["title"]),
-                "summary": _shorten_sentence(raw["body"], 80),
             })
+    cards_by_date: dict[str, list[str]] = {}
+    added_pairs: list[tuple[str, str]] = []
+    for s in reversed(sessions):  # 古い回から順に並べる
+        added_pairs.extend((s["date"], cid) for cid in s.get("addedCards", []))
+    # LOG の書き方が違って拾えない過去のカードは、digest.json の addedCardsExtra（日付→カードID）で補う
+    for date, ids in (d.get("addedCardsExtra") or {}).items():
+        added_pairs.extend((date, cid) for cid in ids)
+    for date, cid in added_pairs:
+        if known_card_ids is not None and cid not in known_card_ids:
             continue
-        auto_new_highlights.append({
-            "id": cid,
-            "date": raw["date"],
-            "title": _strip_commit_parens(raw["title"]),
-            "summary": _shorten_sentence(raw["body"], 90),
-            "links": raw["links"][:3],
-            "details": [{
-                "date": raw["date"],
-                "actor": raw["actor"],
-                "title": raw["title"],
-                "body": raw["body"],
-                "commits": raw["commits"],
-            }],
+        day = cards_by_date.setdefault(date, [])
+        if cid not in day:
+            day.append(cid)
+    for date, ids in cards_by_date.items():
+        digest_key = hashlib.sha1(",".join(sorted(ids)).encode("utf-8")).hexdigest()[:10]
+        highlights.append({
+            # 同じ日にカードが増えたら id が変わり、未確認に戻る
+            "id": f"cards:{date}:{digest_key}",
+            "date": date,
+            "title": f"AIが足したカード {len(ids)}枚",
+            "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（全部を解く必要はありません）。",
+            "links": [{"label": f"{len(ids)}枚をまとめて開く", "href": "../?cardIds=" + ",".join(ids) + "#study"}],
         })
-
-    highlights = auto_new_highlights + curated_out
-    return open_questions, resolved_questions, highlights, minor_changes
+    highlights.sort(key=lambda x: x.get("date", ""), reverse=True)
+    return open_questions, resolved_questions, highlights, []
 
 
 def build_report(idle_dir: Path = IDLE_DIR) -> dict:
@@ -561,14 +577,17 @@ def build_report(idle_dir: Path = IDLE_DIR) -> dict:
     sessions, questions = parse_log(log_text)
     tasks = parse_tasks(tasks_text)
     proposals = parse_proposals(idle_dir)
-    open_questions, resolved_questions, highlights, minor_changes = apply_digest(sessions, questions, digest)
+    known_card_ids = None
+    if CARDS_PATH.is_file():
+        known_card_ids = {c["id"] for c in json.loads(CARDS_PATH.read_text(encoding="utf-8")).get("items", [])}
+    open_questions, resolved_questions, highlights, minor_changes = apply_digest(sessions, questions, digest, known_card_ids)
 
     latest_date = sessions[0]["date"] if sessions else ""
     active_tasks = [t for t in tasks if t.get("active")]
     total_changes = sum(len(s["changes"]) for s in sessions)
 
     return {
-        "schemaVersion": "gyousei-ai-idle-work-report@2",
+        "schemaVersion": "gyousei-ai-idle-work-report@3",
         "generatedFrom": ["docs/ai-idle-work/LOG.md", "docs/ai-idle-work/TASKS.md", "docs/ai-idle-work/digest.json"],
         "latestDate": latest_date,
         "summary": {

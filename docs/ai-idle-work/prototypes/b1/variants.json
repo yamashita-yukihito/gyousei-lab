@@ -1,0 +1,66 @@
+{
+  "about": "提案 B1（入口の整理。PROPOSAL_entry_reorg.md）の案A〜Cの試作の中身。2026-12-12に利用者の依頼でスクショを撮るために作った。shoot.mjs が本番のメイン画面を GET だけで開き、ブラウザの中でタブの部分（nav.app-tabs）をここに書いた並びへ差し替えて撮る。static/index.html は変えていない。キーは、既存のタブなら data-tab（tab:study など）か href、新しく足すものは newItems のキー。",
+  "newItems": {
+    "hub": { "href": "hub.html", "title": "すべてのページ", "sub": "目的別の入口" },
+    "exam-analysis-2026/": { "title": "1問ずつの分析", "sub": "令和8年度の本試験" },
+    "exam-result-2026.html": { "title": "令和8年度の結果", "sub": "本試験の結果" },
+    "level-2026.html": { "title": "知識レベル", "sub": "知識レベルの分析" },
+    "plan-2027.html": { "title": "2027年の計画", "sub": "81時間計画" },
+    "memorize-map/": { "title": "暗記と思考", "sub": "覚えるか考えるか" },
+    "score-plan.html": { "title": "得点設計（令和8年度）", "sub": "記録" },
+    "schedule.html": { "title": "予定（令和8年度）", "sub": "記録" }
+  },
+  "variants": {
+    "A": {
+      "label": "案A：上部7つ＋入口ハブ",
+      "css": "@media (min-width: 861px) { .b1-groups .app-tabs { grid-template-columns: repeat(7, 1fr); } }",
+      "groups": [
+        {
+          "items": [
+            "tab:study",
+            { "dropdown": { "title": "演習D案 ▼", "sub": "6科目から選ぶ", "items": ["minpo-d/", "gyosei-d/", "kenpo-d/", "shoho-d/", "kiso-d/", "chishiki-d/"] } },
+            "gyosei-map/",
+            "exam-analysis-2026/",
+            "plan-2027.html",
+            "ai-idle-work/",
+            "hub"
+          ]
+        }
+      ]
+    },
+    "B": {
+      "label": "案B：3つのグループに分けて38個",
+      "groups": [
+        { "label": "毎日", "items": ["tab:study", "minpo-d/", "gyosei-d/", "kenpo-d/", "shoho-d/", "kiso-d/", "chishiki-d/", "gyosei-map/", "exam-analysis-2026/", "plan-2027.html", "study-guide.html"] },
+        { "label": "理解・直前", "items": ["memorize-map/", "simple-rules/", "legal-doctrines/", "case-phrases/", "numbers/", "written-patterns/", "reading-schema/", "technique/", "tools/", "exam-practice/", "mock-exam/", "question-slots/", "card-video/"] },
+        { "label": "分析・管理", "items": ["exam-result-2026.html", "level-2026.html", "score-plan-2027.html", "schedule-2027.html", "tab:quiz", "tab:cards", "tab:diagrams", "tab:written", "tab:claude", "tab:similarity", "tab:about", "architecture.html", "ai-idle-work/", "docs/"] }
+      ]
+    },
+    "C": {
+      "label": "案C：今の33個＋入口ハブ＋5ページ",
+      "groups": [
+        {
+          "items": [
+            "tab:study", "hub", "exam-analysis-2026/", "plan-2027.html", "exam-result-2026.html", "level-2026.html", "memorize-map/",
+            "tab:diagrams", "tab:quiz", "tab:written", "tab:cards", "tab:claude", "tab:similarity", "tab:about",
+            "minpo-d/", "gyosei-d/", "kenpo-d/", "shoho-d/", "kiso-d/", "chishiki-d/",
+            "study-guide.html", "score-plan-2027.html", "technique/", "simple-rules/", "legal-doctrines/", "case-phrases/", "tools/", "numbers/", "written-patterns/", "reading-schema/", "schedule-2027.html",
+            "mock-exam/", "exam-practice/", "question-slots/", "card-video/", "gyosei-map/", "architecture.html", "docs/", "ai-idle-work/"
+          ]
+        }
+      ]
+    }
+  },
+  "hub": {
+    "title": "すべてのページ",
+    "lead": "案A・案Cで新しく作る入口ハブ（hub.html）。全ページを、使う目的と時期で5つに分けて並べる。",
+    "sections": [
+      { "label": "① 毎日の学習", "items": ["tab:study", "study-guide.html", "minpo-d/", "gyosei-d/", "kenpo-d/", "shoho-d/", "kiso-d/", "chishiki-d/", "card-video/", "memorize-map/"] },
+      { "label": "② 振り返りと計画（令和8年度→令和9年度）", "items": ["exam-analysis-2026/", "exam-result-2026.html", "level-2026.html", "plan-2027.html", "score-plan-2027.html", "schedule-2027.html"] },
+      { "label": "③ 理解と暗記", "items": ["gyosei-map/", "simple-rules/", "legal-doctrines/", "case-phrases/", "numbers/", "written-patterns/", "reading-schema/", "technique/", "tools/"] },
+      { "label": "④ 本番形式・傾向", "items": ["mock-exam/", "exam-practice/", "question-slots/", "tab:diagrams", "tab:written"] },
+      { "label": "⑤ 保守・監査・旧記録", "items": ["tab:quiz", "tab:cards", "tab:claude", "tab:similarity", "tab:about", "architecture.html", "docs/", "ai-idle-work/", "score-plan.html", "schedule.html"] }
+    ]
+  },
+  "style": ".b1-placeholder { margin-top: 14px; min-height: 900px; padding: 28px 16px; border: 2px dashed var(--line); border-radius: 13px; color: var(--muted); font-size: 14px; text-align: center; background: rgba(255,255,255,.5); } .b1-new { outline: 2px dashed #c9a227; outline-offset: -3px; } .b1-groups { display: grid; gap: 4px; } .b1-group-label { margin: 8px 4px 2px; font-size: 13px; font-weight: 800; color: var(--deep); } .b1-dd { position: relative; } .b1-dd > summary { list-style: none; display: grid; gap: 1px; cursor: pointer; } .b1-dd > summary::-webkit-details-marker { display: none; } .b1-dd-menu { position: absolute; top: calc(100% + 4px); left: 0; z-index: 30; display: grid; gap: 4px; min-width: 190px; padding: 6px; border: 1px solid var(--line); border-radius: 10px; background: #fff; box-shadow: 0 10px 24px rgba(0,0,0,.14); } .b1-hub-section { margin-top: 18px; } .b1-hub-section h3 { margin: 0 0 6px 4px; font-size: 16px; } .b1-hub .app-tabs { grid-template-columns: repeat(5, 1fr); } @media (max-width: 620px) { .b1-hub .app-tabs { grid-template-columns: repeat(2, 1fr); } .b1-hub .tab-button small { display: block; } }"
+}

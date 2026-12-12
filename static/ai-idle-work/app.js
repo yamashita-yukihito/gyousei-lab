@@ -4,7 +4,6 @@
   const STORAGE_KEY = "gyousei-lab:aiIdleWorkRead:v1";
   let report = null;
   let readMap = {};
-  let currentFilter = "unread";
   let lastAction = null;
   let undoTimer = null;
 
@@ -123,6 +122,35 @@
     );
   }
 
+  function makeGallery(groups, note) {
+    if (!groups || !groups.length) return null;
+    const box = el(
+      "div",
+      { className: "q-gallery" },
+      ...groups.map((g) =>
+        el(
+          "div",
+          { className: "q-gallery-group" },
+          el("h4", null, g.label),
+          el(
+            "div",
+            { className: "q-gallery-row" },
+            ...(g.images || []).map((img) =>
+              el(
+                "figure",
+                { className: "q-shot " + (img.kind === "sp" ? "sp" : "pc") },
+                el("a", { href: img.src, target: "_blank", rel: "noopener" }, el("img", { src: img.src, alt: img.alt || g.label, loading: "lazy" })),
+                img.caption ? el("figcaption", null, img.caption) : null
+              )
+            )
+          )
+        )
+      )
+    );
+    if (note) box.appendChild(el("p", { className: "q-gallery-note" }, note));
+    return box;
+  }
+
   function makeDetailsBox(details, summaryText) {
     if (!details || !details.length) return null;
     const items = details.map((d) => {
@@ -143,12 +171,6 @@
     );
   }
 
-  function matchesFilter(id) {
-    if (currentFilter === "unread") return !isRead(id);
-    if (currentFilter === "read") return isRead(id);
-    return true;
-  }
-
   function setText(id, text) {
     const node = document.getElementById(id);
     if (node) node.textContent = text;
@@ -162,7 +184,7 @@
 
     setText("hero-updated", report.latestDate ? `更新 ${shortDate(report.latestDate)}` : "");
     setText("stat-questions", unreadQ === 0 ? `0件（全${openQs.length}件確認済）` : `${unreadQ}件`);
-    setText("stat-changes", unreadH === 0 ? `0件（全${highlights.length}件確認済）` : `${unreadH} / ${highlights.length}件`);
+    setText("stat-changes", unreadH === 0 ? "0件" : `${unreadH}件`);
     const activeList = (report.summary && report.summary.activeTasks) || [];
     setText("stat-active", activeList.length ? activeList.join("／") : "なし");
 
@@ -173,7 +195,7 @@
     }
     const cPill = document.getElementById("changes-pill");
     if (cPill) {
-      cPill.textContent = unreadH === 0 ? "すべて確認済み" : `未確認 ${unreadH}件`;
+      cPill.textContent = unreadH === 0 ? "すべて確認済み" : `残り ${unreadH}件`;
       cPill.className = "count-pill" + (unreadH === 0 ? " all-done" : "");
     }
   }
@@ -181,19 +203,10 @@
   function renderOpenQuestions() {
     const container = document.getElementById("questions-list");
     const allOpen = report.openQuestions || [];
-    const visible = allOpen.filter((q) => matchesFilter(q.id));
+    const visible = allOpen.filter((q) => !isRead(q.id)).concat(allOpen.filter((q) => isRead(q.id)));
 
     if (!visible.length) {
-      const isAllDone = currentFilter === "unread" && allOpen.length > 0;
-      const msg =
-        allOpen.length === 0
-          ? "いま返事が要る質問はありません。"
-          : currentFilter === "unread"
-            ? "返事が要る質問はすべて確認済みです。"
-            : "確認済みの質問はまだありません。";
-      container.replaceChildren(
-        el("div", { className: "empty-msg" + (isAllDone || allOpen.length === 0 ? " done-msg" : "") }, msg)
-      );
+      container.replaceChildren(el("div", { className: "empty-msg done-msg" }, "いま返事が要る質問はありません。"));
       return;
     }
 
@@ -229,6 +242,8 @@
           )
         );
       }
+      const gallery = makeGallery(q.gallery, q.galleryNote);
+      if (gallery) children.push(gallery);
       const links = makeLinkRow(q.links);
       if (links) children.push(links);
       if (q.detail) {
@@ -249,49 +264,47 @@
   function renderHighlights() {
     const container = document.getElementById("highlights-list");
     const allItems = report.highlights || [];
-    const visible = allItems.filter((h) => matchesFilter(h.id));
+    const unread = allItems.filter((h) => !isRead(h.id));
+    const read = allItems.filter((h) => isRead(h.id));
 
-    if (!visible.length) {
-      const isAllDone = currentFilter === "unread" && allItems.length > 0;
-      const msg =
-        currentFilter === "unread"
-          ? "未確認の変更はありません。すべて確認済みです。"
-          : currentFilter === "read"
-            ? "確認済みの変更はまだありません。"
-            : "変更の記録がありません。";
-      container.replaceChildren(
-        el("div", { className: "empty-msg" + (isAllDone ? " done-msg" : "") }, msg)
-      );
+    const readBox = document.getElementById("read-box");
+    if (readBox) readBox.hidden = read.length === 0;
+    setText("read-summary", `確認済み（${read.length}件）`);
+    const readList = document.getElementById("read-list");
+    if (readList) readList.replaceChildren(...read.map(makeHighlightCard));
+
+    if (!unread.length) {
+      container.replaceChildren(el("div", { className: "empty-msg done-msg" }, "いま確認してほしいことはありません。"));
       return;
     }
+    container.replaceChildren(...unread.map(makeHighlightCard));
+  }
 
-    const cards = visible.map((h) => {
-      const read = isRead(h.id);
-      const top = el(
+  function makeHighlightCard(h) {
+    const read = isRead(h.id);
+    const top = el(
+      "div",
+      { className: "item-top" },
+      el(
         "div",
-        { className: "item-top" },
+        { className: "item-main" },
         el(
-          "div",
-          { className: "item-main" },
-          el(
-            "h3",
-            { className: "item-title" },
-            h.date ? el("span", { className: "item-date" }, shortDate(h.date)) : null,
-            h.title
-          ),
-          h.summary ? el("p", { className: "item-summary" }, h.summary) : null
+          "h3",
+          { className: "item-title" },
+          h.date ? el("span", { className: "item-date" }, shortDate(h.date)) : null,
+          h.title
         ),
-        makeCheckButton(h.id, h.title)
-      );
+        h.summary ? el("p", { className: "item-summary" }, h.summary) : null
+      ),
+      makeCheckButton(h.id, h.title)
+    );
 
-      const children = [top];
-      const links = makeLinkRow(h.links);
-      if (links) children.push(links);
-      const detailsBox = makeDetailsBox(h.details, "くわしく見る");
-      if (detailsBox) children.push(detailsBox);
-      return el("article", { className: "item-card change-card" + (read ? " is-read" : "") }, ...children);
-    });
-    container.replaceChildren(...cards);
+    const children = [top];
+    const links = makeLinkRow(h.links);
+    if (links) children.push(links);
+    const detailsBox = makeDetailsBox(h.details, "くわしく見る");
+    if (detailsBox) children.push(detailsBox);
+    return el("article", { className: "item-card change-card" + (read ? " is-read" : "") }, ...children);
   }
 
   function statusClass(status) {
@@ -323,24 +336,24 @@
             null,
             el("span", { className: "done-tag" }, r.decidedAt ? `${shortDate(r.decidedAt)} 決定` : "決定済"),
             el("strong", null, r.title),
-            el("div", null, r.decision)
+            el("div", null, r.decision),
+            makeLinkRow(r.links)
           )
         )
       );
     }
 
-    const minors = report.minorChanges || [];
-    setText("minor-summary", `裏方の整備・対象外の確認（確認不要・${minors.length}件）`);
-    const minorList = document.getElementById("minor-list");
-    if (minorList) {
-      minorList.replaceChildren(
-        ...minors.map((m) =>
+    const sessions = report.sessions || [];
+    setText("sessions-summary", `作業の記録（確認不要・${sessions.length}回分。くわしくは docs/ai-idle-work/LOG.md）`);
+    const sessionsList = document.getElementById("sessions-list");
+    if (sessionsList) {
+      sessionsList.replaceChildren(
+        ...sessions.map((ss) =>
           el(
             "li",
             null,
-            m.date ? el("span", { className: "item-date" }, shortDate(m.date)) : null,
-            el("strong", null, m.title),
-            m.summary ? el("div", null, m.summary) : null
+            ss.date ? el("span", { className: "item-date" }, shortDate(ss.date)) : null,
+            el("strong", null, ss.title)
           )
         )
       );
@@ -374,45 +387,6 @@
   }
 
   function bindToolbar() {
-    const filterButtons = document.querySelectorAll(".filter-btn");
-    filterButtons.forEach((btn) => {
-      btn.addEventListener("click", () => {
-        currentFilter = btn.dataset.filter || "unread";
-        filterButtons.forEach((b) =>
-          b.setAttribute("aria-pressed", b === btn ? "true" : "false")
-        );
-        renderAll();
-      });
-    });
-
-    const markAllBtn = document.getElementById("mark-all-read");
-    if (markAllBtn) {
-      markAllBtn.addEventListener("click", () => {
-        if (!report) return;
-        const ids = [
-          ...(report.openQuestions || []).map((q) => q.id),
-          ...(report.highlights || []).map((h) => h.id),
-        ];
-        const unread = ids.filter((id) => !isRead(id));
-        if (!unread.length) return;
-        if (!window.confirm(`未確認の ${unread.length} 件をすべて確認済みにしますか？`)) return;
-        for (const id of unread) setRead(id, true);
-        saveReadMap();
-        renderAll();
-      });
-    }
-
-    const resetBtn = document.getElementById("reset-read");
-    if (resetBtn) {
-      resetBtn.addEventListener("click", () => {
-        if (!Object.keys(readMap).length) return;
-        if (!window.confirm("確認済みのチェックをすべて外しますか？")) return;
-        readMap = {};
-        saveReadMap();
-        renderAll();
-      });
-    }
-
     const undoBtn = document.getElementById("undo-btn");
     if (undoBtn) {
       undoBtn.addEventListener("click", () => {

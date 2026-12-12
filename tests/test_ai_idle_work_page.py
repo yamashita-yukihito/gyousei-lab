@@ -56,7 +56,8 @@ class AiIdleWorkReportTest(unittest.TestCase):
         self.assertEqual(sessions[0]["changes"][0]["id"], sessions2[0]["changes"][0]["id"])
         self.assertEqual(questions[0]["id"], questions2[0]["id"])
 
-    def test_apply_digest_curates_and_auto_promotes_new_items(self) -> None:
+    def test_apply_digest_curates_and_does_not_promote_log_bullets(self) -> None:
+        # 2026-12-12に作り直した。LOG の「やったこと」の箇条書きは、もう「確認してほしいこと」へ自動では上げない
         sample = """# 記録
 ---
 ## 2026-12-10（Opus 5.5・Claude Code）1回目
@@ -74,25 +75,14 @@ class AiIdleWorkReportTest(unittest.TestCase):
 """
         sessions, questions = builder.parse_log(sample)
         old_q_id = questions[0]["id"]
-        old_a1_id = sessions[1]["changes"][0]["id"]
-        old_minor_id = sessions[1]["changes"][1]["id"]
-        new_a4_id = sessions[0]["changes"][0]["id"]
 
         digest = {
             "resolvedQuestions": {
                 old_q_id: {"group": "g1", "title": "古い質問", "decision": "決定済み", "decidedAt": "2026-12-11"}
             },
             "highlights": [
-                {
-                    "id": "h:a1",
-                    "date": "2026-12-10",
-                    "title": "古い表示を直した",
-                    "summary": "1行の要約。",
-                    "links": [],
-                    "sourceChangeIds": [old_a1_id],
-                }
+                {"id": "h:a1", "date": "2026-12-10", "title": "古い表示を直した", "summary": "1行の要約。", "links": []}
             ],
-            "minorChangeIds": [old_minor_id],
         }
         open_q, resolved_q, highlights, minors = builder.apply_digest(sessions, questions, digest)
 
@@ -102,15 +92,59 @@ class AiIdleWorkReportTest(unittest.TestCase):
         self.assertEqual(len(open_q), 1)
         self.assertEqual(open_q[0]["title"], "新しい質問")
 
-        # digest 未登録の新しい変更は自動で highlights 先頭へ短縮表示される
-        self.assertEqual(len(highlights), 2)
-        self.assertEqual(highlights[0]["id"], new_a4_id)
-        self.assertEqual(highlights[0]["title"], "A4 残り134枚を点検")
-        self.assertEqual(highlights[0]["summary"], "憲法・商法など134枚を点検して5か所直した。")
-        self.assertEqual(highlights[1]["id"], "h:a1")
+        # 箇条書き（A1・雑用・A4）は上がらず、digest で選んだものだけが残る
+        self.assertEqual([h["id"] for h in highlights], ["h:a1"])
+        self.assertEqual(minors, [])
 
-        # minor は分離される
-        self.assertEqual([m["id"] for m in minors], [old_minor_id])
+    def test_only_marked_items_and_daily_card_rollups_become_highlights(self) -> None:
+        # 利用者の依頼（2026-12-12）：確認しなくていいことは入れない。印の無い20行は出さず、
+        # 「確認してほしいこと：」の欄と、その日に足したカードのまとめ（日ごとに1件）だけを出す
+        plain = "\n".join(f"  - 作業の細かい記録{i}。テストは成功した。" for i in range(20))
+        sample = f"""# 記録
+---
+## 2026-12-11（Opus 5.5・Claude Code）1回目
+- やったこと：
+  - カード `gyo-act-sample-a-001` を足した（1枚目）。
+{plain}
+- 確認してほしいこと：なし（前の回と同じ）。
+- 利用者に聞きたいこと：なし。
+
+## 2026-12-12（Opus 5.5・Claude Code）2回目
+- やったこと：
+  - カード `gyo-act-sample-b-001` を足した（2枚目）。
+  - カード `gyo-act-sample-c-001` を足した（3枚目）。
+  - カード `gyo-act-gone-001` を足した（あとで取り下げた）。
+{plain}
+- 確認してほしいこと：
+  - **前に覚えた数字が変わった**：`gyo-act-sample-z-001` の期間を「2週間」から「3週間」へ直した。
+  - **AIが決めたこと**：この論点はカードにしなかった。
+- 利用者に聞きたいこと：なし。
+"""
+        sessions, questions = builder.parse_log(sample)
+        self.assertEqual(questions, [])
+        self.assertEqual(sessions[0]["addedCards"], ["gyo-act-sample-b-001", "gyo-act-sample-c-001", "gyo-act-gone-001"])
+        known = {"gyo-act-sample-a-001", "gyo-act-sample-b-001", "gyo-act-sample-c-001", "gyo-act-sample-z-001"}
+        _open_q, _resolved_q, highlights, _minors = builder.apply_digest(sessions, questions, {}, known)
+
+        titles = [h["title"] for h in highlights]
+        self.assertEqual(len(highlights), 4, titles)
+        self.assertIn("前に覚えた数字が変わった", titles)
+        self.assertIn("AIが決めたこと", titles)
+        marked = next(h for h in highlights if h["title"] == "前に覚えた数字が変わった")
+        self.assertEqual(marked["links"][-1]["href"], "../?cardIds=gyo-act-sample-z-001#study")
+        rollups = [h for h in highlights if h["id"].startswith("cards:")]
+        self.assertEqual([h["title"] for h in rollups], ["AIが足したカード 2枚", "AIが足したカード 1枚"])
+        # 取り下げてもう無いカードはまとめに入れない
+        self.assertEqual(rollups[0]["links"][0]["href"], "../?cardIds=gyo-act-sample-b-001,gyo-act-sample-c-001#study")
+        self.assertFalse(any("作業の細かい記録" in t for t in titles))
+
+        # 同じ日にカードが増えたら、まとめの id が変わって未確認に戻る
+        more = sample.replace("  - カード `gyo-act-gone-001` を足した", "  - カード `gyo-act-sample-d-001` を足した")
+        sessions2, _ = builder.parse_log(more)
+        _o, _r, highlights2, _m = builder.apply_digest(sessions2, [], {}, known | {"gyo-act-sample-d-001"})
+        ids1 = {h["id"] for h in rollups}
+        ids2 = {h["id"] for h in highlights2 if h["id"].startswith("cards:")}
+        self.assertEqual(len(ids1 & ids2), 1)
 
     def test_parse_tasks_and_proposals(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
@@ -144,13 +178,22 @@ class AiIdleWorkReportTest(unittest.TestCase):
         app_js = page_dir / "app.js"
         report = json.loads((page_dir / "report.json").read_text(encoding="utf-8"))
 
-        self.assertEqual(report["schemaVersion"], "gyousei-ai-idle-work-report@2")
+        self.assertEqual(report["schemaVersion"], "gyousei-ai-idle-work-report@3")
         self.assertGreaterEqual(len(report["highlights"]), 1)
         self.assertIn("openQuestions", report)
         self.assertIn("resolvedQuestions", report)
         self.assertIn("minorChanges", report)
         self.assertIn("app.js?v=", index_html)
-        self.assertIn('data-filter="unread" aria-pressed="true"', index_html)
+        self.assertIn('id="sessions-list"', index_html)
+        self.assertIn('id="read-box"', index_html)
+        # LOG の箇条書き（c:）が「確認してほしいこと」へ自動で上がる形に戻っていないこと（2026-12-12に利用者の依頼で作り直した）
+        bad = [h["id"] for h in report["highlights"] if not h["id"].startswith(("h:", "k:", "cards:"))]
+        self.assertEqual(bad, [])
+        # 質問に付けたスクショが実在すること
+        for q in report["openQuestions"]:
+            for group in q.get("gallery", []):
+                for img in group["images"]:
+                    self.assertTrue((page_dir / img["src"]).is_file(), img["src"])
         self.assertIn('href="ai-idle-work/"', (ROOT / "static" / "index.html").read_text(encoding="utf-8"))
         self.assertIn('href="ai-idle-work/"', (ROOT / "static" / "architecture.html").read_text(encoding="utf-8"))
 
