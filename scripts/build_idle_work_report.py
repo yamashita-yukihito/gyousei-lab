@@ -555,14 +555,16 @@ def apply_digest(
         if cid not in day:
             day.append(cid)
     for date, ids in cards_by_date.items():
-        digest_key = hashlib.sha1(",".join(sorted(ids)).encode("utf-8")).hexdigest()[:10]
+        newest_first = list(reversed(ids))
         highlights.append({
-            # 同じ日にカードが増えたら id が変わり、未確認に戻る
-            "id": f"cards:{date}:{digest_key}",
+            # id は日付だけ（同じ日にカードが増えても同じ1件）。画面は「確認した」ときのカードの一覧を覚えておき、
+            # あとで増えた分だけを「新しく N枚」として未確認に戻す（static/ai-idle-work/app.js）
+            "id": f"cards:{date}",
             "date": date,
             "title": f"AIが足したカード {len(ids)}枚",
-            "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（全部を解く必要はありません）。",
-            "links": [{"label": f"{len(ids)}枚をまとめて開く", "href": "../?cardIds=" + ",".join(ids) + "#study"}],
+            "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
+            "cardIds": newest_first,
+            "links": [{"label": f"{len(ids)}枚をまとめて開く", "href": "../?cardIds=" + ",".join(newest_first) + "#study"}],
         })
     highlights.sort(key=lambda x: x.get("date", ""), reverse=True)
     return open_questions, resolved_questions, highlights, []

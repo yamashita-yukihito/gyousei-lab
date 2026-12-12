@@ -8,7 +8,7 @@
   "latestDate": "2026-12-12",
   "summary": {
     "sessionCount": 44,
-    "changeCount": 359,
+    "changeCount": 362,
     "highlightCount": 5,
     "minorCount": 0,
     "questionCount": 1,
@@ -195,14 +195,38 @@
   ],
   "highlights": [
     {
-      "id": "cards:2026-12-12:e2d26fc89a",
+      "id": "cards:2026-12-12",
       "date": "2026-12-12",
       "title": "AIが足したカード 22枚",
-      "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（全部を解く必要はありません）。",
+      "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
+      "cardIds": [
+        "gyo-act-legal-reservation-001",
+        "gyo-act-non-alterability-001",
+        "gyo-act-cancellation-vs-withdrawal-001",
+        "gyo-act-ex-officio-cancellation-001",
+        "gyo-act-illegality-succession-001",
+        "gyo-act-public-right-succession-001",
+        "gyo-act-investigation-general-001",
+        "gyo-act-police-inspection-001",
+        "gyo-act-tax-investigation-001",
+        "con-soc-public-worker-strike-001",
+        "con-soc-labor-union-control-001",
+        "min-tort-supervisor-liability-001",
+        "min-tort-comparative-negligence-001",
+        "min-contract-gift-unwritten-rescission-001",
+        "min-family-legitimacy-denial-action-001",
+        "min-tort-self-defense-necessity-001",
+        "min-contract-sale-earnest-money-001",
+        "min-obligation-monetary-debt-special-rules-001",
+        "min-general-prescription-ownership-intent-001",
+        "min-obligation-fraudulent-act-specific-claim-001",
+        "min-obligation-fraudulent-act-revocation-effect-001",
+        "gyo-litigation-formal-party-action-001"
+      ],
       "links": [
         {
           "label": "22枚をまとめて開く",
-          "href": "../?cardIds=gyo-litigation-formal-party-action-001,min-obligation-fraudulent-act-revocation-effect-001,min-obligation-fraudulent-act-specific-claim-001,min-general-prescription-ownership-intent-001,min-obligation-monetary-debt-special-rules-001,min-contract-sale-earnest-money-001,min-tort-self-defense-necessity-001,min-family-legitimacy-denial-action-001,min-contract-gift-unwritten-rescission-001,min-tort-comparative-negligence-001,min-tort-supervisor-liability-001,con-soc-labor-union-control-001,con-soc-public-worker-strike-001,gyo-act-tax-investigation-001,gyo-act-police-inspection-001,gyo-act-investigation-general-001,gyo-act-public-right-succession-001,gyo-act-illegality-succession-001,gyo-act-ex-officio-cancellation-001,gyo-act-cancellation-vs-withdrawal-001,gyo-act-non-alterability-001,gyo-act-legal-reservation-001#study"
+          "href": "../?cardIds=gyo-act-legal-reservation-001,gyo-act-non-alterability-001,gyo-act-cancellation-vs-withdrawal-001,gyo-act-ex-officio-cancellation-001,gyo-act-illegality-succession-001,gyo-act-public-right-succession-001,gyo-act-investigation-general-001,gyo-act-police-inspection-001,gyo-act-tax-investigation-001,con-soc-public-worker-strike-001,con-soc-labor-union-control-001,min-tort-supervisor-liability-001,min-tort-comparative-negligence-001,min-contract-gift-unwritten-rescission-001,min-family-legitimacy-denial-action-001,min-tort-self-defense-necessity-001,min-contract-sale-earnest-money-001,min-obligation-monetary-debt-special-rules-001,min-general-prescription-ownership-intent-001,min-obligation-fraudulent-act-specific-claim-001,min-obligation-fraudulent-act-revocation-effect-001,gyo-litigation-formal-party-action-001#study"
         }
       ]
     },
@@ -210,7 +234,7 @@
       "id": "h:r9-score-schedule",
       "date": "2026-12-11",
       "title": "令和9年度の得点設計と予定のページを作った",
-      "summary": "数字と日程は、AIが令和8年度版から引き直したものです。自分の感覚と合わないところがあれば言ってください。",
+      "summary": "令和8年度版は「合計165〜190点で、上振れを引いたら合格」でした（AGENTS.md §5.4）。令和9年度版は AI が「記述を除いて164〜198点、下の端でも記述16点で180点に届く」形に組み直しています。この狙い方と日程でよいか見てください。",
       "links": [
         {
           "label": "令和9年度の得点設計",
@@ -226,7 +250,7 @@
       "id": "h:corrections-since-1210",
       "date": "2026-12-11",
       "title": "前からあるカード6枚の「正しい形で覚えると」を直した",
-      "summary": "条文の番号や数字（簡易裁判所のカードは「2」→「3」など）が、前に覚えた形と違います。○×の答えは変わっていません。",
+      "summary": "言い方や条件が変わったところがあります（例：「届出」が「処分等の求め」に、行政財産の使用許可を撤回できる条件の書き方、政党の要件の書き足し）。○×の答えは変わっていません。",
       "links": [
         {
           "label": "6枚をまとめて開く",
@@ -235,22 +259,30 @@
       ]
     },
     {
-      "id": "cards:2026-12-11:e9744b9df7",
+      "id": "cards:2026-12-11",
       "date": "2026-12-11",
       "title": "AIが足したカード 3枚",
-      "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（全部を解く必要はありません）。",
+      "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
+      "cardIds": [
+        "min-obligation-generic-specification-001",
+        "min-general-apparent-agency-beyond-authority-001",
+        "min-obligation-creditor-subrogation-specific-001"
+      ],
       "links": [
         {
           "label": "3枚をまとめて開く",
-          "href": "../?cardIds=min-obligation-creditor-subrogation-specific-001,min-general-apparent-agency-beyond-authority-001,min-obligation-generic-specification-001#study"
+          "href": "../?cardIds=min-obligation-generic-specification-001,min-general-apparent-agency-beyond-authority-001,min-obligation-creditor-subrogation-specific-001#study"
         }
       ]
     },
     {
-      "id": "cards:2026-12-10〜11:d39fd51057",
+      "id": "cards:2026-12-10〜11",
       "date": "2026-12-10〜11",
       "title": "AIが足したカード 1枚",
-      "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（全部を解く必要はありません）。",
+      "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
+      "cardIds": [
+        "min-obligation-assumption-cumulative-001"
+      ],
       "links": [
         {
           "label": "1枚をまとめて開く",
@@ -498,6 +530,35 @@
           "id": "c:e9b161fea7",
           "title": "予約を、LOG の「確認してほしいこと」欄の決まりを足した文面で入れ直した（ID 16d82910。",
           "body": "a4664da0 は消した。期限は 2026-12-16 09:00 のまま）。README §7 の文面も合わせた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:c82a345898",
+          "title": "仕上げの点検で直したこと（コミット 239c6c4 のあと）",
+          "body": "",
+          "taskTags": [],
+          "commits": [
+            "239c6c4"
+          ],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:8e934a3bfb",
+          "title": "日ごとのカードのまとめの id を、カードの集合のハッシュから日付だけ（`cards",
+          "body": "2026-12-12`）に替えた。ハッシュのままだと、予約が1枚足すたびに未確認へ戻り、22枚を全部送らないと新しい1枚にたどり着けなかった。画面は「確認した」ときのカードの一覧を覚えておき、あとで増えた分だけを「（前に確認したあと、新しく N枚）」と「新しい N枚を開く」で出す。リンクは新しい順（指定したカードは渡した順に出る）。app.js の版を 20261212-2 に上げた。ブラウザで「未確認」「1枚だけ増えた」「全部見た」の3つの状態を確かめた（GET 以外の通信は0件）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:9ce91b8484",
+          "title": "digest の説明文を中身に合わせた。",
+          "body": "6枚の直しは「数字」ではなく言い方や条件の変更（「届出」→「処分等の求め」など）なので、そう書いた。令和9年度の得点設計は、令和8年度の「合計165〜190点で上振れなら合格」（AGENTS.md §5.4）から、AI が「記述を除いて164〜198点、下の端でも記述16点で180点」に組み直したものなので、その違いを書いて見てもらう形にした。",
           "taskTags": [],
           "commits": [],
           "links": [],

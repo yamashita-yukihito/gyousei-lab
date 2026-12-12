@@ -134,17 +134,18 @@ class AiIdleWorkReportTest(unittest.TestCase):
         self.assertEqual(marked["links"][-1]["href"], "../?cardIds=gyo-act-sample-z-001#study")
         rollups = [h for h in highlights if h["id"].startswith("cards:")]
         self.assertEqual([h["title"] for h in rollups], ["AIが足したカード 2枚", "AIが足したカード 1枚"])
-        # 取り下げてもう無いカードはまとめに入れない
-        self.assertEqual(rollups[0]["links"][0]["href"], "../?cardIds=gyo-act-sample-b-001,gyo-act-sample-c-001#study")
+        # 取り下げてもう無いカードはまとめに入れない。新しい順に並べる
+        self.assertEqual(rollups[0]["cardIds"], ["gyo-act-sample-c-001", "gyo-act-sample-b-001"])
+        self.assertEqual(rollups[0]["links"][0]["href"], "../?cardIds=gyo-act-sample-c-001,gyo-act-sample-b-001#study")
         self.assertFalse(any("作業の細かい記録" in t for t in titles))
 
-        # 同じ日にカードが増えたら、まとめの id が変わって未確認に戻る
+        # 同じ日にカードが増えても、まとめは同じ1件（id は日付だけ）。増えた分は画面が「新しく N枚」として出す
         more = sample.replace("  - カード `gyo-act-gone-001` を足した", "  - カード `gyo-act-sample-d-001` を足した")
         sessions2, _ = builder.parse_log(more)
         _o, _r, highlights2, _m = builder.apply_digest(sessions2, [], {}, known | {"gyo-act-sample-d-001"})
-        ids1 = {h["id"] for h in rollups}
-        ids2 = {h["id"] for h in highlights2 if h["id"].startswith("cards:")}
-        self.assertEqual(len(ids1 & ids2), 1)
+        rollups2 = [h for h in highlights2 if h["id"].startswith("cards:")]
+        self.assertEqual([h["id"] for h in rollups2], ["cards:2026-12-12", "cards:2026-12-11"])
+        self.assertEqual(rollups2[0]["cardIds"][0], "gyo-act-sample-d-001")
 
     def test_parse_tasks_and_proposals(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

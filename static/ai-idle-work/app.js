@@ -46,6 +46,30 @@
     }
   }
 
+  // AIが足したカードの日ごとのまとめ（cardIds を持つ項目）は、「確認した」ときのカードの一覧を覚えておく。
+  // あとで同じ日にカードが増えたら、増えた分だけを「新しく N枚」として未確認に戻す（2026-12-12）。
+  function newCardIds(item) {
+    if (!item.cardIds) return [];
+    const rec = readMap[item.id];
+    const seen = new Set(rec && Array.isArray(rec.ids) ? rec.ids : []);
+    return item.cardIds.filter((cardId) => !seen.has(cardId));
+  }
+
+  function isItemRead(item) {
+    if (item.cardIds) return Boolean(readMap[item.id]) && newCardIds(item).length === 0;
+    return isRead(item.id);
+  }
+
+  function markItem(item, checked) {
+    if (!checked) {
+      delete readMap[item.id];
+    } else if (item.cardIds) {
+      readMap[item.id] = { at: new Date().toISOString(), ids: item.cardIds.slice() };
+    } else {
+      readMap[item.id] = new Date().toISOString();
+    }
+  }
+
   function shortDate(dateStr) {
     if (!dateStr) return "";
     return dateStr.replace(/^\d{4}-/, "").replace(/-0?/g, "/").replace(/^0/, "");
@@ -76,11 +100,11 @@
     return node;
   }
 
-  function showUndo(id, title, prevChecked) {
+  function showUndo(id, title, prevChecked, prevRecord) {
     const toast = document.getElementById("undo-toast");
     const msg = document.getElementById("undo-msg");
     if (!toast || !msg) return;
-    lastAction = { id, prevChecked };
+    lastAction = { id, prevRecord };
     const clipped = title.length > 22 ? title.slice(0, 21) + "…" : title;
     msg.textContent = prevChecked ? `「${clipped}」を未確認に戻しました` : `「${clipped}」を確認済みにしました`;
     toast.hidden = false;
@@ -91,8 +115,10 @@
     }, 6000);
   }
 
-  function makeCheckButton(id, title) {
-    const checked = isRead(id);
+  function makeCheckButton(item) {
+    const id = item.id;
+    const title = item.title;
+    const checked = isItemRead(item);
     return el(
       "button",
       {
@@ -101,11 +127,12 @@
         "aria-pressed": checked ? "true" : "false",
         "data-read-id": id,
         onClick: () => {
-          const prev = isRead(id);
-          setRead(id, !prev);
+          const prev = isItemRead(item);
+          const prevRecord = readMap[id];
+          markItem(item, !prev);
           saveReadMap();
           renderAll();
-          showUndo(id, title, prev);
+          showUndo(id, title, prev, prevRecord);
         },
       },
       el("span", { className: "box", "aria-hidden": "true" }, checked ? "✓" : ""),
@@ -180,7 +207,7 @@
     const openQs = report.openQuestions || [];
     const highlights = report.highlights || [];
     const unreadQ = openQs.filter((q) => !isRead(q.id)).length;
-    const unreadH = highlights.filter((h) => !isRead(h.id)).length;
+    const unreadH = highlights.filter((h) => !isItemRead(h)).length;
 
     setText("hero-updated", report.latestDate ? `更新 ${shortDate(report.latestDate)}` : "");
     setText("stat-questions", unreadQ === 0 ? `0件（全${openQs.length}件確認済）` : `${unreadQ}件`);
@@ -225,7 +252,7 @@
             q.title
           )
         ),
-        makeCheckButton(q.id, q.title)
+        makeCheckButton(q)
       );
 
       const children = [top];
@@ -264,8 +291,8 @@
   function renderHighlights() {
     const container = document.getElementById("highlights-list");
     const allItems = report.highlights || [];
-    const unread = allItems.filter((h) => !isRead(h.id));
-    const read = allItems.filter((h) => isRead(h.id));
+    const unread = allItems.filter((h) => !isItemRead(h));
+    const read = allItems.filter((h) => isItemRead(h));
 
     const readBox = document.getElementById("read-box");
     if (readBox) readBox.hidden = read.length === 0;
@@ -281,7 +308,12 @@
   }
 
   function makeHighlightCard(h) {
-    const read = isRead(h.id);
+    const read = isItemRead(h);
+    const fresh = h.cardIds && readMap[h.id] ? newCardIds(h) : [];
+    const title = fresh.length ? `${h.title}（前に確認したあと、新しく${fresh.length}枚）` : h.title;
+    const links = fresh.length
+      ? [{ label: `新しい${fresh.length}枚を開く`, href: "../?cardIds=" + fresh.join(",") + "#study" }].concat(h.links || [])
+      : h.links;
     const top = el(
       "div",
       { className: "item-top" },
@@ -292,16 +324,16 @@
           "h3",
           { className: "item-title" },
           h.date ? el("span", { className: "item-date" }, shortDate(h.date)) : null,
-          h.title
+          title
         ),
         h.summary ? el("p", { className: "item-summary" }, h.summary) : null
       ),
-      makeCheckButton(h.id, h.title)
+      makeCheckButton(h)
     );
 
     const children = [top];
-    const links = makeLinkRow(h.links);
-    if (links) children.push(links);
+    const linkRow = makeLinkRow(links);
+    if (linkRow) children.push(linkRow);
     const detailsBox = makeDetailsBox(h.details, "くわしく見る");
     if (detailsBox) children.push(detailsBox);
     return el("article", { className: "item-card change-card" + (read ? " is-read" : "") }, ...children);
@@ -391,7 +423,8 @@
     if (undoBtn) {
       undoBtn.addEventListener("click", () => {
         if (!lastAction) return;
-        setRead(lastAction.id, lastAction.prevChecked);
+        if (lastAction.prevRecord === undefined) delete readMap[lastAction.id];
+        else readMap[lastAction.id] = lastAction.prevRecord;
         saveReadMap();
         const toast = document.getElementById("undo-toast");
         if (toast) toast.hidden = true;
