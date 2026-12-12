@@ -796,6 +796,8 @@
   "goukakudojyo_archive:560:choice:3": "任命行為の職権取消にあたる",
   "goukakudojyo:1278:choice:4": "4号による「認可の取消し」",
   "goukakudojyo:1758:choice:3": "当該処分を取り消すことができる",
-  "goukakudojyo:1459:choice:5": "裁決庁自らの判断で取り消すことを妨げない"
+  "goukakudojyo:1459:choice:5": "裁決庁自らの判断で取り消すことを妨げない",
+  "goukakudojyo:1218:choice:ア": "違法になされた営業許可を取り消し",
+  "goukakudojyo:1218:choice:エ": "それがなされたときにさかのぼって効力を失う"
  }
 }
