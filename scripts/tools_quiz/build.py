@@ -93,7 +93,7 @@ def page(name: str, data: dict) -> str:
   </dialog>
 </main>
 <script src="quiz-engine.js?v={VERSION}"></script>
-<script src="../assets/plain-words.js?v=20261212-22"></script>
+<script src="../assets/plain-words.js?v=20261212-23"></script>
 </body>
 </html>
 """

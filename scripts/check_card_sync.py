@@ -94,6 +94,9 @@ REVIEWED_NOT_APPLICABLE: dict[tuple[str, str], str] = {
         "2026-12-12 平成26年問24肢3と平成27年問26肢5は、行政法の公務員法の問（国家公務員法・地方公務員法の条文）の肢で、判例の肢ではない",
     ("constitutional_rpq_role", "con-soc-public-worker-strike-001"):
         "2026-12-12 平成26年問24肢2は、行政法の公務員法の問（地方公務員法37条・地方公営企業等の労働関係に関する法律11条）の肢で、判例の肢ではない",
+    ("cards_by_slot", "gyo-aps-civil-servant-exemption-001"):
+        "2026-12-12 出題は旧10年の平成22年問25・平成25年問26だけで、どちらも平成28年度の並び替えで問番号がずれた行政法の枠（問11〜26）なので、"
+        "問番号ごとの索引には入れない（build_cards_by_slot.py の SHIFTED_ARCHIVE_SLOTS）",
 }
 
 
