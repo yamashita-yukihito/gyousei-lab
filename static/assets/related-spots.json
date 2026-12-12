@@ -825,6 +825,11 @@
   "goukakudojyo_archive:93:choice:2": "一定の範囲で認められている",
   "goukakudojyo_archive:636:choice:5": "罰則は定められていない",
   "goukakudojyo_archive:156:choice:5": "行政手続法の定める不利益処分の規定が適用される",
-  "goukakudojyo_archive:335:choice:2": "行政手続法上の不利益処分に関する手続を経た上で"
+  "goukakudojyo_archive:335:choice:2": "行政手続法上の不利益処分に関する手続を経た上で",
+  "goukakudojyo_archive:335:choice:1": "懲戒処分の要件としては",
+  "goukakudojyo_archive:335:choice:3": "そのことを理由として免職されることはない",
+  "goukakudojyo_archive:335:choice:5": "公務員としての身分を失う",
+  "goukakudojyo_archive:636:choice:3": "懲戒処分の対象となりうる",
+  "goukakudojyo_archive:636:choice:4": "免職・降任・休職・減給の4種類"
  }
 }
