@@ -800,6 +800,10 @@
   "goukakudojyo:1218:choice:ア": "違法になされた営業許可を取り消し",
   "goukakudojyo:1218:choice:エ": "それがなされたときにさかのぼって効力を失う",
   "goukakudojyo:1458:choice:5": "法律上の直接の根拠が必要であるとの立場がとられている",
-  "goukakudojyo_archive:199:choice:1": "法律の根拠が必要であると解される"
+  "goukakudojyo_archive:199:choice:1": "法律の根拠が必要であると解される",
+  "goukakudojyo_archive:382:choice:1": "政府の諸活動について国民に説明する責務が全うされるようにすること",
+  "goukakudojyo_archive:382:choice:3": "簡易迅速な手続による国民の権利利益の救済を図るとともに、行政の適正な運営を確保すること",
+  "goukakudojyo_archive:382:choice:4": "国民の的確な理解と批判の下にある公正で民主的な行政の推進に資すること",
+  "goukakudojyo_archive:382:choice:5": "国の行政事務の能率的な遂行のために必要な組織を整えることによって、公務の民主的かつ能率的な運営を保障すること"
  }
 }
