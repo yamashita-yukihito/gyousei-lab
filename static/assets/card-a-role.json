@@ -110,6 +110,7 @@
   "con-soc-labor-union-control-001": "rule",
   "con-soc-public-worker-strike-001": "rule",
   "gyo-act-tax-investigation-001": "rule",
-  "gyo-act-police-inspection-001": "rule"
+  "gyo-act-police-inspection-001": "rule",
+  "gyo-act-public-right-succession-001": "application"
  }
 }

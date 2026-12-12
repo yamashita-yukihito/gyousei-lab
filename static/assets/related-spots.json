@@ -779,6 +779,11 @@
   "goukakudojyo:1580:choice:1": "所持品検査を行うことができると規定されており",
   "goukakudojyo:1580:choice:2": "走行の外観上不審な車両に限って",
   "goukakudojyo:1580:choice:3": "調査の日時、場所、目的等の項目を事前に通知しなければならないとされている",
-  "goukakudojyo_archive:456:choice:1": "行政手続法の定めるところに従って行われなければならない"
+  "goukakudojyo_archive:456:choice:1": "行政手続法の定めるところに従って行われなければならない",
+  "goukakudojyo_archive:447:choice:3": "原告の死亡によって失われず、原告の相続人が当該訴訟を承継できる",
+  "goukakudojyo:1236:choice:5": "Xの保護請求権は相続の対象となり、本件訴訟は、Xの死亡と同時にその相続人に承継される",
+  "goukakudojyo:1578:choice:オ": "社会保障的性質を有することが",
+  "goukakudojyo:1339:choice:5": "その同居の相続人がその使用権を当然に承継することが認められる",
+  "goukakudojyo:1474:choice:1": "当該地方公共団体の住民である場合に限り、訴訟を承継することができる"
  }
 }
