@@ -832,6 +832,7 @@
   "goukakudojyo_archive:636:choice:3": "懲戒処分の対象となりうる",
   "goukakudojyo_archive:636:choice:4": "免職・降任・休職・減給の4種類",
   "goukakudojyo_archive:156:choice:4": "懲戒手続を進めることができない",
-  "goukakudojyo_archive:156:choice:2": "当該懲戒処分を行った任命権者に対して"
+  "goukakudojyo_archive:156:choice:2": "当該懲戒処分を行った任命権者に対して",
+  "goukakudojyo_archive:395:choice:1": "両者に等しく適用される"
  }
 }
