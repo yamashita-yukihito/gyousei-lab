@@ -7,8 +7,8 @@
   ],
   "latestDate": "2026-12-12",
   "summary": {
-    "sessionCount": 46,
-    "changeCount": 388,
+    "sessionCount": 47,
+    "changeCount": 398,
     "highlightCount": 5,
     "minorCount": 0,
     "questionCount": 1,
@@ -197,9 +197,10 @@
     {
       "id": "cards:2026-12-12",
       "date": "2026-12-12",
-      "title": "AIが足したカード 24枚",
+      "title": "AIが足したカード 25枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "gyo-litigation-road-designation-001",
         "gyo-act-public-property-prescription-001",
         "gyo-aps-purpose-001",
         "gyo-act-legal-reservation-001",
@@ -227,8 +228,8 @@
       ],
       "links": [
         {
-          "label": "24枚をまとめて開く",
-          "href": "../?cardIds=gyo-act-public-property-prescription-001,gyo-aps-purpose-001,gyo-act-legal-reservation-001,gyo-act-non-alterability-001,gyo-act-cancellation-vs-withdrawal-001,gyo-act-ex-officio-cancellation-001,gyo-act-illegality-succession-001,gyo-act-public-right-succession-001,gyo-act-investigation-general-001,gyo-act-police-inspection-001,gyo-act-tax-investigation-001,con-soc-public-worker-strike-001,con-soc-labor-union-control-001,min-tort-supervisor-liability-001,min-tort-comparative-negligence-001,min-contract-gift-unwritten-rescission-001,min-family-legitimacy-denial-action-001,min-tort-self-defense-necessity-001,min-contract-sale-earnest-money-001,min-obligation-monetary-debt-special-rules-001,min-general-prescription-ownership-intent-001,min-obligation-fraudulent-act-specific-claim-001,min-obligation-fraudulent-act-revocation-effect-001,gyo-litigation-formal-party-action-001#study"
+          "label": "25枚をまとめて開く",
+          "href": "../?cardIds=gyo-litigation-road-designation-001,gyo-act-public-property-prescription-001,gyo-aps-purpose-001,gyo-act-legal-reservation-001,gyo-act-non-alterability-001,gyo-act-cancellation-vs-withdrawal-001,gyo-act-ex-officio-cancellation-001,gyo-act-illegality-succession-001,gyo-act-public-right-succession-001,gyo-act-investigation-general-001,gyo-act-police-inspection-001,gyo-act-tax-investigation-001,con-soc-public-worker-strike-001,con-soc-labor-union-control-001,min-tort-supervisor-liability-001,min-tort-comparative-negligence-001,min-contract-gift-unwritten-rescission-001,min-family-legitimacy-denial-action-001,min-tort-self-defense-necessity-001,min-contract-sale-earnest-money-001,min-obligation-monetary-debt-special-rules-001,min-general-prescription-ownership-intent-001,min-obligation-fraudulent-act-specific-claim-001,min-obligation-fraudulent-act-revocation-effect-001,gyo-litigation-formal-party-action-001#study"
         }
       ]
     },
@@ -420,6 +421,119 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:6918692bf1",
+      "date": "2026-12-12",
+      "actor": "Opus 5.5・Claude Code",
+      "title": "39回目：放置用の25回目 A7 の二項道路（みなし道路）の一括指定の処分性",
+      "startState": "13:48 の予約で始めた。作業ツリーは clean で、作業中の印は無かった。作業中の印を付けてコミットした（6ba740d）。エージェントは使っていない。",
+      "changes": [
+        {
+          "id": "c:f82e92b55c",
+          "title": "38回目の候補「二項道路の一括指定の処分性（最判平14.1.17）」を、先に docs/rules/memorize-quiz.md（§5.1）を読んでから調べた。20年分（全科目）を「二項道路」「2項道路」「一括指定」「一括して指定」「42条2項」「みなし道路」「道路の指定」で探すと4問で、38回目に書いた2問は数え漏れだった：平成23年問26ウ（×）・平成28年問19肢2（○）・平成30年問25肢3（○）・令和5年問19肢2（×）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:eb255c5f20",
+          "title": "カード gyo-litigation-road-designation-001 を足した（393枚目・繰り返し出題4問・暗記もの・クラスタ gyo-litigation-road-designation。「用途地域の指定の処分性」のカードの後ろ）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:c8bc7e513d",
+          "title": "A は令和5年問19肢2の原文（×",
+          "body": "一般的基準の定立にすぎず、処分に当たらない）。平成28年問19肢2 は「直接影響を与える」で終わっていて「処分に当たる」という結論を持たないので、A にしなかった。判例の文言と日付は、令和5年問19・平成28年問19 の合格道場の解説（最判平成14年1月17日）で確かめた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:0b040013a5",
+          "title": "⑤は4肢。",
+          "body": "平成23年問26ウ は「聞き方違い」、平成28年問19肢2・平成30年問25肢3（○）は「逆の言い方」。×の2肢に誤りの印を付けた。break は「理由で結論をねじる」（reason：用途地域の判例の「一般的基準の定立」という理由を借りて、反対の結論を自然に見せている）。処分性の4枚にそろえて A の印は「当てはめ」（application）。平成23年問26 は旧10年で解説が無いので、当時の正解（イ・エ）から ウ を×にした。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:42779a4e9b",
+          "title": "§5.1 に従って、深掘りは○×を分ける一言だけにした（用途地域のカードと同じくらいの長さ）。",
+          "body": "⑥は用途地域の指定のカードとの区別だけ（一般的抽象的な制限→処分ではない／個別の土地に具体的な私権制限→処分）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:74ebe5b863",
+          "title": "処分性のカードなので、static/app.js の MEMORIZE_ONLY_CARD_IDS に足し（7→8枚。tests/test_memorize_only_link.py の枚数も8にした）、app.js の版を 20261212-1 に上げた（index.html の app.js と styles.css も同じ版）。暗記クイズには quiz2 の10番として前からあるので、クイズは変えていない。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:cc621c75e0",
+          "title": "行政法マップの処分性「あり」の行に足した（行の印は親の [重要] のまま）。",
+          "body": "動画は gyo-05 の用途地域のカードの後ろ（12→13枚）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:e6af109b69",
+          "title": "③根拠資料は建築基準法42条2項・44条1項と行政事件訴訟法3条2項（e-Gov 2026-04-01）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:8843894205",
+          "title": "読みのたすけに3項目（二項道路・2項道路・みなし道路を1項目に、一括指定、私権制限）を足し、この回の中で版を 20261212-20 に上げた（31ページ＋scripts/tools_quiz/build.py。書き出し直しても版以外の差は無し）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:65cfc08d70",
+          "title": "令和8年度",
+          "body": "書き起こしに「二項道路」「みなし道路」「一括指定」は無い（「建築基準法」は民法の外壁の肢と国家賠償の指定確認検査機関の肢で、この論点ではない）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [],
+      "addedCards": [
+        "gyo-litigation-road-designation-001"
+      ],
+      "verified": [
+        "全カードの検証は問題0件。全テスト378件が成功した（問番号ごとの割り当て・傾向ページ・文書の枚数は、テストより先に合わせた）。check_card_sync.py はエラー・警告0件（×の肢の印の未設定は18肢のまま）。",
+        "bundle を差し替えた（カード393・⑤1,470肢）。authoring のテスト173件も成功した。API も393枚を返す。",
+        "本番の画面を、GET 以外の通信を止めて PC 幅とスマホ幅で確かめた（⑤4件・×の2肢だけに誤りの印・暗記クイズの入口・A の「当てはめ」・「理由で結論をねじる」の欄・⑥・ひとこと・頻出度「繰り返し出題 · 関連出題 4問（4年度）」、エラー0件）。配信中のページの app.js の版が 20261212-1、辞書の版が 20261212-20 であることも確かめた。Chrome は残っていない。",
+        "⑤の出典と頻出度監査を控え *.pre-road-designation-20261212 と突き合わせた。増えたのは記録2件（平成23年問26・令和5年問19）・肢4件・監査の新しいカード1件・履歴1行だけで、前からあるものはどれも同じだった。",
+        "変わったファイル47件が見込みの一覧と一致することを確かめてから、名前で足してコミットした（a393ccb）。"
+      ],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "A7 の続き。 1. 国の行政組織・公務員法（30回目の3。既存カードとの重なりを先に確かめる）。 2. 行政不服審査法15条ほか（29回目の2・28回目の4）。 - 追加の候補（AI が確かめる作業。利用者に聞かない）：gk-gen-foreigner-001 の深掘りの「指紋押捺制度が合理性を欠くに至れば別論」が、最判平7.12.15 の判決文にあるかを確かめる（docs/CLOUD_AUDIT_PROGRESS.md の要確認）。 - 回数は、前の回の LOG に書いた数をうのみにせず、言い換え（「みなし道路」「一括して指定」など）でも探して数え直す（39回目は2問のはずが4問だった）。 - コミットするときは、その回で変えると分かっているファイルの一覧を作り、git diff --name-only と一致することを確かめてから名前で足す。 - 辞書を変えたら、その回のうちに版を 20261212-21 に上げる（今は 20261212-20）。app.js を変えたら 20261212-2 に上げる（index.html の2か所も）。日付が変わったら、版の日付の部分もその日にする（例：20261213-01）。 - zsh では for f in $F が改行で分かれない。版の置き換えは grep -rl … | xargs sed -i '' で行う（39回目に一度空振りした）。 - LOG には毎回「確認してほしいこと：」欄を書く（1回に0〜1件。README §6）。"
+    },
     {
       "id": "s:6520460827",
       "date": "2026-12-12",
@@ -5211,7 +5325,8 @@
         "一部済 2026-12-12（放置用）：gyo-act-cancellation-vs-withdrawal-001 に、数え漏れていた平成28年問8を足した（4問→5問）。行政計画はカードにしない（1問だけ）。次の候補は LOG の34回目",
         "一部済 2026-12-12（放置用）：「法律の留保（侵害留保説）」のカード gyo-act-legal-reservation-001 を足した（390枚目。4問）。次の候補は LOG の35回目",
         "一部済 2026-12-12（放置用）：「行政手続法の目的（1条1項）」のカード gyo-aps-purpose-001 を足した（391枚目。3問）。次の候補は LOG の37回目",
-        "一部済 2026-12-12（放置用）：「公共用財産の黙示の公用廃止と取得時効」のカード gyo-act-public-property-prescription-001 を足した（392枚目。3問）。次の候補は LOG の38回目"
+        "一部済 2026-12-12（放置用）：「公共用財産の黙示の公用廃止と取得時効」のカード gyo-act-public-property-prescription-001 を足した（392枚目。3問）。次の候補は LOG の38回目",
+        "一部済 2026-12-12（放置用）：「二項道路（みなし道路）の一括指定の処分性」のカード gyo-litigation-road-designation-001 を足した（393枚目。4問。処分性なので暗記クイズの入口にも足した）。次の候補は LOG の39回目"
       ],
       "active": null
     },
