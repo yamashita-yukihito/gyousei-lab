@@ -7,8 +7,8 @@
   ],
   "latestDate": "2026-12-12",
   "summary": {
-    "sessionCount": 55,
-    "changeCount": 476,
+    "sessionCount": 56,
+    "changeCount": 486,
     "highlightCount": 6,
     "minorCount": 0,
     "questionCount": 1,
@@ -209,9 +209,10 @@
     {
       "id": "cards:2026-12-12",
       "date": "2026-12-12",
-      "title": "AIが足したカード 31枚",
+      "title": "AIが足したカード 32枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "gyo-act-civil-servant-special-post-001",
         "gyo-act-civil-servant-appeal-001",
         "gyo-act-civil-servant-criminal-trial-001",
         "gyo-act-civil-servant-status-discipline-001",
@@ -246,8 +247,8 @@
       ],
       "links": [
         {
-          "label": "31枚をまとめて開く",
-          "href": "../?cardIds=gyo-act-civil-servant-appeal-001,gyo-act-civil-servant-criminal-trial-001,gyo-act-civil-servant-status-discipline-001,gyo-aps-civil-servant-exemption-001,gyo-act-national-organ-001,gyo-legislation-order-issuers-001,gyo-litigation-road-designation-001,gyo-act-public-property-prescription-001,gyo-aps-purpose-001,gyo-act-legal-reservation-001,gyo-act-non-alterability-001,gyo-act-cancellation-vs-withdrawal-001,gyo-act-ex-officio-cancellation-001,gyo-act-illegality-succession-001,gyo-act-public-right-succession-001,gyo-act-investigation-general-001,gyo-act-police-inspection-001,gyo-act-tax-investigation-001,con-soc-public-worker-strike-001,con-soc-labor-union-control-001,min-tort-supervisor-liability-001,min-tort-comparative-negligence-001,min-contract-gift-unwritten-rescission-001,min-family-legitimacy-denial-action-001,min-tort-self-defense-necessity-001,min-contract-sale-earnest-money-001,min-obligation-monetary-debt-special-rules-001,min-general-prescription-ownership-intent-001,min-obligation-fraudulent-act-specific-claim-001,min-obligation-fraudulent-act-revocation-effect-001,gyo-litigation-formal-party-action-001#study"
+          "label": "32枚をまとめて開く",
+          "href": "../?cardIds=gyo-act-civil-servant-special-post-001,gyo-act-civil-servant-appeal-001,gyo-act-civil-servant-criminal-trial-001,gyo-act-civil-servant-status-discipline-001,gyo-aps-civil-servant-exemption-001,gyo-act-national-organ-001,gyo-legislation-order-issuers-001,gyo-litigation-road-designation-001,gyo-act-public-property-prescription-001,gyo-aps-purpose-001,gyo-act-legal-reservation-001,gyo-act-non-alterability-001,gyo-act-cancellation-vs-withdrawal-001,gyo-act-ex-officio-cancellation-001,gyo-act-illegality-succession-001,gyo-act-public-right-succession-001,gyo-act-investigation-general-001,gyo-act-police-inspection-001,gyo-act-tax-investigation-001,con-soc-public-worker-strike-001,con-soc-labor-union-control-001,min-tort-supervisor-liability-001,min-tort-comparative-negligence-001,min-contract-gift-unwritten-rescission-001,min-family-legitimacy-denial-action-001,min-tort-self-defense-necessity-001,min-contract-sale-earnest-money-001,min-obligation-monetary-debt-special-rules-001,min-general-prescription-ownership-intent-001,min-obligation-fraudulent-act-specific-claim-001,min-obligation-fraudulent-act-revocation-effect-001,gyo-litigation-formal-party-action-001#study"
         }
       ]
     },
@@ -439,6 +440,113 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:260a6c69e5",
+      "date": "2026-12-12",
+      "actor": "Opus 5.5・Claude Code",
+      "title": "48回目：放置用の34回目 A7 の「国家公務員法は特別職に適用しない（2条5項）」のカード",
+      "startState": "18:47 の予約で始めた。作業ツリーは clean で、作業中の印は無かった。エージェントは使っていない。",
+      "changes": [
+        {
+          "id": "c:b917c53ced",
+          "title": "47回目の「次の回はここから」の1（公務員法の (b)）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:19fec7c836",
+          "title": "「特別職・一般職」で全科目を探し、既存カードの subtopic・監査の notes・①も探した。",
+          "body": "この論点の問は平成21年問25肢1（×）・平成25年問26肢1（○）の2問で、既存カードとの重なりは無かった。平成25年問10肢2（一般職の地方公務員と労働三法）・平成27年問26（一般職の懲戒）・令和元年問7肢3（裁判官の政治運動）は別の論点。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:b1e1c92f25",
+          "title": "カード gyo-act-civil-servant-special-post-001 を足した（400枚目・重要論点・暗記もの・○のカード）",
+          "body": "A は平成25年問26肢1の原文（○：法律に別段の定めがない限り、特別職の職員には適用されない＝国家公務員法2条5項）。特別職の主な職（2条3項）、一般職への適用と人事院の決定権（2条4項）、地方公務員法4条も書いた。○のカードなので×の印は付けていない。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:1b48d8bd3a",
+          "title": "⑤は2肢。",
+          "body": "平成21年問25肢1（×）に誤っている箇所の印を付けた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:e22cf08aa2",
+          "title": "行政法マップの「公務員 [捨て候補]」の下に「一般職と特別職」の行を足した。",
+          "body": "動画は追加回 gyo-01c（5→6枚）。ひとこと「大臣や裁判官は特別職。国家公務員法は一般職向け。」。読みのたすけに「特別職」「一般職」を足し、版を 20261212-26 に上げた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:8536df3ada",
+          "title": "問番号が11〜26の枠なので問番号ごとの索引には入らない。",
+          "body": "同期の点検の確認済みの一覧に理由を書いた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:9340b58d90",
+          "title": "条文は e-Gov（2026-04-01）で確かめた。",
+          "body": "令和8年度の書き起こしに「特別職」の語は無い。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:d662732a0c",
+          "title": "控え *.pre-civil-servant-special-20261212 と比べて、⑤の出典は肢2件の追加だけ、監査は新しいカード1件と integrationLog の1行だけ。カード正本で変わったのも新しいカードだけ。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:3eccc9a1a1",
+          "title": "全カードの検証、全テスト378件、同期の点検（エラー0件・警告0件）が通った。",
+          "body": "bundle を差し替えた（399→400枚・⑤1,498→1,500肢）。API も400枚。authoring のテスト173件も成功した。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:b800662b0e",
+          "title": "本番の画面を、GET 以外の通信を止めて PC 幅とスマホ幅で確かめた（「重要論点 · 関連出題 2問（2年度）」・⑤2件・印1肢・△捨て候補、エラー0件）。Chrome は残っていない。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [],
+      "addedCards": [
+        "gyo-act-civil-servant-special-post-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. 公務員法の (f) 人事院の位置づけ。先に、平成21年問25肢5（「総務省の外局として人事院が設置されている」×。人事院は内閣の所轄の下に置かれる＝国家公務員法3条1項）が gyo-act-national-organ-001 の数え漏れかを確かめる（44回目の LOG）。数え漏れなら、そのカードの⑤と監査へ足す作業になる（新しいカードは作らない）。 - 同じ問の肢2（独立行政法人の職員）・肢3（国家賠償法1条の公務員）も、既存カードの⑤に入るかを見る。 2. 公務員法の洗い出し（42回目）で残ったものがあれば、2回以上かを確かめる。無ければ、行政不服審査法15条ほか → 内閣府・各省に置く職（41回目の3・4）。 - 辞書を変えたら版を 20261212-27 に上げる（今は 20261212-26）。日付が変わったら、版の日付の部分もその日にする（例 20261213-01）。app.js を変えたら 20261212-2。"
+    },
     {
       "id": "s:7964ff821b",
       "date": "2026-12-12",
@@ -6226,7 +6334,8 @@
         "一部済 2026-12-12（放置用）：「公務員の職務・身分に関する処分は行政手続法の適用除外（3条1項9号）」のカード gyo-aps-civil-servant-exemption-001 を足した（396枚目。平成22年問25・平成25年問26の2問）。次の候補は LOG の44回目",
         "一部済 2026-12-12（放置用）：「公務員の分限と懲戒の区別（国家公務員法78条・82条）」のカード gyo-act-civil-servant-status-discipline-001 を足した（397枚目。平成22年問25・平成27年問26の2問）。次の候補は LOG の45回目",
         "一部済 2026-12-12（放置用）：「刑事裁判の係属中の懲戒手続（国家公務員法85条）」のカード gyo-act-civil-servant-criminal-trial-001 を足した（398枚目。平成22年問25・平成25年問26の2問）。次の候補は LOG の46回目",
-        "一部済 2026-12-12（放置用）：「懲戒処分への不服は人事院にだけ審査請求（国家公務員法90条）」のカード gyo-act-civil-servant-appeal-001 を足した（399枚目。平成21年問25・平成25年問26の2問）。次の候補は LOG の47回目"
+        "一部済 2026-12-12（放置用）：「懲戒処分への不服は人事院にだけ審査請求（国家公務員法90条）」のカード gyo-act-civil-servant-appeal-001 を足した（399枚目。平成21年問25・平成25年問26の2問）。次の候補は LOG の47回目",
+        "一部済 2026-12-12（放置用）：「国家公務員法は特別職に適用しない（2条5項）」のカード gyo-act-civil-servant-special-post-001 を足した（400枚目。平成21年問25・平成25年問26の2問）。次の候補は LOG の48回目"
       ],
       "active": null
     },
