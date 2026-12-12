@@ -790,6 +790,10 @@
   "goukakudojyo:1355:choice:5": "先行処分たる安全認定の違法を主張することは許されない",
   "goukakudojyo:1758:choice:4": "違法があるときに限られ、不当があるにすぎない場合は除外される",
   "goukakudojyo:1638:choice:エ": "職権取消しの場合は、遡って効力を失うことはない",
-  "goukakudojyo_archive:560:choice:4": "当該行政行為の根拠法令において個別に法律上の根拠を必要とする"
+  "goukakudojyo_archive:560:choice:4": "当該行政行為の根拠法令において個別に法律上の根拠を必要とする",
+  "goukakudojyo_archive:560:choice:1": "当該行政行為が違法になされたことを理由に",
+  "goukakudojyo_archive:560:choice:2": "行政行為の職権取消にあたる",
+  "goukakudojyo_archive:560:choice:3": "任命行為の職権取消にあたる",
+  "goukakudojyo:1278:choice:4": "4号による「認可の取消し」"
  }
 }
