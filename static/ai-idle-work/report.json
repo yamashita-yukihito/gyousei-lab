@@ -7,8 +7,8 @@
   ],
   "latestDate": "2026-12-12",
   "summary": {
-    "sessionCount": 52,
-    "changeCount": 443,
+    "sessionCount": 53,
+    "changeCount": 454,
     "highlightCount": 6,
     "minorCount": 0,
     "questionCount": 1,
@@ -209,9 +209,10 @@
     {
       "id": "cards:2026-12-12",
       "date": "2026-12-12",
-      "title": "AIが足したカード 28枚",
+      "title": "AIが足したカード 29枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "gyo-act-civil-servant-status-discipline-001",
         "gyo-aps-civil-servant-exemption-001",
         "gyo-act-national-organ-001",
         "gyo-legislation-order-issuers-001",
@@ -243,8 +244,8 @@
       ],
       "links": [
         {
-          "label": "28枚をまとめて開く",
-          "href": "../?cardIds=gyo-aps-civil-servant-exemption-001,gyo-act-national-organ-001,gyo-legislation-order-issuers-001,gyo-litigation-road-designation-001,gyo-act-public-property-prescription-001,gyo-aps-purpose-001,gyo-act-legal-reservation-001,gyo-act-non-alterability-001,gyo-act-cancellation-vs-withdrawal-001,gyo-act-ex-officio-cancellation-001,gyo-act-illegality-succession-001,gyo-act-public-right-succession-001,gyo-act-investigation-general-001,gyo-act-police-inspection-001,gyo-act-tax-investigation-001,con-soc-public-worker-strike-001,con-soc-labor-union-control-001,min-tort-supervisor-liability-001,min-tort-comparative-negligence-001,min-contract-gift-unwritten-rescission-001,min-family-legitimacy-denial-action-001,min-tort-self-defense-necessity-001,min-contract-sale-earnest-money-001,min-obligation-monetary-debt-special-rules-001,min-general-prescription-ownership-intent-001,min-obligation-fraudulent-act-specific-claim-001,min-obligation-fraudulent-act-revocation-effect-001,gyo-litigation-formal-party-action-001#study"
+          "label": "29枚をまとめて開く",
+          "href": "../?cardIds=gyo-act-civil-servant-status-discipline-001,gyo-aps-civil-servant-exemption-001,gyo-act-national-organ-001,gyo-legislation-order-issuers-001,gyo-litigation-road-designation-001,gyo-act-public-property-prescription-001,gyo-aps-purpose-001,gyo-act-legal-reservation-001,gyo-act-non-alterability-001,gyo-act-cancellation-vs-withdrawal-001,gyo-act-ex-officio-cancellation-001,gyo-act-illegality-succession-001,gyo-act-public-right-succession-001,gyo-act-investigation-general-001,gyo-act-police-inspection-001,gyo-act-tax-investigation-001,con-soc-public-worker-strike-001,con-soc-labor-union-control-001,min-tort-supervisor-liability-001,min-tort-comparative-negligence-001,min-contract-gift-unwritten-rescission-001,min-family-legitimacy-denial-action-001,min-tort-self-defense-necessity-001,min-contract-sale-earnest-money-001,min-obligation-monetary-debt-special-rules-001,min-general-prescription-ownership-intent-001,min-obligation-fraudulent-act-specific-claim-001,min-obligation-fraudulent-act-revocation-effect-001,gyo-litigation-formal-party-action-001#study"
         }
       ]
     },
@@ -436,6 +437,125 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:2827e0c61d",
+      "date": "2026-12-12",
+      "actor": "Opus 5.5・Claude Code",
+      "title": "45回目：放置用の31回目 A7 の「公務員の分限と懲戒の区別」のカード",
+      "startState": "17:50 の予約で始めた。作業ツリーは clean で、作業中の印は無かった。エージェントは使っていない。",
+      "changes": [
+        {
+          "id": "c:65ddbf88a0",
+          "title": "44回目の「次の回はここから」の1（公務員法の (c)）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:5df40e3fee",
+          "title": "検索語を「勤務実績・心身の故障・過員・廃職・降任・休職・身分保障・分限・停職・戒告・減給」まで広げて全科目を探し、既存カードの subtopic と監査の notes も探した。この論点の問は平成22年問25・平成27年問26の2問で、既存カードとの重なりは無かった（裁判官の懲戒のカードは別の論点なので⑥で結んだ）。平成20年問24イ（住民訴訟）と平成21年問43（裁量の多肢選択）は別の論点。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:b26e1cc18e",
+          "title": "カード gyo-act-civil-servant-status-discipline-001 を足した（397枚目・重要論点・暗記もの）",
+          "body": "A は平成22年問25肢1の原文（×：勤務実績不良・心身の故障を懲戒処分の要件とする）。正しくは分限（意に反する降任・免職）の事由（国家公務員法78条1号・2号）。懲戒は法令違反・義務違反・非行への制裁で免職・停職・減給・戒告の4種類（82条1項）、停職中も身分は残る（83条2項）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:0944d180fc",
+          "title": "⑤は5肢（平成22年問25肢1・3・5、平成27年問26肢3・4）で、5肢とも×の誤っている箇所に印を付けた。",
+          "body": "×の印は「別物と入れ替える」（swap）。⑥は裁判官の懲戒のカード con-court-judge-discipline-001（戒告・過料だけ）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:4e82aeec26",
+          "title": "行政法マップの行政組織法の枝に、「公務員 [捨て候補]」の行を新しく作って結んだ（2問なので docs/rules/subject-maps.md どおり捨て候補。行政組織法の枝は2問の行も捨て候補にしている）。動画は追加回 gyo-01c（2→3枚）。ひとこと「成果が出ない・病気は分限、不祥事は懲戒。罰かどうか。」。読みのたすけに2件（分限処分・停職）を足し、版を 20261212-24 に上げた。「分限」だけを語にすると裁判官の「分限裁判」にも付いてしまうので、「分限処分」で登録した。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:7efd40f38d",
+          "title": "問番号が11〜26の枠なので問番号ごとの索引には入らない。",
+          "body": "同期の点検の確認済みの一覧に理由を書いた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:7bd1221d2f",
+          "title": "条文は e-Gov（2026-04-01）で確かめた",
+          "body": "国家公務員法75条1項・78条・79条・82条1項・83条、地方公務員法28条・29条1項、裁判官分限法2条・憲法78条（⑥）。令和8年度の書き起こしと分析に、この論点の問は無い。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:28afdcd061",
+          "title": "⑤の出典に肢5件を足した（記録は43回目・44回目に入れたもの）。",
+          "body": "控え *.pre-civil-servant-status-20261212 と比べて、それ以外は変わっていない。監査も新しいカード1件と integrationLog の1行だけ。カード正本で変わったのも新しいカードだけ。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:90bc28d375",
+          "title": "全カードの検証、全テスト378件、同期の点検（エラー0件・警告0件）が通った。",
+          "body": "bundle を差し替えた（396→397枚・⑤1,489→1,494肢）。API も397枚。authoring のテスト173件も成功した。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:5cfbdf0153",
+          "title": "本番の画面を、GET 以外の通信を止めて PC 幅とスマホ幅で確かめた（「重要論点 · 関連出題 2問（2年度）」・⑤5件・印5肢・△捨て候補・⑥、辞書の版 -24、エラー0件）。Chrome は残っていない。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:e02ffa6f90",
+          "title": "コミット 2cc87c7（作業中の印）・ec84bb8（カード）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [
+            "2cc87c7",
+            "ec84bb8"
+          ],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [],
+      "addedCards": [
+        "gyo-act-civil-servant-status-discipline-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. 公務員法の残りを1回1枚。(a) 刑事裁判の係属中の懲戒手続（国家公務員法85条。平成22年問25肢4○・平成25年問26肢4×）→ (e) 懲戒処分への不服は人事院にだけ審査請求（90条1項。平成21年問25肢4○・平成25年問26肢2×）→ (b) 特別職への不適用（2条5項。平成21年問25肢1×・平成25年問26肢1○）→ (f) 人事院の位置づけ（先に、平成21年問25肢5が gyo-act-national-organ-001 の数え漏れかを確かめる。44回目の LOG）。 - どれも作る前に、全科目の検索と既存カードの subtopic・監査の notes の検索で重なりを確かめる。行政法マップでは、今回作った「公務員 [捨て候補]」の行の下に子の行として足す。動画は gyo-01c（いま3枚）。 - 問番号が11〜26の枠なので、同期の点検の確認済みの一覧に、カードごとに理由を足す。 - (e) は gyo-aps-civil-servant-exemption-001（行政手続法の適用除外）の①で90条1項に触れているので、⑥で結ぶかを決める。 2. 行政不服審査法15条ほか → 内閣府・各省に置く職（41回目の3・4）。 - 辞書を変えたら版を 20261212-25 に上げる（今は 20261212-24）。日付が変わったら、版の日付の部分もその日にする（例 20261213-01）。app.js を変えたら 20261212-2。"
+    },
     {
       "id": "s:038e5e26f8",
       "date": "2026-12-12",
@@ -5867,7 +5987,8 @@
         "一部済 2026-12-12（放置用）：「行政立法の形式と制定者（政令・内閣府令・省令・外局の規則）」のカード gyo-legislation-order-issuers-001 を足した（394枚目。6問で頻出）。各省大臣の権限のカードの数え漏れ3問も足した（2問→5問）。次の候補は LOG の40回目",
         "一部済 2026-12-12（放置用）：「国の行政機関（国家行政組織法1条・3条）」のカード gyo-act-national-organ-001 を足した（395枚目。4問）。次の候補は LOG の41回目",
         "一部済 2026-12-12（放置用）：憲法の con-civil-servant-political-act-001（5問→7問で頻出）と con-soc-public-worker-strike-001（2問→3問）に、数え漏れていた行政法の公務員法の問（平成26年問24・平成27年問26）を足した。次の候補は LOG の43回目",
-        "一部済 2026-12-12（放置用）：「公務員の職務・身分に関する処分は行政手続法の適用除外（3条1項9号）」のカード gyo-aps-civil-servant-exemption-001 を足した（396枚目。平成22年問25・平成25年問26の2問）。次の候補は LOG の44回目"
+        "一部済 2026-12-12（放置用）：「公務員の職務・身分に関する処分は行政手続法の適用除外（3条1項9号）」のカード gyo-aps-civil-servant-exemption-001 を足した（396枚目。平成22年問25・平成25年問26の2問）。次の候補は LOG の44回目",
+        "一部済 2026-12-12（放置用）：「公務員の分限と懲戒の区別（国家公務員法78条・82条）」のカード gyo-act-civil-servant-status-discipline-001 を足した（397枚目。平成22年問25・平成27年問26の2問）。次の候補は LOG の45回目"
       ],
       "active": null
     },
