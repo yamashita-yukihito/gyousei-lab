@@ -11,11 +11,24 @@
     "changeCount": 274,
     "highlightCount": 261,
     "minorCount": 6,
-    "questionCount": 1,
+    "questionCount": 2,
     "resolvedQuestionCount": 5,
     "activeTasks": []
   },
   "openQuestions": [
+    {
+      "id": "q:29e6d29111",
+      "date": "2026-12-12",
+      "actor": "Opus 5.5・Claude Code",
+      "title": "（急がない）朝日訴訟の原告の死亡は、暗記クイズ quiz2 の44問で「狭義の訴えの利益」に入っている。",
+      "points": [
+        "このカード gyo-act-public-right-succession-001 を暗記だけのカード（§5.1）にするなら、learningType を memorize に直し、static/a…"
+      ],
+      "options": [],
+      "detail": "このカード gyo-act-public-right-succession-001 を暗記だけのカード（§5.1）にするなら、learningType を memorize に直し、static/app.js の MEMORIZE_ONLY_CARD_IDS に足し（tests/test_memorize_only_link.py の7→8、§5.1 の「いまは7枚」、APP_VERSION も）、背景を短くする。",
+      "links": [],
+      "proposals": []
+    },
     {
       "id": "q:3488456db1",
       "date": "2026-12-11",
@@ -4584,6 +4597,18 @@
       "proposals": [
         "PROPOSAL_entry_reorg.md"
       ]
+    },
+    {
+      "id": "q:29e6d29111",
+      "title": "（急がない）朝日訴訟の原告の死亡は、暗記クイズ quiz2 の44問で「狭義の訴えの利益」に入っている。",
+      "body": "このカード gyo-act-public-right-succession-001 を暗記だけのカード（§5.1）にするなら、learningType を memorize に直し、static/app.js の MEMORIZE_ONLY_CARD_IDS に足し（tests/test_memorize_only_link.py の7→8、§5.1 の「いまは7枚」、APP_VERSION も）、背景を短くする。",
+      "sessionId": "s:d356760480",
+      "sessionDate": "2026-12-12",
+      "sessionActor": "Opus 5.5・Claude Code",
+      "sessionTitle": "29回目：放置用の16回目 A7（優先1・行政法総論）の公法上の権利の一身専属性（朝日訴訟ほか）",
+      "taskTags": [],
+      "links": [],
+      "proposals": []
     }
   ],
   "sessions": [
@@ -4717,7 +4742,8 @@
         "bundle を差し替えた（カード385・⑤1,434肢）。authoring のテスト173件も成功した。",
         "本番の画面を、GET 以外の通信を止めて PC 幅とスマホ幅で確かめた（⑤8件・×の5肢だけに誤りの印・A の「当てはめ」の印・ひとこと・⑥・頻出度「繰り返し出題 · 5問（5年度）」、エラー0件）。配信中のページの辞書の版が 20261212-13 であることも確かめた。Chrome は残っていない。",
         "画面確認スクリプト（cardcheck19.mjs）の role は「物差し」の印だけを数える。「当てはめ」のカードでは0になるので、文字で確かめる。",
-        "コミット dc13c5f。"
+        "コミット dc13c5f。",
+        "§5.1（判例の結論だけを覚える論点。MEMORIZE_ONLY_CARD_IDS）には入れなかった。今ある7枚はどれも行政事件訴訟法のカード（gyo-litigation-*）で、§5.1 は「行政法の他の分野は従来どおり理解を助ける深掘りを書く」としている。このカードは行政総論（一身専属性）のカードで、令和4年問8は理由（社会保障的か国家補償的か）を問うている。§5.1 の対象の一覧の quiz3 にも朝日訴訟は無い（仕上げの点検で確かめた）。"
       ],
       "notFound": [],
       "notes": [],
