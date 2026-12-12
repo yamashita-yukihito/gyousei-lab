@@ -106,7 +106,7 @@ class AiIdleWorkReportTest(unittest.TestCase):
 - やったこと：
   - カード `gyo-act-sample-a-001` を足した（1枚目）。
 {plain}
-- 確認してほしいこと：なし（前の回と同じ）。
+- 確認してほしいこと：カード `gyo-act-sample-a-001` を足した。
 - 利用者に聞きたいこと：なし。
 
 ## 2026-12-12（Opus 5.5・Claude Code）2回目
@@ -138,6 +138,9 @@ class AiIdleWorkReportTest(unittest.TestCase):
         self.assertEqual(rollups[0]["cardIds"], ["gyo-act-sample-c-001", "gyo-act-sample-b-001"])
         self.assertEqual(rollups[0]["links"][0]["href"], "../?cardIds=gyo-act-sample-c-001,gyo-act-sample-b-001#study")
         self.assertFalse(any("作業の細かい記録" in t for t in titles))
+        # 「確認してほしいこと：カード `ID` を足した。」だけの欄は、日ごとのまとめにだけ入り、別の項目にならない
+        self.assertFalse(any(h["id"].startswith("k:") and "gyo-act-sample-a-001" in h["title"] for h in highlights), titles)
+        self.assertEqual(rollups[1]["cardIds"], ["gyo-act-sample-a-001"])
 
         # 同じ日にカードが増えても、まとめは同じ1件（id は日付だけ）。増えた分は画面が「新しく N枚」として出す
         more = sample.replace("  - カード `gyo-act-gone-001` を足した", "  - カード `gyo-act-sample-d-001` を足した")

@@ -7,8 +7,8 @@
   ],
   "latestDate": "2026-12-12",
   "summary": {
-    "sessionCount": 44,
-    "changeCount": 362,
+    "sessionCount": 45,
+    "changeCount": 376,
     "highlightCount": 5,
     "minorCount": 0,
     "questionCount": 1,
@@ -197,9 +197,10 @@
     {
       "id": "cards:2026-12-12",
       "date": "2026-12-12",
-      "title": "AIが足したカード 22枚",
+      "title": "AIが足したカード 23枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "gyo-aps-purpose-001",
         "gyo-act-legal-reservation-001",
         "gyo-act-non-alterability-001",
         "gyo-act-cancellation-vs-withdrawal-001",
@@ -225,8 +226,8 @@
       ],
       "links": [
         {
-          "label": "22枚をまとめて開く",
-          "href": "../?cardIds=gyo-act-legal-reservation-001,gyo-act-non-alterability-001,gyo-act-cancellation-vs-withdrawal-001,gyo-act-ex-officio-cancellation-001,gyo-act-illegality-succession-001,gyo-act-public-right-succession-001,gyo-act-investigation-general-001,gyo-act-police-inspection-001,gyo-act-tax-investigation-001,con-soc-public-worker-strike-001,con-soc-labor-union-control-001,min-tort-supervisor-liability-001,min-tort-comparative-negligence-001,min-contract-gift-unwritten-rescission-001,min-family-legitimacy-denial-action-001,min-tort-self-defense-necessity-001,min-contract-sale-earnest-money-001,min-obligation-monetary-debt-special-rules-001,min-general-prescription-ownership-intent-001,min-obligation-fraudulent-act-specific-claim-001,min-obligation-fraudulent-act-revocation-effect-001,gyo-litigation-formal-party-action-001#study"
+          "label": "23枚をまとめて開く",
+          "href": "../?cardIds=gyo-aps-purpose-001,gyo-act-legal-reservation-001,gyo-act-non-alterability-001,gyo-act-cancellation-vs-withdrawal-001,gyo-act-ex-officio-cancellation-001,gyo-act-illegality-succession-001,gyo-act-public-right-succession-001,gyo-act-investigation-general-001,gyo-act-police-inspection-001,gyo-act-tax-investigation-001,con-soc-public-worker-strike-001,con-soc-labor-union-control-001,min-tort-supervisor-liability-001,min-tort-comparative-negligence-001,min-contract-gift-unwritten-rescission-001,min-family-legitimacy-denial-action-001,min-tort-self-defense-necessity-001,min-contract-sale-earnest-money-001,min-obligation-monetary-debt-special-rules-001,min-general-prescription-ownership-intent-001,min-obligation-fraudulent-act-specific-claim-001,min-obligation-fraudulent-act-revocation-effect-001,gyo-litigation-formal-party-action-001#study"
         }
       ]
     },
@@ -418,6 +419,154 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:f9f40507f2",
+      "date": "2026-12-12",
+      "actor": "Opus 5.5・Claude Code",
+      "title": "37回目：放置用の23回目 A7 の行政手続法の目的（1条1項）",
+      "startState": "13:07 の回で始めた。作業ツリーは clean で、作業中の印は無かった。13:19 に作業中の印を付けてコミットした（39de826）。エージェントは使っていない。",
+      "changes": [
+        {
+          "id": "c:ac74e443d9",
+          "title": "35回目の候補の先頭「行政手続法1条の目的」を調べた。",
+          "body": "20年分（全科目）で「透明性」「公正の確保」を含む問は4問。1条1項を正面から問うのは、平成21年問12（目的として正しいものを選ぶ）・平成29年問11（1条1項の空欄補充の組合せ）・令和元年問42（多肢選択。最判平27.3.3 の判決文の中で、1条1項を引いた「行政運営における［ア］の確保と透明性の向上」のアに「公正」を入れる）の3問。平成27年問11肢1 は46条（地方公共団体の措置）の問なので数えなかった（意見公募手続の結果のカードが数えている）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:10ca8192a0",
+          "title": "カード正本に、行政手続法の目的を扱うカードは無かった（「行政手続法1条」は1条2項〔ほかの法律の特別の定めが優先〕として2枚に出てくるだけ）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:d66c527538",
+          "title": "カード gyo-aps-purpose-001 を足した（391枚目・繰り返し出題3問・暗記もの・クラスタ gyo-aps-purpose。聴聞のカードの後ろ、地方公共団体への適用除外のカードの前）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:ea210c37d7",
+          "title": "A は平成21年問12肢2の原文（○）。",
+          "body": "判例のカードではないので A の印は付けていない。○なので break も無い。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:0adac436d5",
+          "title": "⑤は平成21年問12の5肢（○1・×4）。",
+          "body": "×の4肢はほかの法律の目的（肢1・4は情報公開法1条、肢3は行政不服審査法1条の当時の文、肢5は国家行政組織法1条と国家公務員法1条を混ぜた文）なので、関係を「比べて覚える」（contrast）にし、4肢とも誤りの印を付けた。旧10年で解説が無いので当時の正解（肢2）から○×を決め、今の条文でも同じことを e-Gov（2026-04-01）で確かめた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:cdc7019043",
+          "title": "空欄補充の2問（平成29年問11・令和元年問42）は⑤に載せず、数にだけ入れた。",
+          "body": "取得元の問を空欄を埋めた形で⑤へ載せる前例は無く（blank は令和8年度の書き起こしだけ）、令和元年問42を⑤無しで数えている前例（処分基準・訴えの利益のカード）に合わせた。2問はカードの本文（①・②ひっかけ）で触れている。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:c3532fa3e7",
+          "title": "「公正」は行政手続法・行政不服審査法・情報公開法の3つの目的のどれにも出てくるので、memoryPoint と⑥は、見分ける語を「透明性（行政手続法）・救済（行政不服審査法）・説明する責務（情報公開法）・能率（国家行政組織法・国家公務員法）」にした。⑥は情報公開法の目的規定のカード（gk-joho-kokai-requester-001）と、行政不服審査法の目的（処分の前の「保護」と処分の後の「救済」）の2つ。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:fdf209b128",
+          "title": "②背景の「1990年前後の日米構造協議でも、日本の行政指導の不透明さが問題にされた」「2005年の改正で意見公募手続が加わり、目的の対象にも命令等を定める手続が入った」は、AI の知識で書いた（裏取りはしていない）。⑤の○×と条文の文言は e-Gov で確かめた。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:845d575a3e",
+          "title": "③根拠資料は行政手続法1条・46条、行政不服審査法1条、情報公開法1条、国家行政組織法1条、国家公務員法1条（e-Gov 2026-04-01）。④の具体的な場面に書いた条文（5条・8条・13条）も e-Gov で確かめた。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:c9ed0b309a",
+          "title": "行政法マップの「目的」の行（前からあった）にカードを結び、「決め手は透明性」の一言を足した。",
+          "body": "印は前からの [抑えめ] のまま（手で付けた印が優先する決まり）。動画は gyo-03b（行政手続法 その3）の先頭に足した（2→3枚）。問番号ごとの割り当て（Q11・Q42）と傾向ページも書き出し直した。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:e085e8ad1a",
+          "title": "読みのたすけには語を足していない（新しい専門用語が無い）。",
+          "body": "辞書の版は 20261212-18 のまま。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:c505cd8db6",
+          "title": "⑤の出典に記録1件（平成21年問12）と肢5件を足した。",
+          "body": "控え *.pre-aps-purpose-20261212。監査も新しいカードの1件だけが変わった（ほかのカードの頻出度の変化は0件）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:c092fbfc06",
+          "title": "令和8年度",
+          "body": "書き起こしと分析に「透明性」「公正の確保」「行政手続法1条」は無い。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:a8ce7c9d20",
+          "title": "まとめページの読み取りを直した",
+          "body": "この回の「確認してほしいこと：カード gyo-aps-purpose-001 を足した。」が、日ごとの「AIが足したカード」のまとめに入るだけでなく、別の1件にもなっていた（36回目に作った読み取りの漏れ。カードを足す回ごとに1件ずつ増える）。カードを足しただけの項目は飛ばすようにし（scripts/build_idle_work_report.py）、テストにその場合を足した。確認してほしいことは5件のまま（12/12のまとめが23枚になった）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [],
+      "addedCards": [
+        "gyo-aps-purpose-001"
+      ],
+      "verified": [
+        "全カードの検証は問題0件。全テスト378件が成功した（文書の枚数と傾向ページは、docs.py と build.py --write で合わせた）。check_card_sync.py はエラー・警告0件（×の肢の印の未設定は18肢のまま）。",
+        "bundle を差し替えた（カード391・⑤1,463肢）。authoring のテスト173件も成功した。API も391枚を返す。",
+        "本番の画面を、GET 以外の通信を止めて PC 幅とスマホ幅で確かめた（⑤5件・×の4肢だけに誤りの印・ひとこと・⑥2件・頻出度「繰り返し出題 · 関連出題 3問（3年度）」、エラー0件）。Chrome は残っていない。",
+        "コミット e434955。"
+      ],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "A7 の続き（公物・国の行政組織 → 行政不服審査法15条ほか。どれも20年で2回以上かを先に数える）。 - 追加の候補（AI が確かめる作業。利用者に聞かない）：gk-gen-foreigner-001 の深掘りの「指紋押捺制度が合理性を欠くに至れば別論」が、最判平7.12.15 の判決文にあるかを、裁判所の判例ページの PDF で確かめる（docs/CLOUD_AUDIT_PROGRESS.md の要確認）。 - LOG には毎回「確認してほしいこと：」欄を書く（1回に0〜1件。README §6）。"
+    },
     {
       "id": "s:81b90be88b",
       "date": "2026-12-12",
@@ -4925,7 +5074,8 @@
         "一部済 2026-12-12（放置用）：「講学上の取消しと撤回の区別」のカード gyo-act-cancellation-vs-withdrawal-001 を足した（388枚目。4問）。次の候補は LOG の32回目",
         "一部済 2026-12-12（放置用）：「不可変更力」のカード gyo-act-non-alterability-001 を足した（389枚目。3問）。次の候補は LOG の33回目",
         "一部済 2026-12-12（放置用）：gyo-act-cancellation-vs-withdrawal-001 に、数え漏れていた平成28年問8を足した（4問→5問）。行政計画はカードにしない（1問だけ）。次の候補は LOG の34回目",
-        "一部済 2026-12-12（放置用）：「法律の留保（侵害留保説）」のカード gyo-act-legal-reservation-001 を足した（390枚目。4問）。次の候補は LOG の35回目"
+        "一部済 2026-12-12（放置用）：「法律の留保（侵害留保説）」のカード gyo-act-legal-reservation-001 を足した（390枚目。4問）。次の候補は LOG の35回目",
+        "一部済 2026-12-12（放置用）：「行政手続法の目的（1条1項）」のカード gyo-aps-purpose-001 を足した（391枚目。3問）。次の候補は LOG の37回目"
       ],
       "active": null
     },

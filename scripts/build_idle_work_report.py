@@ -271,6 +271,10 @@ def parse_log(text: str) -> tuple[list[dict], list[dict]]:
                 for raw_c in raw_cs:
                     if NASHI_RE.match(raw_c.strip()):
                         continue
+                    # 「カード `ID` を足した」だけの項目は、日ごとの「AIが足したカード」のまとめ（1日1件）に入るので、
+                    # 別の項目にしない（カードを足す回ごとに1件ずつ増えるのを防ぐ。2026-12-12）
+                    if ADDED_CARD_RE.search(raw_c) and not re.sub(r"[\s。、．，・]+", "", ADDED_CARD_RE.sub("", raw_c)):
+                        continue
                     c_title, c_body = _extract_title_and_body(raw_c)
                     confirms.append({
                         "id": _stable_id("k", f"{heading}\n{c_title}"),
