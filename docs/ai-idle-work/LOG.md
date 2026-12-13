@@ -1652,6 +1652,6 @@
 - 確認してほしいこと：カード `min-contract-mandate-termination-001` を足した（委任は委任者からも受任者からもいつでも解除できる・651条）。
 - 利用者に聞きたいこと：なし（B1 の選択は 12/11 からの質問のまま）。
 - 次の回はここから：
-  1. 小さな画面の直し：`static/app.js` の `relationLabel` に `condition_check` を足す（11枚の⑤で英語のまま出ている。名前は「条件」か「条件の確認」）。JS を変えるので `APP_VERSION` と `index.html` のクエリ版を一緒に上げる。
+  1. カードのデータの直し：⑤の関係の種類が `condition_check` になっている11枚を `condition`（画面の「条件」）に替える。○×・A・correction・数字は変わらない。先に `authoring/`・`server.py`・`static/app.js`・`tests/`・非公開の `question_slots/common/lib.py` を `condition_check` で grep し、特別に扱っている所が無いことを確かめてから替える。`static/app.js` の対応表を直す案は、UI のコードを変えるので予約の範囲（案まで）を超える。やらない。
   2. そのあと A7（優先1の論点で20年に2回以上のもの）。民法の債権各論では、請負・寄託・事務管理の残りから探す。
   - 次に辞書を変えたら版を `20261214-04` に上げる。
