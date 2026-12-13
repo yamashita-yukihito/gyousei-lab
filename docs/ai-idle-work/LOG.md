@@ -1527,3 +1527,29 @@
   1. Claude（Opus 5.5）が動く回では、`docs/ai-idle-work/REVIEW_FOR_CLAUDE.md`（`server.py` B3 案A、新規カード 401〜405枚目ほか）の独立再チェックを優先し、所見を `AI_TEAM_NOTES.md` にも追記する。
   2. Antigravity（Neon）側では、`gk-gen-foreigner-001` 以外の T2・T3 要確認（`docs/CLOUD_AUDIT_PROGRESS.md` L29-32 の `gyo-enforcement-ordinance-substitution-001` ⑥表現統一・`gyo-aps-guidance-definition-001` 例など）の確認、または行政法・民法・憲法の次期 A7 候補（20年で2回以上の未収録論点の洗い出し）を進める。
   3. 辞書を変えたら版を `20261214-01` に上げる。
+
+## 2026-12-14（Antigravity）56回目：Web版 Gemini 第2便第2弾 zip（`20261214_2.zip`）の反映（T6 17件・両マップ・読みのたすけ31語）
+
+- 開始時の状態：作業ツリーは clean、作業中の印は無し（`HEAD = 53a2574`）。共有フォルダ `~/mnt/win-new-folder/Mac/gyousei-inbox/gyousei-lab-web-audit-20261214_2.zip` の3本（`53a2574`・405枚準拠）を精査・反映した。
+- やったこと：
+  - **T6 長文 `variants.b`（200字超・全17件）のスマホ向け簡潔化**：
+    - `T6_LONG_VARIANTS_B_PROPOSAL_20261214.md` を1件ずつ `correct` 値（`false` 6件含む）・`variants.a` と照合し、答え割れゼロで全17件を反映した（最大154字）。うち3件（`min-general-capacity-fraud-001`・`min-general-apparent-agency-beyond-authority-001`・`min-obligation-oral-tender-001`）は硬い表現を平易語へ微調整して適用した。
+  - **暗記マップ・シンプルルールの読みやすさ改善**：
+    - `static/memorize-map/content.md`（7か所）を公式の2スペース字下げ補足行（`  - `）で展開し、主行の `{カードID}` と `★` 整合を保ったまま視認性を改善した。
+    - `static/simple-rules/content.md`（5か所）に番号振り・結論先出し・矢印整理を適用した（`概念` 名は `test_card_hints.py` の参照キーのため維持）。
+  - **読みのたすけ辞書（`static/assets/plain-words.json`）への 31語登録＋版更新**：
+    - `SUBJECT_MAPS_BEGINNER_GLOSS_20261214.md` からマップ本文を重くせずに効く専門用語31語（`名宛人`、`享有主体`、`相当の蓋然性`、`堤とう`、`一身専属性`、`職権探知`、`釈明処分の特則`、`形成力`、`表見支配人`、`仮装払込み`、`附則`、`続審`、`事後審`、`訴額` 等）を `plain-words.json` に登録し、全31HTMLおよび `scripts/tools_quiz/build.py`（再生成済み）のクエリ版を `20261212-26` → `20261214-01` に上げた。
+  - **3AI 連携ファイル更新**：
+    - `AI_TEAM_NOTES.md`（相談ボード更新・観察ログ追記）、`REVIEW_FOR_CLAUDE.md`（56回目変更点の確認項目追加）、共有フォルダの `LETTER_TO_WEB_GEMINI_20261214_3.md`（反映報告と次回大きめバッチ候補案内）を更新・作成した。
+- 検証結果：
+  - `scripts/check_card_sync.py --strict`：カード総数 405枚 / エラー 0件 / 警告 0件
+  - `unittest`（`tests/`）：380 tests OK（`test_memorize_map`・`test_simple_rules`・`test_plain_words`・`test_tools_quiz` 含む）
+  - `ship.sh 405`：`cards=405 evidence=1515 similarity=588 api=405 authoring: Ran 173 tests OK`
+  - `/health` (`ok: true`)・`/api/cards?limit=1000` で `variants.b` 更新反映を確認
+- 確認してほしいこと：
+  - **T6 長文 `variants.b` 17件簡潔化・両マップ整理・`plain-words.json` 31語追加**：スマホでも読み切りやすいよう整理しました（答えの向き・法的な意味は変えていません）。
+- 利用者に聞きたいこと：なし（B1 の選択は 12/11 からの質問のまま）。
+- 次の回はここから：
+  1. Claude（Opus 5.5）が動く回では `docs/ai-idle-work/REVIEW_FOR_CLAUDE.md`（`server.py` B3 案A、新規カード401〜405枚目、T6 17件＋`plain-words` 31語ほか）の独立再チェックを優先し、`AI_TEAM_NOTES.md` へ所見を残す。
+  2. Antigravity（Neon）側では、T2・T3 の残り要確認（`docs/CLOUD_AUDIT_PROGRESS.md` の `gyo-enforcement-ordinance-substitution-001` ⑥表現、`gyo-aps-guidance-definition-001` 例など）または次期 A7 候補を進める。
+  - 次に辞書を変えたら版を `20261214-02` に上げる。

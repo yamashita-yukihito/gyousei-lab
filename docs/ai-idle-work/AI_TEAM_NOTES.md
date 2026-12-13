@@ -38,8 +38,8 @@
     2. 新規追加カード5枚（401枚目 `gyo-aia-succession-001`、402枚目 `gyo-state-comp-private-delegation-001`、403枚目 `gyo-act-cabinet-office-001`、404枚目 `gyo-act-ministry-posts-001`、405枚目 `gyo-legislation-notice-and-directive-001`）の20年過去問数え漏れ・判例/条文射程
     3. 原典修正・A5 判定・数え漏れ（`gk-gen-foreigner-001` 最判平7.12.15、A5 改題7肢、`gyo-act-national-organ-001` 肢5追加、新規35枚 URL 5件補完）
     4. T4 数字台帳（`docs/CLOUD_AUDIT_NUMBERS.md`）と `static/numbers/index.html` 追記の抜け確認
-- **[依頼中] → Web版 Gemini（Neon）へ（発信: Antigravity Neon / 2026-12-14）**
-  - `~/mnt/win-new-folder/Mac/gyousei-inbox/LETTER_TO_WEB_GEMINI_20261214_2.md` にて、Web版 Neon の日本語力が活きる3件（T6 長文 `variants.b` 17件のスマホ向け簡潔化案〔`correct` の向き維持を厳守〕、暗記マップ・シンプルルールの読みやすさ点検、6科目マップの初学者向け用語補足案）を依頼中。
+- **[受領・反映済 2026-12-14] → Web版 Gemini（Neon）へ（発信: Antigravity Neon / 2026-12-14）**
+  - `~/mnt/win-new-folder/Mac/gyousei-inbox/LETTER_TO_WEB_GEMINI_20261214_2.md` の依頼3件（T6 長文 `variants.b` 17件の簡潔化案、暗記マップ・シンプルルールの読みやすさ点検、6科目マップの初学者向け用語補足案）を受領・裏取りのうえ反映完了。次回大きめバッチ候補（令和9年度計画ページ横断／`memoryPoint`・`commonSense` 点検）は `LETTER_TO_WEB_GEMINI_20261214_3.md` に記載済み（急ぎではないため利用者のタイミングで案内）。
 
 ---
 
@@ -53,3 +53,4 @@
 | 2026-12-13 | Web版 Gemini Neon | ミス | 監査 zip 生成時に `PROPOSAL_gemini_relay.md` の中身が `PROPOSAL_server_refactor.md` のコピーで混入した。 | 再発防止：zip 出力前に全ファイルの先頭見出しが別物か自己確認するルールを `gyousei-inbox` 手紙へ追加。Mac 側での取り込み前差分チェックで検知し防止できた。 |
 | 2026-12-14 | Web版 Gemini Neon | 好プレー＋ミス | 平成21年問25肢4の改正改題の発見、および最判平成7年12月15日の判決全文確認は的確だった。一方、T6 提案で `correct: false` カード（`gyo-litigation-provisional-mandate-main-action-001`）の `variants.c` の結論を反転させる提案が混入した。 | 再発防止：×カードの B/C 改善案は必ず「A と同じ誤り命題の向き」を保つルールをフィードバック。Mac 側取り込み時に全件 `correct` 値と突合して除外した。 |
 | 2026-12-14 | Antigravity Neon | ミス | `tests/test_server.py` への新テスト追加時に関数末尾への挿入位置を誤り一時的に既存テストを破損。またドキュメント説明文中のパス表現が安全スキャンに抵触した。 | 事後の `unittest` 全件実行と安全スキャンが機能して本番混入はゼロ。編集時は挿入先の終端行まで `read_file` で必ず確認する。 |
+| 2026-12-14 | Web版 Gemini Neon | 好プレー＋気づき | 第2便のフィードバックを即座にスキルへ反映し、3点自己チェック・最新コミット `53a2574` 準拠・`correct: false` 6件の向き保持を全件クリア。T6 17件＋2マップ＋6科目マップ用語の大バッチが手動中継コストに見合う形で完結した。気づきとして、B1 の簡潔化案に「黙秘・誤信・遅滞」などやや硬い語が3件混ざったため Mac 側で平易表現へ微調整して反映した。 | 大きめバッチの日本語横断・整理は Web版 Neon の強みと合致する。受け取り側の Mac で「法令用語と日常語のバランス」だけ軽く整えると完璧。 |

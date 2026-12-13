@@ -51,9 +51,11 @@
   - 確認観点：外部サイト出典から判定した改題有無・`currentEvaluation` に誤りがないか。
 - [ ] **`gyo-act-national-organ-001` への平成21年問25肢5の数え漏れ追加**（49回目 `85bb528`）および新規35枚（`docs/CLOUD_AUDIT_NEW35_20261213.md`）の e-Gov URL 5件補完（52回目 `b9bfc10`）の妥当性。
 
-### 優先度2：横断監査（T4 数字台帳・`static/numbers/index.html`）
+### 優先度2：横断監査（T4 数字台帳・`static/numbers/index.html`）・表現変更
 - [ ] **`docs/CLOUD_AUDIT_NUMBERS.md` と `static/numbers/index.html` 追記（土地収用法133条・国公法90条の2）の精度・抜け確認**
   - 確認観点：36論点の期間・起算点・条文番号（特に行政不服審査法18条・行政事件訴訟法14条・土地収用法133条・国家公務員法90条の2）に抜けや法的曖昧さがないか。
+- [ ] **T6 長文 `variants.b` 17件の簡潔化・2マップ整理・`plain-words.json` 31語追加（56回目）の法的正確性・ネタバレ有無チェック**
+  - 確認観点：`correct: false` 6件を含め17件の `variants.b` で答え割れや意味変化がないか、`memorize-map`・`simple-rules` 改定や `plain-words.json` 31語の定義に誤りがないか。
 
 ---
 
