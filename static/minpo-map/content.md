@@ -129,6 +129,7 @@
   - 使用貸借の解除 :: 借主はいつでも解除できる。貸主は期間も目的も定めなかったときに限っていつでも解除できる {min-contract-loan-for-use-rescission-001}
 - 賃貸借 [重要] @minpo-d/lease
   - 賃貸人の地位の移転 :: 対抗要件を備えた賃借人がいる不動産を譲渡すると、賃貸人の地位も新しい所有者へ移る（賃料を請求するには登記が要る）。敷金を返す債務も新しい所有者が引き継ぐ {min-contract-lessor-transfer-deposit-001}
+  - 敷金の返還と明渡し [捨て候補] :: 敷金は明け渡した後に返す（622条の2第1項1号）。明渡しが先なので、同時履行の抗弁権も留置権も使えない（最判昭49.9.2） {min-contract-lease-deposit-surrender-order-001}
   - 承諾を得た転貸 :: 転借人は賃貸人に対して直接、賃料を払う義務を負う（元の賃料の範囲で） {min-contract-sublease-direct-rent-001}
   - 元の賃貸借の合意解除 :: 賃貸人は、合意解除を転借人に対抗できない。賃借人の債務不履行による解除なら対抗できる {min-contract-sublease-mutual-termination-001}
   - 費用の償還 :: 賃借人は、必要費は直ちに、有益費は賃貸借が終わったときに、賃貸人に請求できる {min-contract-lease-necessary-expenses-001}
