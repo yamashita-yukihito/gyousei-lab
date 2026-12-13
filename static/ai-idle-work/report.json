@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-14",
   "summary": {
-    "sessionCount": 62,
-    "changeCount": 528,
-    "highlightCount": 13,
+    "sessionCount": 63,
+    "changeCount": 538,
+    "highlightCount": 14,
     "minorCount": 0,
     "questionCount": 1,
     "resolvedQuestionCount": 6,
@@ -194,6 +194,18 @@
     }
   ],
   "highlights": [
+    {
+      "id": "k:b42a74d525",
+      "date": "2026-12-14",
+      "title": "カード gyo-act-ministry-posts-001・gyo-legislation-notice-and-directive-001 を足した（404〜405枚目、2問・3問）。",
+      "summary": "",
+      "links": [
+        {
+          "label": "2枚をまとめて開く",
+          "href": "../?cardIds=gyo-act-ministry-posts-001,gyo-legislation-notice-and-directive-001#study"
+        }
+      ]
+    },
     {
       "id": "k:6177606589",
       "date": "2026-12-14",
@@ -517,6 +529,132 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:04b70e15e3",
+      "date": "2026-12-14",
+      "actor": "Antigravity",
+      "title": "55回目：3AI 制約の運用反映＋A7 行政法総論2枚追加（404〜405枚目）",
+      "startState": "作業ツリーは clean、作業中の印は無し（HEAD = 024f787）。TASKS.md の A7 に作業中の印を付けて開始した（コミット 9863d7d）。",
+      "changes": [
+        {
+          "id": "c:e7fb6198a3",
+          "title": "Web版 Gemini の制約反映",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:9052a2f9fd",
+          "title": "docs/ai-idle-work/AI_TEAM_NOTES.md と docs/ai-idle-work/README.md §8 に、Web版 Gemini は利用者の中継（ファイル受け渡し）が必須かつ非公開ファイル・テスト実行不可であるため、細かい往復・非公開データ絡みはローカル Antigravity ↔ Claude 間で完結させ、Web版には中継コストに見合う大きめの独立完結バッチだけをまとめて依頼する運用を追記した。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:ccbe24f591",
+          "title": "1枚目 gyo-act-ministry-posts-001（404枚目・行政法176枚目・暗記もの288枚目・重要論点2問/2年度）",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:fc78f661f7",
+          "title": "対象は 平成21年問26肢4（×）・平成25年問25肢3（○）の2問（2年度）。",
+          "body": "国家行政組織法16〜18条・内閣府設置法13〜15条を e-Gov（2026-04-01）で確認し、合格道場の正解と一致していることを確かめた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:ab1624f1b5",
+          "title": "A は平成21年問26肢4の原文（×）。",
+          "body": "各省および内閣府に置く副大臣・大臣政務官・事務次官（1人）はいずれも閣議決定による任意設置ではなく法律で必置であること、副大臣だけ天皇の認証があること、政令で任意に置ける各庁「次長」（18条3項）との区別を整理し、⑥で gyo-act-cabinet-office-001 と結んだ。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:979c550c83",
+          "title": "2枚目 gyo-legislation-notice-and-directive-001（405枚目・行政法177枚目・暗記もの289枚目・繰り返し出題3問/3年度）",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:f9451c7cd2",
+          "title": "対象は 平成20年問9ウ（○・改題版）・平成23年問9肢4（×）・令和元年問9肢2（×）の3問（3年度）。",
+          "body": "国家行政組織法14条・内閣府設置法7条5〜6項を e-Gov（2026-04-01）で確認し、さらにおしゃべり六法全書の平成20年問9原文と照合して「、社会保険庁」削除の改題を確認したため、非公開 related_question_source.json の goukakudojyo_archive:439:choice:ウ を isModified: true・textVersion: provider_archive_amended に更新した。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:6603aafbb3",
+          "title": "A は平成23年問9肢4の原文（×）。",
+          "body": "公示を必要とする場合に発する「告示」は委任があれば法規としての性格を持つことがあり、一方、所管の諸機関・職員への命令または示達は「訓令・通達」を使う区別を整理し、⑥で gyo-legislation-circular-nature-001 と結んだ。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:a19b4c4d82",
+          "title": "補助ファイル・正本・再チェック依頼を更新した",
+          "body": "card-hitokoto.json、card-hints.json（2枚分）、related-spots.json（×2肢追加）、static/gyosei-map/content.md、scripts/card_video/episodes.json（gyo-01c 7→9枚）、scripts/question_slots/build_cards_by_slot.py --write & build.py --write、scripts/check_card_sync.py（gyo-act-ministry-posts-001 を cards_by_slot 対象外リストへ追記）、README.md・ARCHITECTURE.md・HANDOFF.md（405枚・行政法177枚・暗記もの289枚）、REVIEW_FOR_CLAUDE.md・AI_TEAM_NOTES.md（404〜405枚目の再チェック対象追記）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "問番号ごとの出題傾向",
+              "href": "../question-slots/"
+            },
+            {
+              "label": "○×学習（⑤を確認）",
+              "href": "../#study"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:bf1b93308e",
+          "title": "非公開の控え（*.pre-ministry-notice-20261214）と比べ、⑤出典は肢4件追加のみ、監査正本は新カード2件と integrationLog 1行追加のみであることを確かめた。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [
+        {
+          "id": "k:b42a74d525",
+          "title": "カード gyo-act-ministry-posts-001・gyo-legislation-notice-and-directive-001 を足した（404〜405枚目、2問・3問）。",
+          "why": "",
+          "links": [
+            {
+              "label": "2枚をまとめて開く",
+              "href": "../?cardIds=gyo-act-ministry-posts-001,gyo-legislation-notice-and-directive-001#study"
+            }
+          ]
+        }
+      ],
+      "addedCards": [],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. Claude（Opus 5.5）が動く回では、docs/ai-idle-work/REVIEW_FOR_CLAUDE.md（server.py B3 案A、新規カード 401〜405枚目ほか）の独立再チェックを優先し、所見を AI_TEAM_NOTES.md にも追記する。 2. Antigravity（Neon）側では、gk-gen-foreigner-001 以外の T2・T3 要確認（docs/CLOUD_AUDIT_PROGRESS.md L29-32 の gyo-enforcement-ordinance-substitution-001 ⑥表現統一・gyo-aps-guidance-definition-001 例など）の確認、または行政法・民法・憲法の次期 A7 候補（20年で2回以上の未収録論点の洗い出し）を進める。 3. 辞書を変えたら版を 20261214-01 に上げる。"
+    },
     {
       "id": "s:0c3ff030a3",
       "date": "2026-12-14",
@@ -6996,7 +7134,8 @@
         "一部済 2026-12-12（放置用）：「国家公務員法は特別職に適用しない（2条5項）」のカード gyo-act-civil-servant-special-post-001 を足した（400枚目。平成21年問25・平成25年問26の2問）。次の候補は LOG の48回目",
         "一部済 2026-12-13：国の行政機関のカード gyo-act-national-organ-001 に数え漏れの平成21年問25肢5を足した（4問→5問）。人事院の位置づけ（f）の残りは平成25年問26肢3の1問だけなのでカードにしない。次の候補は LOG の49回目",
         "一部済 2026-12-13：「審査請求人の地位の承継（行政不服審査法15条）」のカード gyo-aia-succession-001 を足した（401枚目。平成19年問14・平成30年問15・令和2年問14・令和6年問14の4問）。次の候補は LOG の50回目",
-        "一部済 2026-12-13：「国家賠償法1条1項の『公務員』の範囲と民間委託（児童養護施設・最判平19.1.25）」のカード gyo-state-comp-private-delegation-001 と、「内閣府の組織と長・外局（内閣府設置法）」のカード gyo-act-cabinet-office-001 を足した（402〜403枚目。各3問・3年度）。次の候補は LOG の51回目"
+        "一部済 2026-12-13：「国家賠償法1条1項の『公務員』の範囲と民間委託（児童養護施設・最判平19.1.25）」のカード gyo-state-comp-private-delegation-001 と、「内閣府の組織と長・外局（内閣府設置法）」のカード gyo-act-cabinet-office-001 を足した（402〜403枚目。各3問・3年度）。次の候補は LOG の51回目",
+        "一部済 2026-12-14：「各省・内閣府に置く職（国家行政組織法16〜18条・内閣府設置法13〜15条）」のカード gyo-act-ministry-posts-001（2問）と、「告示と訓令・通達（国家行政組織法14条）」のカード gyo-legislation-notice-and-directive-001（3問）を足した（404〜405枚目）。次の候補は LOG の55回目"
       ],
       "active": null
     },

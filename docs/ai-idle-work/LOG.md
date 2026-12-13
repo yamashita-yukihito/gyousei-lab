@@ -1501,3 +1501,29 @@
 - 次の回はここから：
   1. `AI_TEAM_NOTES.md` の相談ボードに従い、Claude（Opus 5.5）が動く回では `REVIEW_FOR_CLAUDE.md` の再チェック（`server.py` B3 案A・カード401〜403枚目ほか）を進め、所見と発見を `AI_TEAM_NOTES.md` に記録する。
   2. Antigravity 側では `gyousei-inbox` の次回成果物（Web版 Gemini の T6・マップ点検）を取り込むか、A7 行政法総論の残り候補（各省に置く職 2問・告示/訓令/通達 3問）を進める。
+
+## 2026-12-14（Antigravity）55回目：3AI 制約の運用反映＋A7 行政法総論2枚追加（404〜405枚目）
+
+- 開始時の状態：作業ツリーは clean、作業中の印は無し（`HEAD = 024f787`）。`TASKS.md` の A7 に作業中の印を付けて開始した（コミット `9863d7d`）。
+- やったこと：
+  - **Web版 Gemini の制約反映**：
+    - `docs/ai-idle-work/AI_TEAM_NOTES.md` と `docs/ai-idle-work/README.md` §8 に、Web版 Gemini は利用者の中継（ファイル受け渡し）が必須かつ非公開ファイル・テスト実行不可であるため、細かい往復・非公開データ絡みはローカル Antigravity ↔ Claude 間で完結させ、Web版には中継コストに見合う大きめの独立完結バッチだけをまとめて依頼する運用を追記した。
+  - **1枚目 `gyo-act-ministry-posts-001`（404枚目・行政法176枚目・暗記もの288枚目・重要論点2問/2年度）**：
+    - 対象は **平成21年問26肢4（×）・平成25年問25肢3（○）の2問（2年度）**。国家行政組織法16〜18条・内閣府設置法13〜15条を e-Gov（`2026-04-01`）で確認し、合格道場の正解と一致していることを確かめた。
+    - A は平成21年問26肢4の原文（×）。各省および内閣府に置く副大臣・大臣政務官・事務次官（1人）はいずれも閣議決定による任意設置ではなく法律で必置であること、副大臣だけ天皇の認証があること、政令で任意に置ける各庁「次長」（18条3項）との区別を整理し、⑥で `gyo-act-cabinet-office-001` と結んだ。
+  - **2枚目 `gyo-legislation-notice-and-directive-001`（405枚目・行政法177枚目・暗記もの289枚目・繰り返し出題3問/3年度）**：
+    - 対象は **平成20年問9ウ（○・改題版）・平成23年問9肢4（×）・令和元年問9肢2（×）の3問（3年度）**。国家行政組織法14条・内閣府設置法7条5〜6項を e-Gov（`2026-04-01`）で確認し、さらにおしゃべり六法全書の平成20年問9原文と照合して「、社会保険庁」削除の改題を確認したため、非公開 `related_question_source.json` の `goukakudojyo_archive:439:choice:ウ` を `isModified: true`・`textVersion: provider_archive_amended` に更新した。
+    - A は平成23年問9肢4の原文（×）。公示を必要とする場合に発する「告示」は委任があれば法規としての性格を持つことがあり、一方、所管の諸機関・職員への命令または示達は「訓令・通達」を使う区別を整理し、⑥で `gyo-legislation-circular-nature-001` と結んだ。
+  - 補助ファイル・正本・再チェック依頼を更新した：`card-hitokoto.json`、`card-hints.json`（2枚分）、`related-spots.json`（×2肢追加）、`static/gyosei-map/content.md`、`scripts/card_video/episodes.json`（`gyo-01c` 7→9枚）、`scripts/question_slots/build_cards_by_slot.py --write` & `build.py --write`、`scripts/check_card_sync.py`（`gyo-act-ministry-posts-001` を `cards_by_slot` 対象外リストへ追記）、`README.md`・`ARCHITECTURE.md`・`HANDOFF.md`（405枚・行政法177枚・暗記もの289枚）、`REVIEW_FOR_CLAUDE.md`・`AI_TEAM_NOTES.md`（404〜405枚目の再チェック対象追記）。
+  - 非公開の控え（`*.pre-ministry-notice-20261214`）と比べ、⑤出典は肢4件追加のみ、監査正本は新カード2件と `integrationLog` 1行追加のみであることを確かめた。
+- 検証結果：
+  - `scripts/check_card_sync.py --strict`：カード総数 405枚 / エラー 0件 / 警告 0件
+  - `unittest`（`tests/`）：380 tests OK
+  - `ship.sh 405`：`cards=405 evidence=1515 similarity=588 api=405 authoring: Ran 173 tests OK`
+  - `/health`：`ok: true`、`/api/cards?limit=1000` で2カードの件数・関連肢・⑥、本番バンドルで `439:ウ` の `modified: True` を確認
+- 確認してほしいこと：カード `gyo-act-ministry-posts-001`・`gyo-legislation-notice-and-directive-001` を足した（404〜405枚目、2問・3問）。
+- 利用者に聞きたいこと：なし（B1 の選択は 12/11 からの質問のまま）。
+- 次の回はここから：
+  1. Claude（Opus 5.5）が動く回では、`docs/ai-idle-work/REVIEW_FOR_CLAUDE.md`（`server.py` B3 案A、新規カード 401〜405枚目ほか）の独立再チェックを優先し、所見を `AI_TEAM_NOTES.md` にも追記する。
+  2. Antigravity（Neon）側では、`gk-gen-foreigner-001` 以外の T2・T3 要確認（`docs/CLOUD_AUDIT_PROGRESS.md` L29-32 の `gyo-enforcement-ordinance-substitution-001` ⑥表現統一・`gyo-aps-guidance-definition-001` 例など）の確認、または行政法・民法・憲法の次期 A7 候補（20年で2回以上の未収録論点の洗い出し）を進める。
+  3. 辞書を変えたら版を `20261214-01` に上げる。
