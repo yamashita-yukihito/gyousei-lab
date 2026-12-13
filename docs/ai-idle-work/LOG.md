@@ -1347,3 +1347,28 @@
 - 利用者が別の作業で Opus を使うため、放置用の予約（毎時7・27・47分）を消して自律作業を止めた。再開は利用者が声をかけたとき。
 - 作業ツリーは clean で、作業中の印も無い。再開するときは、48回目の「次の回はここから」（人事院の位置づけ）から続ける。
 - 確認してほしいこと：なし
+
+## 2026-12-13（Antigravity）49回目：A7 国の行政機関のカードの数え漏れ（平成21年問25肢5）と、改題問の isModified の照合
+
+- 開始時の状態：作業ツリーは clean、作業中の印は無し（放置用予約は 2026-12-12 19:0x に一時停止中）。`TASKS.md` の A7 に作業中の印を付けて開始した（コミット `9285dbd`）。
+- やったこと（1：A7 国の行政機関のカードの数え漏れ）：
+  - 48回目の「次の回はここから」の1（公務員法 (f) 人事院の位置づけ）を確認。平成21年問25肢5（×：人事院を総務省の外局とする誤り。正しくは国家公務員法3条1項で内閣の所轄）は既存カード `gyo-act-national-organ-001` の数え漏れだった。
+  - ⑤の出典へ肢5を足し、カードの⑤・ひっかけ欄へ追記、`static/assets/related-spots.json` に誤っている箇所の印を追加し、監査正本へ `2009-q25` と `integrationLog` を追記した（4問→5問。2009年は問26と同じ年度のため年度数は4のまま、ラベル「繰り返し出題」のまま）。
+  - 人事院の位置づけ（f）に残る論点は平成25年問26肢3（人事院規則制定に事前閣議は不要）の1問だけなので、新しいカードは作らない。
+  - 検証：全カード検証エラー0件、`unittest` 378件 OK、`check_card_sync.py --strict` 400枚・エラー0件・警告0件、`ship.sh 400`（cards=400, evidence=1501, similarity=588, api=400, authoring 173件 OK）、API で `relatedPastQuestions` 6件・`occurrences=5`・`yearCount=4` を確認した（コミット `85bb528`）。
+- やったこと（2：A5 残り・旧10年改題問の `isModified` 照合）：
+  - 照合に使った外部サイト：`gyosyo.info`（https://gyosyo.info/）、`studying.jp`（https://studying.jp/gyousei/examarchive/k2-h27-6.html）、`goukakufarm.com`（https://goukakufarm.com/e-learning/）、`sak-office.jp`（https://www.sak-office.jp/）、`fc2.com`（http://hiroohirooyagi.blog54.fc2.com/blog-entry-21.html）。`ameblo.jp` は CAPTCHA 検出のため取得を見送った。
+  - 複数サイトで裏取りできた6肢を、控え（`.pre-modified-flags-20261213`）を取ったうえで非公開 `canonical/related_question_source.json` へ反映した（正誤 ○× はどれも変更なし）：
+    - 平成27年問6（`goukakudojyo_archive:616`）肢2・4：原文一致のため `isModified: false`・`textVersion: provider_archive_past_question` に戻し、`contextSummary` から改題注記を削除した（`gyosyo.info`・`studying.jp`・`goukakufarm.com` で一致）。
+    - 平成27年問6（616）肢5：令和2年11月25日最高裁大法廷判決に合わせた改題ありのため `isModified: true`・`textVersion: provider_archive_amended` に揃えた（○維持）。
+    - 平成27年問31（`goukakudojyo_archive:641`）肢1・2：原文一致のため `isModified: false`・`textVersion: provider_archive_past_question` に戻し、`contextSummary` から改題注記を削除した（`gyosyo.info`・`goukakufarm.com` で一致、`sak-office.jp` で改題は肢4のみと確認）。
+    - 平成25年問26（`goukakudojyo_archive:156`）肢2：出題当時の「異議申立て」から法改正後「審査請求」への改題ありのため `isModified: true`・`textVersion: provider_archive_amended` に更新した（`sak-office.jp` ほかで確認、×維持）。
+  - 未確認（原文全文を確認できたのが1サイトのみのため変更せず据え置き）：平成25年問26肢1・4・5、平成21年問25肢1・4・5、平成20年問9ア・エ。
+  - 反映後の検証：`ship.sh 400`（cards=400, evidence=1501, similarity=588, api=400, authoring 173件 OK）、`unittest` 378件 OK、`check_card_sync.py --strict` エラー0件・警告0件、`/health` `ok: true`、稼働中 bundle の `relatedQuestionEvidence` で6肢すべての反映を確認した。
+- 確認してほしいこと：`gyo-act-national-organ-001` への平成21年問25肢5の追加（4問→5問）と、旧10年改題問6肢の `isModified` 修正。
+- 利用者に聞きたいこと：なし（B1 の選択は 12/11 からの質問のまま）。
+- 次の回はここから：
+  1. 平成21年問25肢2（独立行政法人の職員＝行政執行法人の職員は国家公務員、独立行政法人通則法51条）と肢3（国家賠償法1条の「公務員」は国家公務員法上の公務員に限らない）は合う既存カードが無かった。肢3の論点（国家賠償法上の公務員の範囲）が20年で2回以上出ているかを全科目で探し、2回以上ならカード候補にする。
+  2. そのあとは、41回目の3・4（行政不服審査法15条ほか → 内閣府・各省に置く職）。
+  3. 作業2で未確認だった8肢（平成25年問26肢1・4・5、平成21年問25肢1・4・5、平成20年問9ア・エ）の2サイト目照合。
+  - 辞書を変えたら版を `20261213-01` に上げる。

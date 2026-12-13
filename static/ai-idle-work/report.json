@@ -5,11 +5,11 @@
     "docs/ai-idle-work/TASKS.md",
     "docs/ai-idle-work/digest.json"
   ],
-  "latestDate": "2026-12-12",
+  "latestDate": "2026-12-13",
   "summary": {
-    "sessionCount": 56,
+    "sessionCount": 57,
     "changeCount": 486,
-    "highlightCount": 6,
+    "highlightCount": 7,
     "minorCount": 0,
     "questionCount": 1,
     "resolvedQuestionCount": 6,
@@ -194,6 +194,18 @@
     }
   ],
   "highlights": [
+    {
+      "id": "k:a504bf7be2",
+      "date": "2026-12-13",
+      "title": "gyo-act-national-organ-001 への平成21年問25肢5の追加（4問→5問）と、旧10年改題問6肢の isModified 修正。",
+      "summary": "",
+      "links": [
+        {
+          "label": "カードを開く",
+          "href": "../?cardIds=gyo-act-national-organ-001#study"
+        }
+      ]
+    },
     {
       "id": "k:6b1d81f28b",
       "date": "2026-12-12",
@@ -440,6 +452,32 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:4cf48cd66b",
+      "date": "2026-12-13",
+      "actor": "Antigravity",
+      "title": "49回目：A7 国の行政機関のカードの数え漏れ（平成21年問25肢5）と、改題問の isModified の照合",
+      "startState": "作業ツリーは clean、作業中の印は無し（放置用予約は 2026-12-12 19:0x に一時停止中）。TASKS.md の A7 に作業中の印を付けて開始した（コミット 9285dbd）。",
+      "changes": [],
+      "confirms": [
+        {
+          "id": "k:a504bf7be2",
+          "title": "gyo-act-national-organ-001 への平成21年問25肢5の追加（4問→5問）と、旧10年改題問6肢の isModified 修正。",
+          "why": "",
+          "links": [
+            {
+              "label": "カードを開く",
+              "href": "../?cardIds=gyo-act-national-organ-001#study"
+            }
+          ]
+        }
+      ],
+      "addedCards": [],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. 平成21年問25肢2（独立行政法人の職員＝行政執行法人の職員は国家公務員、独立行政法人通則法51条）と肢3（国家賠償法1条の「公務員」は国家公務員法上の公務員に限らない）は合う既存カードが無かった。肢3の論点（国家賠償法上の公務員の範囲）が20年で2回以上出ているかを全科目で探し、2回以上ならカード候補にする。 2. そのあとは、41回目の3・4（行政不服審査法15条ほか → 内閣府・各省に置く職）。 3. 作業2で未確認だった8肢（平成25年問26肢1・4・5、平成21年問25肢1・4・5、平成20年問9ア・エ）の2サイト目照合。 - 辞書を変えたら版を 20261213-01 に上げる。"
+    },
     {
       "id": "s:260a6c69e5",
       "date": "2026-12-12",
@@ -6335,7 +6373,8 @@
         "一部済 2026-12-12（放置用）：「公務員の分限と懲戒の区別（国家公務員法78条・82条）」のカード gyo-act-civil-servant-status-discipline-001 を足した（397枚目。平成22年問25・平成27年問26の2問）。次の候補は LOG の45回目",
         "一部済 2026-12-12（放置用）：「刑事裁判の係属中の懲戒手続（国家公務員法85条）」のカード gyo-act-civil-servant-criminal-trial-001 を足した（398枚目。平成22年問25・平成25年問26の2問）。次の候補は LOG の46回目",
         "一部済 2026-12-12（放置用）：「懲戒処分への不服は人事院にだけ審査請求（国家公務員法90条）」のカード gyo-act-civil-servant-appeal-001 を足した（399枚目。平成21年問25・平成25年問26の2問）。次の候補は LOG の47回目",
-        "一部済 2026-12-12（放置用）：「国家公務員法は特別職に適用しない（2条5項）」のカード gyo-act-civil-servant-special-post-001 を足した（400枚目。平成21年問25・平成25年問26の2問）。次の候補は LOG の48回目"
+        "一部済 2026-12-12（放置用）：「国家公務員法は特別職に適用しない（2条5項）」のカード gyo-act-civil-servant-special-post-001 を足した（400枚目。平成21年問25・平成25年問26の2問）。次の候補は LOG の48回目",
+        "一部済 2026-12-13：国の行政機関のカード gyo-act-national-organ-001 に数え漏れの平成21年問25肢5を足した（4問→5問）。人事院の位置づけ（f）の残りは平成25年問26肢3の1問だけなのでカードにしない。次の候補は LOG の49回目"
       ],
       "active": null
     },
