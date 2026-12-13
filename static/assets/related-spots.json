@@ -848,6 +848,9 @@
   "goukakudojyo:1297:choice:ウ": "いつでも組合財産についてAの共有持分に応じた分割を請求することができる",
   "goukakudojyo:1663:choice:ウ": "請負人が仕事を完成しているか否かにかかわらず",
   "goukakudojyo:1482:choice:3": "賃貸人が敷金を提供するまで、賃借人は、家屋の明渡しを拒むことができる",
-  "goukakudojyo:1482:choice:2": "賃貸人が造作代金を提供するまで、賃借人は、家屋の明渡しを拒むことができる"
+  "goukakudojyo:1482:choice:2": "賃貸人が造作代金を提供するまで、賃借人は、家屋の明渡しを拒むことができる",
+  "goukakudojyo:1724:choice:1": "常に近親者固有の慰謝料請求権が認められる",
+  "goukakudojyo_archive:103:choice:2": "妻には固有の慰謝料請求権は認められていない",
+  "goukakudojyo_archive:103:choice:5": "両親には固有の慰謝料請求権は認められていない"
  }
 }
