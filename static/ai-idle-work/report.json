@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-13",
   "summary": {
-    "sessionCount": 58,
-    "changeCount": 492,
-    "highlightCount": 9,
+    "sessionCount": 59,
+    "changeCount": 502,
+    "highlightCount": 10,
     "minorCount": 0,
     "questionCount": 1,
     "resolvedQuestionCount": 6,
@@ -194,6 +194,18 @@
     }
   ],
   "highlights": [
+    {
+      "id": "k:451b6dc30b",
+      "date": "2026-12-13",
+      "title": "カード gyo-state-comp-private-delegation-001・gyo-act-cabinet-office-001 を足した（402〜403枚目・各3問）。",
+      "summary": "",
+      "links": [
+        {
+          "label": "2枚をまとめて開く",
+          "href": "../?cardIds=gyo-state-comp-private-delegation-001,gyo-act-cabinet-office-001#study"
+        }
+      ]
+    },
     {
       "id": "k:e7e7ca2f2f",
       "date": "2026-12-13",
@@ -479,6 +491,137 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:1ead6e350d",
+      "date": "2026-12-13",
+      "actor": "Antigravity",
+      "title": "51回目：A7 国賠法1条「公務員」の範囲・民間委託と内閣府のカード（402〜403枚目）",
+      "startState": "作業ツリーは clean、作業中の印は無し（HEAD = 6f89912）。TASKS.md の A7 に作業中の印を付けて開始した（コミット 3796230）。",
+      "changes": [
+        {
+          "id": "c:88efca7b24",
+          "title": "50回目の「次の回はここから」に従い、次の2論点について全科目過去20年分・令和8年度書き起こし・既存カードとの重なりを確認し、各3問（3年度）の独立論点として新規カード2枚を追加した。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:6d90eee831",
+          "title": "1枚目 gyo-state-comp-private-delegation-001（402枚目・行政法174枚目・暗記もの286枚目・繰り返し出題3問/3年度）",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:9fad7e1653",
+          "title": "対象は 平成21年問25肢3（×）・平成23年問20ウ（○）・平成26年問19イ（×）の3問（3年度）。",
+          "body": "令和8年度に対象問題は無かった。国家賠償法1条1項を e-Gov（2026-04-01）で、最判平19.1.25（民集61巻1号1頁）の結論と合格道場の正解の一致を確認した。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:e170fd406c",
+          "title": "A は平成23年問20ウの原文（○）。",
+          "body": "国賠1条の「公務員」は公務員法上の公務員に限られず公権力の行使を委ねられた者を含み、社会福祉法人の児童養護施設職員の養育監護行為でも都道府県が国賠1条責任を負い、職員個人（民法709条）だけでなく施設運営の使用者（社会福祉法人・民法715条）も損害賠償責任を負わない点を整理した。⑥では gyo-state-comp-public-official-liability-001 と結んだ。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:935f594a8f",
+          "title": "2枚目 gyo-act-cabinet-office-001（403枚目・行政法175枚目・暗記もの287枚目・繰り返し出題3問/3年度）",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:677afb99b7",
+          "title": "対象は 平成21年問26肢2（○）・肢3（×）・平成23年問9肢3（×）・平成27年問24ウ（○）の3問（3年度）。内閣府設置法2条・6条・7条・8条・49条を e-Gov（2026-04-01）で確認し、合格道場の正解と一致していることを確かめた（改題版なし）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:7b0f4263fa",
+          "title": "A は平成21年問26肢3の原文（×）。",
+          "body": "内閣府は内閣に置かれ、その長は内閣総理大臣（内閣官房長官ではない）で事務を統括・服務を統督し、内閣府にも外局として委員会・庁を置けることを整理した。⑥では gyo-act-national-organ-001 と結んだ。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:9fd6e4f1a1",
+          "title": "補助ファイル・正本を更新した",
+          "body": "ひとこと（static/assets/card-hitokoto.json）、×の印（static/assets/card-hints.json、flip）、Aの役割（static/assets/card-a-role.json に gyo-state-comp-private-delegation-001: \"rule\"）、⑤の×3肢の誤っている箇所（static/assets/related-spots.json）、行政法マップ（static/gyosei-map/content.md の内閣府および国賠1条民間児童養護施設 [重点]）、カード動画（scripts/card_video/episodes.json の gyo-07 15→16枚・gyo-01c 6→7枚）。scripts/check_card_sync.py の REVIEWED_NOT_APPLICABLE へ gyo-state-comp-private-delegation-001 の cards_by_slot 対象外理由（旧10年の問11〜26枠のみ）を追記した。",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "問番号ごとの出題傾向",
+              "href": "../question-slots/"
+            },
+            {
+              "label": "○×学習（⑤を確認）",
+              "href": "../#study"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:3f7d117818",
+          "title": "問番号ごとの索引・傾向ページ（scripts/question_slots/build_cards_by_slot.py --write・build.py --write）と、正本ドキュメント3件（README.md・ARCHITECTURE.md・HANDOFF.md）の枚数（403枚・行政法175枚・暗記もの287枚）を更新した。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "問番号ごとの出題傾向",
+              "href": "../question-slots/"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:5895e7d00b",
+          "title": "非公開の控え（*.pre-state-comp-cabinet-20261213）と比べ、⑤出典はレコード1件・肢6件の追加のみ、監査正本は新カード2件と integrationLog 1行のみであることを確かめた。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [
+        {
+          "id": "k:451b6dc30b",
+          "title": "カード gyo-state-comp-private-delegation-001・gyo-act-cabinet-office-001 を足した（402〜403枚目・各3問）。",
+          "why": "",
+          "links": [
+            {
+              "label": "2枚をまとめて開く",
+              "href": "../?cardIds=gyo-state-comp-private-delegation-001,gyo-act-cabinet-office-001#study"
+            }
+          ]
+        }
+      ],
+      "addedCards": [],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. A7 行政法総論の残り候補：各省に置く職（2問：平成21年問26肢4・平成25年問25肢3）、告示・訓令・通達（3問：平成20年問9ウ・平成23年問9肢4・令和元年問9肢2 — 既存カード gyo-legislation-circular-nature-001 との重なりを確認）、gk-gen-foreigner-001 の deepDive 確認。 2. A4 T4（ページをまたいだ矛盾の点検）：カード・D案・マップ等の数値と記述を e-Gov（2026-04-01）で突き合わせて docs/CLOUD_AUDIT_NUMBERS.md を作成・修正する。 3. A5 未確認の旧10年8肢（平成25年問26肢1・4・5、平成21年問25肢1・4・5、平成20年問9ア・エ）の2サイト目照合。 - 辞書を変えたら版を 20261213-01 に上げる。"
+    },
     {
       "id": "s:4a9a7f8e0a",
       "date": "2026-12-13",
@@ -6497,7 +6640,8 @@
         "一部済 2026-12-12（放置用）：「懲戒処分への不服は人事院にだけ審査請求（国家公務員法90条）」のカード gyo-act-civil-servant-appeal-001 を足した（399枚目。平成21年問25・平成25年問26の2問）。次の候補は LOG の47回目",
         "一部済 2026-12-12（放置用）：「国家公務員法は特別職に適用しない（2条5項）」のカード gyo-act-civil-servant-special-post-001 を足した（400枚目。平成21年問25・平成25年問26の2問）。次の候補は LOG の48回目",
         "一部済 2026-12-13：国の行政機関のカード gyo-act-national-organ-001 に数え漏れの平成21年問25肢5を足した（4問→5問）。人事院の位置づけ（f）の残りは平成25年問26肢3の1問だけなのでカードにしない。次の候補は LOG の49回目",
-        "一部済 2026-12-13：「審査請求人の地位の承継（行政不服審査法15条）」のカード gyo-aia-succession-001 を足した（401枚目。平成19年問14・平成30年問15・令和2年問14・令和6年問14の4問）。次の候補は LOG の50回目"
+        "一部済 2026-12-13：「審査請求人の地位の承継（行政不服審査法15条）」のカード gyo-aia-succession-001 を足した（401枚目。平成19年問14・平成30年問15・令和2年問14・令和6年問14の4問）。次の候補は LOG の50回目",
+        "一部済 2026-12-13：「国家賠償法1条1項の『公務員』の範囲と民間委託（児童養護施設・最判平19.1.25）」のカード gyo-state-comp-private-delegation-001 と、「内閣府の組織と長・外局（内閣府設置法）」のカード gyo-act-cabinet-office-001 を足した（402〜403枚目。各3問・3年度）。次の候補は LOG の51回目"
       ],
       "active": null
     },
