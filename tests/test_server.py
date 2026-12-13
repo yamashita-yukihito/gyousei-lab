@@ -512,6 +512,32 @@ class ProductionApiTest(unittest.TestCase):
         with self.assertRaises(sqlite3.ProgrammingError):
             failing_connection.execute("SELECT 1")
 
+    def test_db_session_commits_on_success_and_rolls_back_with_write_lock(self) -> None:
+        # 書き込みの口と同じ形（WRITE_LOCK → db_session → BEGIN IMMEDIATE）で、
+        # 成功したら確定し、例外なら取り消して、どちらでもロックを返すことを見る。
+        def probe_tables() -> set[str]:
+            with server.db_session() as connection:
+                rows = connection.execute(
+                    "SELECT name FROM sqlite_master WHERE name LIKE 'db_session_probe_%'"
+                ).fetchall()
+            return {row["name"] for row in rows}
+
+        with server.WRITE_LOCK, server.db_session() as connection:
+            connection.execute("BEGIN IMMEDIATE")
+            connection.execute("CREATE TABLE db_session_probe_ok (x INTEGER)")
+            connection.execute("INSERT INTO db_session_probe_ok VALUES (1)")
+        self.assertFalse(server.WRITE_LOCK.locked())
+        self.assertEqual(probe_tables(), {"db_session_probe_ok"})
+
+        with self.assertRaises(RuntimeError):
+            with server.WRITE_LOCK, server.db_session() as connection:
+                connection.execute("BEGIN IMMEDIATE")
+                connection.execute("CREATE TABLE db_session_probe_ng (x INTEGER)")
+                connection.execute("INSERT INTO db_session_probe_ng VALUES (1)")
+                raise RuntimeError("forced rollback check")
+        self.assertFalse(server.WRITE_LOCK.locked())
+        self.assertEqual(probe_tables(), {"db_session_probe_ok"})
+
     def test_attempt_idempotency_conflict_and_catalog_validation(self) -> None:
         original = self.attempt_payload()
         server.add_attempt(original)

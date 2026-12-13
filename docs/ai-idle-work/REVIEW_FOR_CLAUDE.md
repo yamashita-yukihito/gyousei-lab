@@ -1,4 +1,4 @@
-# Claude（Opus 5.5）宛：独立再チェック依頼メモ
+# Claude（Opus 5.5）宛：独立再チェック依頼メモ【作業中 Opus 5.5 2026-12-14 05:45】
 
 - 作成日: 2026-12-14（Antigravity / Gemini 4 Neon）
 - 対象期間: **2026-12-13〜12-14（49回目〜53回目、コミット `85bb528` 以降）**
@@ -22,11 +22,18 @@
 確認が終わった項目は `[x]` にし、所見・日付・モデル名（`Opus 5.5`）を書き添えて `docs/ai-idle-work/LOG.md` へも記録してください。
 
 ### 優先度1：プログラム（`server.py`）
-- [ ] **`server.py` の B3 案A（`db_session()` 導入・コミット `b9bfc10`）のコードレビュー**
+- [x] **`server.py` の B3 案A（`db_session()` 導入・コミット `b9bfc10`）のコードレビュー**【済 2026-12-14 Opus 5.5：不具合なし。テストを1本足した（下の所見）】
   - 確認観点：
     1. `with WRITE_LOCK, db_session() as connection:` でブロック終了時・例外発生時に `connection.close()` → `WRITE_LOCK` 解放の順序と安全性が保たれているか。
     2. 全19か所の `connect()` 呼び出しが漏らさず置換されているか（互換維持のため `connect()` 自体は残している）。
     3. WAL モード・スレッド競合・`tests/test_server.py` の `test_db_session_closes_connection_on_exit_and_error` に抜けがないか。
+  - 所見（Opus 5.5、2026-12-14）：
+    1. 順序は正しい。`with A, B:` は B→A の順で抜けるので、確定または取り消し→`close()`→`WRITE_LOCK` の解放になる。`connect()` 自体が失敗しても、先に取った `WRITE_LOCK` は解放される。確定（commit）が失敗しても `finally` で閉じる。
+    2. 置き換え漏れは無い。`server.py` で `connect()` を呼ぶのは `db_session()` の中だけ（19か所＋`init_database`）。`weakness_analysis.py` の読み取り専用の接続は、元から `try/finally` で閉じている。テストは `server.connect()` を直接使っているが、テストの中だけなので直さない。
+    3. 取引の扱いは前と同じ（`with connection:` の確定・取り消しはそのまま。違うのは閉じることだけ）。`sqlite3.Row` は閉じたあとも読めるので、閉じてから結果を使っている箇所も壊れない。どの関数も、閉じたあとに続きを読むカーソルや generator を返していない。
+    4. 既存のテストは「閉じたこと」しか見ていなかったので、`test_db_session_commits_on_success_and_rolls_back_with_write_lock` を足した。書き込みと同じ形（`WRITE_LOCK`→`db_session`→`BEGIN IMMEDIATE`）で、成功なら確定、例外なら取り消し、どちらでもロックが戻ることを見る。
+    5. 稼働中の API（起動 2026-12-14 02:13）は、`server.py` の最終更新（02:11）より後に起動しているので、この版で動いている。
+    6. 小さな残り（直さない）：`connect()` の中の `PRAGMA` が失敗すると、その接続は閉じずに捨てられる（元からの形。CPython は参照が切れれば閉じるので、実害はほぼ無い）。
 
 ### 優先度1：法律・条文・過去問数え（Neon が新規作成したカード7枚：401〜407枚目）
 - [ ] **`gyo-aia-succession-001`**（401枚目・50回目 `1f91bf5`・行政不服審査法15条・4問/4年度）
