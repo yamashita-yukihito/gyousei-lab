@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-14",
   "summary": {
-    "sessionCount": 69,
-    "changeCount": 589,
-    "highlightCount": 18,
+    "sessionCount": 70,
+    "changeCount": 597,
+    "highlightCount": 19,
     "minorCount": 0,
     "questionCount": 1,
     "resolvedQuestionCount": 6,
@@ -195,6 +195,18 @@
   ],
   "highlights": [
     {
+      "id": "k:73095d1324",
+      "date": "2026-12-14",
+      "title": "カード min-contract-lease-deposit-surrender-order-001 を足した（敷金は明け渡した後に返る。同時履行も留置権も無い）。",
+      "summary": "",
+      "links": [
+        {
+          "label": "カードを開く",
+          "href": "../?cardIds=min-contract-lease-deposit-surrender-order-001#study"
+        }
+      ]
+    },
+    {
       "id": "k:836128e0ca",
       "date": "2026-12-14",
       "title": "カード min-contract-mandate-termination-001 を足した（委任は委任者からも受任者からもいつでも解除できる・651条）。",
@@ -266,15 +278,16 @@
     {
       "id": "cards:2026-12-14",
       "date": "2026-12-14",
-      "title": "AIが足したカード 1枚",
+      "title": "AIが足したカード 2枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "min-contract-lease-deposit-surrender-order-001",
         "min-contract-mandate-termination-001"
       ],
       "links": [
         {
-          "label": "1枚をまとめて開く",
-          "href": "../?cardIds=min-contract-mandate-termination-001#study"
+          "label": "2枚をまとめて開く",
+          "href": "../?cardIds=min-contract-lease-deposit-surrender-order-001,min-contract-mandate-termination-001#study"
         }
       ]
     },
@@ -575,6 +588,117 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:65f125fc10",
+      "date": "2026-12-14",
+      "actor": "Claude Opus 5.5",
+      "title": "62回目：A7 敷金の返還と家屋の明渡しの順序のカード（409枚目）",
+      "startState": "放置用の予約で開始（作業ツリーは clean、HEAD = 8fdf43c）。61回目の「次の回はここから」の A7。",
+      "changes": [
+        {
+          "id": "c:bd94217615",
+          "title": "カード min-contract-lease-deposit-surrender-order-001（敷金の返還と家屋の明渡しの順序）を足した",
+          "body": "（409枚目・重要論点・2問2年度）",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:3982785b66",
+          "title": "A は令和2年問32肢3（×）の原文",
+          "body": "「家屋の賃貸借が終了し、賃借人が敷金返還請求権を有する場合においては、賃貸人が敷金を提供するまで、賃借人は、家屋の明渡しを拒むことができる。」",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:5bb52fc686",
+          "title": "⑤：令和2年問32肢3（同じルール）、平成27年問30肢5（○。",
+          "body": "同時履行も留置権も主張できない。逆の言い方）、令和2年問32肢2（×。造作買取請求権でも明渡しは拒めない。並ぶルール）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:e6296f7e7b",
+          "title": "根拠",
+          "body": "民法622条の2第1項1号（e-Gov）と最判昭49.9.2（民集28巻6号1152頁）。判決は裁判所の全文PDFを読み、①同時履行の関係に立たない、②解除で終わった場合も同じ、③明渡しが先なので留置権を取得する余地もない、を確かめた。③根拠資料に判例のページのリンクを付けた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:ed026b2f12",
+          "title": "⑥は留置権のカード（min-security-retention-lien-001。",
+          "body": "解除後に出した有益費）と結び、「賃借人が家を留置できないとき」を並べた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:30ce312c26",
+          "title": "数えなかったもの",
+          "body": "令和2年問33肢5（明け渡した後に新所有者へ敷金の返還を求められる＝○。順序を考えなくても○になる）、平成24年問33肢2・肢5と令和4年問32肢5（賃借権の譲渡・賃貸人の地位の移転と敷金）、令和8年度の問30肢5（敷金の充当と物上代位。別の論点）。記述式に敷金は出ていない。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:ca8dca24ed",
+          "title": "同じ作業で",
+          "body": "ひとこと、×の作り方（break）、Aの役割（物差し）、⑤の×の肢の印（2肢）、民法マップ（「賃貸借」の下に捨て候補で）、カード動画の回（min-04b）、読みのたすけ（「造作買取請求権」）、問番号スロット（問32）、件数の行。",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "○×学習（⑤を確認）",
+              "href": "../#study"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:2c37315012",
+          "title": "演習D案の minpo-d-ls-004（同じ2問・×）と結論がそろっていることを確かめた。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "民法演習D",
+              "href": "../minpo-d/"
+            }
+          ],
+          "proposals": []
+        }
+      ],
+      "confirms": [
+        {
+          "id": "k:73095d1324",
+          "title": "カード min-contract-lease-deposit-surrender-order-001 を足した（敷金は明け渡した後に返る。同時履行も留置権も無い）。",
+          "why": "",
+          "links": [
+            {
+              "label": "カードを開く",
+              "href": "../?cardIds=min-contract-lease-deposit-surrender-order-001#study"
+            }
+          ]
+        }
+      ],
+      "addedCards": [
+        "min-contract-lease-deposit-surrender-order-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. TASKS.md の A7。今回引いて、まだカードにしていない候補：寄託（平成21年問32・平成23年問29・平成24年問32・平成28年問33・令和元年問29・令和4年問28・令和7年問29に「寄託」の語。どの肢が寄託そのものを問うかは未確認）、同時履行の抗弁権のうち「履行の提供が継続しない限り抗弁権を失わない」（令和2年問32肢5）と「詐欺取消し後の原状回復の同時履行」（同肢1）は、どちらも今のところ1問だけ。 - 次に辞書を変えたら版を 20261214-05 に上げる。"
+    },
     {
       "id": "s:6f0d56e25b",
       "date": "2026-12-14",
@@ -7798,7 +7922,8 @@
         "一部済 2026-12-14：「各省・内閣府に置く職（国家行政組織法16〜18条・内閣府設置法13〜15条）」のカード gyo-act-ministry-posts-001（2問）と、「告示と訓令・通達（国家行政組織法14条）」のカード gyo-legislation-notice-and-directive-001（3問）を足した（404〜405枚目）。次の候補は LOG の55回目",
         "一部済 2026-12-14：「国の安全配慮義務（最判昭50.2.25・未決勾留最判平28.4.21）」のカード gyo-act-safety-care-duty-001 と、「組合財産の共有と清算前の分割禁止（民法668条・676条3項）」のカード min-contract-partnership-partition-001 を足した（406〜407枚目。各3問・3年度）。次の候補は LOG の57回目",
         "一部済 2026-12-14（放置用）：「委任の解除（民法651条）」のカード min-contract-mandate-termination-001 を足した（408枚目。令和5年問33・平成23年問32の2問）。次の候補は LOG の60回目",
-        "一部済 2026-12-14（放置用）：⑤の関係の種類 condition_check（画面の対応表に無く、英語のまま出ていた）を8枚10肢で condition（条件）に替え、再発を止めるテスト tests/test_related_relation_labels.py を足した。次の候補は LOG の61回目"
+        "一部済 2026-12-14（放置用）：⑤の関係の種類 condition_check（画面の対応表に無く、英語のまま出ていた）を8枚10肢で condition（条件）に替え、再発を止めるテスト tests/test_related_relation_labels.py を足した。次の候補は LOG の61回目",
+        "一部済 2026-12-14（放置用）：「敷金の返還と家屋の明渡しの順序（622条の2第1項1号・最判昭49.9.2）」のカード min-contract-lease-deposit-surrender-order-001 を足した（409枚目。令和2年問32・平成27年問30の2問）。次の候補は LOG の62回目"
       ],
       "active": null
     },
