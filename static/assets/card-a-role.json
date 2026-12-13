@@ -117,6 +117,7 @@
   "gyo-act-non-alterability-001": "rule",
   "gyo-act-public-property-prescription-001": "rule",
   "gyo-litigation-road-designation-001": "application",
-  "gyo-state-comp-private-delegation-001": "rule"
+  "gyo-state-comp-private-delegation-001": "rule",
+  "gyo-act-safety-care-duty-001": "rule"
  }
 }

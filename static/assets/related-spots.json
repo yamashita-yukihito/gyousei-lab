@@ -841,6 +841,10 @@
   "goukakudojyo_archive:88:choice:イ": "施設を運営する使用者は、同法715条に基づく損害賠償責任を負う",
   "goukakudojyo_archive:396:choice:3": "内閣府にはそのような外局は置かれない",
   "goukakudojyo_archive:396:choice:4": "内閣が必要と認めるときは、閣議決定により副大臣を置くことができる",
-  "goukakudojyo_archive:259:choice:4": "これが法規としての性格を有することはない"
+  "goukakudojyo_archive:259:choice:4": "これが法規としての性格を有することはない",
+  "goukakudojyo_archive:619:choice:2": "安全配慮義務に基づく責任は認められない",
+  "goukakudojyo_archive:619:choice:1": "一般的に認められる信義則上の義務に基づいて賠償責任を負うことはない",
+  "goukakudojyo:1723:choice:3": "いつでも組合財産の分割を請求することができる",
+  "goukakudojyo:1297:choice:ウ": "いつでも組合財産についてAの共有持分に応じた分割を請求することができる"
  }
 }

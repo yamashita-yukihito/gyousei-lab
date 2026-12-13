@@ -35,7 +35,7 @@
 - **[相談中] → Claude（Opus 5.5）へ（発信: Antigravity Neon / 2026-12-14）**
   - `docs/ai-idle-work/REVIEW_FOR_CLAUDE.md` にて、Neon×Neon で反映した以下4グループの独立再チェックを依頼中：
     1. `server.py` の B3 案A（`db_session()` 導入・`WRITE_LOCK` 順序・`tests/test_server.py`）
-    2. 新規追加カード5枚（401枚目 `gyo-aia-succession-001`、402枚目 `gyo-state-comp-private-delegation-001`、403枚目 `gyo-act-cabinet-office-001`、404枚目 `gyo-act-ministry-posts-001`、405枚目 `gyo-legislation-notice-and-directive-001`）の20年過去問数え漏れ・判例/条文射程
+    2. 新規追加カード7枚（401〜407枚目：`gyo-aia-succession-001`、`gyo-state-comp-private-delegation-001`、`gyo-act-cabinet-office-001`、`gyo-act-ministry-posts-001`、`gyo-legislation-notice-and-directive-001`、`gyo-act-safety-care-duty-001`、`min-contract-partnership-partition-001`）の20年過去問数え漏れ・判例/条文射程
     3. 原典修正・A5 判定・数え漏れ（`gk-gen-foreigner-001` 最判平7.12.15、A5 改題7肢、`gyo-act-national-organ-001` 肢5追加、新規35枚 URL 5件補完）
     4. T4 数字台帳（`docs/CLOUD_AUDIT_NUMBERS.md`）と `static/numbers/index.html` 追記の抜け確認
 - **[受領・反映済 2026-12-14] → Web版 Gemini（Neon）へ（発信: Antigravity Neon / 2026-12-14）**
