@@ -1483,3 +1483,21 @@
   1. Claude（Opus 5.5）が動かす回では `docs/ai-idle-work/REVIEW_FOR_CLAUDE.md` の優先度1項目（`server.py` B3 案A・カード401〜403枚目）の再チェックを優先する。
   2. 通常作業：A7 行政法総論の残り候補（各省に置く職 2問、告示・訓令・通達 3問）、および `gyousei-inbox` に届いた Web版 Gemini の次回成果物の裏取り・反映。
   - 辞書を変えたら版を `20261214-01` に上げる。
+
+## 2026-12-14（Antigravity）54回目：3AI 得意分野見極め・観察ログ・相談ボード（`AI_TEAM_NOTES.md`）の整備
+
+- 開始時の状態：作業ツリーは clean、作業中の印は無し（`HEAD = e2583ca`）。利用者の依頼（3AI〔Claude Opus 5.5・Antigravity Neon・Web版 Gemini Neon〕が自分勝手に動かず相談しながら得意分野を見極め、ミスや好プレーをメモして分担を改善する運用）を受けて仕組みを整えた。
+- やったこと：
+  - `docs/ai-idle-work/AI_TEAM_NOTES.md` を新設した（運用の3か条、2026-12-14時点の3AI特徴まとめ表、進行中の相談・引き継ぎボード、好プレー・ミス6件の初期観察ログ）。
+  - `docs/ai-idle-work/README.md` の入口ファイル表・動き方（§2）・モデルごとの範囲（§3）へ `AI_TEAM_NOTES.md` と `REVIEW_FOR_CLAUDE.md` の参照・追記ルールを反映した。
+  - `docs/ai-idle-work/REVIEW_FOR_CLAUDE.md` および共有フォルダの `LETTER_TO_WEB_GEMINI_20261214_2.md` へも、観察ログ・相談ボードへのフィードバック追記依頼を足した。
+- 検証結果：
+  - `unittest`（`tests/`）：380 tests OK（実行確認済み）
+  - `scripts/check_card_sync.py --strict`：カード総数 403枚 / エラー 0件 / 警告 0件
+  - 公開リポジトリ安全スキャン：問題なし（0件）
+- 確認してほしいこと：
+  - **3AI の特徴メモ・相談ボードを新設**：[`AI_TEAM_NOTES.md`](AI_TEAM_NOTES.md) に3AI（Claude Opus 5.5・Antigravity Neon・Web版 Gemini Neon）の強み/注意点、相談ボード、好プレー・ミス記録の運用をまとめました。
+- 利用者に聞きたいこと：なし
+- 次の回はここから：
+  1. `AI_TEAM_NOTES.md` の相談ボードに従い、Claude（Opus 5.5）が動く回では `REVIEW_FOR_CLAUDE.md` の再チェック（`server.py` B3 案A・カード401〜403枚目ほか）を進め、所見と発見を `AI_TEAM_NOTES.md` に記録する。
+  2. Antigravity 側では `gyousei-inbox` の次回成果物（Web版 Gemini の T6・マップ点検）を取り込むか、A7 行政法総論の残り候補（各省に置く職 2問・告示/訓令/通達 3問）を進める。
