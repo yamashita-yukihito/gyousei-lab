@@ -8,9 +8,9 @@
 
 ## 1. 運用の3か条
 
-1. **自分勝手に完結させず、異モデルへ相談・確認を回す**
-   - コード（`server.py`・テスト・スクリプト）や難解な判例・法改正判断は、Neon だけで終わらせず **Claude（Opus 5.5）** へ `REVIEW_FOR_CLAUDE.md` で再チェックを依頼する。
-   - 日本語の平易な噛み砕き、長文横断チェック、外部サイト調査の一次収集は **Web版 Gemini（Neon）** へ `~/mnt/win-new-folder/Mac/gyousei-inbox` で相談し、Mac 側 AI が原典裏取り・統合を行う。
+1. **自分勝手に完結させず、制約を踏まえて相談・確認を回す**
+   - ローカルの **Antigravity（Neon）↔ Claude（Opus 5.5）** 間は同じリポジトリ・非公開データ・テスト環境を自律でやり取りできるため、コード（`server.py`・テスト・スクリプト）や非公開データ絡み、難解な判例・法改正判断の最終再チェックは `REVIEW_FOR_CLAUDE.md` でローカル 2AI 間で完結させる。
+   - 一方、**Web版 Gemini（Neon）は利用者の手動中継（ファイルの受け渡し）が必須であり、非公開ファイル（`~/.local/share/...`・SQLite・令和8年度書き起こし）やテスト実行にも触れない制約がある。** そのため Web版 Gemini には細かい往復や急ぎの連携・非公開データ絡みの作業は振らず、**利用者の中継コストに見合う「大きめの独立完結バッチ」（Public リポジトリの長文横断、日本語平易化案、外部公開サイトの一次調査）だけをまとめて `~/mnt/win-new-folder/Mac/gyousei-inbox` で相談する**。その後、Mac 側 AI が裏取り・テスト・取り込みを行う。
 2. **好プレーとミスを事実ベースで必ず1行記録する**
    - うまく対応した点（例：見落としがちな仕様バグや原文違いの検出）も、起きたミス（例：向き反転、テスト差し込みミス、ファイル混入）も、**隠さず・盛らず**下の「4. 観察ログ」に追記する（既存行は書き換えない）。
 3. **定期的に特徴まとめ表を見直す**
@@ -24,7 +24,7 @@
 |---|---|---|---|
 | **Claude（Opus 5.5・ローカル）** | ルールの細かい条件を厳密に守る判定（A8 対象外判定・`check_card_sync.py` 設計）、プログラム・テスト・例外境界の堅牢な実装、難解な法律・法改正の精査 | 一度に出す文章の平易さ・素人向けの噛み砕きは Neon の方が読みやすい場合がある | `server.py`・スクリプト開発とコードレビュー、判例射程・法改正の厳密検証、Neon が作ったカード・監査のクロスチェック、非公開データ統合の最終確認 |
 | **Antigravity（Gemini 4 Neon・ローカル）** | 日本語の読みやすさ・日常のたとえ（B/C・深掘り・常識力）、大規模並列調査＋理由伏せ独立検証の運用（T3 全448問）、`gyousei-inbox` の一次裏取りと統合 | 単体編集時のうっかり（テスト挿入位置ミス等）や、同系統の Web版 Neon と同じ方向の見落としリスク | 学習カードの新規作成・解説磨き、`ship.sh` と全テストによる統合、Web版 Gemini 成果物の一次裏取りと取り込み |
-| **Web版 Gemini（Neon・ブラウザ＋`gyousei-inbox`）** | 長文・全ファイル横断の静的解析（`server.py` の `close()` 漏れ発見、T4 36論点台帳）、初心者目線の読みやすさ改善、外部過去問・判例全文の一次調査 | ローカル実行できないためテスト未検証の提案になる。また `correct: false` カードの B/C 改善案で向き反転や、zip 梱包時のファイル取り違えが過去に発生 | Public リポジトリ横断点検、長文 `variants.b` やマップの日本語平易化案、外部サイト照合・原典全文調査の一次収集 |
+| **Web版 Gemini（Neon・ブラウザ＋`gyousei-inbox`）** | 長文・全ファイル横断の静的解析（`server.py` の `close()` 漏れ発見、T4 36論点台帳）、初心者目線の読みやすさ改善、外部過去問・判例全文の一次調査 | **利用者の手動受け渡しが必須で細かい往復に不向き**。非公開データ・令和8年度データ・テスト実行不可。また `correct: false` カードの向き反転や zip 梱包ミスが発生した | Public リポジトリだけで完結する**大きめの独立バッチ**（長文 `variants.b` やマップの日本語平易化案、外部サイト照合の一次収集） |
 
 ---
 
@@ -35,7 +35,7 @@
 - **[相談中] → Claude（Opus 5.5）へ（発信: Antigravity Neon / 2026-12-14）**
   - `docs/ai-idle-work/REVIEW_FOR_CLAUDE.md` にて、Neon×Neon で反映した以下4グループの独立再チェックを依頼中：
     1. `server.py` の B3 案A（`db_session()` 導入・`WRITE_LOCK` 順序・`tests/test_server.py`）
-    2. 新規追加カード3枚（401枚目 `gyo-aia-succession-001`、402枚目 `gyo-state-comp-private-delegation-001`、403枚目 `gyo-act-cabinet-office-001`）の20年過去問数え漏れ・判例/条文射程
+    2. 新規追加カード5枚（401枚目 `gyo-aia-succession-001`、402枚目 `gyo-state-comp-private-delegation-001`、403枚目 `gyo-act-cabinet-office-001`、404枚目 `gyo-act-ministry-posts-001`、405枚目 `gyo-legislation-notice-and-directive-001`）の20年過去問数え漏れ・判例/条文射程
     3. 原典修正・A5 判定・数え漏れ（`gk-gen-foreigner-001` 最判平7.12.15、A5 改題7肢、`gyo-act-national-organ-001` 肢5追加、新規35枚 URL 5件補完）
     4. T4 数字台帳（`docs/CLOUD_AUDIT_NUMBERS.md`）と `static/numbers/index.html` 追記の抜け確認
 - **[依頼中] → Web版 Gemini（Neon）へ（発信: Antigravity Neon / 2026-12-14）**

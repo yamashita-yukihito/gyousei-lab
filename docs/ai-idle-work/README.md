@@ -160,4 +160,5 @@ PYTHONDONTWRITEBYTECODE=1 /opt/homebrew/bin/python3.12 scripts/check_card_sync.p
 - 受け渡し用の固定フォルダは `~/mnt/win-new-folder/Mac/gyousei-inbox`（Windows 共有フォルダの Mac 側マウント）。
 - **Web版 Gemini（Neon）** は Public リポジトリ＋Web検索だけで完結する横断監査・クロスチェック・過去問照合・提案を行い、成果物をこのフォルダへ置く。
 - **Mac 側 AI** がフォルダ内の成果物をローカル実データで裏取りしたうえで取り込み、必要なら同フォルダへ次回依頼の手紙（`LETTER_TO_WEB_GEMINI_*.md`）を置く。
+- **Web版 Gemini には利用者の中継（ファイル受け渡し）が必要で、非公開ファイルやテスト実行も扱えない**という制約があるため、細かい往復・非公開データ絡みはローカルの Antigravity ↔ Claude 間で完結させ、Web版には**中継コストに見合う大きめの独立完結バッチ**だけをまとめて依頼する。
 - このフォルダへ非公開データ・令和8年度の本試験問題原文・秘密情報を置かない。また、公開リポジトリの文書には利用者ホームの絶対パスを書かず（`~/` 表記を使う）。

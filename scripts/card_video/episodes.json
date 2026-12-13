@@ -212,8 +212,10 @@
       "description": "自律作業で足した行政総論のカード（第1回・第2回が16枚で埋まったため）。",
       "cardIds": [
         "gyo-legislation-order-issuers-001",
+        "gyo-legislation-notice-and-directive-001",
         "gyo-act-national-organ-001",
         "gyo-act-cabinet-office-001",
+        "gyo-act-ministry-posts-001",
         "gyo-act-civil-servant-status-discipline-001",
         "gyo-act-civil-servant-criminal-trial-001",
         "gyo-act-civil-servant-appeal-001",
