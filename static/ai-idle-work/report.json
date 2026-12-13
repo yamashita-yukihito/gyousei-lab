@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-13",
   "summary": {
-    "sessionCount": 57,
-    "changeCount": 486,
-    "highlightCount": 7,
+    "sessionCount": 58,
+    "changeCount": 492,
+    "highlightCount": 9,
     "minorCount": 0,
     "questionCount": 1,
     "resolvedQuestionCount": 6,
@@ -195,6 +195,18 @@
   ],
   "highlights": [
     {
+      "id": "k:e7e7ca2f2f",
+      "date": "2026-12-13",
+      "title": "カード gyo-aia-succession-001 を足した（401枚目・4問）。",
+      "summary": "",
+      "links": [
+        {
+          "label": "カードを開く",
+          "href": "../?cardIds=gyo-aia-succession-001#study"
+        }
+      ]
+    },
+    {
       "id": "k:a504bf7be2",
       "date": "2026-12-13",
       "title": "gyo-act-national-organ-001 への平成21年問25肢5の追加（4問→5問）と、旧10年改題問6肢の isModified 修正。",
@@ -203,6 +215,21 @@
         {
           "label": "カードを開く",
           "href": "../?cardIds=gyo-act-national-organ-001#study"
+        }
+      ]
+    },
+    {
+      "id": "cards:2026-12-13",
+      "date": "2026-12-13",
+      "title": "AIが足したカード 1枚",
+      "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
+      "cardIds": [
+        "gyo-aia-succession-001"
+      ],
+      "links": [
+        {
+          "label": "1枚をまとめて開く",
+          "href": "../?cardIds=gyo-aia-succession-001#study"
         }
       ]
     },
@@ -452,6 +479,101 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:4a9a7f8e0a",
+      "date": "2026-12-13",
+      "actor": "Antigravity",
+      "title": "50回目：A7 「審査請求人の地位の承継（行政不服審査法15条）」のカード",
+      "startState": "作業ツリーは clean、作業中の印は無し（HEAD = b5d9b7b）。TASKS.md の A7 に作業中の印を付けて開始した（コミット bc37613）。",
+      "changes": [
+        {
+          "id": "c:9fd6704855",
+          "title": "49回目の調査候補のうち A7 の本命候補だった行政不服審査法15条（審査請求人の地位の承継）について、全科目の過去20年分および令和8年度書き起こしを探し、既存カードとの重なりが無いことを確かめた。対象は 平成19年問14肢5（×）・平成30年問15エ（○）・令和2年問14ア（○）・令和6年問14肢4（×）の4問（4年度）。令和8年度に対象問題は無かった。",
+          "body": "",
+          "taskTags": [
+            "A7"
+          ],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:a2025c9d56",
+          "title": "条文は e-Gov（2026-04-01）で行政不服審査法15条1項〜6項を確認し、4問とも合格道場の正解と一致していることを確かめた（改題版なし）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:fae6352d78",
+          "title": "カード gyo-aia-succession-001 を足した（401枚目・行政法173枚目・暗記もの285枚目・繰り返し出題4問/4年度）",
+          "body": "A は令和6年問14肢4の原文（×）。死亡・合併・分割は権利を承継した相続人・法人等が当然に地位を承継して審査庁へ書面で届出（15条1〜3項）、権利の譲受人は審査庁の許可を得て承継（同条6項）する違いを整理し、⑥では「権利自体が一身専属なら承継されず終了する（朝日訴訟）」として gyo-act-public-right-succession-001 と結んだ。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:1b6469997f",
+          "title": "補助ファイル・正本を更新した",
+          "body": "ひとこと（static/assets/card-hitokoto.json）、×の印（static/assets/card-hints.json、widen）、⑤の×2肢の誤っている箇所（static/assets/related-spots.json）、行政法マップ（static/gyosei-map/content.md の審査請求人の枝に [重点] として追加）、カード動画（scripts/card_video/episodes.json の gyo-04 に追加、13→14枚）。「承継」「一身専属」「審査庁」は static/assets/plain-words.json に登録済みのため辞書は変更なし。",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "○×学習（⑤を確認）",
+              "href": "../#study"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:cb1e913518",
+          "title": "問番号ごとの索引・傾向ページ（scripts/question_slots/build_cards_by_slot.py --write・build.py --write）と、正本ドキュメント3件（README.md・ARCHITECTURE.md・HANDOFF.md）の枚数（401枚・行政法173枚・暗記もの285枚）を更新した。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "問番号ごとの出題傾向",
+              "href": "../question-slots/"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:ab807239fb",
+          "title": "非公開の控え（*.pre-aia-succession-20261213）と比べ、⑤出典は肢4件の追加のみ、監査正本は新カード1件と integrationLog 1行のみであることを確かめた。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [
+        {
+          "id": "k:e7e7ca2f2f",
+          "title": "カード gyo-aia-succession-001 を足した（401枚目・4問）。",
+          "why": "",
+          "links": [
+            {
+              "label": "カードを開く",
+              "href": "../?cardIds=gyo-aia-succession-001#study"
+            }
+          ]
+        }
+      ],
+      "addedCards": [
+        "gyo-aia-succession-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. 国家賠償法1条1項の「公務員」の範囲・民間委託（平成21年問25肢3×・平成23年問20ウ○〔児童養護施設・最判平19.1.25〕・平成26年問19イ×〔同判例・社会福祉法人の715条責任も否定〕）が既存カード gyo-state-comp-designated-inspection-001 と重なるか・別カードにすべきかを確認し、別論点（3問）なら新カードを作る。 2. 41回目の3・4（内閣府 3問 → 各省に置く職 2問）、追加候補（告示・訓令・通達 3問）。 3. 49回目で未確認の旧10年8肢（平成25年問26肢1・4・5、平成21年問25肢1・4・5、平成20年問9ア・エ）の2サイト目照合。 - 辞書を変えたら版を 20261213-01 に上げる。"
+    },
     {
       "id": "s:4cf48cd66b",
       "date": "2026-12-13",
@@ -6374,7 +6496,8 @@
         "一部済 2026-12-12（放置用）：「刑事裁判の係属中の懲戒手続（国家公務員法85条）」のカード gyo-act-civil-servant-criminal-trial-001 を足した（398枚目。平成22年問25・平成25年問26の2問）。次の候補は LOG の46回目",
         "一部済 2026-12-12（放置用）：「懲戒処分への不服は人事院にだけ審査請求（国家公務員法90条）」のカード gyo-act-civil-servant-appeal-001 を足した（399枚目。平成21年問25・平成25年問26の2問）。次の候補は LOG の47回目",
         "一部済 2026-12-12（放置用）：「国家公務員法は特別職に適用しない（2条5項）」のカード gyo-act-civil-servant-special-post-001 を足した（400枚目。平成21年問25・平成25年問26の2問）。次の候補は LOG の48回目",
-        "一部済 2026-12-13：国の行政機関のカード gyo-act-national-organ-001 に数え漏れの平成21年問25肢5を足した（4問→5問）。人事院の位置づけ（f）の残りは平成25年問26肢3の1問だけなのでカードにしない。次の候補は LOG の49回目"
+        "一部済 2026-12-13：国の行政機関のカード gyo-act-national-organ-001 に数え漏れの平成21年問25肢5を足した（4問→5問）。人事院の位置づけ（f）の残りは平成25年問26肢3の1問だけなのでカードにしない。次の候補は LOG の49回目",
+        "一部済 2026-12-13：「審査請求人の地位の承継（行政不服審査法15条）」のカード gyo-aia-succession-001 を足した（401枚目。平成19年問14・平成30年問15・令和2年問14・令和6年問14の4問）。次の候補は LOG の50回目"
       ],
       "active": null
     },
