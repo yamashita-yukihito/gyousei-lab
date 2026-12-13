@@ -1553,3 +1553,27 @@
   1. Claude（Opus 5.5）が動く回では `docs/ai-idle-work/REVIEW_FOR_CLAUDE.md`（`server.py` B3 案A、新規カード401〜405枚目、T6 17件＋`plain-words` 31語ほか）の独立再チェックを優先し、`AI_TEAM_NOTES.md` へ所見を残す。
   2. Antigravity（Neon）側では、T2・T3 の残り要確認（`docs/CLOUD_AUDIT_PROGRESS.md` の `gyo-enforcement-ordinance-substitution-001` ⑥表現、`gyo-aps-guidance-definition-001` 例など）または次期 A7 候補を進める。
   - 次に辞書を変えたら版を `20261214-02` に上げる。
+
+## 2026-12-14（Antigravity）57回目：A7 優先1の2枚追加（国の安全配慮義務・組合財産の分割禁止、406〜407枚目）と既解消要確認2件の整理
+
+- 開始時の状態：作業ツリーは clean、作業中の印は無し（`HEAD = d6fc445`）。`TASKS.md` の A7 に作業中の印を付けて開始した（コミット `4e40398`）。
+- やったこと：
+  - **1枚目 `gyo-act-safety-care-duty-001`（406枚目・行政法178枚目・暗記もの290枚目・繰り返し出題3問/3年度）**：
+    - 対象は **平成23年問25（空欄補充・数のみ）・平成27年問9（肢1×・肢2×・肢5○）・令和5年問9（イ○）の3問（3年度）**。令和8年度に対象問題は無かった。民法1条2項・166条1項・167条・会計法30条を e-Gov（`2026-04-01`）で確認し、合格道場の正解と一致していることを確かめた。
+    - A は平成27年問9肢2の原文（×）。国と国家公務員は特別な社会的接触の関係にあるため国は信義則上の安全配慮義務を負い消滅時効は会計法30条ではなく民法が適用される点（最判昭50.2.25）と、未決勾留の被勾留者に対しては同義務を負わない点（最判平28.4.21）を整理し、⑥で `gyo-local-money-claim-prescription-001` と結んだ。
+  - **2枚目 `min-contract-partnership-partition-001`（407枚目・民法93枚目・暗記もの291枚目・繰り返し出題3問/3年度）**：
+    - 対象は **平成26年問27（肢4○）・平成29年問27（ウ×）・令和6年問33（肢3×）の3問（3年度）**。令和8年度に対象問題は無かった。民法667条・668条・676条・256条1項を e-Gov（`2026-04-01`）で確認し、合格道場の正解と一致していることを確かめた。
+    - A は令和6年問33肢3の原文（×）。組合財産は総組合員の共有に属する（668条）が清算前に分割を求められない点（676条3項）、持分処分対抗禁止・組合債権の持分単独行使禁止（同条1・2項）、権利能力なき社団の総有との違いを整理し、⑥で `min-property-co-ownership-claims-001` と結んだ。
+  - 補助ファイル・正本・進捗・3AI メモを更新した：`card-hitokoto.json`、`card-hints.json`、`card-a-role.json`（`gyo-act-safety-care-duty-001: "rule"`）、`related-spots.json`（×4肢）、`static/gyosei-map/content.md`、`static/minpo-map/content.md`、`scripts/card_video/episodes.json`（`gyo-01c` 9→10枚、`min-04b` 5→6枚）、`scripts/question_slots/build_cards_by_slot.py --write` & `build.py --write`、`README.md`・`ARCHITECTURE.md`・`HANDOFF.md`（407枚・行政法178枚・民法93枚・暗記もの291枚）、`docs/CLOUD_AUDIT_PROGRESS.md`（すでに反映済みだった L29-30 の要確認2件を確認済みに整理）、`REVIEW_FOR_CLAUDE.md`・`AI_TEAM_NOTES.md`（406〜407枚目を再チェック対象に追加）。
+  - 非公開の控え（`*.pre-safety-partnership-20261214`）と比べ、⑤出典はレコード4件・肢6件の追加のみ、監査正本は新カード2件と `integrationLog` 1行追加のみであることを確かめた。
+- 検証結果：
+  - `scripts/check_card_sync.py --strict`：カード総数 407枚 / エラー 0件 / 警告 0件
+  - `unittest`（`tests/`）：380 tests OK
+  - `ship.sh 407`：`cards=407 evidence=1521 similarity=588 api=407 authoring: Ran 173 tests OK`
+  - `/health` (`ok: true`)・`/api/cards?limit=1000` で2カード（`subjectId`・関連肢・頻出度・⑥）を確認
+- 確認してほしいこと：カード `gyo-act-safety-care-duty-001`・`min-contract-partnership-partition-001` を足した（406〜407枚目、各3問）。
+- 利用者に聞きたいこと：なし（B1 の選択は 12/11 からの質問のまま）。
+- 次の回はここから：
+  1. Claude（Opus 5.5）が動く回では `docs/ai-idle-work/REVIEW_FOR_CLAUDE.md`（`server.py` B3 案A、新規カード401〜407枚目、T6 17件＋`plain-words` 31語ほか）の独立再チェックを優先し、`AI_TEAM_NOTES.md` へ所見を残す。
+  2. Antigravity（Neon）側では、未収録かつ直近10年出題を含む論点（民法・消費貸借契約の成立・解除〔587条の2〕や選択債権、行政法・条例制定権の限界や不服申立ての教示など）の洗い出しと A7 追加を進める。
+  - 辞書を変えたら版を `20261214-02` に上げる。
