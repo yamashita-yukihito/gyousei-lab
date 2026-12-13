@@ -7,8 +7,8 @@
   ],
   "latestDate": "2026-12-14",
   "summary": {
-    "sessionCount": 65,
-    "changeCount": 555,
+    "sessionCount": 66,
+    "changeCount": 563,
     "highlightCount": 16,
     "minorCount": 0,
     "questionCount": 1,
@@ -548,6 +548,95 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:50132959ea",
+      "date": "2026-12-14",
+      "actor": "Claude Opus 5.5",
+      "title": "58回目：Neon×Neon の変更の独立再チェック（優先度1：server.py B3 案A・新規カード7枚）",
+      "startState": "作業ツリーは clean、作業中の印は無し（HEAD = 5710ddd）。REVIEW_FOR_CLAUDE.md の見出しに作業中の印を付けて開始した（コミット 9f4b361）。",
+      "changes": [
+        {
+          "id": "c:9858150434",
+          "title": "server.py の db_session()（B3 案A）",
+          "body": "不具合なし。抜ける順序（確定または取り消し→close()→WRITE_LOCK の解放）、置き換え漏れ（connect() を呼ぶのは db_session() の中だけ）、閉じたあとに結果を使う箇所（sqlite3.Row なので壊れない）を確かめた。稼働中のAPIはこの版で動いている。既存のテストは「閉じたこと」しか見ていなかったので、成功なら確定・例外なら取り消し・どちらでもロックが戻ることを見るテストを1本足した（tests/test_server.py。server.py は変えていない）。",
+          "taskTags": [
+            "B3"
+          ],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:5c6110550a",
+          "title": "新規カード7枚（401〜407枚目）",
+          "body": "条文（e-Gov 2026-04-01）と判例の要旨で読み直し、20年分＋令和8年度の書き起こしを語で引き直した。○×・A・出題回数の誤りは0件。直したのは次の4か所（どれも正解・A・「正しい形で覚えると」・数字は変えていない）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:0b94a1daef",
+          "title": "gyo-aia-succession-001",
+          "body": "ひっかけ欄の灰色の文字の印（@@）が入れ子になっていたのを分けた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:8d9d04de0a",
+          "title": "gyo-state-comp-private-delegation-001",
+          "body": "③根拠資料の判例のリンクが国家賠償法の条文を指していたので、裁判所の判例ページ（平成17(受)2335）へ直した。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:ecf76893ca",
+          "title": "gyo-act-safety-care-duty-001",
+          "body": "例の「刑事裁判前の勾留」を「判決が確定する前の勾留（未決勾留）」へ直した。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:adeee3dc93",
+          "title": "gyo-act-ministry-posts-001",
+          "body": "副大臣の「大臣不在のときは職務を代行」を内閣府にも当てはめていたので、各省（国家行政組織法16条3項）に限る書き方へ直した（内閣府設置法13条3項には無い）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:e7484ac555",
+          "title": "数え漏れの境目として見たもの（足さない）",
+          "body": "平成20年問9イ・平成21年問26肢5・平成27年問24オ・平成25年問25肢4は内閣府令・省令の論点で gyo-legislation-order-issuers-001 が数えている。平成25年問33肢5は保存行為、平成25年問10肢5は会計法の別論点。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:d01e3e127c",
+          "title": "所見は REVIEW_FOR_CLAUDE.md の各項目に、Neon の好プレー・ミスは AI_TEAM_NOTES.md の観察ログに書いた。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [],
+      "addedCards": [],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. REVIEW_FOR_CLAUDE.md の優先度2。先に T6 の variants.b 17件（d6fc445）：correct: false の6件が A と同じ誤りの結論のままか、Mac 側で手を入れた3件（min-general-capacity-fraud-001・min-general-apparent-agency-beyond-authority-001・min-obligation-oral-tender-001）を特に見る。次に plain-words.json の31語の定義。 2. そのあと gk-gen-foreigner-001（最判平7.12.15）と A5 の改題7肢、T4 数字台帳。 - 辞書を変えたら版を 20261214-02 に上げる。"
+    },
     {
       "id": "s:7745e50689",
       "date": "2026-12-14",

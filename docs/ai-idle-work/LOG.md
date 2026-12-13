@@ -1577,3 +1577,28 @@
   1. Claude（Opus 5.5）が動く回では `docs/ai-idle-work/REVIEW_FOR_CLAUDE.md`（`server.py` B3 案A、新規カード401〜407枚目、T6 17件＋`plain-words` 31語ほか）の独立再チェックを優先し、`AI_TEAM_NOTES.md` へ所見を残す。
   2. Antigravity（Neon）側では、未収録かつ直近10年出題を含む論点（民法・消費貸借契約の成立・解除〔587条の2〕や選択債権、行政法・条例制定権の限界や不服申立ての教示など）の洗い出しと A7 追加を進める。
   - 辞書を変えたら版を `20261214-02` に上げる。
+
+## 2026-12-14（Claude Opus 5.5）58回目：Neon×Neon の変更の独立再チェック（優先度1：`server.py` B3 案A・新規カード7枚）
+
+- 開始時の状態：作業ツリーは clean、作業中の印は無し（`HEAD = 5710ddd`）。`REVIEW_FOR_CLAUDE.md` の見出しに作業中の印を付けて開始した（コミット `9f4b361`）。
+- やったこと：
+  - **`server.py` の `db_session()`（B3 案A）**：不具合なし。抜ける順序（確定または取り消し→`close()`→`WRITE_LOCK` の解放）、置き換え漏れ（`connect()` を呼ぶのは `db_session()` の中だけ）、閉じたあとに結果を使う箇所（`sqlite3.Row` なので壊れない）を確かめた。稼働中のAPIはこの版で動いている。既存のテストは「閉じたこと」しか見ていなかったので、成功なら確定・例外なら取り消し・どちらでもロックが戻ることを見るテストを1本足した（`tests/test_server.py`。`server.py` は変えていない）。
+  - **新規カード7枚（401〜407枚目）**：条文（e-Gov 2026-04-01）と判例の要旨で読み直し、20年分＋令和8年度の書き起こしを語で引き直した。**○×・A・出題回数の誤りは0件**。直したのは次の4か所（どれも正解・A・「正しい形で覚えると」・数字は変えていない）。
+    - `gyo-aia-succession-001`：ひっかけ欄の灰色の文字の印（`@@`）が入れ子になっていたのを分けた。
+    - `gyo-state-comp-private-delegation-001`：③根拠資料の判例のリンクが国家賠償法の条文を指していたので、裁判所の判例ページ（平成17(受)2335）へ直した。
+    - `gyo-act-safety-care-duty-001`：例の「刑事裁判前の勾留」を「判決が確定する前の勾留（未決勾留）」へ直した。
+    - `gyo-act-ministry-posts-001`：副大臣の「大臣不在のときは職務を代行」を内閣府にも当てはめていたので、各省（国家行政組織法16条3項）に限る書き方へ直した（内閣府設置法13条3項には無い）。
+  - 数え漏れの境目として見たもの（足さない）：平成20年問9イ・平成21年問26肢5・平成27年問24オ・平成25年問25肢4は内閣府令・省令の論点で `gyo-legislation-order-issuers-001` が数えている。平成25年問33肢5は保存行為、平成25年問10肢5は会計法の別論点。
+  - 所見は `REVIEW_FOR_CLAUDE.md` の各項目に、Neon の好プレー・ミスは `AI_TEAM_NOTES.md` の観察ログに書いた。
+- 検証結果：
+  - 全カードへ `validate_card`：407枚・エラー0件
+  - `unittest`（`tests/`）：382 tests OK
+  - `scripts/check_card_sync.py --strict`：407枚・エラー0件・警告0件
+  - `ship.sh 407`：`cards=407 evidence=1521 similarity=588 api=407 authoring: Ran 173 tests OK`
+  - `/health`（`ok: true`）、`/api/cards` で4か所の反映を確認
+- 確認してほしいこと：なし
+- 利用者に聞きたいこと：なし（B1 の選択は 12/11 からの質問のまま）。
+- 次の回はここから：
+  1. `REVIEW_FOR_CLAUDE.md` の優先度2。先に T6 の `variants.b` 17件（`d6fc445`）：`correct: false` の6件が A と同じ誤りの結論のままか、Mac 側で手を入れた3件（`min-general-capacity-fraud-001`・`min-general-apparent-agency-beyond-authority-001`・`min-obligation-oral-tender-001`）を特に見る。次に `plain-words.json` の31語の定義。
+  2. そのあと `gk-gen-foreigner-001`（最判平7.12.15）と A5 の改題7肢、T4 数字台帳。
+  - 辞書を変えたら版を `20261214-02` に上げる。
