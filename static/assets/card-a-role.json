@@ -116,6 +116,7 @@
   "gyo-act-ex-officio-cancellation-001": "rule",
   "gyo-act-non-alterability-001": "rule",
   "gyo-act-public-property-prescription-001": "rule",
-  "gyo-litigation-road-designation-001": "application"
+  "gyo-litigation-road-designation-001": "application",
+  "gyo-state-comp-private-delegation-001": "rule"
  }
 }

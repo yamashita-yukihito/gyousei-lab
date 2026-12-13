@@ -213,6 +213,7 @@
       "cardIds": [
         "gyo-legislation-order-issuers-001",
         "gyo-act-national-organ-001",
+        "gyo-act-cabinet-office-001",
         "gyo-act-civil-servant-status-discipline-001",
         "gyo-act-civil-servant-criminal-trial-001",
         "gyo-act-civil-servant-appeal-001",
@@ -397,6 +398,7 @@
         "gyo-state-comp-no-prior-cancel-001",
         "gyo-state-comp-public-power-scope-001",
         "gyo-state-comp-designated-inspection-001",
+        "gyo-state-comp-private-delegation-001",
         "gyo-state-comp-prefectural-police-001",
         "gyo-state-comp-objective-appearance-001",
         "gyo-state-comp-regulatory-inaction-001",

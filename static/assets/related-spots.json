@@ -836,6 +836,9 @@
   "goukakudojyo_archive:395:choice:1": "両者に等しく適用される",
   "goukakudojyo_archive:395:choice:5": "総務省の外局として",
   "goukakudojyo:1704:choice:4": "権利が承継されるか否かにかかわらず、当該審査請求は当然に終了する",
-  "goukakudojyo_archive:504:choice:5": "相続人等に承継されることはなく、当該審査請求は、却下裁決をもって終結する"
+  "goukakudojyo_archive:504:choice:5": "相続人等に承継されることはなく、当該審査請求は、却下裁決をもって終結する",
+  "goukakudojyo_archive:395:choice:3": "国家公務員法上の公務員に限られる",
+  "goukakudojyo_archive:88:choice:イ": "施設を運営する使用者は、同法715条に基づく損害賠償責任を負う",
+  "goukakudojyo_archive:396:choice:3": "内閣府にはそのような外局は置かれない"
  }
 }
