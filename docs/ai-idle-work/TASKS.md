@@ -28,7 +28,7 @@
 - 憲法から（backlogの指定）。そのあと基礎法学 → 商法・会社法 → 基礎知識 → 民法 → 行政法の順。**1回50肢まで**で区切ってコミットする。
 - 1肢ずつ条文・判決と照らし、「どこが誤りか」を1か所に決められない肢は飛ばして `LOG.md` に書く。
 
-### A4. 教材の点検の続き（法令で確かめて誤りを潰す）【一部済 2026-12-11：T2（学習カード全366枚の点検）済（T2-5〜T2-7 で計46か所、○×反転0）／T3（演習D案全6科目・56章・448問の点検）済（gyosei-d 20件・minpo-d 40件・kenpo〜kiso 34件の計94か所、○×反転0）。記録は `docs/CLOUD_AUDIT_PROGRESS.md`】
+### A4. 教材の点検の続き（法令で確かめて誤りを潰す）【一部済 2026-12-11：T2（学習カード全366枚の点検）済（T2-5〜T2-7 で計46か所、○×反転0）／T3（演習D案全6科目・56章・448問の点検）済（gyosei-d 20件・minpo-d 40件・kenpo〜kiso 34件の計94か所、○×反転0）。記録は `docs/CLOUD_AUDIT_PROGRESS.md`】【済 2026-12-14：T4（ページをまたいだ矛盾・数字の横断点検）を Web版 Gemini 監査→Mac側裏取りで完了（台帳 `docs/CLOUD_AUDIT_NUMBERS.md`、主要36論点で矛盾0件・402〜403枚目も確認）。あわせて新規追加35枚（367〜401枚目）の独立クロスチェック（`docs/CLOUD_AUDIT_NEW35_20261213.md`）も取り込み、法的誤り0件・e-Gov URL 5件に `?occasion_date=20260401` を補完済み】
 - 前回の点検は `docs/CLOUD_AUDIT_TASK_20261031.md`（指示書）と `docs/CLOUD_AUDIT_PROGRESS.md`（進捗）。T2（カード）は行政法80枚目まで、T3（演習D案）は `gyosei-d`（120問）まで完了（残りは `minpo-d`〜`kiso-d`）、T4（ページをまたいだ矛盾）は未着手。
 - やり方と直してよい範囲は指示書の §3〜§4 に従う。ただし**ブランチは切らずmainで**（指示書はクラウド向けにブランチを指定しているが、ここではMacで直接進める）、期限の行は無視する。
 - 点検した範囲は `docs/CLOUD_AUDIT_PROGRESS.md` に書き足す（同じ表を二つ作らない）。
@@ -78,8 +78,8 @@
 
 - **B1. 入口の整理**【案作成済 2026-12-11：`PROPOSAL_entry_reorg.md`】【試作のスクショ済 2026-12-12（利用者の依頼）：案A〜C・入口ハブの試作を撮って、まとめページの B1 の質問に貼った（`static/ai-idle-work/b1/`、試作のもとは `docs/ai-idle-work/prototypes/b1/`）。メイン画面は変えていない】：backlog『入口の整理』。メイン画面33タブ＋入口のない現役5ページの整理案（案A〜C＋画面見取り図）を作成。利用者の選択待ち。
 - **B2. 実行時データの退避ファイル**【済 2026-12-11：案B実行・181本（351.8 MB）を trash で整理済（`PROPOSAL_backup_cleanup.md`）】：backlog『調査で見つかった小さな残り』の(7)。作業前バックアップ（121 MB）を取得したうえで、bundle直近5本・`related_question_source`／`card_frequency` 各直近3本・SQLite系すべてを残し、不要な `pre-*` をゴミ箱へ移した。
-- **B3. `server.py` の改善**：作業中に見つけた `server.py` の直したい点。`README.md` §4 のとおり自律では変えないので、差分の案まで。
-- **B4. Gemini（Antigravity）との交代**（2026-12-12に利用者が「今回は Claude だけ」と決め、案として残した）：Claude が枠切れで止まっている間に、`agy -p`（1回だけ動かす）で Gemini に作業させる仕組み。2つのAIが同じファイルを同時に触らないための鍵（作業中の印より確かなもの）と、Gemini 用の予約（LaunchAgent など）が要る。案を `PROPOSAL_gemini_relay.md` に書き、利用者が選ぶ。
+- **B3. `server.py` の改善**【済 2026-12-14：`PROPOSAL_server_refactor.md` を配置し、利用者の委任により案A（`db_session()` による DB 接続クローズ確実化）を `server.py` に実装・テスト通過・launchd 再起動確認済み】：作業中に見つけた `server.py` の直したい点。`README.md` §4 のとおり自律では変えないので、差分の案まで。
+- **B4. Gemini（Antigravity）との交代**【案作成済 2026-12-14：`PROPOSAL_gemini_relay.md`（固定フォルダ `~/mnt/win-new-folder/Mac/gyousei-inbox` による Web版 Gemini 分業案〔先行運用開始〕＋ローカル自動交代案）】（2026-12-12に利用者が「今回は Claude だけ」と決め、案として残した）：Claude が枠切れで止まっている間に、`agy -p`（1回だけ動かす）で Gemini に作業させる仕組み。2つのAIが同じファイルを同時に触らないための鍵（作業中の印より確かなもの）と、Gemini 用の予約（LaunchAgent など）が要る。案を `PROPOSAL_gemini_relay.md` に書き、利用者が選ぶ。
 
 ## C. やらない（理由つき）
 

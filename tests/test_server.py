@@ -498,6 +498,20 @@ class ProductionApiTest(unittest.TestCase):
             {"ア": 3, "イ": 1},
         )
 
+    def test_db_session_closes_connection_on_exit_and_error(self) -> None:
+        with server.db_session() as connection:
+            row = connection.execute("SELECT 1").fetchone()
+            self.assertEqual(row[0], 1)
+        with self.assertRaises(sqlite3.ProgrammingError):
+            connection.execute("SELECT 1")
+
+        with self.assertRaises(RuntimeError):
+            with server.db_session() as failing_connection:
+                failing_connection.execute("SELECT 1").fetchone()
+                raise RuntimeError("forced rollback check")
+        with self.assertRaises(sqlite3.ProgrammingError):
+            failing_connection.execute("SELECT 1")
+
     def test_attempt_idempotency_conflict_and_catalog_validation(self) -> None:
         original = self.attempt_payload()
         server.add_attempt(original)

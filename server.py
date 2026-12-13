@@ -14,6 +14,7 @@ import sqlite3
 import sys
 import threading
 import traceback
+from contextlib import contextmanager
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from http import HTTPStatus
@@ -1113,6 +1114,17 @@ def connect() -> sqlite3.Connection:
     return connection
 
 
+@contextmanager
+def db_session():
+    """Open a SQLite connection, manage transaction commit/rollback, and always close it."""
+    connection = connect()
+    try:
+        with connection:
+            yield connection
+    finally:
+        connection.close()
+
+
 # `card_marks` の定義。init_database と、CHECK制約を広げる移行の両方で使う。
 # 二重に書くと、片方だけ直したときに作り直しで制約が戻ってしまう。
 CARD_MARKS_DDL = """
@@ -1203,7 +1215,7 @@ def _migrate_card_marks_confidence(connection: sqlite3.Connection) -> bool:
 
 def init_database() -> None:
     DB_PATH.parent.mkdir(parents=True, exist_ok=True, mode=0o750)
-    with connect() as connection:
+    with db_session() as connection:
         schema_version = connection.execute("PRAGMA user_version").fetchone()[0]
         # 3 は card_marks を入れる前の版。表を足すだけなので既存の行には触れない。
         if schema_version not in {0, 3, DATABASE_SCHEMA_VERSION}:
@@ -1627,7 +1639,7 @@ def add_mock_exam_result(payload: dict) -> tuple[dict, bool]:
     payload_digest = hashlib.sha256(
         canonical_json(normalized, "mockExamResult", MAX_BODY_BYTES).encode("utf-8")
     ).hexdigest()
-    with WRITE_LOCK, connect() as connection:
+    with WRITE_LOCK, db_session() as connection:
         connection.execute("BEGIN IMMEDIATE")
         existing = connection.execute(
             "SELECT * FROM mock_exam_results WHERE event_id = ?", (event_id,)
@@ -1791,7 +1803,7 @@ def add_attempt(payload: dict) -> tuple[dict, bool]:
     ).hexdigest()
     now = utc_now()
 
-    with WRITE_LOCK, connect() as connection:
+    with WRITE_LOCK, db_session() as connection:
         connection.execute("BEGIN IMMEDIATE")
         existing = connection.execute(
             "SELECT * FROM answer_attempts WHERE event_id = ?",
@@ -2080,7 +2092,7 @@ def _build_current_weakness_snapshot(
         card["id"]: card_answer_revision(card, snapshot, deck)
         for card in eligible_cards
     }
-    with connect() as connection:
+    with db_session() as connection:
         return build_weakness_snapshot(
             connection,
             eligible_cards,
@@ -2527,7 +2539,7 @@ def study_queue_response(query: dict[str, list[str]]) -> dict:
                 "desiredRetention must be between 0.7 and 0.97",
             )
 
-    with connect() as connection:
+    with db_session() as connection:
         result = study_queue.build_queue(
             connection,
             cards,
@@ -2561,7 +2573,7 @@ def rating_preview_response(query: dict[str, list[str]]) -> dict:
     known = {card["id"] for card in cards_for_study_deck(snapshot, deck)}
     if card_id not in known:
         raise ApiError(HTTPStatus.NOT_FOUND, "unknown card")
-    with connect() as connection:
+    with db_session() as connection:
         previews = study_queue.rating_previews(
             connection, card_id, study_deck_id=(deck or {}).get("id")
         )
@@ -2571,7 +2583,7 @@ def rating_preview_response(query: dict[str, list[str]]) -> dict:
 def learning_analysis() -> dict:
     snapshot = CATALOG.load()
     deck = default_study_deck(snapshot)
-    with connect() as connection:
+    with db_session() as connection:
         row = connection.execute(
             "SELECT COALESCE(MAX(id), 0) AS max_id FROM card_attempts"
         ).fetchone()
@@ -2740,7 +2752,7 @@ def add_card_attempt(payload: dict) -> tuple[dict, bool, BundleSnapshot, dict | 
         canonical_json(normalized, "card attempt", MAX_BODY_BYTES).encode("utf-8")
     ).hexdigest()
 
-    with WRITE_LOCK, connect() as connection:
+    with WRITE_LOCK, db_session() as connection:
         connection.execute("BEGIN IMMEDIATE")
         existing = connection.execute(
             "SELECT * FROM card_attempts WHERE event_id = ?",
@@ -2892,7 +2904,7 @@ def add_card_mark(payload: dict) -> tuple[dict, bool, BundleSnapshot, dict | Non
     payload_digest = hashlib.sha256(
         canonical_json(normalized, "card mark", MAX_BODY_BYTES).encode("utf-8")
     ).hexdigest()
-    with WRITE_LOCK, connect() as connection:
+    with WRITE_LOCK, db_session() as connection:
         connection.execute("BEGIN IMMEDIATE")
         existing = connection.execute(
             "SELECT * FROM card_marks WHERE event_id = ?",
@@ -3109,7 +3121,7 @@ def add_similarity_decision(payload: dict) -> tuple[dict, bool]:
     ).hexdigest()
     now = utc_now()
 
-    with WRITE_LOCK, connect() as connection:
+    with WRITE_LOCK, db_session() as connection:
         connection.execute("BEGIN IMMEDIATE")
         existing = connection.execute(
             "SELECT * FROM similarity_decisions WHERE decision_id = ?",
@@ -3439,7 +3451,7 @@ def cards_payload(
 
 def overview() -> dict:
     snapshot = CATALOG.load()
-    with connect() as connection:
+    with db_session() as connection:
         progress = progress_statistics(connection, snapshot)
         similarity = similarity_review_summary(connection, snapshot)
     reviews = _list_section(snapshot.bundle, "claudeReviews", "claude_reviews")
@@ -3471,7 +3483,7 @@ def overview() -> dict:
 
 def export_data() -> dict:
     snapshot = CATALOG.load()
-    with connect() as connection:
+    with db_session() as connection:
         attempts = [
             _attempt_from_row(row)
             for row in connection.execute(
@@ -3555,7 +3567,7 @@ class ProductionHandler(BaseHTTPRequestHandler):
                 return
             if parsed.path == "/api/progress":
                 snapshot = CATALOG.load()
-                with connect() as connection:
+                with db_session() as connection:
                     result = progress_statistics(connection, snapshot)
                 result["bundle"] = snapshot.metadata()
                 result["serverTime"] = utc_now()
@@ -3607,7 +3619,7 @@ class ProductionHandler(BaseHTTPRequestHandler):
                     requested_deck_id,
                     require_if_ambiguous=True,
                 )
-                with connect() as connection:
+                with db_session() as connection:
                     result = card_progress_statistics(connection, snapshot, deck)
                 result["bundle"] = snapshot.metadata()
                 self.send_json(result)
@@ -3622,7 +3634,7 @@ class ProductionHandler(BaseHTTPRequestHandler):
                 self.send_json(learning_analysis())
                 return
             if parsed.path == "/api/mock-exam-results":
-                with connect() as connection:
+                with db_session() as connection:
                     results = list_mock_exam_results(connection)
                 self.send_json({"results": results, "count": len(results)})
                 return
@@ -3643,7 +3655,7 @@ class ProductionHandler(BaseHTTPRequestHandler):
                 return
             if parsed.path == "/api/similarities":
                 snapshot = CATALOG.load()
-                with connect() as connection:
+                with db_session() as connection:
                     items = similarities_with_latest(connection, snapshot)
                 pair_id = _single_query(query, "pairId")
                 question_id = _single_query(query, "questionId")
@@ -3696,7 +3708,7 @@ class ProductionHandler(BaseHTTPRequestHandler):
             path = urlsplit(self.path).path
             if path == "/api/card-attempts":
                 attempt, inserted, snapshot, deck = add_card_attempt(payload)
-                with connect() as connection:
+                with db_session() as connection:
                     progress = card_progress_statistics(connection, snapshot, deck)
                 progress["bundle"] = snapshot.metadata()
                 analysis_updated = False
@@ -3724,7 +3736,7 @@ class ProductionHandler(BaseHTTPRequestHandler):
                 return
             if path == "/api/card-marks":
                 mark, inserted, snapshot, deck = add_card_mark(payload)
-                with connect() as connection:
+                with db_session() as connection:
                     progress = card_progress_statistics(connection, snapshot, deck)
                 progress["bundle"] = snapshot.metadata()
                 self.send_json(
@@ -3739,7 +3751,7 @@ class ProductionHandler(BaseHTTPRequestHandler):
                 return
             if path == "/api/attempts":
                 attempt, inserted = add_attempt(payload)
-                with connect() as connection:
+                with db_session() as connection:
                     progress = progress_statistics(connection)
                 self.send_json(
                     {

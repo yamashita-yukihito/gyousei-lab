@@ -5,11 +5,11 @@
     "docs/ai-idle-work/TASKS.md",
     "docs/ai-idle-work/digest.json"
   ],
-  "latestDate": "2026-12-13",
+  "latestDate": "2026-12-14",
   "summary": {
-    "sessionCount": 59,
-    "changeCount": 502,
-    "highlightCount": 10,
+    "sessionCount": 60,
+    "changeCount": 512,
+    "highlightCount": 11,
     "minorCount": 0,
     "questionCount": 1,
     "resolvedQuestionCount": 6,
@@ -194,6 +194,13 @@
     }
   ],
   "highlights": [
+    {
+      "id": "k:5c842b500b",
+      "date": "2026-12-14",
+      "title": "B3 案A の server.py 反映と再起動",
+      "summary": "SQLite 接続を必ず閉じる db_session() を実装して com.yuki.gyousei-lab を再起動し、T4・新規35枚監査も取り込みました。",
+      "links": []
+    },
     {
       "id": "k:451b6dc30b",
       "date": "2026-12-13",
@@ -491,6 +498,133 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:ae367d479d",
+      "date": "2026-12-14",
+      "actor": "Antigravity",
+      "title": "52回目：Web版 Gemini 監査の取り込み（T4・新規35枚）、B3 案A 実装、B4 提案書・固定フォルダ整備",
+      "startState": "作業ツリーは clean、作業中の印は無し（HEAD = 3a1ce5d）。利用者から Windows 側 gyousei-lab-web-audit-20261213.zip の読み込みと、固定フォルダ（~/mnt/win-new-folder/Mac/gyousei-inbox）への手紙配置および提案1〜3の判断・実行を委任された。",
+      "changes": [
+        {
+          "id": "c:ea5a51e519",
+          "title": "Web版 Gemini 監査 zip の裏取りと反映（判断1）",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:4aedce59fe",
+          "title": "CLOUD_AUDIT_NUMBERS.md を docs/CLOUD_AUDIT_NUMBERS.md へ配置し（見出し「主要34論点→36論点」を実表に合わせて補正し、直前追加の 402〜403 枚目にも数字矛盾がないことを Mac 側で確認）、docs/CLOUD_AUDIT_PROGRESS.md と TASKS.md の A4・T4（ページをまたいだ矛盾・数字の横断点検）を完了 とした（矛盾0件）。",
+          "body": "",
+          "taskTags": [
+            "A4"
+          ],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:11714854ef",
+          "title": "CLOUD_AUDIT_NEW35_20261213.md を docs/CLOUD_AUDIT_NEW35_20261213.md へ配置し（新規35枚〔367〜401枚目〕のクロスチェック、法的誤り0件）、指摘の e-Gov URL 5件（con-soc-labor-union-control-001 1件・con-soc-public-worker-strike-001 4件）へ ?occasion_date=20260401 を補完したうえで、ship.sh 403 で本番バンドルにも反映した（gyo-aps-purpose-001 の variants.b は誤りではないため据え置き）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:67951b68fe",
+          "title": "PROPOSAL_server_refactor.md を docs/ai-idle-work/PROPOSAL_server_refactor.md へ配置した。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": [
+            "PROPOSAL_server_refactor.md"
+          ]
+        },
+        {
+          "id": "c:3f85069b04",
+          "title": "B3 server.py 改善：案A の実装・再起動（判断2）",
+          "body": "",
+          "taskTags": [
+            "B3"
+          ],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:cc41159841",
+          "title": "server.py の connect() 呼び出し全19か所が with connect() as connection:（トランザクション制御のみで明示 .close() 無し）であることを確認し、副作用最小の 案A（@contextmanager な db_session() を導入し finally: connection.close() を徹底） を実装した。connect() 本体は既存テストとの互換のため維持。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:44fa8146df",
+          "title": "tests/test_server.py に test_db_session_closes_connection_on_exit_and_error（通常終了・例外時の両方でのクローズ検証）を追加し、unittest 全 380 tests OK を確認後、launchctl kickstart -k で com.yuki.gyousei-lab を再起動して /health・/api/overview・/api/cards?limit=1000（URL 5件反映）および service.err.log に新エラーが無いことを確認した。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:88c2ec6a6a",
+          "title": "B4 提案書作成と固定フォルダ gyousei-inbox 運用整備（判断3）",
+          "body": "",
+          "taskTags": [
+            "B4"
+          ],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:65f3d255d3",
+          "title": "zip 内の PROPOSAL_gemini_relay.md が中身を取り違えて B3 のコピーになっていたため、Mac 側で本来の B4 提案書 docs/ai-idle-work/PROPOSAL_gemini_relay.md（案A：固定フォルダ分業〔先行運用開始〕／案B：ローカル mkdir アトミックロック＋agy -p／案C：手動切替）を新規作成した。",
+          "body": "",
+          "taskTags": [
+            "B3",
+            "B4"
+          ],
+          "commits": [],
+          "links": [],
+          "proposals": [
+            "PROPOSAL_gemini_relay.md"
+          ]
+        },
+        {
+          "id": "c:da96151cf5",
+          "title": "docs/ai-idle-work/README.md に §8「Web版 Gemini との固定フォルダ連携」を追記し、共有フォルダ ~/mnt/win-new-folder/Mac/gyousei-inbox に Web版 Gemini 宛の手紙（LETTER_TO_WEB_GEMINI_20261214.md：反映完了報告、B4 重複共有、運用ルール、次回の非重複依頼候補）を配置した。",
+          "body": "",
+          "taskTags": [
+            "B4"
+          ],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [
+        {
+          "id": "k:5c842b500b",
+          "title": "B3 案A の server.py 反映と再起動",
+          "why": "SQLite 接続を必ず閉じる db_session() を実装して com.yuki.gyousei-lab を再起動し、T4・新規35枚監査も取り込みました。",
+          "links": []
+        }
+      ],
+      "addedCards": [],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. A7 行政法総論の残り候補：各省に置く職（2問：平成21年問26肢4・平成25年問25肢3）、告示・訓令・通達（3問：平成20年問9ウ・平成23年問9肢4・令和元年問9肢2 — 既存カード gyo-legislation-circular-nature-001 との重複確認）。 2. gyousei-inbox に Web版 Gemini からの次回成果物（A5 未確認旧10年8肢の裏取り、402〜403枚目のクロスチェック、gk-gen-foreigner-001 の最判平成7年12月15日原典確認等）が届いていれば確認して取り込む。 - 辞書を変えたら版を 20261214-01 に上げる。"
+    },
     {
       "id": "s:1ead6e350d",
       "date": "2026-12-13",
@@ -6580,9 +6714,10 @@
       "group": "A",
       "code": "A4",
       "name": "教材の点検の続き（法令で確かめて誤りを潰す）",
-      "status": "一部済",
+      "status": "済",
       "badges": [
-        "一部済 2026-12-11：T2（学習カード全366枚の点検）済（T2-5〜T2-7 で計46か所、○×反転0）／T3（演習D案全6科目・56章・448問の点検）済（gyosei-d 20件・minpo-d 40件・kenpo〜kiso 34件の計94か所、○×反転0）。記録は docs/CLOUD_AUDIT_PROGRESS.md"
+        "一部済 2026-12-11：T2（学習カード全366枚の点検）済（T2-5〜T2-7 で計46か所、○×反転0）／T3（演習D案全6科目・56章・448問の点検）済（gyosei-d 20件・minpo-d 40件・kenpo〜kiso 34件の計94か所、○×反転0）。記録は docs/CLOUD_AUDIT_PROGRESS.md",
+        "済 2026-12-14：T4（ページをまたいだ矛盾・数字の横断点検）を Web版 Gemini 監査→Mac側裏取りで完了（台帳 docs/CLOUD_AUDIT_NUMBERS.md、主要36論点で矛盾0件・402〜403枚目も確認）。あわせて新規追加35枚（367〜401枚目）の独立クロスチェック（docs/CLOUD_AUDIT_NEW35_20261213.md）も取り込み、法的誤り0件・e-Gov URL 5件に ?occasion_date=20260401 を補完済み"
       ],
       "active": null
     },
@@ -6688,16 +6823,20 @@
       "group": "B",
       "code": "B3",
       "name": "server.py の改善",
-      "status": "未着手",
-      "badges": [],
+      "status": "済",
+      "badges": [
+        "済 2026-12-14：PROPOSAL_server_refactor.md を配置し、利用者の委任により案A（db_session() による DB 接続クローズ確実化）を server.py に実装・テスト通過・launchd 再起動確認済み"
+      ],
       "active": null
     },
     {
       "group": "B",
       "code": "B4",
       "name": "Gemini（Antigravity）との交代",
-      "status": "未着手",
-      "badges": [],
+      "status": "案作成済",
+      "badges": [
+        "案作成済 2026-12-14：PROPOSAL_gemini_relay.md（固定フォルダ ~/mnt/win-new-folder/Mac/gyousei-inbox による Web版 Gemini 分業案〔先行運用開始〕＋ローカル自動交代案）"
+      ],
       "active": null
     }
   ],
@@ -6782,6 +6921,89 @@
         }
       ],
       "sourcePath": "docs/ai-idle-work/PROPOSAL_entry_reorg.md"
+    },
+    "PROPOSAL_gemini_relay.md": {
+      "file": "PROPOSAL_gemini_relay.md",
+      "title": "提案 B4：Gemini との併用・交代設計（Web版 Gemini 分業とローカル自動交代）",
+      "summary": "複数AI（Claude Code / Antigravity / Web版 Gemini）で作業を進める場合、従来の TASKS.md の 【作業中 …】 文字列印だけでは次のリスクを防ぎきれない。 1. 同一ファイル・非公開データの同時編集競合：content/explanation_cards.json・static/・~/.local/share/yuki-services/gyousei-lab/authoring/・ship.sh を同時に触ると破損や巻き戻りが起きる。 2. 起動契機の違い：Web版 Gemini はローカル実行環境を持たないため git push やテスト実行ができず、ローカル agy -p 交代では枠切れ検知と排他ロックが必要になる。",
+      "options": [
+        {
+          "heading": "案A（おすすめ・2026-12-14 運用開始）：役割分担＋固定フォルダ（~/mnt/win-new-folder/Mac/gyousei-inbox）での Web版 Gemini 分業",
+          "bullets": [
+            "仕組み：",
+            "Web版 Gemini（Neon）：Public リポジトリ（GitHub）＋ Web 検索だけで完結する 横断監査（T4 等）・新規カードの独立クロスチェック・外部過去問サイトでの原典裏取り・改善提案 を担当し、成果物を Windows 側共有フォルダ（Mac マウント ~/mnt/win-new-folder/Mac/gyousei-inbox）へ置く。",
+            "Mac 側 AI（Antigravity / Claude Code）：inbox の成果物を実データで裏取りしたうえで、非公開データ統合・カード追加・server.py / tests/ 修正・ship.sh・テスト実行・git push を担当する。",
+            "次回依頼・引き継ぎ用のメモ（LETTER_TO_WEB_GEMINI_*.md）も同フォルダへ置く。",
+            "利点：",
+            "Web版 Gemini 枠を有効活用しつつ、リポジトリや非公開データへの同時書き込みが構造上ゼロになる。",
+            "リモート MCP サーバー公開・認証管理などのセキュリティリスクと運用手間が不要。",
+            "Mac 側で取り込み前に誤記・ファイル取り違えを止められる。",
+            "注意点：",
+            "Web版は最新の main を読ませること（Mac 側が更新した直後は差が出る場合がある）。",
+            "zip 生成前に「全ファイルの見出しが重複していないこと」「令和8年度原文・個人情報を含めないこと」を自己確認する。"
+          ]
+        },
+        {
+          "heading": "案B（ローカル完全自動交代）：mkdir アトミックロック＋agy -p 交代",
+          "bullets": [
+            "仕組み：",
+            "非公開データ領域 ~/.local/share/yuki-services/gyousei-lab/idle-work.lock を mkdir（POSIX の原子的ディレクトリ作成）で確保し、中に owner（claude / agy）・pid・started_at（12時間超で陳腐化回収）を書き込む。",
+            "定期実行ラッパーが Claude Code の枠切れ終了／ログを検知したときだけロックを引き継ぎ、agy -p（1回実行）を起動して Gemini 枠へ切り替える。",
+            "利点：完全放置で Claude と Google Antigravity の両方のローカル枠を順番に使い切れる。",
+            "注意点：枠切れ出力の判定維持、異常終了時のロック回収、LaunchAgent 設定が増える。ローカルの Claude 枠を再び放置運用に戻す段階になってから検討すればよい。"
+          ]
+        },
+        {
+          "heading": "案C（手動切替のみ）",
+          "bullets": [
+            "自動交代は組まず、枠切れ時に利用者が手動で Antigravity CLI または Claude Code を起動する。保守コストは最小だが、長時間の完全放置リレーはできない。"
+          ]
+        }
+      ],
+      "sourcePath": "docs/ai-idle-work/PROPOSAL_gemini_relay.md"
+    },
+    "PROPOSAL_server_refactor.md": {
+      "file": "PROPOSAL_server_refactor.md",
+      "title": "提案 B3：server.py の改善案（DB接続クローズ修正と段階的モジュール分離）",
+      "summary": "server.py は全体として堅牢に書かれている（PRAGMA foreign_keys = ON、busy_timeout = 10000、trusted_schema = OFF、WRITE_LOCK / CARD_EDIT_LOCK、bare except 0件、ThreadingHTTPServer 使用）。 一方で、長期運用・保守の観点から次の 2つの明確な課題 が見つかった。 ### 課題1（バグ予防・優先度高）：SQLite 接続が明示的に close() されていない - server.py L1107 の connect() は sqlite3.Connection をそのまま返しており、全19か所の呼び出し元すべてが with connect() as connection: を使っている（contextlib.closing も .close() も 0件）。 - Python の sqlite3.Connection.__exit__() は トランザクションの commit / rollback しか行わず、接続（ファイルディスクリプタ）を閉じない。 - 現在は CPython の参照カウントによる即時 GC に依存しているため表面化しにくいが、例外トレースバック保持や ThreadingHTTPServer 下での高頻度アクセス時に FD リークや WAL チェックポイント遅延の原因になる。 ### 課題2（保守性・優先度中）：単一ファイル 3,863行への責務集中 1ファイルに 6 つの責務が同居しており、100〜290行超の巨大関数が複数存在する。",
+      "options": [
+        {
+          "heading": "課題1（バグ予防・優先度高）：SQLite 接続が明示的に close() されていない",
+          "bullets": [
+            "server.py L1107 の connect() は sqlite3.Connection をそのまま返しており、全19か所の呼び出し元すべてが with connect() as connection: を使っている（contextlib.closing も .close() も 0件）。",
+            "Python の sqlite3.Connection.__exit__() は トランザクションの commit / rollback しか行わず、接続（ファイルディスクリプタ）を閉じない。",
+            "現在は CPython の参照カウントによる即時 GC に依存しているため表面化しにくいが、例外トレースバック保持や ThreadingHTTPServer 下での高頻度アクセス時に FD リークや WAL チェックポイント遅延の原因になる。"
+          ]
+        },
+        {
+          "heading": "課題2（保守性・優先度中）：単一ファイル 3,863行への責務集中",
+          "bullets": []
+        },
+        {
+          "heading": "案A（最小・即効、おすすめ）：DB 接続クローズの確実化だけ先行修正する",
+          "bullets": [
+            "変更内容: connect() とは別に @contextmanager な open_db()（または with contextlib.closing(connect()) as connection: と with connection: の組み合わせ）を導入し、全19か所で確実に connection.close() が走るようにする。",
+            "変更規模: server.py 内の約25行のみ。",
+            "利点: 挙動変更リスクがほぼゼロで、長時間稼働する常駐プロセス（launchd）の FD・WAL 安定性が確実に上がる。テストは既存の tests/test_server.py がそのまま通る。",
+            "注意点: 3,863行のファイル分割は行わない。"
+          ]
+        },
+        {
+          "heading": "案B（中規模・保守性向上）：案Aに加えて、純粋な集計・DB層を3モジュールへ分離する",
+          "bullets": [
+            "変更内容: 案Aの修正に加え、副作用が少なく分離しやすい 3 領域を別ファイルへ切り出し、server.py から re-export する（既存テストの import server 互換を維持）。",
+            "利点: server.py が約2,600行までスリムになり、HTTP 層と集計・DB 層の見通しが良くなる。今後の AI 作業時のコンテキスト消費も減る。",
+            "注意点: 変更ファイル数が増えるため、反映後に tests/test_server.py 全件と実機 /health・画面操作の確認が必要。"
+          ]
+        },
+        {
+          "heading": "案C：現状維持（今回は server.py を触らない）",
+          "bullets": [
+            "受験直前期・本試験分析の並行中はサーバー再起動リスクを一切取らず、課題1・2とも記録だけ残して 2027年2月以降に着手する。"
+          ]
+        }
+      ],
+      "sourcePath": "docs/ai-idle-work/PROPOSAL_server_refactor.md"
     }
   }
 }

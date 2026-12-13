@@ -1426,3 +1426,30 @@
   2. A4 T4（ページをまたいだ矛盾の点検）：カード・D案・マップ等の数値と記述を e-Gov（`2026-04-01`）で突き合わせて `docs/CLOUD_AUDIT_NUMBERS.md` を作成・修正する。
   3. A5 未確認の旧10年8肢（平成25年問26肢1・4・5、平成21年問25肢1・4・5、平成20年問9ア・エ）の2サイト目照合。
   - 辞書を変えたら版を `20261213-01` に上げる。
+
+## 2026-12-14（Antigravity）52回目：Web版 Gemini 監査の取り込み（T4・新規35枚）、B3 案A 実装、B4 提案書・固定フォルダ整備
+
+- 開始時の状態：作業ツリーは clean、作業中の印は無し（`HEAD = 3a1ce5d`）。利用者から Windows 側 `gyousei-lab-web-audit-20261213.zip` の読み込みと、固定フォルダ（`~/mnt/win-new-folder/Mac/gyousei-inbox`）への手紙配置および提案1〜3の判断・実行を委任された。
+- やったこと：
+  - **Web版 Gemini 監査 zip の裏取りと反映（判断1）**：
+    - `CLOUD_AUDIT_NUMBERS.md` を `docs/CLOUD_AUDIT_NUMBERS.md` へ配置し（見出し「主要34論点→36論点」を実表に合わせて補正し、直前追加の 402〜403 枚目にも数字矛盾がないことを Mac 側で確認）、`docs/CLOUD_AUDIT_PROGRESS.md` と `TASKS.md` の **A4・T4（ページをまたいだ矛盾・数字の横断点検）を完了** とした（矛盾0件）。
+    - `CLOUD_AUDIT_NEW35_20261213.md` を `docs/CLOUD_AUDIT_NEW35_20261213.md` へ配置し（新規35枚〔367〜401枚目〕のクロスチェック、法的誤り0件）、指摘の **e-Gov URL 5件**（`con-soc-labor-union-control-001` 1件・`con-soc-public-worker-strike-001` 4件）へ `?occasion_date=20260401` を補完したうえで、`ship.sh 403` で本番バンドルにも反映した（`gyo-aps-purpose-001` の `variants.b` は誤りではないため据え置き）。
+    - `PROPOSAL_server_refactor.md` を `docs/ai-idle-work/PROPOSAL_server_refactor.md` へ配置した。
+  - **B3 `server.py` 改善：案A の実装・再起動（判断2）**：
+    - `server.py` の `connect()` 呼び出し全19か所が `with connect() as connection:`（トランザクション制御のみで明示 `.close()` 無し）であることを確認し、副作用最小の **案A（`@contextmanager` な `db_session()` を導入し `finally: connection.close()` を徹底）** を実装した。`connect()` 本体は既存テストとの互換のため維持。
+    - `tests/test_server.py` に `test_db_session_closes_connection_on_exit_and_error`（通常終了・例外時の両方でのクローズ検証）を追加し、`unittest` 全 **380 tests OK** を確認後、`launchctl kickstart -k` で `com.yuki.gyousei-lab` を再起動して `/health`・`/api/overview`・`/api/cards?limit=1000`（URL 5件反映）および `service.err.log` に新エラーが無いことを確認した。
+  - **B4 提案書作成と固定フォルダ `gyousei-inbox` 運用整備（判断3）**：
+    - zip 内の `PROPOSAL_gemini_relay.md` が中身を取り違えて B3 のコピーになっていたため、Mac 側で本来の B4 提案書 `docs/ai-idle-work/PROPOSAL_gemini_relay.md`（案A：固定フォルダ分業〔先行運用開始〕／案B：ローカル `mkdir` アトミックロック＋`agy -p`／案C：手動切替）を新規作成した。
+    - `docs/ai-idle-work/README.md` に §8「Web版 Gemini との固定フォルダ連携」を追記し、共有フォルダ `~/mnt/win-new-folder/Mac/gyousei-inbox` に Web版 Gemini 宛の手紙（`LETTER_TO_WEB_GEMINI_20261214.md`：反映完了報告、B4 重複共有、運用ルール、次回の非重複依頼候補）を配置した。
+- 検証結果：
+  - `scripts/check_card_sync.py --strict`：カード総数 403枚 / エラー 0件 / 警告 0件
+  - `unittest`（`tests/`）：**380 tests OK**
+  - `ship.sh 403`：`cards=403 evidence=1511 similarity=588 api=403 authoring: Ran 173 tests OK`
+  - 再起動後の `/health`（`ok: true`）・`/api/overview`・`/api/cards?limit=1000` 正常応答、`service.err.log` 新規エラーなし
+- 確認してほしいこと：
+  - **B3 案A の `server.py` 反映と再起動**：SQLite 接続を必ず閉じる `db_session()` を実装して `com.yuki.gyousei-lab` を再起動し、T4・新規35枚監査も取り込みました。
+- 利用者に聞きたいこと：なし（B1 の選択は 12/11 からの質問のまま。B4 は固定フォルダ分業〔案A〕を運用開始しつつ、ローカル自動交代〔案B〕が必要になった際に選べる形で提案書を置きました）。
+- 次の回はここから：
+  1. A7 行政法総論の残り候補：各省に置く職（2問：平成21年問26肢4・平成25年問25肢3）、告示・訓令・通達（3問：平成20年問9ウ・平成23年問9肢4・令和元年問9肢2 — 既存カード `gyo-legislation-circular-nature-001` との重複確認）。
+  2. `gyousei-inbox` に Web版 Gemini からの次回成果物（A5 未確認旧10年8肢の裏取り、402〜403枚目のクロスチェック、`gk-gen-foreigner-001` の最判平成7年12月15日原典確認等）が届いていれば確認して取り込む。
+  - 辞書を変えたら版を `20261214-01` に上げる。
