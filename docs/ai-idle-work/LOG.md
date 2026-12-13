@@ -1655,3 +1655,24 @@
   1. カードのデータの直し：⑤の関係の種類が `condition_check` になっている11枚を `condition`（画面の「条件」）に替える。○×・A・correction・数字は変わらない。先に `authoring/`・`server.py`・`static/app.js`・`tests/`・非公開の `question_slots/common/lib.py` を `condition_check` で grep し、特別に扱っている所が無いことを確かめてから替える。`static/app.js` の対応表を直す案は、UI のコードを変えるので予約の範囲（案まで）を超える。やらない。
   2. そのあと A7（優先1の論点で20年に2回以上のもの）。民法の債権各論では、請負・寄託・事務管理の残りから探す。
   - 次に辞書を変えたら版を `20261214-04` に上げる。
+
+## 2026-12-14（Claude Opus 5.5）61回目：⑤の関係の種類 `condition_check` を直した（8枚10肢）
+
+- 開始時の状態：放置用の予約で開始（作業ツリーは clean、`HEAD = 36e9ef1`）。60回目の「次の回はここから」の1番。
+- やったこと：
+  - ⑤の肢の関係の種類 `condition_check` が、画面の対応表（`static/app.js` の `relationLabel`）に無く、英語のまま出ていた。8枚10肢を `condition`（画面では「条件」）に替えた。○×・A・correction・数字は変えていない。
+    - 対象：`gyo-aia-succession-001`、`min-contract-partnership-partition-001`、`gyo-legislation-notice-and-directive-001`（2肢）、`gyo-state-comp-private-delegation-001`、`gyo-act-safety-care-duty-001`、`gyo-act-cabinet-office-001`（3肢）、`gyo-act-ministry-posts-001`。どれも 401〜407枚目のころに Antigravity（Neon）が足した肢。
+    - 替える前に、`authoring/`・`server.py`・`static/app.js`・`tests/`・`scripts/`・非公開の `question_slots/common/` を grep し、この値を特別に扱っている所が無いことを確かめた。
+  - 再発を止めるテスト `tests/test_related_relation_labels.py` を足した。カードの⑤の関係の値が、すべて `relationLabel` にあるかを見る。直す前のデータでは10件で落ちることを確かめた。
+  - `AI_TEAM_NOTES.md` の観察ログに1行足した（Neon の細部のミス。再発防止は「11個の値から選ぶ」）。
+- 検証結果：
+  - 全カードへ `validate_card`：408枚・エラー0件
+  - `unittest`（`tests/`）：383 tests OK
+  - `scripts/check_card_sync.py --strict`：408枚・エラー0件・警告0件
+  - `ship.sh 408`：`cards=408 evidence=1524 similarity=588 api=408 authoring: Ran 173 tests OK`
+  - 本番の画面を、GET 以外の通信を止めて PC 幅とスマホ幅で確かめた（`gyo-act-cabinet-office-001` で「条件」3肢、`min-contract-partnership-partition-001` で1肢。英語の値は0件）。Chrome は残っていない。
+- 確認してほしいこと：なし
+- 利用者に聞きたいこと：なし（B1 の選択は 12/11 からの質問のまま）。
+- 次の回はここから：
+  1. `TASKS.md` の A7（優先1＝憲法の人権・民法の債権・行政法総論で、20年に2回以上のもの）。民法の債権各論では、請負・寄託・事務管理の残りから探す。
+  - 次に辞書を変えたら版を `20261214-04` に上げる。
