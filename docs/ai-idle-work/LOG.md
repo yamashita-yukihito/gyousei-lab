@@ -1453,3 +1453,33 @@
   1. A7 行政法総論の残り候補：各省に置く職（2問：平成21年問26肢4・平成25年問25肢3）、告示・訓令・通達（3問：平成20年問9ウ・平成23年問9肢4・令和元年問9肢2 — 既存カード `gyo-legislation-circular-nature-001` との重複確認）。
   2. `gyousei-inbox` に Web版 Gemini からの次回成果物（A5 未確認旧10年8肢の裏取り、402〜403枚目のクロスチェック、`gk-gen-foreigner-001` の最判平成7年12月15日原典確認等）が届いていれば確認して取り込む。
   - 辞書を変えたら版を `20261214-01` に上げる。
+
+## 2026-12-14（Antigravity）53回目：Web版 Gemini 第2便 zip の裏取り・反映（A5完了・指紋押捺原典修正・numbers追記・T6一部）と Claude 宛再チェックメモ作成
+
+- 開始時の状態：作業ツリーは clean、作業中の印は無し（`HEAD = b9bfc10`）。共有フォルダ（`~/mnt/win-new-folder/Mac/gyousei-inbox/gyousei-lab-web-audit-20261214.zip`）の成果物4本を裏取りして反映し、あわせて Neon×Neon だけで進めた変更の独立再チェックを Claude（Opus 5.5）へ依頼するメモを作成した。
+- やったこと：
+  - **A5 残り（旧10年8肢の照合完了）**：
+    - Web版 Gemini の報告（`A5_OLD_10Y_VERIFY_20261214.md`）をもとに、Mac 側でも平成21年問25原文（おしゃべり六法全書）を直接照合し、**平成21年問25肢4**（「行政不服審査法による不服申立ての対象」→「審査請求の対象」）の改題を確認した。
+    - 控え（`.pre-a5-final8-20261214`）を取得のうえ、非公開 `canonical/related_question_source.json` の `goukakudojyo_archive:395:choice:4` を `isModified: true`・`textVersion: provider_archive_amended` に更新した（正誤 ○ は不変、他7肢は `isModified: false` で確定。これで A5 完了）。
+  - **`gk-gen-foreigner-001` の原典準拠修正（T2-6 要確認の解決）**：
+    - 最判平成7年12月15日（刑集49巻10号842頁・裁判官全員一致・補足意見なし）の判決全文を Mac 側でも直接確認し、「指紋押捺制度が合理性を欠くに至れば別論」が本文に存在しないことを裏取りした。
+    - `gk-gen-foreigner-001` の `explanations.deepDive.background` から同記述を外し、判決どおりの表現（憲法13条で保障され外国人にも及ぶが、当時の3年1度・1指・間接強制制度は目的の合理性と方法の相当性があり13条に違反しない）へ直した。
+  - **`static/numbers/index.html` 追記＆ T6 `variants.c` 安全4件補完**：
+    - `ORIGIN_CHECK_AND_NUMBERS_20261214.md` に沿い、`static/numbers/index.html` へ土地収用（補償額6か月／収用そのもの3か月）と国家公務員不利益処分審査請求（3か月／1年）を追記した。
+    - `T6_READABILITY_AUDIT_20261214.md` のうち `correct: True` で結論が変わらない4件（`min-contract-negotiorum-gestio-useful-expenses-001`・`gk-joho-kokai-affairs-001`・`min-obligation-joint-notice-001`・`min-security-retention-lien-transferee-001`）の `variants.c` に主語を補完した（`gyo-litigation-provisional-mandate-main-action-001` は×カードの結論を反転させる提案だったため除外）。
+    - 新規402〜403枚目のクロスチェック結果（法的誤り0件）と上記修正を `docs/CLOUD_AUDIT_PROGRESS.md` へ追記した。
+  - **Claude（Opus 5.5）宛の再チェック依頼メモ＆Web版 Gemini 宛第2便手紙**：
+    - `docs/ai-idle-work/REVIEW_FOR_CLAUDE.md` を新規作成し、Neon×Neon で行った変更（`server.py` の `db_session()`、新規カード401〜403枚目、最判平7.12.15 修正・A5 7肢の改題判定・T4 数字台帳）の優先度つき再チェックリストと 3AI 役割分担案を整理した。
+    - `gyousei-inbox` に `LETTER_TO_WEB_GEMINI_20261214_2.md` を置き、今回の反映報告・×カードの向きを維持する注意点（再発防止）・Web版 Gemini の強み（分かりやすい日本語）を活かした次回候補3点を案内した。
+- 検証結果：
+  - `scripts/check_card_sync.py --strict`：カード総数 403枚 / エラー 0件 / 警告 0件
+  - `unittest`（`tests/`）：380 tests OK
+  - `ship.sh 403`：`cards=403 evidence=1511 similarity=588 api=403 authoring: Ran 173 tests OK`
+  - `/health`（`ok: true`）・`/api/cards?limit=1000` で `gk-gen-foreigner-001`・4件の `variants.c`・本番バンドルの `goukakudojyo_archive:395:choice:4` (`modified: True`) を確認
+- 確認してほしいこと：
+  - **指紋押捺判例（`gk-gen-foreigner-001`）の解説修正と Claude 宛再チェックメモ作成**：最判平7.12.15 全文に基づき「合理性を欠くに至れば別論」を外して判決どおりに直し、Neon×Neon 変更分の独立再チェック依頼を `docs/ai-idle-work/REVIEW_FOR_CLAUDE.md` にまとめました。
+- 利用者に聞きたいこと：なし（B1 の選択は 12/11 からの質問のまま）。
+- 次の回はここから：
+  1. Claude（Opus 5.5）が動かす回では `docs/ai-idle-work/REVIEW_FOR_CLAUDE.md` の優先度1項目（`server.py` B3 案A・カード401〜403枚目）の再チェックを優先する。
+  2. 通常作業：A7 行政法総論の残り候補（各省に置く職 2問、告示・訓令・通達 3問）、および `gyousei-inbox` に届いた Web版 Gemini の次回成果物の裏取り・反映。
+  - 辞書を変えたら版を `20261214-01` に上げる。
