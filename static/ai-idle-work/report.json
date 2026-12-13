@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-14",
   "summary": {
-    "sessionCount": 70,
+    "sessionCount": 71,
     "changeCount": 597,
-    "highlightCount": 19,
+    "highlightCount": 20,
     "minorCount": 0,
     "questionCount": 1,
     "resolvedQuestionCount": 6,
@@ -195,6 +195,18 @@
   ],
   "highlights": [
     {
+      "id": "k:55d233d257",
+      "date": "2026-12-14",
+      "title": "カード min-tort-relatives-consolation-001 を足した（2回のうち1回は、没問の令和6年問34の肢1で数えた。肢1の誤りは711条からはっきりしているため）。",
+      "summary": "",
+      "links": [
+        {
+          "label": "カードを開く",
+          "href": "../?cardIds=min-tort-relatives-consolation-001#study"
+        }
+      ]
+    },
+    {
       "id": "k:73095d1324",
       "date": "2026-12-14",
       "title": "カード min-contract-lease-deposit-surrender-order-001 を足した（敷金は明け渡した後に返る。同時履行も留置権も無い）。",
@@ -278,16 +290,17 @@
     {
       "id": "cards:2026-12-14",
       "date": "2026-12-14",
-      "title": "AIが足したカード 2枚",
+      "title": "AIが足したカード 3枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "min-tort-relatives-consolation-001",
         "min-contract-lease-deposit-surrender-order-001",
         "min-contract-mandate-termination-001"
       ],
       "links": [
         {
-          "label": "2枚をまとめて開く",
-          "href": "../?cardIds=min-contract-lease-deposit-surrender-order-001,min-contract-mandate-termination-001#study"
+          "label": "3枚をまとめて開く",
+          "href": "../?cardIds=min-tort-relatives-consolation-001,min-contract-lease-deposit-surrender-order-001,min-contract-mandate-termination-001#study"
         }
       ]
     },
@@ -588,6 +601,34 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:3808a679e2",
+      "date": "2026-12-14",
+      "actor": "Claude Opus 5.5",
+      "title": "63回目：寄託はカードにしない／A7 近親者固有の慰謝料のカード（410枚目）",
+      "startState": "放置用の予約で開始（作業ツリーは clean、HEAD = 72f24c1）。62回目の「次の回はここから」の A7（寄託）。",
+      "changes": [],
+      "confirms": [
+        {
+          "id": "k:55d233d257",
+          "title": "カード min-tort-relatives-consolation-001 を足した（2回のうち1回は、没問の令和6年問34の肢1で数えた。肢1の誤りは711条からはっきりしているため）。",
+          "why": "",
+          "links": [
+            {
+              "label": "カードを開く",
+              "href": "../?cardIds=min-tort-relatives-consolation-001#study"
+            }
+          ]
+        }
+      ],
+      "addedCards": [
+        "min-tort-relatives-consolation-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. TASKS.md の A7。民法の債権で、今回1問だけと分かったもの（作らない）：724条の時効の肢（令和5年問27肢4は時効の一般のカード min-general-prescription-life-body-five-years-001 の論点）、共同不法行為（平成30年問33・令和元年問34は使用者責任・交通事故と医療事故の設例）、胎児（平成24年問27肢1）、注文者の責任（平成21年問34肢4）。次は債権総論（弁済・相殺・保証・連帯債務のうち、カードに無い条文）か、憲法の人権から探す。 - 次に辞書を変えたら版を 20261214-06 に上げる。"
+    },
     {
       "id": "s:65f125fc10",
       "date": "2026-12-14",
@@ -7923,7 +7964,8 @@
         "一部済 2026-12-14：「国の安全配慮義務（最判昭50.2.25・未決勾留最判平28.4.21）」のカード gyo-act-safety-care-duty-001 と、「組合財産の共有と清算前の分割禁止（民法668条・676条3項）」のカード min-contract-partnership-partition-001 を足した（406〜407枚目。各3問・3年度）。次の候補は LOG の57回目",
         "一部済 2026-12-14（放置用）：「委任の解除（民法651条）」のカード min-contract-mandate-termination-001 を足した（408枚目。令和5年問33・平成23年問32の2問）。次の候補は LOG の60回目",
         "一部済 2026-12-14（放置用）：⑤の関係の種類 condition_check（画面の対応表に無く、英語のまま出ていた）を8枚10肢で condition（条件）に替え、再発を止めるテスト tests/test_related_relation_labels.py を足した。次の候補は LOG の61回目",
-        "一部済 2026-12-14（放置用）：「敷金の返還と家屋の明渡しの順序（622条の2第1項1号・最判昭49.9.2）」のカード min-contract-lease-deposit-surrender-order-001 を足した（409枚目。令和2年問32・平成27年問30の2問）。次の候補は LOG の62回目"
+        "一部済 2026-12-14（放置用）：「敷金の返還と家屋の明渡しの順序（622条の2第1項1号・最判昭49.9.2）」のカード min-contract-lease-deposit-surrender-order-001 を足した（409枚目。令和2年問32・平成27年問30の2問）。次の候補は LOG の62回目",
+        "一部済 2026-12-14（放置用）：寄託はカードにしない（無償の受寄者の注意義務・再寄託とも民法では1問ずつ）。「近親者固有の慰謝料（711条とその類推適用）」のカード min-tort-relatives-consolation-001 を足した（410枚目。平成26年問34・令和6年問34の2問）。次の候補は LOG の63回目"
       ],
       "active": null
     },
