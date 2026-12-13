@@ -3224,7 +3224,7 @@
         },
         {
           "choiceId": "goukakudojyo:1464:choice:ア",
-          "relation": "condition_check",
+          "relation": "condition",
           "note": "令和2年問14ア（○）。行政不服審査法15条6項の条文どおり。処分に係る権利を譲り受けた者は、審査庁の許可を得て審査請求人の地位を承継できる。"
         }
       ],
@@ -15259,7 +15259,7 @@
         },
         {
           "choiceId": "goukakudojyo_archive:96:choice:4",
-          "relation": "condition_check",
+          "relation": "condition",
           "note": "平成26年問27肢4（○）。民法上の組合員は組合財産につき持分権を有するが、解散して清算が行われる前に分割を求めることはできない。"
         }
       ],
@@ -27547,12 +27547,12 @@
         },
         {
           "choiceId": "goukakudojyo_archive:439:choice:ウ",
-          "relation": "condition_check",
+          "relation": "condition",
           "note": "平成20年問9ウ（○・改題版）。各庁の長官も所掌事務について公示を必要とするときに告示を発することができる（国家行政組織法14条1項）。"
         },
         {
           "choiceId": "goukakudojyo:1399:choice:2",
-          "relation": "condition_check",
+          "relation": "condition",
           "note": "令和元年問9肢2（×）。所管の諸機関および職員に対して命令または示達をするために発するのは告示ではなく訓令・通達である（14条2項）。"
         }
       ],
@@ -29213,7 +29213,7 @@
         },
         {
           "choiceId": "goukakudojyo_archive:88:choice:イ",
-          "relation": "condition_check",
+          "relation": "condition",
           "note": "平成26年問19イ（×）。都道府県が国家賠償責任を負う場合、施設の被用者個人（民法709条）だけでなく、施設を運営する使用者（社会福祉法人・民法715条）も損害賠償責任を負わない（最判平19.1.25）。"
         }
       ],
@@ -33813,7 +33813,7 @@
         },
         {
           "choiceId": "goukakudojyo_archive:619:choice:5",
-          "relation": "condition_check",
+          "relation": "condition",
           "note": "平成27年問9肢5（○）。公務災害に関わる安全配慮義務違反の損害賠償請求権の消滅時効には会計法30条は適用されず、民法の規定が適用される。"
         },
         {
@@ -35084,17 +35084,17 @@
         },
         {
           "choiceId": "goukakudojyo_archive:396:choice:2",
-          "relation": "condition_check",
+          "relation": "condition",
           "note": "平成21年問26肢2（○）。内閣府は内閣に置かれる行政機関で、その長は内閣総理大臣である（内閣府設置法2条・6条1項）。"
         },
         {
           "choiceId": "goukakudojyo_archive:259:choice:3",
-          "relation": "condition_check",
+          "relation": "condition",
           "note": "平成23年問9肢3（×）。内閣府の長は内閣官房長官ではなく内閣総理大臣であり、内閣府令を発するのも内閣総理大臣である（内閣府設置法6条1項・7条3項）。"
         },
         {
           "choiceId": "goukakudojyo_archive:634:choice:ウ",
-          "relation": "condition_check",
+          "relation": "condition",
           "note": "平成27年問24ウ（○）。内閣府設置法7条1項・6条1項の条文どおり。内閣総理大臣は内閣府の長として事務を統括し、職員の服務について統督する。"
         }
       ],
@@ -35184,7 +35184,7 @@
         },
         {
           "choiceId": "goukakudojyo_archive:155:choice:3",
-          "relation": "condition_check",
+          "relation": "condition",
           "note": "平成25年問25肢3（○）。国家行政組織法16〜18条のとおり、各省大臣の下に副大臣・大臣政務官・事務次官が置かれる。"
         }
       ],
