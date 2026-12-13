@@ -277,6 +277,7 @@
   "gyo-aia-review-board-consultation-001",
   "gyo-aia-review-period-001",
   "gyo-aia-stay-authority-001",
+  "gyo-aia-succession-001",
   "gyo-aps-guidance-stop-001",
   "gyo-aia-decision-kinds-001",
   "gyo-aia-examiner-affiliation-001",
@@ -304,7 +305,8 @@
   "gyo-aia-inaction-scope-001",
   "gyo-aia-no-adverse-change-001",
   "gyo-aia-noncorporate-group-001",
-  "gyo-aia-order-disposition-001"
+  "gyo-aia-order-disposition-001",
+  "gyo-aia-succession-001"
  ],
  "16": [
   "gyo-aia-decision-kinds-001",
