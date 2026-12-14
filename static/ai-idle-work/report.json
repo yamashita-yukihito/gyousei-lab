@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-14",
   "summary": {
-    "sessionCount": 87,
-    "changeCount": 725,
-    "highlightCount": 35,
+    "sessionCount": 88,
+    "changeCount": 734,
+    "highlightCount": 36,
     "minorCount": 0,
     "questionCount": 1,
     "resolvedQuestionCount": 6,
@@ -194,6 +194,18 @@
     }
   ],
   "highlights": [
+    {
+      "id": "k:c0dedb8a48",
+      "date": "2026-12-14",
+      "title": "カード min-contract-partnership-withdrawal-001 を足した（存続期間を定めたら、やむを得ない事由が無いと組合から抜けられない）。",
+      "summary": "",
+      "links": [
+        {
+          "label": "カードを開く",
+          "href": "../?cardIds=min-contract-partnership-withdrawal-001#study"
+        }
+      ]
+    },
     {
       "id": "k:31d9cc9227",
       "date": "2026-12-14",
@@ -470,9 +482,10 @@
     {
       "id": "cards:2026-12-14",
       "date": "2026-12-14",
-      "title": "AIが足したカード 17枚",
+      "title": "AIが足したカード 18枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "min-contract-partnership-withdrawal-001",
         "min-obligation-special-damages-001",
         "min-obligation-performance-assistant-001",
         "min-contract-receipt-refusal-risk-001",
@@ -493,8 +506,8 @@
       ],
       "links": [
         {
-          "label": "17枚をまとめて開く",
-          "href": "../?cardIds=min-obligation-special-damages-001,min-obligation-performance-assistant-001,min-contract-receipt-refusal-risk-001,min-contract-risk-bearing-001,min-obligation-uncertain-term-delay-001,min-obligation-subrogation-by-payment-001,min-obligation-setoff-tort-001,gyo-act-guidance-education-levy-001,min-contract-negotiorum-gestio-no-agency-001,min-contract-loan-return-time-001,gyo-loss-vaccination-gap-001,con-eq-remarriage-period-001,con-eq-nationality-legitimation-001,con-eq-nonmarital-inheritance-001,min-tort-relatives-consolation-001,min-contract-lease-deposit-surrender-order-001,min-contract-mandate-termination-001#study"
+          "label": "18枚をまとめて開く",
+          "href": "../?cardIds=min-contract-partnership-withdrawal-001,min-obligation-special-damages-001,min-obligation-performance-assistant-001,min-contract-receipt-refusal-risk-001,min-contract-risk-bearing-001,min-obligation-uncertain-term-delay-001,min-obligation-subrogation-by-payment-001,min-obligation-setoff-tort-001,gyo-act-guidance-education-levy-001,min-contract-negotiorum-gestio-no-agency-001,min-contract-loan-return-time-001,gyo-loss-vaccination-gap-001,con-eq-remarriage-period-001,con-eq-nationality-legitimation-001,con-eq-nonmarital-inheritance-001,min-tort-relatives-consolation-001,min-contract-lease-deposit-surrender-order-001,min-contract-mandate-termination-001#study"
         }
       ]
     },
@@ -795,6 +808,121 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:70c1021dc4",
+      "date": "2026-12-14",
+      "actor": "Claude Opus 5.5",
+      "title": "80回目：A7 組合員の脱退のカード（425枚目）",
+      "startState": "放置用の予約で開始（16:54。作業ツリーは clean、HEAD = 229a79a）。 - 14:45 から16時台まで予約が届いていなかった。使用量の上限で止まっていたと見られる。 - 届いた予約はまとめて1回として扱った。 - 作業中の印も、REVIEW_FOR_CLAUDE の未済の項目も、AI_TEAM_NOTES の新しい相談も無かった。",
+      "changes": [
+        {
+          "id": "c:c79346db9a",
+          "title": "カード min-contract-partnership-withdrawal-001 を足した",
+          "body": "（425枚目・繰り返し出題・暗記もの・×のカード）",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:5063281527",
+          "title": "A は令和6年問33肢4の原文",
+          "body": "「組合契約で組合の存続期間を定めた場合であるか、これを定めなかった場合であるかを問わず、各組合員は、いつでも脱退することができる。」",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:f680b135f2",
+          "title": "正しい形",
+          "body": "存続期間を定めなかったときは、いつでも脱退できる。ただし、組合に不利な時期は、やむを得ない事由が要る（678条1項）。存続期間を定めたときは、やむを得ない事由があるときだけ脱退できる（2項）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:cb565e28c0",
+          "title": "判例",
+          "body": "やむを得ない事由があっても脱退を許さない約定は無効（678条のその部分は強行法規）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:8da9a4923b",
+          "title": "⑤：令和6年問33肢4、平成30年問27肢3、平成25年問33肢3・肢4（旧10年。",
+          "body": "678条と判例で今も×）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:4d82f042ca",
+          "title": "根拠",
+          "body": "合格道場の解説（令和6年問33・平成30年問27）を読み、e-Gov で678条〜680条を確かめた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:8d5beef661",
+          "title": "判例は合格道場の解説が引く最判平11.2.23。",
+          "body": "courts.go.jp の検索では見つからなかったので、カードには番号を書いていない。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:0d30cd1218",
+          "title": "令和8年度の書き起こしと分析に、この論点は無い。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:edf065c516",
+          "title": "同じ作業で",
+          "body": "ひとこと、×の印（widen）、⑤の×の肢の印（4肢）、民法マップ（「組合［抑えめ］」の下。3問なので親の印を受け継ぐ）、カード動画の回（min-04b）、読みのたすけ（「強行法規」）、問番号スロット、件数の行。",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "○×学習（⑤を確認）",
+              "href": "../#study"
+            }
+          ],
+          "proposals": []
+        }
+      ],
+      "confirms": [
+        {
+          "id": "k:c0dedb8a48",
+          "title": "カード min-contract-partnership-withdrawal-001 を足した（存続期間を定めたら、やむを得ない事由が無いと組合から抜けられない）。",
+          "why": "",
+          "links": [
+            {
+              "label": "カードを開く",
+              "href": "../?cardIds=min-contract-partnership-withdrawal-001#study"
+            }
+          ]
+        }
+      ],
+      "addedCards": [
+        "min-contract-partnership-withdrawal-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. 民法のどのカードにも数えていない残りの問は、債権の論点がほぼ尽きた。残りは総則・物権・家族法が中心で、優先1の外になる。 - 残りの債権の候補は、2回の「組合の業務の決定と執行」と、1回の論点（選択債権・損益相殺・第三者のためにする契約・費用償還）だけ。 2. 次は、憲法の人権でどのカードにも数えていない問（71回目の集計で20問）を、民法と同じやり方で出し直して数える。 - 次に辞書を変えたら、版を 20261214-21 に上げる。"
+    },
     {
       "id": "s:a8e12990f7",
       "date": "2026-12-14",
@@ -9852,7 +9980,8 @@
         "一部済 2026-12-14（放置用）：「履行補助者の過失と債務者の責任（415条1項ただし書）」のカード min-obligation-performance-assistant-001 を足した（423枚目。2問）。次の候補は LOG の76回目",
         "一部済 2026-12-14（放置用）：「履行遅滞中の滅失（413条の2第1項）」と「契約の成立（523条・524条・528条）」はどちらも1問だけで、カードにしない。見つかった数え漏れ2件（危険負担のカード・意思表示の到達のカード）は LOG の77回目",
         "一部済 2026-12-14（放置用）：その数え漏れ2件を直した（どちらも2→3問・繰り返し出題）。次の候補は LOG の78回目",
-        "一部済 2026-12-14（放置用）：「特別損害（416条2項）」のカード min-obligation-special-damages-001 を足した（424枚目。2問）。帰責事由の立証責任は1問でカードにしない。次の候補は LOG の79回目"
+        "一部済 2026-12-14（放置用）：「特別損害（416条2項）」のカード min-obligation-special-damages-001 を足した（424枚目。2問）。帰責事由の立証責任は1問でカードにしない。次の候補は LOG の79回目",
+        "一部済 2026-12-14（放置用）：「組合員の脱退（678条）」のカード min-contract-partnership-withdrawal-001 を足した（425枚目。3問＝12/14の線引きで候補）。次の候補は LOG の80回目"
       ],
       "active": null
     },
