@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-14",
   "summary": {
-    "sessionCount": 83,
-    "changeCount": 698,
-    "highlightCount": 32,
+    "sessionCount": 84,
+    "changeCount": 708,
+    "highlightCount": 33,
     "minorCount": 0,
     "questionCount": 1,
     "resolvedQuestionCount": 6,
@@ -194,6 +194,18 @@
     }
   ],
   "highlights": [
+    {
+      "id": "k:4ebbd6c1ab",
+      "date": "2026-12-14",
+      "title": "カード min-obligation-performance-assistant-001 を足した（履行補助者の過失でも、債務者が「当然に」責任を負うわけではない）。",
+      "summary": "",
+      "links": [
+        {
+          "label": "カードを開く",
+          "href": "../?cardIds=min-obligation-performance-assistant-001#study"
+        }
+      ]
+    },
     {
       "id": "k:2b29ec3494",
       "date": "2026-12-14",
@@ -434,9 +446,10 @@
     {
       "id": "cards:2026-12-14",
       "date": "2026-12-14",
-      "title": "AIが足したカード 15枚",
+      "title": "AIが足したカード 16枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "min-obligation-performance-assistant-001",
         "min-contract-receipt-refusal-risk-001",
         "min-contract-risk-bearing-001",
         "min-obligation-uncertain-term-delay-001",
@@ -455,8 +468,8 @@
       ],
       "links": [
         {
-          "label": "15枚をまとめて開く",
-          "href": "../?cardIds=min-contract-receipt-refusal-risk-001,min-contract-risk-bearing-001,min-obligation-uncertain-term-delay-001,min-obligation-subrogation-by-payment-001,min-obligation-setoff-tort-001,gyo-act-guidance-education-levy-001,min-contract-negotiorum-gestio-no-agency-001,min-contract-loan-return-time-001,gyo-loss-vaccination-gap-001,con-eq-remarriage-period-001,con-eq-nationality-legitimation-001,con-eq-nonmarital-inheritance-001,min-tort-relatives-consolation-001,min-contract-lease-deposit-surrender-order-001,min-contract-mandate-termination-001#study"
+          "label": "16枚をまとめて開く",
+          "href": "../?cardIds=min-obligation-performance-assistant-001,min-contract-receipt-refusal-risk-001,min-contract-risk-bearing-001,min-obligation-uncertain-term-delay-001,min-obligation-subrogation-by-payment-001,min-obligation-setoff-tort-001,gyo-act-guidance-education-levy-001,min-contract-negotiorum-gestio-no-agency-001,min-contract-loan-return-time-001,gyo-loss-vaccination-gap-001,con-eq-remarriage-period-001,con-eq-nationality-legitimation-001,con-eq-nonmarital-inheritance-001,min-tort-relatives-consolation-001,min-contract-lease-deposit-surrender-order-001,min-contract-mandate-termination-001#study"
         }
       ]
     },
@@ -757,6 +770,130 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:d8a02db1ac",
+      "date": "2026-12-14",
+      "actor": "Claude Opus 5.5",
+      "title": "76回目：A7 履行補助者の過失と債務者の責任のカード（423枚目）",
+      "startState": "放置用の予約で開始（作業ツリーは clean、HEAD = ed237ce）。作業中の印も、REVIEW_FOR_CLAUDE の未済の項目も、AI_TEAM_NOTES の新しい相談も無かった。75回目の「次の回はここから」の1番。",
+      "changes": [
+        {
+          "id": "c:c795658e5f",
+          "title": "カード min-obligation-performance-assistant-001 を足した",
+          "body": "（423枚目・重要論点・理解もの・×のカード）",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:1d5c45cef2",
+          "title": "A は令和4年問30肢3の原文",
+          "body": "「動産甲の引渡しについて、Aが履行補助者であるDを用いた場合、Dの過失により甲が滅失し引渡しができないときには、Aに当然に債務不履行責任が認められる。」",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:c76985eac0",
+          "title": "正しい形",
+          "body": "債務者が責任を負うかは、契約その他の債務の発生原因と取引上の社会通念に照らして決まる（415条1項ただし書）。「当然に負う」も「選任・監督に過失がなければ負わない」も誤り。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:f63bf0e047",
+          "title": "改正前の再寄託（旧658条2項・旧105条）と、今の105条（法定代理人だけ）にも触れた。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:9d6cbe0151",
+          "title": "⑤：令和4年問30肢3。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:d55d112091",
+          "title": "根拠",
+          "body": "合格道場の解説（令和4年問30）を読み、e-Gov で415条・658条・105条・657条を確かめた。令和8年度の書き起こしと分析にこの論点は無い。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:1ddf93fcf0",
+          "title": "同じ作業で",
+          "body": "ひとこと、×の印（widen）、⑤の×の肢の印、民法マップ、カード動画の回、読みのたすけ、問番号スロット、件数の行。",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "○×学習（⑤を確認）",
+              "href": "../#study"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:da1eb15f8a",
+          "title": "民法マップは、債権総論の「債務不履行」の下に置いた（2問なので［捨て候補］）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:2a4f7f4998",
+          "title": "カード動画の回は min-03b。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:be53dc9157",
+          "title": "読みのたすけには「履行補助者」「寄託」「寄託者」「受寄者」「再寄託」「転借人」を足した。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [
+        {
+          "id": "k:4ebbd6c1ab",
+          "title": "カード min-obligation-performance-assistant-001 を足した（履行補助者の過失でも、債務者が「当然に」責任を負うわけではない）。",
+          "why": "",
+          "links": [
+            {
+              "label": "カードを開く",
+              "href": "../?cardIds=min-obligation-performance-assistant-001#study"
+            }
+          ]
+        }
+      ],
+      "addedCards": [
+        "min-obligation-performance-assistant-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. 平成20年問32肢1（履行遅滞中の不可抗力による滅失＝413条の2第1項）：同じ言い回しで探して数える。2回あれば、不確定期限のカードの隣に足す。 2. 平成19年問33（契約の成立）：申込み・承諾の論点ごとに、ほかの年の出題を数える。既存の min-general-declaration-arrival-001（意思表示の到達）と重なるかも見る。 3. どちらも1回だけなら、/tmp/rv1214/unaudited.json の民法の残りから、債権の論点を選ぶ。 - 次に辞書を変えたら、版を 20261214-19 に上げる。"
+    },
     {
       "id": "s:f33bb62594",
       "date": "2026-12-14",
@@ -9459,7 +9596,8 @@
         "一部済 2026-12-14（放置用）：「不法行為等により生じた債権を受働債権とする相殺の禁止（509条）」のカード min-obligation-setoff-tort-001 を足した（418枚目。令和5年問31・平成22年問46〔記述式〕の2問）。次の候補は LOG の72回目",
         "一部済 2026-12-14（放置用）：「弁済による代位（499条・501条）」のカード min-obligation-subrogation-by-payment-001 を足した（419枚目。平成21年問29・平成22年問45〔記述式〕の2問）。次の候補は LOG の73回目",
         "一部済 2026-12-14（放置用）：「不確定期限の履行遅滞（412条2項）」のカード min-obligation-uncertain-term-delay-001 を足した（420枚目。平成28年問33・令和4年問30の2問）。次の候補は LOG の74回目",
-        "一部済 2026-12-14（放置用）：「危険負担（536条1項）」のカード min-contract-risk-bearing-001 と「受領を拒んだ後の滅失（413条の2第2項・567条2項）」のカード min-contract-receipt-refusal-risk-001 を足した（421〜422枚目。各2問）。次の候補は LOG の75回目"
+        "一部済 2026-12-14（放置用）：「危険負担（536条1項）」のカード min-contract-risk-bearing-001 と「受領を拒んだ後の滅失（413条の2第2項・567条2項）」のカード min-contract-receipt-refusal-risk-001 を足した（421〜422枚目。各2問）。次の候補は LOG の75回目",
+        "一部済 2026-12-14（放置用）：「履行補助者の過失と債務者の責任（415条1項ただし書）」のカード min-obligation-performance-assistant-001 を足した（423枚目。2問）。次の候補は LOG の76回目"
       ],
       "active": null
     },
