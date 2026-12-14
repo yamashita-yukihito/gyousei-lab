@@ -419,6 +419,7 @@
   "min-contract-negotiorum-gestio-no-agency-001": "親切で修理を手配しても、隣人の**代理人**にはなれない。",
   "gyo-act-guidance-education-levy-001": "寄付のお願いはOK。水道を止めると脅したら**違法**。",
   "min-obligation-setoff-tort-001": "ケガさせて「治療費は貸した金と相殺ね」は**ダメ**。",
-  "min-obligation-subrogation-by-payment-001": "肩代わりした人は、貸主の**抵当権**も引き継ぐ。"
+  "min-obligation-subrogation-by-payment-001": "肩代わりした人は、貸主の**抵当権**も引き継ぐ。",
+  "min-obligation-uncertain-term-delay-001": "「知らなかった」は、**請求**された後は通らない。"
  }
 }

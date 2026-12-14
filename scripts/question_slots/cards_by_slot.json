@@ -596,6 +596,7 @@
   "min-obligation-fraudulent-act-revocation-effect-001",
   "min-obligation-joint-liability-effects-001",
   "min-obligation-setoff-attachment-001",
+  "min-obligation-uncertain-term-delay-001",
   "min-property-prescription-registration-001",
   "min-security-collective-movables-001",
   "min-security-mortgage-interference-001",
@@ -657,6 +658,7 @@
   "min-contract-partnership-partition-001",
   "min-contract-termination-minor-breach-001",
   "min-obligation-monetary-debt-special-rules-001",
+  "min-obligation-uncertain-term-delay-001",
   "min-security-retention-lien-001",
   "min-tort-employer-liability-recourse-001"
  ],
