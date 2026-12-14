@@ -10265,7 +10265,8 @@
       "name": "server.py の改善",
       "status": "済",
       "badges": [
-        "済 2026-12-14：PROPOSAL_server_refactor.md を配置し、利用者の委任により案A（db_session() による DB 接続クローズ確実化）を server.py に実装・テスト通過・launchd 再起動確認済み"
+        "済 2026-12-14：PROPOSAL_server_refactor.md を配置し、利用者の委任により案A（db_session() による DB 接続クローズ確実化）を server.py に実装・テスト通過・launchd 再起動確認済み",
+        "気づき 2026-12-15：GET /api/study-queue が枚数に比例して遅い。今日の学習ガイドが3本同時に出したとき、425枚で13秒・302枚で9秒・123枚で4秒（1枚あたり約30ミリ秒）。12/14 の案Aより前からかは未確認。直すなら案まで"
       ],
       "active": null
     },

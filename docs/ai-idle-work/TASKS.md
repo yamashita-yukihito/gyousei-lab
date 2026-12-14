@@ -86,7 +86,7 @@
 
 - **B1. 入口の整理**【案作成済 2026-12-11：`PROPOSAL_entry_reorg.md`】【試作のスクショ済 2026-12-12（利用者の依頼）：案A〜C・入口ハブの試作を撮って、まとめページの B1 の質問に貼った（`static/ai-idle-work/b1/`、試作のもとは `docs/ai-idle-work/prototypes/b1/`）。メイン画面は変えていない】：backlog『入口の整理』。メイン画面33タブ＋入口のない現役5ページの整理案（案A〜C＋画面見取り図）を作成。利用者の選択待ち。
 - **B2. 実行時データの退避ファイル**【済 2026-12-11：案B実行・181本（351.8 MB）を trash で整理済（`PROPOSAL_backup_cleanup.md`）】：backlog『調査で見つかった小さな残り』の(7)。作業前バックアップ（121 MB）を取得したうえで、bundle直近5本・`related_question_source`／`card_frequency` 各直近3本・SQLite系すべてを残し、不要な `pre-*` をゴミ箱へ移した。
-- **B3. `server.py` の改善**【済 2026-12-14：`PROPOSAL_server_refactor.md` を配置し、利用者の委任により案A（`db_session()` による DB 接続クローズ確実化）を `server.py` に実装・テスト通過・launchd 再起動確認済み】：作業中に見つけた `server.py` の直したい点。`README.md` §4 のとおり自律では変えないので、差分の案まで。
+- **B3. `server.py` の改善**【済 2026-12-14：`PROPOSAL_server_refactor.md` を配置し、利用者の委任により案A（`db_session()` による DB 接続クローズ確実化）を `server.py` に実装・テスト通過・launchd 再起動確認済み】【気づき 2026-12-15：`GET /api/study-queue` が枚数に比例して遅い。今日の学習ガイドが3本同時に出したとき、425枚で13秒・302枚で9秒・123枚で4秒（1枚あたり約30ミリ秒）。12/14 の案Aより前からかは未確認。直すなら案まで】：作業中に見つけた `server.py` の直したい点。`README.md` §4 のとおり自律では変えないので、差分の案まで。
 - **B4. Gemini（Antigravity）との交代**【案作成済 2026-12-14：`PROPOSAL_gemini_relay.md`（固定フォルダ `~/mnt/win-new-folder/Mac/gyousei-inbox` による Web版 Gemini 分業案〔先行運用開始〕＋ローカル自動交代案）】（2026-12-12に利用者が「今回は Claude だけ」と決め、案として残した）：Claude が枠切れで止まっている間に、`agy -p`（1回だけ動かす）で Gemini に作業させる仕組み。2つのAIが同じファイルを同時に触らないための鍵（作業中の印より確かなもの）と、Gemini 用の予約（LaunchAgent など）が要る。案を `PROPOSAL_gemini_relay.md` に書き、利用者が選ぶ。
 
 ## C. やらない（理由つき）
