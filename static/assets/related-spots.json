@@ -866,6 +866,10 @@
   "goukakudojyo_archive:516:choice:1": "行政指導の限度を超える違法な公権力の行使である",
   "goukakudojyo_archive:516:choice:4": "条例を制定して行わなければならない",
   "goukakudojyo_archive:399:choice:オ": "抵当権は、確定的に消滅する",
-  "goukakudojyo:1600:choice:1": "Aが実際にCの死亡を知るまではAの履行遅滞の責任は生じない"
+  "goukakudojyo:1600:choice:1": "Aが実際にCの死亡を知るまではAの履行遅滞の責任は生じない",
+  "goukakudojyo:1543:choice:ア": "代金の支払いを拒むことができない",
+  "goukakudojyo:1600:choice:4": "Bは、Aからの代金支払請求に応じなければならない",
+  "goukakudojyo:1662:choice:5": "Bは、本件売買契約を解除することができる",
+  "goukakudojyo:1662:choice:3": "Bは、Aに対して甲の修補を請求することができる"
  }
 }
