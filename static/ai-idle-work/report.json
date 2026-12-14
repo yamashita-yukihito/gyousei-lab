@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-14",
   "summary": {
-    "sessionCount": 86,
-    "changeCount": 708,
-    "highlightCount": 34,
+    "sessionCount": 87,
+    "changeCount": 725,
+    "highlightCount": 35,
     "minorCount": 0,
     "questionCount": 1,
     "resolvedQuestionCount": 6,
@@ -194,6 +194,18 @@
     }
   ],
   "highlights": [
+    {
+      "id": "k:31d9cc9227",
+      "date": "2026-12-14",
+      "title": "カード min-obligation-special-damages-001 を足した（特別損害は、事情を「予見すべきであった」ときに賠償される。現に予見していたことは要らない）。",
+      "summary": "",
+      "links": [
+        {
+          "label": "カードを開く",
+          "href": "../?cardIds=min-obligation-special-damages-001#study"
+        }
+      ]
+    },
     {
       "id": "k:7c27ba009a",
       "date": "2026-12-14",
@@ -458,9 +470,10 @@
     {
       "id": "cards:2026-12-14",
       "date": "2026-12-14",
-      "title": "AIが足したカード 16枚",
+      "title": "AIが足したカード 17枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "min-obligation-special-damages-001",
         "min-obligation-performance-assistant-001",
         "min-contract-receipt-refusal-risk-001",
         "min-contract-risk-bearing-001",
@@ -480,8 +493,8 @@
       ],
       "links": [
         {
-          "label": "16枚をまとめて開く",
-          "href": "../?cardIds=min-obligation-performance-assistant-001,min-contract-receipt-refusal-risk-001,min-contract-risk-bearing-001,min-obligation-uncertain-term-delay-001,min-obligation-subrogation-by-payment-001,min-obligation-setoff-tort-001,gyo-act-guidance-education-levy-001,min-contract-negotiorum-gestio-no-agency-001,min-contract-loan-return-time-001,gyo-loss-vaccination-gap-001,con-eq-remarriage-period-001,con-eq-nationality-legitimation-001,con-eq-nonmarital-inheritance-001,min-tort-relatives-consolation-001,min-contract-lease-deposit-surrender-order-001,min-contract-mandate-termination-001#study"
+          "label": "17枚をまとめて開く",
+          "href": "../?cardIds=min-obligation-special-damages-001,min-obligation-performance-assistant-001,min-contract-receipt-refusal-risk-001,min-contract-risk-bearing-001,min-obligation-uncertain-term-delay-001,min-obligation-subrogation-by-payment-001,min-obligation-setoff-tort-001,gyo-act-guidance-education-levy-001,min-contract-negotiorum-gestio-no-agency-001,min-contract-loan-return-time-001,gyo-loss-vaccination-gap-001,con-eq-remarriage-period-001,con-eq-nationality-legitimation-001,con-eq-nonmarital-inheritance-001,min-tort-relatives-consolation-001,min-contract-lease-deposit-surrender-order-001,min-contract-mandate-termination-001#study"
         }
       ]
     },
@@ -782,6 +795,193 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:a8e12990f7",
+      "date": "2026-12-14",
+      "actor": "Claude Opus 5.5",
+      "title": "79回目：A7 特別損害のカード（424枚目）",
+      "startState": "放置用の予約で開始（作業ツリーは clean、HEAD = 1db8acc）。作業中の印も、REVIEW_FOR_CLAUDE の未済の項目も、AI_TEAM_NOTES の新しい相談も無かった。78回目の「次の回はここから」の1番。",
+      "changes": [
+        {
+          "id": "c:49a7e2df4e",
+          "title": "カード min-obligation-special-damages-001 を足した",
+          "body": "（424枚目・重要論点・暗記もの・×のカード）",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:b92ad2a3c0",
+          "title": "A は自作",
+          "body": "「特別の事情によって生じた損害は、当事者がその事情を現に予見していたときでなければ、債権者は、その賠償を請求することができない。」",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:21e592d363",
+          "title": "自作にした理由",
+          "body": "平成20年問32肢4は、設問の A・B・E を前提にしていて単独では読めない（AGENTS §5 の例外(1)）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:828308ad0c",
+          "title": "正誤は416条2項の文言（予見すべきであった）だけで決まる形にした。",
+          "body": "予見の時期と騰貴の扱いは、判例として解説とひっかけに書いた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:6915325bd7",
+          "title": "書いたこと：",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:39598ef3bc",
+          "title": "416条1項（通常損害）と2項（特別損害）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:23cbb66ae3",
+          "title": "改正前の文言「予見し、又は予見することができたとき」。",
+          "body": "e-Gov の2020-03-31時点の条文で確かめた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:22b6e453e0",
+          "title": "判例",
+          "body": "予見の時期は債務不履行の時、予見するのは債務者。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:22b6e453e0",
+          "title": "判例",
+          "body": "履行不能の後に価格が騰貴し続けた場合の扱い。最判昭37.11.16 と最判昭47.4.20 を courts.go.jp の裁判要旨で確かめ、③根拠資料にリンクした。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:3160f1f6e3",
+          "title": "⑤：平成20年問32肢4（旧10年の肢）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:525ebdeb95",
+          "title": "「現行法で再確認済み」と言える理由",
+          "body": "肢は予見の要件の言い回しに触れておらず、判例どおりの結論は改正後も同じ。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:157d9b7fb5",
+          "title": "平成28年問33肢5は数にだけ入れ、⑤には出していない。",
+          "body": "取得元の解説が無く、「予見可能」は改正前の文言なので、今の文言のままでは○と言い切れない。この違いはひっかけ欄に書いた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:32fee95a39",
+          "title": "同じ作業で",
+          "body": "ひとこと、×の印（add）、民法マップ、カード動画の回、読みのたすけ、問番号スロット、件数の行。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:b35e6ab137",
+          "title": "民法マップは、債権総論の「債務不履行」の下に置いた（2問なので［捨て候補］）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:591ea5896c",
+          "title": "カード動画の回は min-03b。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:8302461539",
+          "title": "読みのたすけには「特別損害」「通常損害」を足した。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:f2a4418c6e",
+          "title": "⑤は○の肢だけなので、⑤の×の肢の印は要らない。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "○×学習（⑤を確認）",
+              "href": "../#study"
+            }
+          ],
+          "proposals": []
+        }
+      ],
+      "confirms": [
+        {
+          "id": "k:31d9cc9227",
+          "title": "カード min-obligation-special-damages-001 を足した（特別損害は、事情を「予見すべきであった」ときに賠償される。現に予見していたことは要らない）。",
+          "why": "",
+          "links": [
+            {
+              "label": "カードを開く",
+              "href": "../?cardIds=min-obligation-special-damages-001#study"
+            }
+          ]
+        }
+      ],
+      "addedCards": [
+        "min-obligation-special-damages-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. /tmp/rv1214/unaudited.json の民法の残りから、債権の論点を選ぶ。件数を決める前に、78回目の「数え方の注意」どおり、効果の言い回しと逆の言い回しでも探す。 2. 民法の債権で数えていない問が尽きたら、憲法の人権の未監査（20問）へ移る。 - 次に辞書を変えたら、版を 20261214-20 に上げる。"
+    },
     {
       "id": "s:fe72658705",
       "date": "2026-12-14",
@@ -9651,7 +9851,8 @@
         "一部済 2026-12-14（放置用）：「危険負担（536条1項）」のカード min-contract-risk-bearing-001 と「受領を拒んだ後の滅失（413条の2第2項・567条2項）」のカード min-contract-receipt-refusal-risk-001 を足した（421〜422枚目。各2問）。次の候補は LOG の75回目",
         "一部済 2026-12-14（放置用）：「履行補助者の過失と債務者の責任（415条1項ただし書）」のカード min-obligation-performance-assistant-001 を足した（423枚目。2問）。次の候補は LOG の76回目",
         "一部済 2026-12-14（放置用）：「履行遅滞中の滅失（413条の2第1項）」と「契約の成立（523条・524条・528条）」はどちらも1問だけで、カードにしない。見つかった数え漏れ2件（危険負担のカード・意思表示の到達のカード）は LOG の77回目",
-        "一部済 2026-12-14（放置用）：その数え漏れ2件を直した（どちらも2→3問・繰り返し出題）。次の候補は LOG の78回目"
+        "一部済 2026-12-14（放置用）：その数え漏れ2件を直した（どちらも2→3問・繰り返し出題）。次の候補は LOG の78回目",
+        "一部済 2026-12-14（放置用）：「特別損害（416条2項）」のカード min-obligation-special-damages-001 を足した（424枚目。2問）。帰責事由の立証責任は1問でカードにしない。次の候補は LOG の79回目"
       ],
       "active": null
     },
