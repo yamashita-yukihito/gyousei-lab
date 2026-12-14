@@ -876,6 +876,9 @@
   "goukakudojyo:1723:choice:4": "いつでも脱退することができる",
   "goukakudojyo:1357:choice:3": "かかる約定の効力が否定されるものではない",
   "goukakudojyo_archive:163:choice:3": "やむを得ない事由があっても、組合に不利な時期に脱退することはできない",
-  "goukakudojyo_archive:163:choice:4": "適任者を推薦しない限り当該組合を脱退することはできない"
+  "goukakudojyo_archive:163:choice:4": "適任者を推薦しない限り当該組合を脱退することはできない",
+  "goukakudojyo:1476:choice:4": "行政法学上の「特許」に当たる",
+  "goukakudojyo_archive:500:choice:1": "行政行為の分類理論でいうところの「特許」に該当する",
+  "goukakudojyo_archive:214:choice:1": "行政法学上の「許可」であるから"
  }
 }
