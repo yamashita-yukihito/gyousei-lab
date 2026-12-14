@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-14",
   "summary": {
-    "sessionCount": 81,
-    "changeCount": 676,
-    "highlightCount": 30,
+    "sessionCount": 82,
+    "changeCount": 685,
+    "highlightCount": 31,
     "minorCount": 0,
     "questionCount": 1,
     "resolvedQuestionCount": 6,
@@ -194,6 +194,18 @@
     }
   ],
   "highlights": [
+    {
+      "id": "k:0da8854d7d",
+      "date": "2026-12-14",
+      "title": "カード min-obligation-uncertain-term-delay-001 を足した（不確定期限は、請求か知った時の早いほうから遅滞）。",
+      "summary": "",
+      "links": [
+        {
+          "label": "カードを開く",
+          "href": "../?cardIds=min-obligation-uncertain-term-delay-001#study"
+        }
+      ]
+    },
     {
       "id": "k:61a37de92d",
       "date": "2026-12-14",
@@ -410,9 +422,10 @@
     {
       "id": "cards:2026-12-14",
       "date": "2026-12-14",
-      "title": "AIが足したカード 12枚",
+      "title": "AIが足したカード 13枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "min-obligation-uncertain-term-delay-001",
         "min-obligation-subrogation-by-payment-001",
         "min-obligation-setoff-tort-001",
         "gyo-act-guidance-education-levy-001",
@@ -428,8 +441,8 @@
       ],
       "links": [
         {
-          "label": "12枚をまとめて開く",
-          "href": "../?cardIds=min-obligation-subrogation-by-payment-001,min-obligation-setoff-tort-001,gyo-act-guidance-education-levy-001,min-contract-negotiorum-gestio-no-agency-001,min-contract-loan-return-time-001,gyo-loss-vaccination-gap-001,con-eq-remarriage-period-001,con-eq-nationality-legitimation-001,con-eq-nonmarital-inheritance-001,min-tort-relatives-consolation-001,min-contract-lease-deposit-surrender-order-001,min-contract-mandate-termination-001#study"
+          "label": "13枚をまとめて開く",
+          "href": "../?cardIds=min-obligation-uncertain-term-delay-001,min-obligation-subrogation-by-payment-001,min-obligation-setoff-tort-001,gyo-act-guidance-education-levy-001,min-contract-negotiorum-gestio-no-agency-001,min-contract-loan-return-time-001,gyo-loss-vaccination-gap-001,con-eq-remarriage-period-001,con-eq-nationality-legitimation-001,con-eq-nonmarital-inheritance-001,min-tort-relatives-consolation-001,min-contract-lease-deposit-surrender-order-001,min-contract-mandate-termination-001#study"
         }
       ]
     },
@@ -730,6 +743,121 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:4b7831b6ff",
+      "date": "2026-12-14",
+      "actor": "Claude Opus 5.5",
+      "title": "74回目：A7 不確定期限の履行遅滞（412条2項）のカード（420枚目）",
+      "startState": "放置用の予約で開始（作業ツリーは clean、HEAD = bdb95bd）。作業中の印も、REVIEW_FOR_CLAUDE の未済の項目も、AI_TEAM_NOTES の新しい相談も無かった。73回目の「次の回はここから」の1番（民法の選択式で、どのカードも数えていない債権の問）。",
+      "changes": [
+        {
+          "id": "c:0ce66139bb",
+          "title": "カード min-obligation-uncertain-term-delay-001 を足した（420枚目・重要論点・暗記もの）",
+          "body": "民法の債権総論で、×のカード。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:5d474139c8",
+          "title": "A は自作",
+          "body": "「不確定期限のある債務の債務者は、期限が到来した後に債権者から履行の請求を受けたとしても、期限の到来を自分で知るまでは、履行遅滞の責任を負わない。」",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:a61073cde2",
+          "title": "自作にした理由",
+          "body": "令和4年問30肢1は「本件契約」と A・B・C を設問の事案から引いていて、単独では読めない（AGENTS §5 の例外(1)）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:2ccfef612f",
+          "title": "正しい形",
+          "body": "期限の到来後に請求を受けた時と、到来を知った時の早いほうから遅滞（412条2項）。1項（確定期限）・3項（期限の定めなし）、改正で請求の時が条文に加わったことも書いた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:84790b0e8d",
+          "title": "⑤：令和4年問30肢1（×）。",
+          "body": "合格道場の解説で確かめた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:7ffa1dde75",
+          "title": "平成28年問33肢1は、数にだけ入れ、⑤には出していない。",
+          "body": "改正前の412条2項どおり「知った時から」の文で、出題時は妥当、今の条文では請求の時が抜けていて正しくない。取得元の解説も無い。ひっかけの欄に書いた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:cb6b010068",
+          "title": "412条は e-Gov で読んだ。",
+          "body": "令和8年度の書き起こしと分析にこの論点は無い。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:589006ec4b",
+          "title": "同じ作業で",
+          "body": "ひとこと、×の印（break・add）、⑤の×の肢の印、民法マップ、カード動画の回（min-03b）、読みのたすけ（「不確定期限」）、問番号スロット（問30・問33）、件数の行。",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "○×学習（⑤を確認）",
+              "href": "../#study"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:c2f7d211a8",
+          "title": "民法マップは、債権総論に「債務不履行」の枝を新しく作り、その下に置いた（2問なので［捨て候補］）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [
+        {
+          "id": "k:0da8854d7d",
+          "title": "カード min-obligation-uncertain-term-delay-001 を足した（不確定期限は、請求か知った時の早いほうから遅滞）。",
+          "why": "",
+          "links": [
+            {
+              "label": "カードを開く",
+              "href": "../?cardIds=min-obligation-uncertain-term-delay-001#study"
+            }
+          ]
+        }
+      ],
+      "addedCards": [
+        "min-obligation-uncertain-term-delay-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. 危険負担（536条）：令和4年問30肢4（×）・肢5（受領遅滞の後の滅失）と、平成18年問31イの2問に見える。 - 先に、売買の危険の移転（567条）や受領遅滞（413条の2）と論点を分けるかを決める。 - 平成18年問31イは改正前（債権者主義の534条の時代）の肢なので、出題時と今の正誤を確かめる。 2. 履行補助者の過失と債務者の責任：平成28年問33肢3・肢4と令和4年問30肢3。 - 平成28年問33は取得元の解説が無く、肢4（再寄託）は改正で正誤が変わった。数える前に、今の条文（658条・105条の削除など）で確かめる。 3. 平成19年問33（契約の成立）：申込み・承諾の論点ごとに、ほかの年の出題を数える。既存の min-general-declaration-arrival-001（意思表示の到達）と重なるかも見る。 - 次に辞書を変えたら、版を 20261214-16 に上げる。"
+    },
     {
       "id": "s:3cb3c30394",
       "date": "2026-12-14",
@@ -9163,7 +9291,8 @@
         "一部済 2026-12-14（放置用）：「行政指導の限界（最判平5.2.18・教育施設負担金）」のカード gyo-act-guidance-education-levy-001 を足した（417枚目。平成19年問26・平成28年問25・令和元年問25の3問）。次の候補は LOG の70回目",
         "一部済 2026-12-14（放置用）：公物の取得時効のカード gyo-act-public-property-prescription-001 に、数え漏れていた令和元年問10（最判平17.12.16の一節の語を選ぶ問）を足した（3問→4問・繰り返し出題のまま）。次の候補は LOG の71回目",
         "一部済 2026-12-14（放置用）：「不法行為等により生じた債権を受働債権とする相殺の禁止（509条）」のカード min-obligation-setoff-tort-001 を足した（418枚目。令和5年問31・平成22年問46〔記述式〕の2問）。次の候補は LOG の72回目",
-        "一部済 2026-12-14（放置用）：「弁済による代位（499条・501条）」のカード min-obligation-subrogation-by-payment-001 を足した（419枚目。平成21年問29・平成22年問45〔記述式〕の2問）。次の候補は LOG の73回目"
+        "一部済 2026-12-14（放置用）：「弁済による代位（499条・501条）」のカード min-obligation-subrogation-by-payment-001 を足した（419枚目。平成21年問29・平成22年問45〔記述式〕の2問）。次の候補は LOG の73回目",
+        "一部済 2026-12-14（放置用）：「不確定期限の履行遅滞（412条2項）」のカード min-obligation-uncertain-term-delay-001 を足した（420枚目。平成28年問33・令和4年問30の2問）。次の候補は LOG の74回目"
       ],
       "active": null
     },
