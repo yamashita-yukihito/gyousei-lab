@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-14",
   "summary": {
-    "sessionCount": 76,
-    "changeCount": 634,
-    "highlightCount": 25,
+    "sessionCount": 77,
+    "changeCount": 642,
+    "highlightCount": 26,
     "minorCount": 0,
     "questionCount": 1,
     "resolvedQuestionCount": 6,
@@ -195,6 +195,18 @@
   ],
   "highlights": [
     {
+      "id": "k:2110d689f3",
+      "date": "2026-12-14",
+      "title": "カード min-contract-negotiorum-gestio-no-agency-001 を足した（事務管理者に代理権は無い。A は過去問の肢ではなく自作の命題）。",
+      "summary": "",
+      "links": [
+        {
+          "label": "カードを開く",
+          "href": "../?cardIds=min-contract-negotiorum-gestio-no-agency-001#study"
+        }
+      ]
+    },
+    {
       "id": "k:062552b7ef",
       "date": "2026-12-14",
       "title": "カード min-contract-loan-return-time-001 を足した（返す日を決めない貸し借りは「相当の期間を定めて催告」。「いつでも・直ちに遅滞」は×）。",
@@ -350,9 +362,10 @@
     {
       "id": "cards:2026-12-14",
       "date": "2026-12-14",
-      "title": "AIが足したカード 8枚",
+      "title": "AIが足したカード 9枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "min-contract-negotiorum-gestio-no-agency-001",
         "min-contract-loan-return-time-001",
         "gyo-loss-vaccination-gap-001",
         "con-eq-remarriage-period-001",
@@ -364,8 +377,8 @@
       ],
       "links": [
         {
-          "label": "8枚をまとめて開く",
-          "href": "../?cardIds=min-contract-loan-return-time-001,gyo-loss-vaccination-gap-001,con-eq-remarriage-period-001,con-eq-nationality-legitimation-001,con-eq-nonmarital-inheritance-001,min-tort-relatives-consolation-001,min-contract-lease-deposit-surrender-order-001,min-contract-mandate-termination-001#study"
+          "label": "9枚をまとめて開く",
+          "href": "../?cardIds=min-contract-negotiorum-gestio-no-agency-001,min-contract-loan-return-time-001,gyo-loss-vaccination-gap-001,con-eq-remarriage-period-001,con-eq-nationality-legitimation-001,con-eq-nonmarital-inheritance-001,min-tort-relatives-consolation-001,min-contract-lease-deposit-surrender-order-001,min-contract-mandate-termination-001#study"
         }
       ]
     },
@@ -666,6 +679,112 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:3f3116bb51",
+      "date": "2026-12-14",
+      "actor": "Claude Opus 5.5",
+      "title": "69回目：A7 事務管理者の代理権のカード（416枚目）",
+      "startState": "放置用の予約で開始（作業ツリーは clean、HEAD = a0403b3）。68回目の「次の回はここから」の1番。",
+      "changes": [
+        {
+          "id": "c:4257eb6e8e",
+          "title": "カード min-contract-negotiorum-gestio-no-agency-001（事務管理者に本人を代理する権限は無い・最判昭38.12.26）を足した",
+          "body": "（416枚目・重要論点・2問2年度。どちらも旧10年）",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:afc2105c68",
+          "title": "出題",
+          "body": "平成22年問32の記述ウ（委任と事務管理の比較。「事務管理なら代理権が法律上当然に認められる」×）、平成23年問33肢4（隣人が頼まれずに工務店に修繕を頼んだ場面。「事務管理だから工務店は本人に直接代金を請求できる」×）。20年分の本文を引き直し、ほかには無かった。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:24f7e595b9",
+          "title": "A は自作の命題（×）",
+          "body": "「事務管理者は、事務の管理に必要な範囲で本人を代理する権限を法律上当然に有するから、事務管理者が本人のために第三者と結んだ契約の効果は、当然に本人に及ぶ。」2問とも A・B・C（①②）の事案設定に頼る肢なので、決まり（§5 の例外(1)）どおり自作にした。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:6b19a68702",
+          "title": "⑤：平成23年問33肢4（同じルール）、平成22年問32の記述ウ（聞き方違い）、同じ問の記述エ（事務管理でも受け取った金銭は本人に引き渡す。×）と平成23年問33肢3（事務管理では報酬を請求できない。×）を同じテーマとして載せた。民法のカードなので⑤の役割（物差し／当てはめ）は付けていない（決まりで憲法だけ）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:e94f312187",
+          "title": "根拠",
+          "body": "最判昭38.12.26（事務管理者の行為は元来無権限の行為であるから、本人の追認がない以上本人についてその効力を生じない）は、裁判所の判例ページで全文を読んだ。③根拠資料にリンクを付けた。民法697条〜702条・113条・650条2項は e-Gov で読んだ。correction と例には、第三者は契約の相手（管理者）に請求し、管理者が本人に代わりの弁済（702条2項・650条2項）や費用の償還（702条1項）を請求する、という流れを書いた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:bcc9f51ca0",
+          "title": "既存の min-contract-negotiorum-gestio-useful-expenses-001（有益費の償還）とは論点が別。令和8年度の書き起こしと分析に、この論点は無い。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:81df6f9140",
+          "title": "同じ作業で",
+          "body": "ひとこと、ヒントの break（none。「本人を代理する権限を法律上当然に有する」）、Aの役割（物差し）、⑤の×の肢の印（4肢）、民法マップ（「事務管理」の下。2問なので［捨て候補］）、カード動画の回（min-04b）、問番号スロット、件数の行。読みのたすけは足していない。",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "○×学習（⑤を確認）",
+              "href": "../#study"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:e79218146c",
+          "title": "途中の失敗",
+          "body": "最初にスクリプトを流したとき、カードの取り込みが「A と⑤の肢の一致」を確かめて止まった（自作の A なのに肢を渡していた）。止まったのはカードと監査を書く前で、⑤の出典には記録2件・肢4件だけが先に入っていた。取り込みは入っていれば飛ばす作りなので、引数を直してもう一度流した。重複が無いことを確かめた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [
+        {
+          "id": "k:2110d689f3",
+          "title": "カード min-contract-negotiorum-gestio-no-agency-001 を足した（事務管理者に代理権は無い。A は過去問の肢ではなく自作の命題）。",
+          "why": "",
+          "links": [
+            {
+              "label": "カードを開く",
+              "href": "../?cardIds=min-contract-negotiorum-gestio-no-agency-001#study"
+            }
+          ]
+        }
+      ],
+      "addedCards": [
+        "min-contract-negotiorum-gestio-no-agency-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. TASKS.md の A7。行政法総論で、どのカードの監査にも入っていない問（67回目の洗い出しで行政法は99問。平成19年問8の「認可」の数など）を、論点ごとに20年分で数え直す。 2. 民法の債権の残り：保証（平成22年問31・平成26年問31）、連帯債務の旧10年の問（平成20年問33・平成21年問31・平成23年問31）は、既存のカード（min-obligation-guarantee-prescription-001・min-obligation-joint-liability-effects-001 など）の論点と重なるかを先に確かめる。重なるなら、新しいカードではなく既存カードの監査に問を足すことになり、数字（頻度）が変わるので、その回の「確認してほしいこと」に書く。 - 次に辞書を変えたら版を 20261214-11 に上げる。"
+    },
     {
       "id": "s:4db8b1ce34",
       "date": "2026-12-14",
@@ -8553,7 +8672,8 @@
         "一部済 2026-12-14（放置用）：「国籍法違憲判決（最大判平20.6.4）」のカード con-eq-nationality-legitimation-001 を足した（412枚目。平成24年問6・平成25年問3・令和元年問4の3問）。次の候補は LOG の65回目",
         "一部済 2026-12-14（放置用）：「再婚禁止期間の違憲判決（最大判平27.12.16）」のカード con-eq-remarriage-period-001 を足した（413枚目。平成28年問7・令和元年問4・令和7年問3の3問）。次の候補は LOG の66回目",
         "一部済 2026-12-14（放置用）：「国家補償の谷間（予防接種）」のカード gyo-loss-vaccination-gap-001 を足した（414枚目。令和3年問3・令和4年問43の2問）。憲法の監査に入っていない人権の問は、ほかに2回以上のものが無かった。次の候補は LOG の67回目",
-        "一部済 2026-12-14（放置用）：「消費貸借の返還時期（591条1項）」のカード min-contract-loan-return-time-001 を足した（415枚目。平成18年問32・令和7年問33の2問）。次の候補は LOG の68回目"
+        "一部済 2026-12-14（放置用）：「消費貸借の返還時期（591条1項）」のカード min-contract-loan-return-time-001 を足した（415枚目。平成18年問32・令和7年問33の2問）。次の候補は LOG の68回目",
+        "一部済 2026-12-14（放置用）：「事務管理者の代理権（最判昭38.12.26）」のカード min-contract-negotiorum-gestio-no-agency-001 を足した（416枚目。平成22年問32・平成23年問33の2問）。次の候補は LOG の69回目"
       ],
       "active": null
     },
