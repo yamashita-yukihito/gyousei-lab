@@ -872,6 +872,10 @@
   "goukakudojyo:1662:choice:5": "Bは、本件売買契約を解除することができる",
   "goukakudojyo:1662:choice:3": "Bは、Aに対して甲の修補を請求することができる",
   "goukakudojyo:1600:choice:3": "Aに当然に債務不履行責任が認められる",
-  "goukakudojyo:1601:choice:2": "買主は、履行不能を理由として契約を解除することができない"
+  "goukakudojyo:1601:choice:2": "買主は、履行不能を理由として契約を解除することができない",
+  "goukakudojyo:1723:choice:4": "いつでも脱退することができる",
+  "goukakudojyo:1357:choice:3": "かかる約定の効力が否定されるものではない",
+  "goukakudojyo_archive:163:choice:3": "やむを得ない事由があっても、組合に不利な時期に脱退することはできない",
+  "goukakudojyo_archive:163:choice:4": "適任者を推薦しない限り当該組合を脱退することはできない"
  }
 }

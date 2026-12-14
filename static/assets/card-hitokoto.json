@@ -424,6 +424,7 @@
   "min-contract-risk-bearing-001": "届く前に車が流されたら、代金は**払わなくていい**。",
   "min-contract-receipt-refusal-risk-001": "受け取りを断った後に燃えたら、代金は**払う**。",
   "min-obligation-performance-assistant-001": "運送屋のミスでも、「**当然に**」売主の責任とは言い切れない。",
-  "min-obligation-special-damages-001": "値上がりを**知るべきだった**なら、値上がり分も賠償。"
+  "min-obligation-special-damages-001": "値上がりを**知るべきだった**なら、値上がり分も賠償。",
+  "min-contract-partnership-withdrawal-001": "「何年は続ける」と決めた仲間からは、**よほどの事情**が無いと抜けられない。"
  }
 }
