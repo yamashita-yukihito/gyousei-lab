@@ -882,6 +882,10 @@
   "goukakudojyo_archive:214:choice:1": "行政法学上の「許可」であるから",
   "goukakudojyo:1769:choice:ア": "償うことのできない損害を避けるため緊急の必要があるときに限り",
   "goukakudojyo:1715:choice:エ": "「重大な損害を生ずるおそれ」があるとは認められない",
-  "goukakudojyo:1762:choice:ウ": "当該命令をしないよう求めることができる"
+  "goukakudojyo:1762:choice:ウ": "当該命令をしないよう求めることができる",
+  "goukakudojyo:1664:choice:1": "親の養育費は親に対する損害賠償額から控除される",
+  "goukakudojyo:1664:choice:2": "生命保険金は損害賠償額から控除される",
+  "goukakudojyo:1664:choice:3": "遺族年金の額についても損害賠償額から控除されることはない",
+  "goukakudojyo:1664:choice:5": "居住利益は、買主からの建て替え費用相当額の損害賠償請求に際して損害賠償額から控除される"
  }
 }
