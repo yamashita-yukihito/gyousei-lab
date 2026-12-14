@@ -33,7 +33,8 @@
   "con-eq-remarriage-period-001",
   "con-gen-private-effect-001",
   "con-hr-holder-001",
-  "con-supreme-law-private-act-001"
+  "con-supreme-law-private-act-001",
+  "gyo-loss-vaccination-gap-001"
  ],
  "4": [
   "con-priv-self-info-001",
@@ -768,6 +769,7 @@
   "gyo-litigation-dismissal-rejection-001",
   "gyo-litigation-objective-suits-001",
   "gyo-loss-compensation-project-restriction-value-001",
+  "gyo-loss-vaccination-gap-001",
   "gyo-state-comp-no-prior-cancel-001"
  ],
  "44": [

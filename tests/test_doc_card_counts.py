@@ -177,15 +177,25 @@ class DocCardCountTest(unittest.TestCase):
             "枚数をAPIから読む取得が消えている。",
         )
         # 総数・暗記・理解の実数が本文へ書き戻されていないこと。
-        for number in (
-            self.counts["total"],
-            self.counts["learning"]["memorize"],
-            self.counts["learning"]["understand"],
-        ):
+        # 暗記・理解の枚数は「暗記もの／理解もの」と並べて書いたときだけ見る。
+        # 素の「N枚」まで見ると、カードが増えて枚数がたまたま「追い込み 120枚」
+        # のような別の数字と重なったときに落ちる（2026-12-14、理解ものが120枚になって起きた）。
+        patterns = (
+            (self.counts["total"], rf"(?<!\d){self.counts['total']}枚"),
+            (
+                self.counts["learning"]["memorize"],
+                rf"(?:暗記もの|理解もの)\s*{self.counts['learning']['memorize']}枚",
+            ),
+            (
+                self.counts["learning"]["understand"],
+                rf"(?:暗記もの|理解もの)\s*{self.counts['learning']['understand']}枚",
+            ),
+        )
+        for number, pattern in patterns:
             with self.subTest(number=number):
                 self.assertNotRegex(
                     text,
-                    rf"(?:暗記もの|理解もの|)\s*{number}枚",
+                    pattern,
                     f"{number}枚 がHTMLへ焼き込まれている。APIから読む形にする。",
                 )
 
