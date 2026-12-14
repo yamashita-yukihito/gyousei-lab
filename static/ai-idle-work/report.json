@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-14",
   "summary": {
-    "sessionCount": 79,
-    "changeCount": 658,
-    "highlightCount": 28,
+    "sessionCount": 80,
+    "changeCount": 667,
+    "highlightCount": 29,
     "minorCount": 0,
     "questionCount": 1,
     "resolvedQuestionCount": 6,
@@ -194,6 +194,18 @@
     }
   ],
   "highlights": [
+    {
+      "id": "k:686ea1405b",
+      "date": "2026-12-14",
+      "title": "カード min-obligation-setoff-tort-001 を足した（過失でも体を傷つけた賠償は、加害者から相殺できない）。",
+      "summary": "",
+      "links": [
+        {
+          "label": "カードを開く",
+          "href": "../?cardIds=min-obligation-setoff-tort-001#study"
+        }
+      ]
+    },
     {
       "id": "k:92520afe77",
       "date": "2026-12-14",
@@ -386,9 +398,10 @@
     {
       "id": "cards:2026-12-14",
       "date": "2026-12-14",
-      "title": "AIが足したカード 10枚",
+      "title": "AIが足したカード 11枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "min-obligation-setoff-tort-001",
         "gyo-act-guidance-education-levy-001",
         "min-contract-negotiorum-gestio-no-agency-001",
         "min-contract-loan-return-time-001",
@@ -402,8 +415,8 @@
       ],
       "links": [
         {
-          "label": "10枚をまとめて開く",
-          "href": "../?cardIds=gyo-act-guidance-education-levy-001,min-contract-negotiorum-gestio-no-agency-001,min-contract-loan-return-time-001,gyo-loss-vaccination-gap-001,con-eq-remarriage-period-001,con-eq-nationality-legitimation-001,con-eq-nonmarital-inheritance-001,min-tort-relatives-consolation-001,min-contract-lease-deposit-surrender-order-001,min-contract-mandate-termination-001#study"
+          "label": "11枚をまとめて開く",
+          "href": "../?cardIds=min-obligation-setoff-tort-001,gyo-act-guidance-education-levy-001,min-contract-negotiorum-gestio-no-agency-001,min-contract-loan-return-time-001,gyo-loss-vaccination-gap-001,con-eq-remarriage-period-001,con-eq-nationality-legitimation-001,con-eq-nonmarital-inheritance-001,min-tort-relatives-consolation-001,min-contract-lease-deposit-surrender-order-001,min-contract-mandate-termination-001#study"
         }
       ]
     },
@@ -704,6 +717,121 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:d4f74a90e5",
+      "date": "2026-12-14",
+      "actor": "Claude Opus 5.5",
+      "title": "72回目：A7 不法行為等の債務を受働債権とする相殺の禁止（509条）のカード（418枚目）",
+      "startState": "放置用の予約で開始（作業ツリーは clean、HEAD = 0bdd438）。71回目の「次の回はここから」の1番（民法の記述式で、どのカードも数えていない問）。",
+      "changes": [
+        {
+          "id": "c:c5775f6c8d",
+          "title": "カード min-obligation-setoff-tort-001 を足した（418枚目・重要論点・暗記もの）",
+          "body": "民法の債権総論で、×のカード。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:acd8d8cde0",
+          "title": "A は令和5年問31肢5（×）の原文",
+          "body": "「過失によって人の生命又は身体に損害を与えた場合、その加害者は、その被害者に対して有する貸金債権を自働債権として、被害者に対する損害賠償債務と相殺することができる。」",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:8a12205ba4",
+          "title": "1号（悪意による不法行為）・2号（生命・身体の侵害。",
+          "body": "過失でも）、被害者の側からの相殺はよいこと、ただし書（損害賠償債権を譲り受けた人が債権者のとき）、2020年改正前は不法行為による債務すべてが禁止だったことを書いた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:d480b9a508",
+          "title": "⑤：令和5年問31肢5（同じルール）・肢4（○。",
+          "body": "1号。同じテーマ）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:2227e3e846",
+          "title": "平成22年問46（記述式）は、肢が無いので⑤には出さず、数にだけ入れた。",
+          "body": "中身は、改正前509条の趣旨（被害者に現実の弁済により損害の填補を受けさせ、不法行為の誘発を防止する）と、被害者の側からの相殺は禁止されないこと。ひっかけの欄に書いた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:565628ea09",
+          "title": "根拠",
+          "body": "509条・505条・506条は e-Gov で読んだ。最判昭42.11.30 は全文（裁判所の判例ページの PDF）で、509条の目的と、被害者の側から損害賠償債権を自働債権とする相殺は禁止されないことを確かめた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:aac2bbfbce",
+          "title": "⑥で、差押えと相殺のカード（511条）と結んだ。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:bfdde1269c",
+          "title": "令和8年度の書き起こしと分析に509条の論点は無い（問30の相殺は物上代位と相殺）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:4bc12ad9d2",
+          "title": "同じ作業で",
+          "body": "ひとこと、×の印（break・flip）、民法マップ（相殺の下。2問なので［捨て候補］）、カード動画の回（min-03b）、読みのたすけ（「自働債権」「受働債権」）、問番号スロット（問31）、件数の行。⑤の×の肢の印は前からあった。",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "○×学習（⑤を確認）",
+              "href": "../#study"
+            }
+          ],
+          "proposals": []
+        }
+      ],
+      "confirms": [
+        {
+          "id": "k:686ea1405b",
+          "title": "カード min-obligation-setoff-tort-001 を足した（過失でも体を傷つけた賠償は、加害者から相殺できない）。",
+          "why": "",
+          "links": [
+            {
+              "label": "カードを開く",
+              "href": "../?cardIds=min-obligation-setoff-tort-001#study"
+            }
+          ]
+        }
+      ],
+      "addedCards": [
+        "min-obligation-setoff-tort-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. 民法の記述式で、どのカードも数えていない残りの問： - 平成22年問45：弁済による代位と抵当権。今の501条は付記登記を求めないので、改正に注意。 - 平成21年問45：保証人の求償権を保証する契約。 - どちらも、選択式の出題が別にあるかを、条文の言い回し（「代位」と「抵当権」、「求償」と「保証」など）でも探す。 - 令和元年問46（537条）は、「第三者に対して直接に」「履行を請求する権利」の言い回しでも探してから決める。 2. 行政法の残り（71回目の次の手順2）と、民法の選択式で、どのカードも数えていない問（/tmp/rv1214/unaudited.json。一時置き場なので、消えていたら71回目のやり方で作り直す）。 - 次に辞書を変えたら、版を 20261214-14 に上げる。"
+    },
     {
       "id": "s:65142d14f3",
       "date": "2026-12-14",
@@ -8905,7 +9033,8 @@
         "一部済 2026-12-14（放置用）：「消費貸借の返還時期（591条1項）」のカード min-contract-loan-return-time-001 を足した（415枚目。平成18年問32・令和7年問33の2問）。次の候補は LOG の68回目",
         "一部済 2026-12-14（放置用）：「事務管理者の代理権（最判昭38.12.26）」のカード min-contract-negotiorum-gestio-no-agency-001 を足した（416枚目。平成22年問32・平成23年問33の2問）。次の候補は LOG の69回目",
         "一部済 2026-12-14（放置用）：「行政指導の限界（最判平5.2.18・教育施設負担金）」のカード gyo-act-guidance-education-levy-001 を足した（417枚目。平成19年問26・平成28年問25・令和元年問25の3問）。次の候補は LOG の70回目",
-        "一部済 2026-12-14（放置用）：公物の取得時効のカード gyo-act-public-property-prescription-001 に、数え漏れていた令和元年問10（最判平17.12.16の一節の語を選ぶ問）を足した（3問→4問・繰り返し出題のまま）。次の候補は LOG の71回目"
+        "一部済 2026-12-14（放置用）：公物の取得時効のカード gyo-act-public-property-prescription-001 に、数え漏れていた令和元年問10（最判平17.12.16の一節の語を選ぶ問）を足した（3問→4問・繰り返し出題のまま）。次の候補は LOG の71回目",
+        "一部済 2026-12-14（放置用）：「不法行為等により生じた債権を受働債権とする相殺の禁止（509条）」のカード min-obligation-setoff-tort-001 を足した（418枚目。令和5年問31・平成22年問46〔記述式〕の2問）。次の候補は LOG の72回目"
       ],
       "active": null
     },
