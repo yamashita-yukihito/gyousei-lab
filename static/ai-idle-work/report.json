@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-14",
   "summary": {
-    "sessionCount": 72,
-    "changeCount": 604,
-    "highlightCount": 21,
+    "sessionCount": 73,
+    "changeCount": 611,
+    "highlightCount": 22,
     "minorCount": 0,
     "questionCount": 1,
     "resolvedQuestionCount": 6,
@@ -195,6 +195,18 @@
   ],
   "highlights": [
     {
+      "id": "k:8730823168",
+      "date": "2026-12-14",
+      "title": "カード con-eq-nationality-legitimation-001 を足した（国籍法の準正要件は違憲。ただし「目的はOK、目的と手段のつながりが失われた」が判決の理由）。",
+      "summary": "",
+      "links": [
+        {
+          "label": "カードを開く",
+          "href": "../?cardIds=con-eq-nationality-legitimation-001#study"
+        }
+      ]
+    },
+    {
       "id": "k:d5bc02fd0a",
       "date": "2026-12-14",
       "title": "カード con-eq-nonmarital-inheritance-001 を足した（婚外子の相続分を半分にした規定は違憲。決め手は「子が選べない事柄で不利益を与えない」）。",
@@ -302,9 +314,10 @@
     {
       "id": "cards:2026-12-14",
       "date": "2026-12-14",
-      "title": "AIが足したカード 4枚",
+      "title": "AIが足したカード 5枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "con-eq-nationality-legitimation-001",
         "con-eq-nonmarital-inheritance-001",
         "min-tort-relatives-consolation-001",
         "min-contract-lease-deposit-surrender-order-001",
@@ -312,8 +325,8 @@
       ],
       "links": [
         {
-          "label": "4枚をまとめて開く",
-          "href": "../?cardIds=con-eq-nonmarital-inheritance-001,min-tort-relatives-consolation-001,min-contract-lease-deposit-surrender-order-001,min-contract-mandate-termination-001#study"
+          "label": "5枚をまとめて開く",
+          "href": "../?cardIds=con-eq-nationality-legitimation-001,con-eq-nonmarital-inheritance-001,min-tort-relatives-consolation-001,min-contract-lease-deposit-surrender-order-001,min-contract-mandate-termination-001#study"
         }
       ]
     },
@@ -614,6 +627,108 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:76e6c161f0",
+      "date": "2026-12-14",
+      "actor": "Claude Opus 5.5",
+      "title": "65回目：A7 国籍法違憲判決のカード（412枚目）",
+      "startState": "放置用の予約で開始（作業ツリーは clean、HEAD = 7aa55fe）。64回目の「次の回はここから」の A7（憲法の人権。令和元年問4のほかの肢）。",
+      "changes": [
+        {
+          "id": "c:6b0d0f51d2",
+          "title": "カード con-eq-nationality-legitimation-001（国籍法違憲判決・最大判平20.6.4）を足した",
+          "body": "（412枚目・繰り返し出題・3問3年度）",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:259630a811",
+          "title": "A は令和元年問4肢2（×）の原文",
+          "body": "「国籍法が血統主義を採用することには合理性があるが、日本国民との法律上の親子関係の存否に加え、日本との密接な結びつきの指標として一定の要件を設け、これを満たす場合に限り出生後の国籍取得を認めるとする立法目的には、合理的な根拠がないため不合理な差別にあたる。」判決は、立法目的自体には合理的な根拠があるとし、準正要件と目的との合理的関連性が失われたとしたので×。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:87d5e0b100",
+          "title": "⑤：令和元年問4肢2（同じルール・当てはめ）、平成24年問6肢1（立法目的の合理性と合理的関連性の2点で判断する。物差し）、平成24年問6肢5（子が自分の意思や努力で変えられない事柄なので慎重に検討する。物差し）。平成25年問3は空欄補充なので数にだけ入れた。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:9a63b5c953",
+          "title": "根拠",
+          "body": "判決の全文（裁判所の判例ページの PDF）を読み、判断の物差し・立法目的には根拠がある・合理的関連性が失われた（遅くとも平成15年当時）・準正要件を除いた要件で国籍を取得する、を確かめた。今の国籍法2条・3条は e-Gov で読んだ（準正要件は無い）。③根拠資料に判決のページのリンクを付けた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:11a0c18819",
+          "title": "⑥で、64回目の婚外子の相続分のカードと比べた（どちらも子が選べない事柄による区別。",
+          "body": "国籍法は「目的は合理的・関連性が失われた」、相続分は「総合して合理的な根拠が失われた」）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:a808bfd149",
+          "title": "演習D案の kenpo-d-eq-005（同じ肢・×）と結論がそろっている。",
+          "body": "令和8年度の書き起こしと分析で当たったのは外国人の人権・帰化の肢だけで、準正要件と国籍法違憲判決には当たらなかった。",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "憲法演習D",
+              "href": "../kenpo-d/"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:79f28aaf89",
+          "title": "同じ作業で",
+          "body": "ひとこと、ヒントの break（swap。「合理的な根拠がない」）、Aの役割（当てはめ）、⑤の×の肢の印、憲法マップ（婚外子の相続分の次）、カード動画の回（con-01）、読みのたすけ（「準正」「血統主義」「合理的関連性」）、問番号スロット、件数の行。",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "○×学習（⑤を確認）",
+              "href": "../#study"
+            }
+          ],
+          "proposals": []
+        }
+      ],
+      "confirms": [
+        {
+          "id": "k:8730823168",
+          "title": "カード con-eq-nationality-legitimation-001 を足した（国籍法の準正要件は違憲。ただし「目的はOK、目的と手段のつながりが失われた」が判決の理由）。",
+          "why": "",
+          "links": [
+            {
+              "label": "カードを開く",
+              "href": "../?cardIds=con-eq-nationality-legitimation-001#study"
+            }
+          ]
+        }
+      ],
+      "addedCards": [
+        "con-eq-nationality-legitimation-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. TASKS.md の A7。再婚禁止期間（最大判平27.12.16、3問）。民法733条は2024年4月施行の改正で削除済みなので、カードは判例の結論（100日を超える部分は違憲）と「今は規定が無い」を書く前提。令和7年問3肢3（審査基準の肢）の正誤の理由も判決の全文で確かめる。 2. そのあとは、64回目に挙げた憲法の残り（令和3年問3・令和4年問3・令和元年問41など）を、2回以上出ているかから確かめる。 - 次に辞書を変えたら版を 20261214-08 に上げる。"
+    },
     {
       "id": "s:7ef24cf638",
       "date": "2026-12-14",
@@ -8081,7 +8196,8 @@
         "一部済 2026-12-14（放置用）：⑤の関係の種類 condition_check（画面の対応表に無く、英語のまま出ていた）を8枚10肢で condition（条件）に替え、再発を止めるテスト tests/test_related_relation_labels.py を足した。次の候補は LOG の61回目",
         "一部済 2026-12-14（放置用）：「敷金の返還と家屋の明渡しの順序（622条の2第1項1号・最判昭49.9.2）」のカード min-contract-lease-deposit-surrender-order-001 を足した（409枚目。令和2年問32・平成27年問30の2問）。次の候補は LOG の62回目",
         "一部済 2026-12-14（放置用）：寄託はカードにしない（無償の受寄者の注意義務・再寄託とも民法では1問ずつ）。「近親者固有の慰謝料（711条とその類推適用）」のカード min-tort-relatives-consolation-001 を足した（410枚目。平成26年問34・令和6年問34の2問）。次の候補は LOG の63回目",
-        "一部済 2026-12-14（放置用）：「婚外子の法定相続分の違憲決定（最大決平25.9.4）」のカード con-eq-nonmarital-inheritance-001 を足した（411枚目。平成28年問7・令和元年問4・令和6年問41・令和7年問3の4問）。次の候補は LOG の64回目"
+        "一部済 2026-12-14（放置用）：「婚外子の法定相続分の違憲決定（最大決平25.9.4）」のカード con-eq-nonmarital-inheritance-001 を足した（411枚目。平成28年問7・令和元年問4・令和6年問41・令和7年問3の4問）。次の候補は LOG の64回目",
+        "一部済 2026-12-14（放置用）：「国籍法違憲判決（最大判平20.6.4）」のカード con-eq-nationality-legitimation-001 を足した（412枚目。平成24年問6・平成25年問3・令和元年問4の3問）。次の候補は LOG の65回目"
       ],
       "active": null
     },
