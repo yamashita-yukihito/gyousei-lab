@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-15",
   "summary": {
-    "sessionCount": 91,
-    "changeCount": 761,
-    "highlightCount": 38,
+    "sessionCount": 92,
+    "changeCount": 768,
+    "highlightCount": 40,
     "minorCount": 0,
     "questionCount": 1,
     "resolvedQuestionCount": 6,
@@ -195,6 +195,18 @@
   ],
   "highlights": [
     {
+      "id": "k:52f30feea6",
+      "date": "2026-12-15",
+      "title": "カード gyo-act-classification-permit-001（行政行為の分類：運転免許は許可で特許ではない）を足した。",
+      "summary": "",
+      "links": [
+        {
+          "label": "カードを開く",
+          "href": "../?cardIds=gyo-act-classification-permit-001#study"
+        }
+      ]
+    },
+    {
       "id": "k:73803df3d8",
       "date": "2026-12-15",
       "title": "失火責任法のカード gyo-state-comp-fire-liability-001 の出題数を3問→7問にし、頻出（重点）に上げた。数え漏れの4問を足した結果。",
@@ -212,6 +224,21 @@
       "title": "Web版 Gemini の第3便のうち、覚え方の圧縮27枚と、処分性・原告適格・訴えの利益の5枚の常識力の書き換えは採らなかった。主語を省かない決まりと暗記方針に従った結果なので、短いほうが好みなら言ってほしい。",
       "summary": "",
       "links": []
+    },
+    {
+      "id": "cards:2026-12-15",
+      "date": "2026-12-15",
+      "title": "AIが足したカード 1枚",
+      "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
+      "cardIds": [
+        "gyo-act-classification-permit-001"
+      ],
+      "links": [
+        {
+          "label": "1枚をまとめて開く",
+          "href": "../?cardIds=gyo-act-classification-permit-001#study"
+        }
+      ]
     },
     {
       "id": "k:c0dedb8a48",
@@ -827,6 +854,98 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:b16579030d",
+      "date": "2026-12-15",
+      "actor": "Claude Opus 5.5",
+      "title": "84回目：A7 行政行為の分類（許可・特許・認可）のカードを足した（6問・頻出）",
+      "startState": "放置用の予約で開始（04:12。作業ツリーは clean、HEAD = bfc2062）。作業中の印も、REVIEW_FOR_CLAUDE の未済の項目も無かった。途中で利用者から「16日14時まで続けて」と届いた。予約（89255e0b）は期限どおり動いているので、作り直していない。",
+      "changes": [
+        {
+          "id": "c:cae0e380e2",
+          "title": "カード gyo-act-classification-permit-001 を足した",
+          "body": "（行政法総論。6問・頻出。分野ごとの線引きの「5回以上は必ず作る」）",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:3379dec33d",
+          "title": "Aは令和2年問26肢4の原文。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:a3dcd1f8e3",
+          "title": "⑤は令和2年問26肢4・平成19年問10肢1・平成24年問24肢1の3肢（どれも×）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:5053cd10d6",
+          "title": "条文は e-Gov（2026-04-01）で読んだ",
+          "body": "道路交通法64条1項・84条1項、公有水面埋立法2条、河川法24条、農地法3条1項・6項、銀行法30条1項。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:208404258c",
+          "title": "電気事業法・ガス事業法は自由化で事業の区分が変わったので、カード本文の例には使っていない。",
+          "body": "ひっかけの欄で「当時の問題」として触れるだけにした。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:e371190fd2",
+          "title": "確認表のとおりに足した",
+          "body": "頻出度監査・ひとこと・使える常識（break）・⑤の×の箇所・動画の回（gyo-01c。gyo-01 と gyo-01b は16枚で満杯）・行政法マップ（「分類」を［抑えめ］→［重点］にし、例を足した）・暗記と思考の仕分け（［暗★］を1行）・問番号スロット・README/HANDOFF/ARCHITECTURE の件数。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:09d582de1a",
+          "title": "読みのたすけの辞書には、許可・特許・認可を足していない。",
+          "body": "「許可」は多くのカードに出てくるうえ、解く前に説明が並ぶと「運転免許＝許可」が読めてしまうため。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [
+        {
+          "id": "k:52f30feea6",
+          "title": "カード gyo-act-classification-permit-001（行政行為の分類：運転免許は許可で特許ではない）を足した。",
+          "why": "",
+          "links": [
+            {
+              "label": "カードを開く",
+              "href": "../?cardIds=gyo-act-classification-permit-001#study"
+            }
+          ]
+        }
+      ],
+      "addedCards": [
+        "gyo-act-classification-permit-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. 平成28年問43：最判昭42.4.7 の穴埋め。エ＝「重大かつ明白」で、無効の基準そのもの。gyo-act-defect-001 に数え入れる候補（数え入れだけなら、カードにしない作業として2つまでの1つ目にできる）。 2. 差止訴訟の「重大な損害」（37条の4）：平成30年問19（最判平28.12.8 の一節）と令和6年問25（懲戒処分の差止め）で2回。既存カードは無い。令和8年度を grep してから、中身で決める（2回なので、作るなら LOG に理由を書く）。 3. 行政法の未集計の残りを出し直す（SUBJ=administrative_law python3 /tmp/rv1215/unaudited.py）。⑨質問ノートに数えた記録がある論点は、そちらも見る（今回は附款のカードの⑨が手がかりだった）。"
+    },
     {
       "id": "s:0b04656965",
       "date": "2026-12-15",
@@ -10316,7 +10435,8 @@
         "一部済 2026-12-14（放置用）：「特別損害（416条2項）」のカード min-obligation-special-damages-001 を足した（424枚目。2問）。帰責事由の立証責任は1問でカードにしない。次の候補は LOG の79回目",
         "一部済 2026-12-14（放置用）：「組合員の脱退（678条）」のカード min-contract-partnership-withdrawal-001 を足した（425枚目。3問＝12/14の線引きで候補）。次の候補は LOG の80回目",
         "一部済 2026-12-15（放置用）：憲法の人権でどのカードにも数えていない問を数えた。ビラ配布と表現の場所（2問・どちらも平成の多肢選択）のほかは1問ずつで、カードにしない。次の候補は LOG の82回目",
-        "一部済 2026-12-15（放置用）：失火責任法のカード gyo-state-comp-fire-liability-001 に数え漏れ4問（平成18年問20・平成20年問19・平成25年問19・平成29年問21）を足した（3問→7問・頻出）。次の候補は LOG の83回目"
+        "一部済 2026-12-15（放置用）：失火責任法のカード gyo-state-comp-fire-liability-001 に数え漏れ4問（平成18年問20・平成20年問19・平成25年問19・平成29年問21）を足した（3問→7問・頻出）。次の候補は LOG の83回目",
+        "一部済 2026-12-15（放置用）：行政行為の分類（許可・特許・認可）のカード gyo-act-classification-permit-001 を足した（6問・頻出）。次の候補は LOG の84回目"
       ],
       "active": null
     },
