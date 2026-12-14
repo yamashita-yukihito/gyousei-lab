@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-15",
   "summary": {
-    "sessionCount": 93,
-    "changeCount": 768,
-    "highlightCount": 40,
+    "sessionCount": 94,
+    "changeCount": 775,
+    "highlightCount": 41,
     "minorCount": 0,
     "questionCount": 1,
     "resolvedQuestionCount": 6,
@@ -195,6 +195,18 @@
   ],
   "highlights": [
     {
+      "id": "k:2194f61587",
+      "date": "2026-12-15",
+      "title": "カード gyo-litigation-injunction-serious-damage-001（差止めの訴えの「重大な損害」）を足した。",
+      "summary": "",
+      "links": [
+        {
+          "label": "カードを開く",
+          "href": "../?cardIds=gyo-litigation-injunction-serious-damage-001#study"
+        }
+      ]
+    },
+    {
       "id": "k:52f30feea6",
       "date": "2026-12-15",
       "title": "カード gyo-act-classification-permit-001（行政行為の分類：運転免許は許可で特許ではない）を足した。",
@@ -228,15 +240,16 @@
     {
       "id": "cards:2026-12-15",
       "date": "2026-12-15",
-      "title": "AIが足したカード 1枚",
+      "title": "AIが足したカード 2枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "gyo-litigation-injunction-serious-damage-001",
         "gyo-act-classification-permit-001"
       ],
       "links": [
         {
-          "label": "1枚をまとめて開く",
-          "href": "../?cardIds=gyo-act-classification-permit-001#study"
+          "label": "2枚をまとめて開く",
+          "href": "../?cardIds=gyo-litigation-injunction-serious-damage-001,gyo-act-classification-permit-001#study"
         }
       ]
     },
@@ -854,6 +867,98 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:ea3ecee221",
+      "date": "2026-12-15",
+      "actor": "Claude Opus 5.5",
+      "title": "86回目：A7 差止めの訴えの「重大な損害」のカードを足した（4問・繰り返し出題）",
+      "startState": "放置用の予約で開始（04:52。作業ツリーは clean、HEAD = 9730f2a）。作業中の印も、REVIEW_FOR_CLAUDE の未済の項目も、AI_TEAM_NOTES の新しい相談も無かった。",
+      "changes": [
+        {
+          "id": "c:0f0c9d59f6",
+          "title": "カード gyo-litigation-injunction-serious-damage-001 を足した",
+          "body": "（行政事件訴訟法。4問・繰り返し出題。分野ごとの線引きの「3〜4回は候補」）",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:aca9dfbdfe",
+          "title": "Aは令和7年問19イの原文（○）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:1b8a90e8f5",
+          "title": "⑤は令和7年問19イ・ア、令和6年問25エ、令和5年問25肢3。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:1d909f1767",
+          "title": "判例2件は、裁判所のサイトで判決文と裁判年月日を確かめた。",
+          "body": "最判平24.2.9（民集66巻2号183頁）と最判平28.12.8（民集70巻8号1833頁）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:18dae0480b",
+          "title": "どちらの判決も、訴えは適法としたが請求は退けた。",
+          "body": "国歌斉唱は本案の要件を満たさず、厚木基地は防衛大臣の裁量の範囲内とされた。このことをひっかけの欄に書いた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:771e531cab",
+          "title": "免職処分の差止めは、処分の蓋然性が無く不適法とされた。",
+          "body": "このことは具体的な場面の欄に書いた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:0d98056f60",
+          "title": "確認表のとおりに足した",
+          "body": "頻出度監査・ひとこと・Aの印（rule）・⑤の×の箇所・動画の回（gyo-06）・行政法マップ（「差止め訴訟」の行に結び、［重点］にした）・問番号スロット・README/HANDOFF/ARCHITECTURE の件数。○のカードなので、使える常識の break は付けていない。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [
+        {
+          "id": "k:2194f61587",
+          "title": "カード gyo-litigation-injunction-serious-damage-001（差止めの訴えの「重大な損害」）を足した。",
+          "why": "",
+          "links": [
+            {
+              "label": "カードを開く",
+              "href": "../?cardIds=gyo-litigation-injunction-serious-damage-001#study"
+            }
+          ]
+        }
+      ],
+      "addedCards": [
+        "gyo-litigation-injunction-serious-damage-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. 行政法の未集計の残りを出し直す（SUBJ=administrative_law python3 /tmp/rv1215/unaudited.py）。⑨質問ノートに数えた記録がある論点は、そちらも見る。 2. 読みのたすけの辞書に「公有水面」「占用」が無い（85回目に確かめた）。ほかの語を足すときに、まとめて足す候補。 3. 憲法の統治の未集計13問のうち、20年で3回以上出ている論点が無いかを、数えた問も含めて見る（81回目からの残り）。"
+    },
     {
       "id": "s:d25680ef10",
       "date": "2026-12-15",
@@ -10451,7 +10556,8 @@
         "一部済 2026-12-15（放置用）：憲法の人権でどのカードにも数えていない問を数えた。ビラ配布と表現の場所（2問・どちらも平成の多肢選択）のほかは1問ずつで、カードにしない。次の候補は LOG の82回目",
         "一部済 2026-12-15（放置用）：失火責任法のカード gyo-state-comp-fire-liability-001 に数え漏れ4問（平成18年問20・平成20年問19・平成25年問19・平成29年問21）を足した（3問→7問・頻出）。次の候補は LOG の83回目",
         "一部済 2026-12-15（放置用）：行政行為の分類（許可・特許・認可）のカード gyo-act-classification-permit-001 を足した（6問・頻出）。次の候補は LOG の84回目",
-        "一部済 2026-12-15（放置用）：行政行為の無効のカード gyo-act-defect-001 に平成28年問43を数え入れた（7問→8問）。分類のカードの条文を道路交通法90条1項に付け替えた。次の候補は LOG の85回目"
+        "一部済 2026-12-15（放置用）：行政行為の無効のカード gyo-act-defect-001 に平成28年問43を数え入れた（7問→8問）。分類のカードの条文を道路交通法90条1項に付け替えた。次の候補は LOG の85回目",
+        "一部済 2026-12-15（放置用）：差止めの訴えの「重大な損害」のカード gyo-litigation-injunction-serious-damage-001 を足した（4問・繰り返し出題）。次の候補は LOG の86回目"
       ],
       "active": null
     },
