@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-14",
   "summary": {
-    "sessionCount": 82,
-    "changeCount": 685,
-    "highlightCount": 31,
+    "sessionCount": 83,
+    "changeCount": 698,
+    "highlightCount": 32,
     "minorCount": 0,
     "questionCount": 1,
     "resolvedQuestionCount": 6,
@@ -194,6 +194,18 @@
     }
   ],
   "highlights": [
+    {
+      "id": "k:2b29ec3494",
+      "date": "2026-12-14",
+      "title": "カード min-contract-risk-bearing-001 と min-contract-receipt-refusal-risk-001 を足した（引渡し前の滅失は代金を拒める、受領を拒んだ後の滅失は拒めない）。",
+      "summary": "",
+      "links": [
+        {
+          "label": "2枚をまとめて開く",
+          "href": "../?cardIds=min-contract-risk-bearing-001,min-contract-receipt-refusal-risk-001#study"
+        }
+      ]
+    },
     {
       "id": "k:0da8854d7d",
       "date": "2026-12-14",
@@ -422,9 +434,11 @@
     {
       "id": "cards:2026-12-14",
       "date": "2026-12-14",
-      "title": "AIが足したカード 13枚",
+      "title": "AIが足したカード 15枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "min-contract-receipt-refusal-risk-001",
+        "min-contract-risk-bearing-001",
         "min-obligation-uncertain-term-delay-001",
         "min-obligation-subrogation-by-payment-001",
         "min-obligation-setoff-tort-001",
@@ -441,8 +455,8 @@
       ],
       "links": [
         {
-          "label": "13枚をまとめて開く",
-          "href": "../?cardIds=min-obligation-uncertain-term-delay-001,min-obligation-subrogation-by-payment-001,min-obligation-setoff-tort-001,gyo-act-guidance-education-levy-001,min-contract-negotiorum-gestio-no-agency-001,min-contract-loan-return-time-001,gyo-loss-vaccination-gap-001,con-eq-remarriage-period-001,con-eq-nationality-legitimation-001,con-eq-nonmarital-inheritance-001,min-tort-relatives-consolation-001,min-contract-lease-deposit-surrender-order-001,min-contract-mandate-termination-001#study"
+          "label": "15枚をまとめて開く",
+          "href": "../?cardIds=min-contract-receipt-refusal-risk-001,min-contract-risk-bearing-001,min-obligation-uncertain-term-delay-001,min-obligation-subrogation-by-payment-001,min-obligation-setoff-tort-001,gyo-act-guidance-education-levy-001,min-contract-negotiorum-gestio-no-agency-001,min-contract-loan-return-time-001,gyo-loss-vaccination-gap-001,con-eq-remarriage-period-001,con-eq-nationality-legitimation-001,con-eq-nonmarital-inheritance-001,min-tort-relatives-consolation-001,min-contract-lease-deposit-surrender-order-001,min-contract-mandate-termination-001#study"
         }
       ]
     },
@@ -743,6 +757,158 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:f33bb62594",
+      "date": "2026-12-14",
+      "actor": "Claude Opus 5.5",
+      "title": "75回目：A7 危険負担と、受領を拒んだ後の滅失のカード（421〜422枚目）",
+      "startState": "放置用の予約で開始（作業ツリーは clean、HEAD = 4b6c9ff）。作業中の印も、REVIEW_FOR_CLAUDE の未済の項目も、AI_TEAM_NOTES の新しい相談も無かった。74回目の「次の回はここから」の1番。",
+      "changes": [
+        {
+          "id": "c:4766907150",
+          "title": "カード min-contract-risk-bearing-001 を足した",
+          "body": "（421枚目・重要論点・暗記もの・×のカード）",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:6c85231022",
+          "title": "A は自作",
+          "body": "「売買の目的物である建物が、引渡しの前に、売主と買主のどちらの責任でもない震災によって滅失した場合でも、買主は、売主の引渡しが不能になったことを理由として、代金の支払を拒むことはできない。」",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:52026f093b",
+          "title": "自作にした理由",
+          "body": "令和3年問33アは甲・Bを設問の事案から引いていて、単独では読めない（AGENTS §5 の例外(1)）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:7f2756a3b0",
+          "title": "正しい形",
+          "body": "買主は代金を拒め、催告なしに解除もできる（536条1項・542条1項1号）。改正前の債権者主義（旧534条）が削除されたこと、引渡し後は567条1項で拒めないことも書いた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:7986c16a7d",
+          "title": "⑤：令和3年問33ア（×）・令和4年問30肢4（×）・肢5（○。",
+          "body": "対比）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:86e0b9281b",
+          "title": "カード min-contract-receipt-refusal-risk-001 を足した",
+          "body": "（422枚目・重要論点・暗記もの・○のカード）",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:a7c0d5104f",
+          "title": "A は令和5年問32肢4の原文（○）",
+          "body": "「Aが弁済期に甲を持参したところ、Bが甲を管理するための準備が整っていないことを理由に受領を拒んだため、Aは甲を持ち帰ったが、隣人の過失によって生じた火災により甲が滅失した。このような場合であっても、Bは、代金の支払を拒むことはできない。」",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:5343497fd9",
+          "title": "書いたこと",
+          "body": "買主の責めとみなされる（413条の2第2項）、代金を拒めない（536条2項）、解除できない（543条）、追完・減額・損害賠償もできない（567条2項）、保存の注意が軽くなる（413条1項）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:7bb17480f2",
+          "title": "⑤：令和5年問32肢4・肢5・肢3、令和4年問30肢5・肢4（対比）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:91d61fca00",
+          "title": "2枚を⑥で結んだ。",
+          "body": "受領遅滞があるかで、買主が代金を拒めるかが逆になる。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:3ca8d3f57f",
+          "title": "根拠",
+          "body": "合格道場の解説（令和3年問33・令和4年問30・令和5年問32）を読み、e-Gov で536条・413条・413条の2・543条・567条を確かめた。令和8年度の書き起こしと分析にこの論点は無い。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:33f6fae552",
+          "title": "同じ作業で",
+          "body": "ひとこと（2枚）、×の印（1枚目・flip）、⑤の×の肢の印（4肢）、民法マップ、カード動画の回（min-04b に2枚）、読みのたすけ（「反対給付」「受領遅滞」）、問番号スロット、件数の行。",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "○×学習（⑤を確認）",
+              "href": "../#study"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:58386606c3",
+          "title": "民法マップは、契約に「危険負担」の枝を作り、その下に2枚を置いた（各2問なので［捨て候補］）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [
+        {
+          "id": "k:2b29ec3494",
+          "title": "カード min-contract-risk-bearing-001 と min-contract-receipt-refusal-risk-001 を足した（引渡し前の滅失は代金を拒める、受領を拒んだ後の滅失は拒めない）。",
+          "why": "",
+          "links": [
+            {
+              "label": "2枚をまとめて開く",
+              "href": "../?cardIds=min-contract-risk-bearing-001,min-contract-receipt-refusal-risk-001#study"
+            }
+          ]
+        }
+      ],
+      "addedCards": [
+        "min-contract-risk-bearing-001",
+        "min-contract-receipt-refusal-risk-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. 履行補助者の過失と債務者の責任：平成28年問33肢3（転借人の過失）・肢4（再寄託）と、令和4年問30肢3（×：「当然に」債務不履行責任）。 - 平成28年問33は取得元の解説が無く、肢4は改正で正誤が変わった。数える前に、今の条文（658条・旧105条の削除・415条1項ただし書）で確かめる。 - 今の法律で結論がはっきりしない論点なら、カードにしない。 2. 平成19年問33（契約の成立）：申込み・承諾の論点ごとに、ほかの年の出題を数える。既存の min-general-declaration-arrival-001（意思表示の到達）と重なるかも見る。 3. 平成20年問32肢1（履行遅滞中の不可抗力による滅失＝413条の2第1項）も、同じ言い回しで探して数える。 - 次に辞書を変えたら、版を 20261214-17 に上げる。"
+    },
     {
       "id": "s:4b7831b6ff",
       "date": "2026-12-14",
@@ -9292,7 +9458,8 @@
         "一部済 2026-12-14（放置用）：公物の取得時効のカード gyo-act-public-property-prescription-001 に、数え漏れていた令和元年問10（最判平17.12.16の一節の語を選ぶ問）を足した（3問→4問・繰り返し出題のまま）。次の候補は LOG の71回目",
         "一部済 2026-12-14（放置用）：「不法行為等により生じた債権を受働債権とする相殺の禁止（509条）」のカード min-obligation-setoff-tort-001 を足した（418枚目。令和5年問31・平成22年問46〔記述式〕の2問）。次の候補は LOG の72回目",
         "一部済 2026-12-14（放置用）：「弁済による代位（499条・501条）」のカード min-obligation-subrogation-by-payment-001 を足した（419枚目。平成21年問29・平成22年問45〔記述式〕の2問）。次の候補は LOG の73回目",
-        "一部済 2026-12-14（放置用）：「不確定期限の履行遅滞（412条2項）」のカード min-obligation-uncertain-term-delay-001 を足した（420枚目。平成28年問33・令和4年問30の2問）。次の候補は LOG の74回目"
+        "一部済 2026-12-14（放置用）：「不確定期限の履行遅滞（412条2項）」のカード min-obligation-uncertain-term-delay-001 を足した（420枚目。平成28年問33・令和4年問30の2問）。次の候補は LOG の74回目",
+        "一部済 2026-12-14（放置用）：「危険負担（536条1項）」のカード min-contract-risk-bearing-001 と「受領を拒んだ後の滅失（413条の2第2項・567条2項）」のカード min-contract-receipt-refusal-risk-001 を足した（421〜422枚目。各2問）。次の候補は LOG の75回目"
       ],
       "active": null
     },
