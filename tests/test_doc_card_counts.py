@@ -156,14 +156,15 @@ class DocCardCountTest(unittest.TestCase):
         learningType を付け替えたときに案内だけが古いまま残る。
         """
         text = self._read("static/study-guide.html")
+        # count-memorize-3 / count-understand-3 は「直前3か月の回し方（令和8年度の例）」の欄にあった。
+        # いまの枚数を差し込むと「6枚ずつなら約28日」の計算が合わなくなるので、
+        # 2026-12-15 にその欄だけ当時の枚数（167枚・79枚）と書く形にした。記録の欄なので焼き込みに当たらない。
         for span_id in (
             "count-all",
             "count-memorize",
             "count-memorize-2",
-            "count-memorize-3",
             "count-understand",
             "count-understand-2",
-            "count-understand-3",
         ):
             with self.subTest(span=span_id):
                 self.assertIn(
