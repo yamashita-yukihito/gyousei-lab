@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-14",
   "summary": {
-    "sessionCount": 80,
-    "changeCount": 667,
-    "highlightCount": 29,
+    "sessionCount": 81,
+    "changeCount": 676,
+    "highlightCount": 30,
     "minorCount": 0,
     "questionCount": 1,
     "resolvedQuestionCount": 6,
@@ -194,6 +194,18 @@
     }
   ],
   "highlights": [
+    {
+      "id": "k:61a37de92d",
+      "date": "2026-12-14",
+      "title": "カード min-obligation-subrogation-by-payment-001 を足した（代わりに払った人は、債権者の抵当権をそのまま使える）。",
+      "summary": "",
+      "links": [
+        {
+          "label": "カードを開く",
+          "href": "../?cardIds=min-obligation-subrogation-by-payment-001#study"
+        }
+      ]
+    },
     {
       "id": "k:686ea1405b",
       "date": "2026-12-14",
@@ -398,9 +410,10 @@
     {
       "id": "cards:2026-12-14",
       "date": "2026-12-14",
-      "title": "AIが足したカード 11枚",
+      "title": "AIが足したカード 12枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "min-obligation-subrogation-by-payment-001",
         "min-obligation-setoff-tort-001",
         "gyo-act-guidance-education-levy-001",
         "min-contract-negotiorum-gestio-no-agency-001",
@@ -415,8 +428,8 @@
       ],
       "links": [
         {
-          "label": "11枚をまとめて開く",
-          "href": "../?cardIds=min-obligation-setoff-tort-001,gyo-act-guidance-education-levy-001,min-contract-negotiorum-gestio-no-agency-001,min-contract-loan-return-time-001,gyo-loss-vaccination-gap-001,con-eq-remarriage-period-001,con-eq-nationality-legitimation-001,con-eq-nonmarital-inheritance-001,min-tort-relatives-consolation-001,min-contract-lease-deposit-surrender-order-001,min-contract-mandate-termination-001#study"
+          "label": "12枚をまとめて開く",
+          "href": "../?cardIds=min-obligation-subrogation-by-payment-001,min-obligation-setoff-tort-001,gyo-act-guidance-education-levy-001,min-contract-negotiorum-gestio-no-agency-001,min-contract-loan-return-time-001,gyo-loss-vaccination-gap-001,con-eq-remarriage-period-001,con-eq-nationality-legitimation-001,con-eq-nonmarital-inheritance-001,min-tort-relatives-consolation-001,min-contract-lease-deposit-surrender-order-001,min-contract-mandate-termination-001#study"
         }
       ]
     },
@@ -717,6 +730,121 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:3cb3c30394",
+      "date": "2026-12-14",
+      "actor": "Claude Opus 5.5",
+      "title": "73回目：A7 弁済による代位（499条・501条）のカード（419枚目）",
+      "startState": "放置用の予約で開始（作業ツリーは clean、HEAD = 49b51b7）。作業中の印も、REVIEW_FOR_CLAUDE の未済の項目も、AI_TEAM_NOTES の新しい相談も無かった。72回目の「次の回はここから」の1番。",
+      "changes": [
+        {
+          "id": "c:820957ebf9",
+          "title": "カード min-obligation-subrogation-by-payment-001 を足した（419枚目・重要論点・暗記もの）",
+          "body": "民法の債権総論で、×のカード。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:11fde5714f",
+          "title": "A は自作",
+          "body": "「債務者のために債務の全額を弁済した者は、債権者に代位するが、その債権を担保していた抵当権は弁済によって消滅するため、弁済した者がその抵当権を行使することはできない。」",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:c55e1ecb5c",
+          "title": "自作にした理由",
+          "body": "平成21年問29の記述オは A・B・C で当事者を指していて、設問の事案が無いと読めない（AGENTS §5 の例外(1)）。改正前の承諾の要件も入っている。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:74ef336489",
+          "title": "正しい形",
+          "body": "代位すれば抵当権は消えず、求償できる範囲内で行使できる（501条1項・2項）。改正で、債権者の承諾（旧499条）と保証人の付記登記（旧501条1号）が要らなくなったことも書いた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:9eae076585",
+          "title": "⑤：平成21年問29の記述オ（×。",
+          "body": "旧10年なので当時の正解から×。今の条文でも×）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:a18d825a71",
+          "title": "平成22年問45（記述式）は、数にだけ入れた。",
+          "body": "中身は、連帯保証人が求償権確保のため、代位の付記登記をしたうえで抵当権を行使する。付記は改正前の要件。ひっかけの欄に書いた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:d5579b0353",
+          "title": "⑥：名前に「代位」が付く3つの制度（弁済による代位・債権者代位権・物上代位）の違い。",
+          "body": "債権者代位権のカードと結んだ。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:117aa634ee",
+          "title": "根拠",
+          "body": "499〜501条は e-Gov で読んだ。令和8年度の書き起こしと分析にこの論点は無い。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:b8c7d8b065",
+          "title": "同じ作業で",
+          "body": "ひとこと、×の印（break・flip）、⑤の×の肢の印、民法マップ（弁済の下。2問なので［捨て候補］）、カード動画の回（min-03b）、読みのたすけ（「弁済による代位」「付記登記」）、問番号スロット（問29・問45）、件数の行。",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "○×学習（⑤を確認）",
+              "href": "../#study"
+            }
+          ],
+          "proposals": []
+        }
+      ],
+      "confirms": [
+        {
+          "id": "k:61a37de92d",
+          "title": "カード min-obligation-subrogation-by-payment-001 を足した（代わりに払った人は、債権者の抵当権をそのまま使える）。",
+          "why": "",
+          "links": [
+            {
+              "label": "カードを開く",
+              "href": "../?cardIds=min-obligation-subrogation-by-payment-001#study"
+            }
+          ]
+        }
+      ],
+      "addedCards": [
+        "min-obligation-subrogation-by-payment-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. 民法の選択式で、どのカードも数えていない債権の問を、論点ごとに20年分で数える（一覧は /tmp/rv1214/unaudited.json。消えていたら71回目のやり方で作り直す）。候補は次の4つ。 - 平成19年問32：履行の強制（直接強制ができるもの） - 平成19年問33：契約の成立（申込みと承諾） - 平成28年問33：債務不履行責任（肢ごとに論点が違うので、肢ごとに既存カードと突き合わせる） - 令和4年問30：他人の物の売買と履行 - 平成21年問32（費用の償還）は、物権と債権が混ざっているので、肢ごとに見る。 2. 物権の記述式（平成23年問45：抵当権消滅請求・代価弁済、平成27年問45：他主占有が自主占有に変わる場合）は優先1の外なので、A7 の優先1が尽きてから。 - 次に辞書を変えたら、版を 20261214-15 に上げる。"
+    },
     {
       "id": "s:d4f74a90e5",
       "date": "2026-12-14",
@@ -9034,7 +9162,8 @@
         "一部済 2026-12-14（放置用）：「事務管理者の代理権（最判昭38.12.26）」のカード min-contract-negotiorum-gestio-no-agency-001 を足した（416枚目。平成22年問32・平成23年問33の2問）。次の候補は LOG の69回目",
         "一部済 2026-12-14（放置用）：「行政指導の限界（最判平5.2.18・教育施設負担金）」のカード gyo-act-guidance-education-levy-001 を足した（417枚目。平成19年問26・平成28年問25・令和元年問25の3問）。次の候補は LOG の70回目",
         "一部済 2026-12-14（放置用）：公物の取得時効のカード gyo-act-public-property-prescription-001 に、数え漏れていた令和元年問10（最判平17.12.16の一節の語を選ぶ問）を足した（3問→4問・繰り返し出題のまま）。次の候補は LOG の71回目",
-        "一部済 2026-12-14（放置用）：「不法行為等により生じた債権を受働債権とする相殺の禁止（509条）」のカード min-obligation-setoff-tort-001 を足した（418枚目。令和5年問31・平成22年問46〔記述式〕の2問）。次の候補は LOG の72回目"
+        "一部済 2026-12-14（放置用）：「不法行為等により生じた債権を受働債権とする相殺の禁止（509条）」のカード min-obligation-setoff-tort-001 を足した（418枚目。令和5年問31・平成22年問46〔記述式〕の2問）。次の候補は LOG の72回目",
+        "一部済 2026-12-14（放置用）：「弁済による代位（499条・501条）」のカード min-obligation-subrogation-by-payment-001 を足した（419枚目。平成21年問29・平成22年問45〔記述式〕の2問）。次の候補は LOG の73回目"
       ],
       "active": null
     },
