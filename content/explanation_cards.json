@@ -41280,6 +41280,16 @@
         {
           "choiceId": "goukakudojyo_archive:224:choice:1",
           "relation": "contrast"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:402:choice:ウ",
+          "relation": "same_topic",
+          "note": "平成21年問32ウ（○）。賃貸人たる地位が移転すると、費用の償還に係る債務は新しい賃貸人が引き継ぐ（605条の2第4項）。旧賃貸人Bには原則として請求できない。"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:402:choice:エ",
+          "relation": "condition",
+          "note": "平成21年問32エ（×）。有益費は、価格の増加が現存する場合に限り償還される（608条2項・196条2項）。増築部分が類焼で失われたら請求できない（判例）。"
         }
       ],
       "review": {
@@ -41288,12 +41298,12 @@
       },
       "frequency": {
         "label": "繰り返し出題",
-        "occurrences": 3,
-        "yearCount": 3,
+        "occurrences": 4,
+        "yearCount": 4,
         "recentOccurrences": 2,
-        "archiveOccurrences": 1,
+        "archiveOccurrences": 2,
         "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
-        "basis": "賃借人が支出した必要費・有益費の償還時期を正面から問う問題を集計"
+        "basis": "賃借人が支出した必要費・有益費の償還（時期・請求の相手・価格の増加の現存）を問う問題を集計"
       },
       "subjectId": "civil-law",
       "crossFieldComparisons": [],
