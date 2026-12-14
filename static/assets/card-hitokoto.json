@@ -422,6 +422,7 @@
   "min-obligation-subrogation-by-payment-001": "肩代わりした人は、貸主の**抵当権**も引き継ぐ。",
   "min-obligation-uncertain-term-delay-001": "「知らなかった」は、**請求**された後は通らない。",
   "min-contract-risk-bearing-001": "届く前に車が流されたら、代金は**払わなくていい**。",
-  "min-contract-receipt-refusal-risk-001": "受け取りを断った後に燃えたら、代金は**払う**。"
+  "min-contract-receipt-refusal-risk-001": "受け取りを断った後に燃えたら、代金は**払う**。",
+  "min-obligation-performance-assistant-001": "運送屋のミスでも、「**当然に**」売主の責任とは言い切れない。"
  }
 }
