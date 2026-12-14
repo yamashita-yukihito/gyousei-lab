@@ -990,3 +990,4 @@ Bの数字の出し方は、各カードの `relatedPastQuestions[].choiceId` �
 | 2026-12-14 | 自律作業（A7・放置用）：不確定期限のある債務の履行遅滞（民法412条2項）のカード min-obligation-uncertain-term-delay-001 を足した（420枚目・平成28年問33・令和4年問30） |
 | 2026-12-14 | 自律作業（A7・放置用）：危険負担（536条1項）のカード min-contract-risk-bearing-001 と、受領を拒んだ後の滅失（413条の2第2項・567条2項）のカード min-contract-receipt-refusal-risk-001 を足した（421〜422枚目・令和3年問33・令和4年問30・令和5年問32） |
 | 2026-12-14 | 自律作業（A7・放置用）：履行補助者の過失と債務者の責任（415条1項ただし書）のカード min-obligation-performance-assistant-001 を足した（423枚目・平成28年問33・令和4年問30） |
+| 2026-12-14 | 自律作業（A7・放置用）：数え漏れ2件を直した。危険負担のカード min-contract-risk-bearing-001 に令和4年問31、意思表示の到達のカード min-general-declaration-arrival-001 に平成19年問33を足した（どちらも2→3問、重要論点→繰り返し出題） |

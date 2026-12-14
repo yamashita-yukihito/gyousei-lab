@@ -871,6 +871,7 @@
   "goukakudojyo:1600:choice:4": "Bは、Aからの代金支払請求に応じなければならない",
   "goukakudojyo:1662:choice:5": "Bは、本件売買契約を解除することができる",
   "goukakudojyo:1662:choice:3": "Bは、Aに対して甲の修補を請求することができる",
-  "goukakudojyo:1600:choice:3": "Aに当然に債務不履行責任が認められる"
+  "goukakudojyo:1600:choice:3": "Aに当然に債務不履行責任が認められる",
+  "goukakudojyo:1601:choice:2": "買主は、履行不能を理由として契約を解除することができない"
  }
 }
