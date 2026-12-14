@@ -857,6 +857,10 @@
   "goukakudojyo:1753:choice:3": "性別以外による法的取り扱いの区別に比べて厳格な基準で審査が行われなければならない",
   "goukakudojyo:1513:choice:4": "過失を認定することは原理的に不可能なため",
   "goukakudojyo:1783:choice:オ": "いつでもその貸借物の返還を求めることができ",
-  "goukakudojyo_archive:582:choice:オ": "借主は直ちに返還しなければならない"
+  "goukakudojyo_archive:582:choice:オ": "借主は直ちに返還しなければならない",
+  "goukakudojyo_archive:283:choice:4": "Cは、Aに対して工事代金の支払いを直接に請求することができる",
+  "goukakudojyo_archive:342:choice:ウ": "②の場合には、Bを代理する権限が法律上当然に認められる",
+  "goukakudojyo_archive:342:choice:エ": "②の場合には、Bに対しそのような義務を負わない",
+  "goukakudojyo_archive:283:choice:3": "Bは、Aに対して報酬を請求することができる"
  }
 }

@@ -144,6 +144,7 @@
 > 優先度：不法行為（使用者責任など）だけは頻出。事務管理・不当利得は条文の結論だけ。
 - 事務管理 @minpo-d/management-unjust
   - 有益費 :: 本人のために有益な費用を払った管理者は、本人に償還を請求できる。報酬は請求できない {min-contract-negotiorum-gestio-useful-expenses-001}
+  - 代理権は無い [捨て候補] :: 事務管理者が本人のために結んだ契約は、本人の追認がない限り本人に及ばない（最判昭38.12.26）。相手は管理者に請求し、管理者が本人に費用の償還・代わりの弁済を求める（702条） {min-contract-negotiorum-gestio-no-agency-001}
 - 不当利得 @minpo-d/management-unjust
   - 不法原因給付 :: 不法な原因で給付した人は返還を請求できない。不法な原因が受け取った側だけにあるときは請求できる {min-contract-illegal-cause-performance-001}
 - 不法行為 [重点] [重要] @minpo-d/tort
