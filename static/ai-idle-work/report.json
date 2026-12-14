@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-14",
   "summary": {
-    "sessionCount": 77,
-    "changeCount": 642,
-    "highlightCount": 26,
+    "sessionCount": 78,
+    "changeCount": 649,
+    "highlightCount": 27,
     "minorCount": 0,
     "questionCount": 1,
     "resolvedQuestionCount": 6,
@@ -195,6 +195,18 @@
   ],
   "highlights": [
     {
+      "id": "k:67f5a5dcd6",
+      "date": "2026-12-14",
+      "title": "カード gyo-act-guidance-education-levy-001 を足した（寄付のお願いは任意なら適法、給水拒否を背景に強いれば違法）。",
+      "summary": "",
+      "links": [
+        {
+          "label": "カードを開く",
+          "href": "../?cardIds=gyo-act-guidance-education-levy-001#study"
+        }
+      ]
+    },
+    {
       "id": "k:2110d689f3",
       "date": "2026-12-14",
       "title": "カード min-contract-negotiorum-gestio-no-agency-001 を足した（事務管理者に代理権は無い。A は過去問の肢ではなく自作の命題）。",
@@ -362,9 +374,10 @@
     {
       "id": "cards:2026-12-14",
       "date": "2026-12-14",
-      "title": "AIが足したカード 9枚",
+      "title": "AIが足したカード 10枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "gyo-act-guidance-education-levy-001",
         "min-contract-negotiorum-gestio-no-agency-001",
         "min-contract-loan-return-time-001",
         "gyo-loss-vaccination-gap-001",
@@ -377,8 +390,8 @@
       ],
       "links": [
         {
-          "label": "9枚をまとめて開く",
-          "href": "../?cardIds=min-contract-negotiorum-gestio-no-agency-001,min-contract-loan-return-time-001,gyo-loss-vaccination-gap-001,con-eq-remarriage-period-001,con-eq-nationality-legitimation-001,con-eq-nonmarital-inheritance-001,min-tort-relatives-consolation-001,min-contract-lease-deposit-surrender-order-001,min-contract-mandate-termination-001#study"
+          "label": "10枚をまとめて開く",
+          "href": "../?cardIds=gyo-act-guidance-education-levy-001,min-contract-negotiorum-gestio-no-agency-001,min-contract-loan-return-time-001,gyo-loss-vaccination-gap-001,con-eq-remarriage-period-001,con-eq-nationality-legitimation-001,con-eq-nonmarital-inheritance-001,min-tort-relatives-consolation-001,min-contract-lease-deposit-surrender-order-001,min-contract-mandate-termination-001#study"
         }
       ]
     },
@@ -679,6 +692,103 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:8c9932541b",
+      "date": "2026-12-14",
+      "actor": "Claude Opus 5.5",
+      "title": "70回目：A7 行政指導の限界（教育施設負担金）のカード（417枚目）",
+      "startState": "放置用の予約で開始（作業ツリーは clean、HEAD = a8acf60）。69回目の「次の回はここから」の1番（行政法総論で監査に入っていない問を洗う）。",
+      "changes": [
+        {
+          "id": "c:21b9acdd7b",
+          "title": "カード gyo-act-guidance-education-levy-001（行政指導の限界・最判平5.2.18）を足した（417枚目・繰り返し出題・3問3年度）",
+          "body": "行政法の行政総論に置いた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:144dcd07a1",
+          "title": "A は令和元年問25の記述イ（○）の原文",
+          "body": "「行政指導として教育施設の充実に充てるために事業主に対して寄付金の納付を求めること自体は、強制にわたるなど事業主の任意性を損なうことがない限り、違法ということはできないが、水道の給水契約の締結等の拒否を背景として、その遵守を余儀なくさせることは、違法である。」",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:b143237b31",
+          "title": "⑤：令和元年問25の記述イ（同じルール）、平成19年問26肢3（○。",
+          "body": "聞き方違い）、平成28年問25肢2（×。任意でも違法、が誤り。逆の言い方）、平成19年問26肢1・肢4（×。同じテーマ）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:8d00359208",
+          "title": "根拠",
+          "body": "判決の全文（裁判所の判例ページの PDF）を読み、寄付金を求めること自体は任意性を損なわない限り違法でない・給水拒否などの制裁措置を背景に事実上強制したので行政指導の限度を超えた違法な公権力の行使・損害賠償請求の部分を破棄差戻し、を確かめた。行政手続法32条・3条3項・46条は e-Gov で読んだ（地方公共団体の機関がする行政指導には行政手続法の行政指導の章が適用されないことも書いた）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:2f2f30c2fe",
+          "title": "⑥で、既存の給水拒否のカード（gyo-local-water-supply-refusal-001・最決平元.11.8）と結んだ。あちらは水道法の「正当の理由」が論点で、ひっかけの欄で寄付金に触れているだけだった。平成28年問25・令和元年問25は両方のカードで数えている。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:088ad93203",
+          "title": "令和8年度の問8（行政指導）は給水拒否の肢で、寄付金の論点は無い。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:d4584602dd",
+          "title": "同じ作業で",
+          "body": "ひとこと、Aの役割（物差し）、⑤の×の肢の印（3肢）、行政法マップ（行政総論の「行政指導」の下。3問で行政総論なので親の［抑えめ］のまま）、カード動画の回（gyo-01c）、読みのたすけ（「指導要綱」）、問番号スロット（問25）、件数の行。",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "○×学習（⑤を確認）",
+              "href": "../#study"
+            }
+          ],
+          "proposals": []
+        }
+      ],
+      "confirms": [
+        {
+          "id": "k:67f5a5dcd6",
+          "title": "カード gyo-act-guidance-education-levy-001 を足した（寄付のお願いは任意なら適法、給水拒否を背景に強いれば違法）。",
+          "why": "",
+          "links": [
+            {
+              "label": "カードを開く",
+              "href": "../?cardIds=gyo-act-guidance-education-levy-001#study"
+            }
+          ]
+        }
+      ],
+      "addedCards": [
+        "gyo-act-guidance-education-levy-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. TASKS.md の A7。行政法総論の残り：監査に入っていない行政裁量の問（平成21年問43・平成23年問10・平成24年問26）と、行政代執行法の多肢選択式（平成18年問43）を、既存のカード（gyo-discretion-judicial-review-001・gyo-enforcement-ordinance-substitution-001 など）の論点と重なるかから確かめる。 2. 既存カードの監査に問を足す作業（即時強制の平成23年問44、連帯債務・保証の旧10年の問など）は、頻度の数字が変わる。1回1枚で行い、その回の「確認してほしいこと」に書く。 - 次に辞書を変えたら版を 20261214-12 に上げる。"
+    },
     {
       "id": "s:3f3116bb51",
       "date": "2026-12-14",
@@ -8673,7 +8783,8 @@
         "一部済 2026-12-14（放置用）：「再婚禁止期間の違憲判決（最大判平27.12.16）」のカード con-eq-remarriage-period-001 を足した（413枚目。平成28年問7・令和元年問4・令和7年問3の3問）。次の候補は LOG の66回目",
         "一部済 2026-12-14（放置用）：「国家補償の谷間（予防接種）」のカード gyo-loss-vaccination-gap-001 を足した（414枚目。令和3年問3・令和4年問43の2問）。憲法の監査に入っていない人権の問は、ほかに2回以上のものが無かった。次の候補は LOG の67回目",
         "一部済 2026-12-14（放置用）：「消費貸借の返還時期（591条1項）」のカード min-contract-loan-return-time-001 を足した（415枚目。平成18年問32・令和7年問33の2問）。次の候補は LOG の68回目",
-        "一部済 2026-12-14（放置用）：「事務管理者の代理権（最判昭38.12.26）」のカード min-contract-negotiorum-gestio-no-agency-001 を足した（416枚目。平成22年問32・平成23年問33の2問）。次の候補は LOG の69回目"
+        "一部済 2026-12-14（放置用）：「事務管理者の代理権（最判昭38.12.26）」のカード min-contract-negotiorum-gestio-no-agency-001 を足した（416枚目。平成22年問32・平成23年問33の2問）。次の候補は LOG の69回目",
+        "一部済 2026-12-14（放置用）：「行政指導の限界（最判平5.2.18・教育施設負担金）」のカード gyo-act-guidance-education-levy-001 を足した（417枚目。平成19年問26・平成28年問25・令和元年問25の3問）。次の候補は LOG の70回目"
       ],
       "active": null
     },
