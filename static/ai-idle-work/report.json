@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-14",
   "summary": {
-    "sessionCount": 73,
-    "changeCount": 611,
-    "highlightCount": 22,
+    "sessionCount": 74,
+    "changeCount": 620,
+    "highlightCount": 23,
     "minorCount": 0,
     "questionCount": 1,
     "resolvedQuestionCount": 6,
@@ -195,6 +195,18 @@
   ],
   "highlights": [
     {
+      "id": "k:61d3f2deb6",
+      "date": "2026-12-14",
+      "title": "カード con-eq-remarriage-period-001 を足した（再婚禁止期間は100日を超える部分だけが違憲。今の民法には再婚禁止期間そのものが無い）。",
+      "summary": "",
+      "links": [
+        {
+          "label": "カードを開く",
+          "href": "../?cardIds=con-eq-remarriage-period-001#study"
+        }
+      ]
+    },
+    {
       "id": "k:8730823168",
       "date": "2026-12-14",
       "title": "カード con-eq-nationality-legitimation-001 を足した（国籍法の準正要件は違憲。ただし「目的はOK、目的と手段のつながりが失われた」が判決の理由）。",
@@ -314,9 +326,10 @@
     {
       "id": "cards:2026-12-14",
       "date": "2026-12-14",
-      "title": "AIが足したカード 5枚",
+      "title": "AIが足したカード 6枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "con-eq-remarriage-period-001",
         "con-eq-nationality-legitimation-001",
         "con-eq-nonmarital-inheritance-001",
         "min-tort-relatives-consolation-001",
@@ -325,8 +338,8 @@
       ],
       "links": [
         {
-          "label": "5枚をまとめて開く",
-          "href": "../?cardIds=con-eq-nationality-legitimation-001,con-eq-nonmarital-inheritance-001,min-tort-relatives-consolation-001,min-contract-lease-deposit-surrender-order-001,min-contract-mandate-termination-001#study"
+          "label": "6枚をまとめて開く",
+          "href": "../?cardIds=con-eq-remarriage-period-001,con-eq-nationality-legitimation-001,con-eq-nonmarital-inheritance-001,min-tort-relatives-consolation-001,min-contract-lease-deposit-surrender-order-001,min-contract-mandate-termination-001#study"
         }
       ]
     },
@@ -627,6 +640,126 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:3db90e1c3d",
+      "date": "2026-12-14",
+      "actor": "Claude Opus 5.5",
+      "title": "66回目：A7 再婚禁止期間の違憲判決のカード（413枚目）",
+      "startState": "放置用の予約で開始（作業ツリーは clean、HEAD = 8198e0a）。65回目の「次の回はここから」の1番（再婚禁止期間）。",
+      "changes": [
+        {
+          "id": "c:90ccd22f13",
+          "title": "カード con-eq-remarriage-period-001（再婚禁止期間の違憲判決・最大判平27.12.16）を足した",
+          "body": "（413枚目・繰り返し出題・3問3年度）",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:9ad541dafb",
+          "title": "A は平成28年問7肢5（○）の原文",
+          "body": "「父性の推定の重複を回避し父子関係をめぐる紛争を未然に防止するために、女性にのみ100日を超える再婚禁止期間を設けることは、立法目的との関係で合理性を欠き、憲法に違反する。」",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:b332d43fe6",
+          "title": "⑤：平成28年問7肢5（同じルール）、令和元年問4肢4（○。",
+          "body": "この問の正解。聞き方違い）、令和7年問3肢3（×。同じテーマ・物差し）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:7b32b46bc3",
+          "title": "令和元年問4肢4は、取得元の文に「（現在本件規定は削除）」というかっこ書きが入っていた。",
+          "body": "非公開編集データにある公式の問題PDF（令和元年度）と照合して、本試験の文には無いことを確かめたので、決まり（§5）どおり改題版の印（isModified: true）を付けた。画面には「法改正に合わせた改題版」と出る。令和7年問3肢3は公式PDF（令和7年度）の文と一致した。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:0dda775fbf",
+          "title": "令和7年問3肢3が×なのは、判決が「性別による区別だから厳格な基準」とはしていないため。",
+          "body": "判決は、24条2項で婚姻と家族の制度づくりは第一次的に国会の合理的な立法裁量に委ねられるとしつつ、婚姻をする自由が24条1項の趣旨に照らして十分尊重に値することを考慮に入れ、立法目的の合理的な根拠と、区別と目的との関連の合理性を見た。trap にそう書いた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:2db74f5fc7",
+          "title": "根拠",
+          "body": "判決の全文（裁判所の判例ページの PDF）を読み、100日の部分は合憲・100日を超える部分は平成20年当時に14条1項・24条2項違反・国会が直さなかったこと（立法不作為）は国家賠償法上違法でない、を確かめた。今の民法733条が削除済みで、772条3項が「出生の直近の婚姻の夫の子」と推定することは e-Gov で読んだ。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:10d22d9a6a",
+          "title": "⑥で、同じ日の夫婦同氏の判決（con-eq-family-name-001、合憲）と比べた。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:38fc2aba5d",
+          "title": "既存の con-eq-framework-001 の深掘りが再婚禁止期間に触れている内容（100日を超える部分だけが違憲・今は廃止）と、結論がそろっている。演習D案の kenpo-d-eq-004（○）ともそろう。令和8年度の書き起こしと分析に、この論点は無い。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "憲法演習D",
+              "href": "../kenpo-d/"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:28f621ed50",
+          "title": "同じ作業で",
+          "body": "ひとこと、Aの役割（当てはめ）、⑤の×の肢の印（令和7年問3肢3）、憲法マップ（国籍法の次）、カード動画の回（con-01）、読みのたすけ（「再婚禁止期間」「父性の推定」「立法不作為」）、問番号スロット（問3・4・7）、件数の行。",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "○×学習（⑤を確認）",
+              "href": "../#study"
+            }
+          ],
+          "proposals": []
+        }
+      ],
+      "confirms": [
+        {
+          "id": "k:61d3f2deb6",
+          "title": "カード con-eq-remarriage-period-001 を足した（再婚禁止期間は100日を超える部分だけが違憲。今の民法には再婚禁止期間そのものが無い）。",
+          "why": "",
+          "links": [
+            {
+              "label": "カードを開く",
+              "href": "../?cardIds=con-eq-remarriage-period-001#study"
+            }
+          ]
+        }
+      ],
+      "addedCards": [
+        "con-eq-remarriage-period-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. TASKS.md の A7。憲法で監査に入っていない人権の問：令和3年問3（予防接種の事故と損失補償・国家賠償）、令和4年問3（公務員への論評と名誉毀損）、令和元年問41（NHK 受信料）、平成25年・平成27年・令和7年の問41（多肢選択式）。どれも、同じ論点が20年で2回以上出ているかから確かめる（1回だけならカードにしない）。 2. 憲法の次は、優先1のうち民法の債権・行政法総論に戻る（63回目までの候補：719条・721条・716条はどれも1問だけでカードにしない、と確かめ済み）。 - 次に辞書を変えたら版を 20261214-09 に上げる。"
+    },
     {
       "id": "s:76e6c161f0",
       "date": "2026-12-14",
@@ -8197,7 +8330,8 @@
         "一部済 2026-12-14（放置用）：「敷金の返還と家屋の明渡しの順序（622条の2第1項1号・最判昭49.9.2）」のカード min-contract-lease-deposit-surrender-order-001 を足した（409枚目。令和2年問32・平成27年問30の2問）。次の候補は LOG の62回目",
         "一部済 2026-12-14（放置用）：寄託はカードにしない（無償の受寄者の注意義務・再寄託とも民法では1問ずつ）。「近親者固有の慰謝料（711条とその類推適用）」のカード min-tort-relatives-consolation-001 を足した（410枚目。平成26年問34・令和6年問34の2問）。次の候補は LOG の63回目",
         "一部済 2026-12-14（放置用）：「婚外子の法定相続分の違憲決定（最大決平25.9.4）」のカード con-eq-nonmarital-inheritance-001 を足した（411枚目。平成28年問7・令和元年問4・令和6年問41・令和7年問3の4問）。次の候補は LOG の64回目",
-        "一部済 2026-12-14（放置用）：「国籍法違憲判決（最大判平20.6.4）」のカード con-eq-nationality-legitimation-001 を足した（412枚目。平成24年問6・平成25年問3・令和元年問4の3問）。次の候補は LOG の65回目"
+        "一部済 2026-12-14（放置用）：「国籍法違憲判決（最大判平20.6.4）」のカード con-eq-nationality-legitimation-001 を足した（412枚目。平成24年問6・平成25年問3・令和元年問4の3問）。次の候補は LOG の65回目",
+        "一部済 2026-12-14（放置用）：「再婚禁止期間の違憲判決（最大判平27.12.16）」のカード con-eq-remarriage-period-001 を足した（413枚目。平成28年問7・令和元年問4・令和7年問3の3問）。次の候補は LOG の66回目"
       ],
       "active": null
     },
