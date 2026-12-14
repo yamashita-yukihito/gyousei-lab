@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-14",
   "summary": {
-    "sessionCount": 85,
+    "sessionCount": 86,
     "changeCount": 708,
-    "highlightCount": 33,
+    "highlightCount": 34,
     "minorCount": 0,
     "questionCount": 1,
     "resolvedQuestionCount": 6,
@@ -194,6 +194,18 @@
     }
   ],
   "highlights": [
+    {
+      "id": "k:7c27ba009a",
+      "date": "2026-12-14",
+      "title": "危険負担のカード min-contract-risk-bearing-001 と到達のカード min-general-declaration-arrival-001 の頻出度を、2問（重要論点）から3問（繰り返し出題）に直した。75回目に危険負担を「2問」と報告したのは数え漏れだった。",
+      "summary": "",
+      "links": [
+        {
+          "label": "2枚をまとめて開く",
+          "href": "../?cardIds=min-contract-risk-bearing-001,min-general-declaration-arrival-001#study"
+        }
+      ]
+    },
     {
       "id": "k:4ebbd6c1ab",
       "date": "2026-12-14",
@@ -770,6 +782,32 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:fe72658705",
+      "date": "2026-12-14",
+      "actor": "Claude Opus 5.5",
+      "title": "78回目：A7 危険負担と意思表示の到達のカードの数え直し",
+      "startState": "放置用の予約で開始（作業ツリーは clean、HEAD = 672d575）。作業中の印も、REVIEW_FOR_CLAUDE の未済の項目も、AI_TEAM_NOTES の新しい相談も無かった。77回目の「次の回はここから」の1番。",
+      "changes": [],
+      "confirms": [
+        {
+          "id": "k:7c27ba009a",
+          "title": "危険負担のカード min-contract-risk-bearing-001 と到達のカード min-general-declaration-arrival-001 の頻出度を、2問（重要論点）から3問（繰り返し出題）に直した。75回目に危険負担を「2問」と報告したのは数え漏れだった。",
+          "why": "",
+          "links": [
+            {
+              "label": "2枚をまとめて開く",
+              "href": "../?cardIds=min-contract-risk-bearing-001,min-general-declaration-arrival-001#study"
+            }
+          ]
+        }
+      ],
+      "addedCards": [],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. 平成28年問33肢2（帰責事由の立証責任）と肢5（特別損害の予見の時期＝416条2項）が、既存カードで数えられているかを見る。数えられていなければ、それぞれ20年分を数える。 2. /tmp/rv1214/unaudited.json の民法の残りから、債権の論点を選ぶ。 - 次に辞書を変えたら、版を 20261214-19 に上げる。"
+    },
     {
       "id": "s:335deeac7e",
       "date": "2026-12-14",
@@ -9612,7 +9650,8 @@
         "一部済 2026-12-14（放置用）：「不確定期限の履行遅滞（412条2項）」のカード min-obligation-uncertain-term-delay-001 を足した（420枚目。平成28年問33・令和4年問30の2問）。次の候補は LOG の74回目",
         "一部済 2026-12-14（放置用）：「危険負担（536条1項）」のカード min-contract-risk-bearing-001 と「受領を拒んだ後の滅失（413条の2第2項・567条2項）」のカード min-contract-receipt-refusal-risk-001 を足した（421〜422枚目。各2問）。次の候補は LOG の75回目",
         "一部済 2026-12-14（放置用）：「履行補助者の過失と債務者の責任（415条1項ただし書）」のカード min-obligation-performance-assistant-001 を足した（423枚目。2問）。次の候補は LOG の76回目",
-        "一部済 2026-12-14（放置用）：「履行遅滞中の滅失（413条の2第1項）」と「契約の成立（523条・524条・528条）」はどちらも1問だけで、カードにしない。見つかった数え漏れ2件（危険負担のカード・意思表示の到達のカード）は LOG の77回目"
+        "一部済 2026-12-14（放置用）：「履行遅滞中の滅失（413条の2第1項）」と「契約の成立（523条・524条・528条）」はどちらも1問だけで、カードにしない。見つかった数え漏れ2件（危険負担のカード・意思表示の到達のカード）は LOG の77回目",
+        "一部済 2026-12-14（放置用）：その数え漏れ2件を直した（どちらも2→3問・繰り返し出題）。次の候補は LOG の78回目"
       ],
       "active": null
     },
