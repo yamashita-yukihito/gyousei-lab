@@ -6203,6 +6203,11 @@
           "choiceId": "exam2026:q8:choice:2",
           "relation": "contrast",
           "note": "今年の問8肢2（×）。中止等の求めの規定（36条の2）は、行政不服審査法と同じ平成26年の改正で、行政手続法のほうに置かれた。時期は合っていて、置かれた法律だけを入れ替えている。"
+        },
+        {
+          "choiceId": "goukakudojyo:1762:choice:ウ",
+          "relation": "same_topic",
+          "note": "令和7年問12ウ（×）。中止などを求められるのは、法律に根拠のある行政指導（36条の2）。それに続く命令（処分）をしないよう求める手続は、行政手続法に無い。"
         }
       ],
       "review": {
@@ -6210,10 +6215,10 @@
         "humanReview": "ai-cross-review-plus-egov-2026-07-29"
       },
       "frequency": {
-        "label": "頻出",
-        "occurrences": 9,
-        "yearCount": 9,
-        "recentOccurrences": 7,
+        "label": "最頻出",
+        "occurrences": 10,
+        "yearCount": 10,
+        "recentOccurrences": 8,
         "archiveOccurrences": 1,
         "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
@@ -8872,6 +8877,11 @@
         {
           "choiceId": "goukakudojyo:1641:choice:4",
           "relation": "opposite_claim"
+        },
+        {
+          "choiceId": "goukakudojyo:1762:choice:イ",
+          "relation": "same_topic",
+          "note": "令和7年問12イ（○）。勧告（行政指導）に携わる者は、相手方に、趣旨・内容・責任者を明確に示さなければならない（行政手続法35条1項）。"
         }
       ],
       "review": {
@@ -8880,9 +8890,9 @@
       },
       "frequency": {
         "label": "頻出",
-        "occurrences": 6,
-        "yearCount": 6,
-        "recentOccurrences": 5,
+        "occurrences": 7,
+        "yearCount": 7,
+        "recentOccurrences": 6,
         "archiveOccurrences": 1,
         "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "独立再監査済み。問題単位で同一・逆向き・条件・例外・比較を集計"
@@ -35085,13 +35095,18 @@
           "choiceId": "exam2026:q13:choice:2",
           "relation": "contrast",
           "note": "令和8年度の問13肢2（×）。名あて人の所在が判明しなくなったときなどは、処分後の理由の提示そのものが要らなくなる（14条2項）。事務所に掲示する決まりは無い（掲示は聴聞の通知の公示。15条3項）。"
+        },
+        {
+          "choiceId": "goukakudojyo:1762:choice:エ",
+          "relation": "same_rule",
+          "note": "令和7年問12エ（○）。命令は不利益処分なので、原則として、処分と同時に理由を示さなければならない（行政手続法14条1項）。"
         }
       ],
       "frequency": {
         "label": "繰り返し出題",
-        "occurrences": 4,
-        "yearCount": 3,
-        "recentOccurrences": 3,
+        "occurrences": 5,
+        "yearCount": 4,
+        "recentOccurrences": 4,
         "archiveOccurrences": 0,
         "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "不利益処分の理由提示の時期と、理由の具体性を直接扱う問題を集計"
