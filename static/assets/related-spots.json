@@ -930,6 +930,10 @@
   "goukakudojyo:1534:choice:エ": "長が当該事件について処分（専決処分）を行うことはできない",
   "goukakudojyo:1773:choice:1": "議会が議決により知事の専決処分に委ねることはできない",
   "goukakudojyo:1773:choice:4": "当該専決処分は無効となる",
-  "goukakudojyo_archive:576:choice:4": "一身に専属する権利とはいえない"
+  "goukakudojyo_archive:576:choice:4": "一身に専属する権利とはいえない",
+  "goukakudojyo_archive:450:choice:2": "「公権力の行使」には該当しない",
+  "goukakudojyo_archive:254:choice:2": "立法不作為を理由とした国家賠償請求は認容されないという立場をとっている",
+  "goukakudojyo:1290:choice:4": "「公権力の行使」に該当するものではなく",
+  "goukakudojyo:1634:choice:2": "国家賠償の対象とならないが、そのような訴訟上の手段がない立法不作為についてのみ"
  }
 }

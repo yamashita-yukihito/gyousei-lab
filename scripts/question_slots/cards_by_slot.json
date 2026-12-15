@@ -53,7 +53,8 @@
   "con-gen-private-effect-001",
   "con-prop-ordinance-001",
   "con-soc-public-worker-strike-001",
-  "gyo-discretion-judicial-review-001"
+  "gyo-discretion-judicial-review-001",
+  "gyo-state-comp-legislative-act-001"
  ],
  "5": [
   "con-diet-autonomy-discipline-001",
@@ -423,6 +424,7 @@
   "gyo-state-comp-policy-judgment-001",
   "gyo-state-comp-public-official-liability-001",
   "gyo-state-comp-designated-inspection-001",
+  "gyo-state-comp-legislative-act-001",
   "gyo-state-comp-objective-appearance-001",
   "gyo-litigation-dismissal-rejection-001",
   "gyo-loss-compensation-project-restriction-value-001",

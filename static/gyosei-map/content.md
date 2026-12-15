@@ -325,6 +325,7 @@
     - 民間児童養護施設 [重点] :: 国賠1条の「公務員」は公務員法上の公務員に限られない。社会福祉法人の職員の養育監護でも都道府県が国賠責任を負い、職員（709条）も法人（715条）も責任を負わない（最判平19.1.25） {gyo-state-comp-private-delegation-001}
     - 都道府県警察 :: 警察官の捜査の損害は都道府県が賠償（最判昭54.7.10） {gyo-state-comp-prefectural-police-001}
   - 違法の判断 :: 無罪が確定しても逮捕・起訴が直ちに違法ではない（芦別事件）。政策の判断の誤りは政治的責任にとどまる {gyo-state-comp-acquittal-001} {gyo-state-comp-policy-judgment-001}
+  - 国会議員の立法行為 :: 立法（不作為も）も公権力の行使に当たる。違法になるのは、権利の侵害が明白・必要な立法を正当な理由なく長期間怠るなどの例外だけ（在外日本人選挙権事件で賠償） {gyo-state-comp-legislative-act-001}
   - 職務を行うについて [抑えめ] :: 客観的な外形で判断（非番の警察官の強盗殺人） {gyo-state-comp-objective-appearance-001}
   - 規制権限の不行使 [抑えめ] :: 著しく合理性を欠くときは違法（筑豊じん肺・泉南アスベスト） {gyo-state-comp-regulatory-inaction-001}
   - 公務員個人の責任 [重点] :: 被害者に直接は負わない。国は故意・重過失のときだけ求償 {gyo-state-comp-public-official-liability-001}
