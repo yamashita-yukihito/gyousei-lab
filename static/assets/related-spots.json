@@ -893,6 +893,9 @@
   "goukakudojyo_archive:100:choice:3": "CはAに対してのみ求償することができ",
   "goukakudojyo:1781:choice:2": "同順位の対抗要件を具備したCの存在を理由として、これを拒むことができる",
   "goukakudojyo:1542:choice:2": "自己の債務者に対する債権の期限が到来していなくても",
-  "goukakudojyo:1242:choice:1": "裁判所の許可を得た場合に限って"
+  "goukakudojyo:1242:choice:1": "裁判所の許可を得た場合に限って",
+  "goukakudojyo:1282:choice:4": "治癒され、更正処分の取消事由とはならない",
+  "goukakudojyo:1758:choice:5": "その瑕疵は治癒されることはなく",
+  "goukakudojyo:1638:choice:ア": "当然に許されない"
  }
 }

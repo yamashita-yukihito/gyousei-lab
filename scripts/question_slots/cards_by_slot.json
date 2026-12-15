@@ -118,6 +118,7 @@
  "8": [
   "gyo-act-cancellation-vs-withdrawal-001",
   "gyo-act-defect-001",
+  "gyo-act-defect-cure-001",
   "gyo-act-ex-officio-cancellation-001",
   "gyo-act-illegality-succession-001",
   "gyo-enforcement-immediate-compulsion-001",
@@ -240,6 +241,7 @@
   "gyo-aps-refusal-hearing-001",
   "gyo-aps-scope-001",
   "gyo-aps-third-party-hearing-001",
+  "gyo-act-defect-cure-001",
   "gyo-aps-disposition-standard-001",
   "gyo-aps-grant-no-reason-001",
   "gyo-aps-guidance-guideline-001",
