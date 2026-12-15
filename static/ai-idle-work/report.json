@@ -7,7 +7,7 @@
   ],
   "latestDate": "2026-12-15",
   "summary": {
-    "sessionCount": 114,
+    "sessionCount": 115,
     "changeCount": 875,
     "highlightCount": 48,
     "minorCount": 0,
@@ -328,9 +328,10 @@
     {
       "id": "cards:2026-12-15",
       "date": "2026-12-15",
-      "title": "AIが足したカード 13枚",
+      "title": "AIが足したカード 14枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "gyo-enforcement-publication-001",
         "gyo-act-abuse-of-power-001",
         "gyo-enforcement-sanction-double-jeopardy-001",
         "min-contract-lease-trust-termination-001",
@@ -347,8 +348,8 @@
       ],
       "links": [
         {
-          "label": "13枚をまとめて開く",
-          "href": "../?cardIds=gyo-act-abuse-of-power-001,gyo-enforcement-sanction-double-jeopardy-001,min-contract-lease-trust-termination-001,min-contract-termination-use-benefit-001,min-contract-termination-third-party-001,gyo-act-defect-cure-001,min-obligation-creditor-subrogation-before-due-001,min-obligation-assignment-perfection-001,min-obligation-guarantee-subsidiarity-001,min-obligation-co-guarantor-recourse-001,min-tort-benefit-deduction-001,gyo-litigation-injunction-serious-damage-001,gyo-act-classification-permit-001#study"
+          "label": "14枚をまとめて開く",
+          "href": "../?cardIds=gyo-enforcement-publication-001,gyo-act-abuse-of-power-001,gyo-enforcement-sanction-double-jeopardy-001,min-contract-lease-trust-termination-001,min-contract-termination-use-benefit-001,min-contract-termination-third-party-001,gyo-act-defect-cure-001,min-obligation-creditor-subrogation-before-due-001,min-obligation-assignment-perfection-001,min-obligation-guarantee-subsidiarity-001,min-obligation-co-guarantor-recourse-001,min-tort-benefit-deduction-001,gyo-litigation-injunction-serious-damage-001,gyo-act-classification-permit-001#study"
         }
       ]
     },
@@ -966,6 +967,22 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:6aace23c70",
+      "date": "2026-12-15",
+      "actor": "Claude Opus 5.5",
+      "title": "107回目：A7 違反事実の公表と行政手続法のカードを足した（行政法総論）",
+      "startState": "放置用の予約で開始（15:32。作業ツリーは clean、HEAD = a5188c9）。作業中の印も、REVIEW_FOR_CLAUDE の未済の項目も、AI_TEAM_NOTES の新しい相談も無かった。",
+      "changes": [],
+      "confirms": [],
+      "addedCards": [
+        "gyo-enforcement-publication-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. 行政法総論の残り。 - 取締法規の肢（平成30年問9肢2・令和5年問9ウ）を、行政上の法律関係のカード gyo-act-public-private-law-001 の⑤に載せる（このカードは2問とも前から数えている）。 - 令和2年問8肢2・肢4（所掌事務の逸脱・直接の根拠）を、法律の留保のカード gyo-act-legal-reservation-001 の⑤に載せるか見る（このカードは令和2年問8を前から数えている）。 - 指名競争入札の指名（平成24年問9肢4・平成25年問8ア）は2回。作るかは中身で決める。 - 動画の gyo-01c は16枚で満員。次の行政法総論のカードは、新しい回を作ってそこへ入れる。 2. 憲法の人権の残り（令和7年問3肢5を生存権のカードで数えられるか）。 3. 民法の債権の数え直し（負担付贈与・死因贈与、解除の不可分性）。次の民法の債権のカードは、動画の min-04c（今2枚）の末尾に足す。 4. 読みのたすけの辞書に「公有水面」「占用」「蓋然性」「同質性」を足す（86・88回目から）。辞書の版は今 20261215-11。上げるときは scripts/tools_quiz/build.py も一緒に直す。 5. 条例制定権の限界（令和7年問42。地方自治法の分野なので5回以上なら作る）と、憲法の統治の未集計（3回以上の論点）。 6. （急がない）法理・法原則のページの根拠の行にある判例の日付を courts.go.jp で確かめる。「信頼関係破壊の法理」の最判昭28.9.25・昭59.12.13、「二重処罰の禁止」の最判平10.10.13。"
+    },
     {
       "id": "s:554679bfa6",
       "date": "2026-12-15",
@@ -11985,7 +12002,7 @@
         "一部済 2026-12-15（放置用）：債権譲渡の対抗要件のカード min-obligation-assignment-perfection-001 を足した（3回）。保証債務の範囲（2回）は作らない。次の候補は LOG の92回目",
         "一部済 2026-12-15（放置用）：相殺禁止のカードを数え直した（平成20年問34イ。2回→3回）。債権者代位の2回の論点などは LOG の93回目",
         "一部済 2026-12-15（放置用）：相殺禁止のカードの言い直し（509条の号）。444条は1回で、求償と通知のカードでは数えない。次は LOG の94回目",
-        "一部済 2026-12-15（放置用）：債権者代位の期限前の代位のカード min-obligation-creditor-subrogation-before-due-001 を足した（2回。1回が令和）。表現の自由を肢ごとに数えた（作るカードは無し。公務員の政治的行為のカードに令和5年問3肢ウを数えた）。宮本から君へ事件の判決日を最判令和5年11月17日に直した（4か所）。瑕疵の治癒のカード gyo-act-defect-cure-001 を足した（3回）。行政行為の無効のカードに令和5年問8イを数えた。解除と第三者のカード min-contract-termination-third-party-001 を足した（4回）。解除と使用利益の返還のカード min-contract-termination-use-benefit-001 を足した（3回。動画の回 min-04c を作った）。賃貸借の解除と信頼関係のカード min-contract-lease-trust-termination-001 を足した（3回。記述式を含む）。相殺禁止のカードの⑤の平成20年問34イに、誤りの箇所の印を足した。刑罰と行政上の措置の併科と二重処罰の禁止のカード gyo-enforcement-sanction-double-jeopardy-001 を足した（3回。憲法の問を含む）。行政権の濫用（余目町の児童遊園の認可）のカード gyo-act-abuse-of-power-001 を足した（2回。2回とも令和で、法の一般原則の問の残りの肢）。安全配慮義務のカードに令和3年問8肢5を数えた（3回→4回）。秩序罰の手続のカードの⑤に令和7年問9アを載せた。行政契約のカードに平成24年問9・平成25年問10を数えた（2回→4回）。給水契約のカードに令和4年問9・平成25年問8を数えた（3回→5回）。次は LOG の106回目"
+        "一部済 2026-12-15（放置用）：債権者代位の期限前の代位のカード min-obligation-creditor-subrogation-before-due-001 を足した（2回。1回が令和）。表現の自由を肢ごとに数えた（作るカードは無し。公務員の政治的行為のカードに令和5年問3肢ウを数えた）。宮本から君へ事件の判決日を最判令和5年11月17日に直した（4か所）。瑕疵の治癒のカード gyo-act-defect-cure-001 を足した（3回）。行政行為の無効のカードに令和5年問8イを数えた。解除と第三者のカード min-contract-termination-third-party-001 を足した（4回）。解除と使用利益の返還のカード min-contract-termination-use-benefit-001 を足した（3回。動画の回 min-04c を作った）。賃貸借の解除と信頼関係のカード min-contract-lease-trust-termination-001 を足した（3回。記述式を含む）。相殺禁止のカードの⑤の平成20年問34イに、誤りの箇所の印を足した。刑罰と行政上の措置の併科と二重処罰の禁止のカード gyo-enforcement-sanction-double-jeopardy-001 を足した（3回。憲法の問を含む）。行政権の濫用（余目町の児童遊園の認可）のカード gyo-act-abuse-of-power-001 を足した（2回。2回とも令和で、法の一般原則の問の残りの肢）。安全配慮義務のカードに令和3年問8肢5を数えた（3回→4回）。秩序罰の手続のカードの⑤に令和7年問9アを載せた。行政契約のカードに平成24年問9・平成25年問10を数えた（2回→4回）。給水契約のカードに令和4年問9・平成25年問8を数えた（3回→5回）。違反事実の公表と行政手続法のカード gyo-enforcement-publication-001 を足した（3回。動画の gyo-01c は16枚になった）。次は LOG の107回目"
       ],
       "active": null
     },
