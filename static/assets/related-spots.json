@@ -887,6 +887,9 @@
   "goukakudojyo:1664:choice:2": "生命保険金は損害賠償額から控除される",
   "goukakudojyo:1664:choice:3": "遺族年金の額についても損害賠償額から控除されることはない",
   "goukakudojyo:1664:choice:5": "居住利益は、買主からの建て替え費用相当額の損害賠償請求に際して損害賠償額から控除される",
-  "goukakudojyo_archive:402:choice:エ": "類焼して失われたときにも、Bは、Aに対して増築部分につき有益費の償還請求をすることができる"
+  "goukakudojyo_archive:402:choice:エ": "類焼して失われたときにも、Bは、Aに対して増築部分につき有益費の償還請求をすることができる",
+  "goukakudojyo_archive:281:choice:オ": "その連帯保証人は、他の連帯保証人に対し、求償することはできない",
+  "goukakudojyo_archive:100:choice:1": "Dに対しては、500万円および求償権行使までに生じた利息、遅延損害金に及ぶ",
+  "goukakudojyo_archive:100:choice:3": "CはAに対してのみ求償することができ"
  }
 }
