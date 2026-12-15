@@ -195,11 +195,15 @@
   ],
   "highlights": [
     {
-      "id": "k:aceed8942a",
+      "id": "k:890aa9fb1d",
       "date": "2026-12-15",
-      "title": "カード gyo-discretion-judicial-review-001 の①で、宮本から君へ事件の判決日を「最判令和5年2月21日」から「最判令和5年11月17日」に直した（courts.go.jp で確かめた）。本試験の分析の問4と、判例の言い回しのページも同じく直した。",
+      "title": "カード gyo-discretion-judicial-review-001 の①で、宮本から君へ事件の判決日を「最判令和5年2月21日」から「最判令和5年11月17日」に直した（courts.go.jp で確かめた）。本試験の分析の問4、判例の言い回しのページ、⑤の令和8年度問4の場面の説明も同じく直した。",
       "summary": "",
       "links": [
+        {
+          "label": "○×学習（⑤を確認）",
+          "href": "../#study"
+        },
         {
           "label": "カードを開く",
           "href": "../?cardIds=gyo-discretion-judicial-review-001#study"
@@ -953,10 +957,14 @@
       "changes": [],
       "confirms": [
         {
-          "id": "k:aceed8942a",
-          "title": "カード gyo-discretion-judicial-review-001 の①で、宮本から君へ事件の判決日を「最判令和5年2月21日」から「最判令和5年11月17日」に直した（courts.go.jp で確かめた）。本試験の分析の問4と、判例の言い回しのページも同じく直した。",
+          "id": "k:890aa9fb1d",
+          "title": "カード gyo-discretion-judicial-review-001 の①で、宮本から君へ事件の判決日を「最判令和5年2月21日」から「最判令和5年11月17日」に直した（courts.go.jp で確かめた）。本試験の分析の問4、判例の言い回しのページ、⑤の令和8年度問4の場面の説明も同じく直した。",
           "why": "",
           "links": [
+            {
+              "label": "○×学習（⑤を確認）",
+              "href": "../#study"
+            },
             {
               "label": "カードを開く",
               "href": "../?cardIds=gyo-discretion-judicial-review-001#study"
