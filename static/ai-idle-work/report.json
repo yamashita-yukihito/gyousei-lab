@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-15",
   "summary": {
-    "sessionCount": 102,
+    "sessionCount": 103,
     "changeCount": 857,
-    "highlightCount": 45,
+    "highlightCount": 46,
     "minorCount": 0,
     "questionCount": 1,
     "resolvedQuestionCount": 6,
@@ -195,6 +195,18 @@
   ],
   "highlights": [
     {
+      "id": "k:f0248035c5",
+      "date": "2026-12-15",
+      "title": "カード min-obligation-creditor-subrogation-before-due-001 を足した。2回の論点（平成28年問32肢1、令和3年問32肢2）。1回が令和の出題で、既存の債権者代位のカード2枚と組にして覚えると点になり、どちらの肢も既存カードの⑤に無かったので作った。",
+      "summary": "",
+      "links": [
+        {
+          "label": "カードを開く",
+          "href": "../?cardIds=min-obligation-creditor-subrogation-before-due-001#study"
+        }
+      ]
+    },
+    {
       "id": "k:083865f062",
       "date": "2026-12-15",
       "title": "相殺禁止のカード min-obligation-setoff-tort-001 の頻出度が、重要論点（2回）から繰り返し出題（3回）に変わった。平成20年問34イ（暴力をふるった貸主からの相殺）を数えたため。",
@@ -288,9 +300,10 @@
     {
       "id": "cards:2026-12-15",
       "date": "2026-12-15",
-      "title": "AIが足したカード 6枚",
+      "title": "AIが足したカード 7枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "min-obligation-creditor-subrogation-before-due-001",
         "min-obligation-assignment-perfection-001",
         "min-obligation-guarantee-subsidiarity-001",
         "min-obligation-co-guarantor-recourse-001",
@@ -300,8 +313,8 @@
       ],
       "links": [
         {
-          "label": "6枚をまとめて開く",
-          "href": "../?cardIds=min-obligation-assignment-perfection-001,min-obligation-guarantee-subsidiarity-001,min-obligation-co-guarantor-recourse-001,min-tort-benefit-deduction-001,gyo-litigation-injunction-serious-damage-001,gyo-act-classification-permit-001#study"
+          "label": "7枚をまとめて開く",
+          "href": "../?cardIds=min-obligation-creditor-subrogation-before-due-001,min-obligation-assignment-perfection-001,min-obligation-guarantee-subsidiarity-001,min-obligation-co-guarantor-recourse-001,min-tort-benefit-deduction-001,gyo-litigation-injunction-serious-damage-001,gyo-act-classification-permit-001#study"
         }
       ]
     },
@@ -919,6 +932,34 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:4aee9baacd",
+      "date": "2026-12-15",
+      "actor": "Claude Opus 5.5",
+      "title": "95回目：A7 債権者代位権の期限前の代位のカードを足した（民法の債権）",
+      "startState": "放置用の予約で開始（10:32。作業ツリーは clean、HEAD = 0805a89）。作業中の印も、REVIEW_FOR_CLAUDE の未済の項目も、AI_TEAM_NOTES の新しい相談も無かった。",
+      "changes": [],
+      "confirms": [
+        {
+          "id": "k:f0248035c5",
+          "title": "カード min-obligation-creditor-subrogation-before-due-001 を足した。2回の論点（平成28年問32肢1、令和3年問32肢2）。1回が令和の出題で、既存の債権者代位のカード2枚と組にして覚えると点になり、どちらの肢も既存カードの⑤に無かったので作った。",
+          "why": "",
+          "links": [
+            {
+              "label": "カードを開く",
+              "href": "../?cardIds=min-obligation-creditor-subrogation-before-due-001#study"
+            }
+          ]
+        }
+      ],
+      "addedCards": [
+        "min-obligation-creditor-subrogation-before-due-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. 優先1のうち、憲法の人権と行政法総論を、肢ごとに数える。まだカードの無い論点で3回以上のものを探す。 2. 民法の債権の残り（契約総論の解除・危険負担、売買の契約不適合など）も、肢ごとに数える。債権者代位の「代位できる権利（形成権）」（2回）は、半分が既存カードの⑤に載っているので作らない。 3. 読みのたすけの辞書に「公有水面」「占用」「蓋然性」「同質性」をまとめて足す（86・88回目から）。「占用」は附款のカードのA（解く前に出る）に入っているので、説明に許可・特許・期限・条件などの分類を書かない。辞書の版は今 20261215-5。上げるときは scripts/tools_quiz/build.py も一緒に直す。 4. 条例制定権の限界（令和7年問42。地方自治法の分野なので5回以上なら作る）と、憲法の統治の未集計（3回以上の論点）。"
+    },
     {
       "id": "s:ef71c86672",
       "date": "2026-12-15",
@@ -11545,7 +11586,8 @@
         "一部済 2026-12-15（放置用）：保証の催告・検索の抗弁のカード min-obligation-guarantee-subsidiarity-001 を足した（2回。1回が記述式）。次の候補は LOG の91回目",
         "一部済 2026-12-15（放置用）：債権譲渡の対抗要件のカード min-obligation-assignment-perfection-001 を足した（3回）。保証債務の範囲（2回）は作らない。次の候補は LOG の92回目",
         "一部済 2026-12-15（放置用）：相殺禁止のカードを数え直した（平成20年問34イ。2回→3回）。債権者代位の2回の論点などは LOG の93回目",
-        "一部済 2026-12-15（放置用）：相殺禁止のカードの言い直し（509条の号）。444条は1回で、求償と通知のカードでは数えない。次は LOG の94回目"
+        "一部済 2026-12-15（放置用）：相殺禁止のカードの言い直し（509条の号）。444条は1回で、求償と通知のカードでは数えない。次は LOG の94回目",
+        "一部済 2026-12-15（放置用）：債権者代位の期限前の代位のカード min-obligation-creditor-subrogation-before-due-001 を足した（2回。1回が令和）。次は LOG の95回目"
       ],
       "active": null
     },
