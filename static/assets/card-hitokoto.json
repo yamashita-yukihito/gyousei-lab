@@ -435,6 +435,7 @@
   "min-obligation-creditor-subrogation-before-due-001": "自分の債権が**期限前**なら代位は**お預け**。時効を止めるだけならOK。",
   "gyo-act-defect-cure-001": "理由は処分と**同時に**。裁決で後から説明しても**治らない**。",
   "min-contract-termination-third-party-001": "転売で買っても**登記しないと負け**。善意でも同じ。",
-  "min-contract-termination-use-benefit-001": "売主が持ち主じゃなくても、**乗った分は返す**のが解除。"
+  "min-contract-termination-use-benefit-001": "売主が持ち主じゃなくても、**乗った分は返す**のが解除。",
+  "min-contract-lease-trust-termination-001": "**ゴミ屋敷**にして建具まで燃やしたら、大家は催告なしで解除OK。"
  }
 }

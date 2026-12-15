@@ -131,6 +131,7 @@
   "min-obligation-assignment-perfection-001": "rule",
   "gyo-act-defect-cure-001": "rule",
   "min-contract-termination-third-party-001": "application",
-  "min-contract-termination-use-benefit-001": "rule"
+  "min-contract-termination-use-benefit-001": "rule",
+  "min-contract-lease-trust-termination-001": "rule"
  }
 }
