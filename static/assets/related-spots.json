@@ -907,6 +907,8 @@
   "goukakudojyo_archive:464:choice:イ": "平成20年7月5日にAがBに対してする相殺",
   "goukakudojyo_archive:258:choice:5": "二重処罰の禁止に抵触し、許されない",
   "goukakudojyo:1759:choice:ウ": "二重処罰の禁止に抵触する",
-  "goukakudojyo:1759:choice:エ": "両者を併科することは許されない"
+  "goukakudojyo:1759:choice:エ": "両者を併科することは許されない",
+  "goukakudojyo:1700:choice:1": "当該認可処分を違法ということはできないから、当該個室付浴場営業は当然に違法となる",
+  "goukakudojyo:1518:choice:3": "当該処分が違法とされることはない"
  }
 }

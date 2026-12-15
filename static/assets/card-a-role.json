@@ -133,6 +133,7 @@
   "min-contract-termination-third-party-001": "application",
   "min-contract-termination-use-benefit-001": "rule",
   "min-contract-lease-trust-termination-001": "rule",
-  "gyo-enforcement-sanction-double-jeopardy-001": "rule"
+  "gyo-enforcement-sanction-double-jeopardy-001": "rule",
+  "gyo-act-abuse-of-power-001": "application"
  }
 }
