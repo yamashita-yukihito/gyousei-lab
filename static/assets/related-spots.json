@@ -910,6 +910,8 @@
   "goukakudojyo:1759:choice:エ": "両者を併科することは許されない",
   "goukakudojyo:1700:choice:1": "当該認可処分を違法ということはできないから、当該個室付浴場営業は当然に違法となる",
   "goukakudojyo:1518:choice:3": "当該処分が違法とされることはない",
-  "goukakudojyo:1518:choice:5": "それ以上に、上記の配慮義務違反に基づく損害賠償義務を負うことはない"
+  "goukakudojyo:1518:choice:5": "それ以上に、上記の配慮義務違反に基づく損害賠償義務を負うことはない",
+  "goukakudojyo_archive:140:choice:3": "根拠となる条例の定めがない限り、当該協定に法的拘束力は生じない",
+  "goukakudojyo_archive:138:choice:エ": "裁量権の逸脱、濫用として違法となる"
  }
 }
