@@ -7,8 +7,8 @@
   ],
   "latestDate": "2026-12-15",
   "summary": {
-    "sessionCount": 110,
-    "changeCount": 857,
+    "sessionCount": 111,
+    "changeCount": 875,
     "highlightCount": 47,
     "minorCount": 0,
     "questionCount": 1,
@@ -316,9 +316,10 @@
     {
       "id": "cards:2026-12-15",
       "date": "2026-12-15",
-      "title": "AIが足したカード 11枚",
+      "title": "AIが足したカード 12枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "gyo-enforcement-sanction-double-jeopardy-001",
         "min-contract-lease-trust-termination-001",
         "min-contract-termination-use-benefit-001",
         "min-contract-termination-third-party-001",
@@ -333,8 +334,8 @@
       ],
       "links": [
         {
-          "label": "11枚をまとめて開く",
-          "href": "../?cardIds=min-contract-lease-trust-termination-001,min-contract-termination-use-benefit-001,min-contract-termination-third-party-001,gyo-act-defect-cure-001,min-obligation-creditor-subrogation-before-due-001,min-obligation-assignment-perfection-001,min-obligation-guarantee-subsidiarity-001,min-obligation-co-guarantor-recourse-001,min-tort-benefit-deduction-001,gyo-litigation-injunction-serious-damage-001,gyo-act-classification-permit-001#study"
+          "label": "12枚をまとめて開く",
+          "href": "../?cardIds=gyo-enforcement-sanction-double-jeopardy-001,min-contract-lease-trust-termination-001,min-contract-termination-use-benefit-001,min-contract-termination-third-party-001,gyo-act-defect-cure-001,min-obligation-creditor-subrogation-before-due-001,min-obligation-assignment-perfection-001,min-obligation-guarantee-subsidiarity-001,min-obligation-co-guarantor-recourse-001,min-tort-benefit-deduction-001,gyo-litigation-injunction-serious-damage-001,gyo-act-classification-permit-001#study"
         }
       ]
     },
@@ -952,6 +953,192 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:d524b975bb",
+      "date": "2026-12-15",
+      "actor": "Claude Opus 5.5",
+      "title": "103回目：A7 刑罰と行政上の措置の併科と二重処罰の禁止のカードを足した（行政法総論）・⑤の×の肢の印の漏れを直した",
+      "startState": "放置用の予約で開始（14:16。作業ツリーは clean、HEAD = 710177a）。作業中の印も、REVIEW_FOR_CLAUDE の未済の項目も、AI_TEAM_NOTES の新しい相談も無かった。",
+      "changes": [
+        {
+          "id": "c:2fcee34dcb",
+          "title": "102回目の「次の回」の1",
+          "body": "相殺禁止のカードの⑤の平成20年問34イ（goukakudojyo_archive:464:choice:イ、×）に、誤りの箇所の印「平成20年7月5日にAがBに対してする相殺」を足した（加害者のAからは相殺できない。9cf661f）。check_card_sync.py の「×の肢の印 未設定」から民法が消えた（残る18肢は基礎知識11・憲法5・行政法2で、前からのもの）。",
+          "taskTags": [],
+          "commits": [
+            "9cf661f"
+          ],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:a3ad26ab47",
+          "title": "102回目の「次の回」の2（行政法総論の残り）",
+          "body": "問8〜10の⑤に無い肢を論点ごとに数えた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:3d4b47e6c0",
+          "title": "刑罰と行政上の措置の併科と二重処罰の禁止",
+          "body": "3問（平成23年問8肢5・令和4年問5肢5〔憲法の問。監査の crossSubject の憲法枠で数えた〕・令和7年問9イ・ウ・エ）。カードにした。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:bb8ab38025",
+          "title": "代執行の手続（戒告・通知・費用の徴収）",
+          "body": "1問（平成30年問8）だけ。作っていない。令和5年問17（戒告の処分性）は別の論点。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:8a3ef6ed5e",
+          "title": "余目町個室付浴場事件（行政権の濫用）",
+          "body": "2問（令和3年問8肢3・令和6年問10肢1）。2回とも令和の出題でAIの目安に当たるが、3回の論点を先にしたので、まだ作っていない（次の回の候補）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:9532494512",
+          "title": "水道水源保護条例・行政行為の効力が生じる時期",
+          "body": "各1問。作っていない。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:615c4b3d31",
+          "title": "102回目の「次の回」の3（憲法の人権の残り）",
+          "body": "⑤に無い肢を見たが、3回以上の新しい論点は無かった（社会権・第三者没収・予防接種は、既にあるカードの論点）。令和7年問3肢5は、生存権のカード（con-soc-livelihood-001）で数えられるかもしれない（未確認）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:3f8c48f085",
+          "title": "カード gyo-enforcement-sanction-double-jeopardy-001 を足した",
+          "body": "（繰り返し出題・3問）",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:4cc95452ba",
+          "title": "判例は、刑罰と、刑罰でない措置（追徴税・加算税・課徴金・秩序罰の過料）とは目的や性質が違うので、同じ違反について併せて科しても二重処罰の禁止（憲法39条）に反しないとしている。「制裁の意味があるから二重処罰になる」が誤りの定番。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:9c31d0f2e8",
+          "title": "Aは平成23年問8肢5の原文（×",
+          "body": "課徴金は一種の制裁だから、罰金などと併科すると二重処罰の禁止に抵触する、が誤り）。短く、1文で完結しているので選んだ（令和7年問9イは注の印「独占禁止法*」が入るので、Aにしていない）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:e4fbd8ca60",
+          "title": "⑤は5肢",
+          "body": "平成23年問8肢5、令和7年問9イ（○）・ウ（×）・エ（×）、令和4年問5肢5（×）。令和7年問9の記録は新しく作った（組合せ）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:544ca2903b",
+          "title": "令和7年問9アは、過料の裁判の手続と憲法31条の論点なので、⑤に載せていない。",
+          "body": "秩序罰の手続のカード（gyo-enforcement-order-fine-001）の⑤の候補。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:60d76e67f7",
+          "title": "執行罰の平成19年問9肢5・平成29年問10肢3は数えていない（執行罰のカードの論点）。",
+          "body": "⑥で執行罰のカード（gyo-enforcement-periodic-penalty-001）と比べた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:4b45676ed7",
+          "title": "判例の日付は、courts.go.jp で確かめた最大判昭33.4.30（旧法人税法の追徴税と罰金。",
+          "body": "判決文まで読み、深掘りの背景に理由を書いた）だけ書いた。課徴金（最判平10.10.13）・重加算税（最判昭45.9.11）・刑事訴訟法160条の過料と161条の罰金（最判昭39.6.5）は詳細ページを見つけられなかったので、カードには「判例」とだけ書いた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:251da3d19f",
+          "title": "憲法39条・国税通則法68条・刑事訴訟法160条・161条・財政法3条・独占禁止法7条の2は e-Gov（2026-04-01）で読んだ。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:45d9f51168",
+          "title": "確認表",
+          "body": "ひとこと、break（理由で結論をねじる）、Aの物差しの印、⑤の×の肢の誤りの箇所3つ（令和4年問5肢5の印は前からあった）、行政法マップ（行政罰の下に「刑罰との併科」[抑えめ]）、問番号スロット、問番号ごとの傾向ページ、件数の行、動画の回 gyo-01c（今14枚。書き出しはしていない）、法理・法原則のページの「二重処罰の禁止」のカードの行。根拠の行（最判平10.10.13 を含む）は触っていない。",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "○×学習（⑤を確認）",
+              "href": "../#study"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:6cd09f3f36",
+          "title": "読みのたすけに「課徴金」「併科」「二重処罰の禁止」「重加算税」「追徴税」を足した。",
+          "body": "「課徴金」は財政のカード（財政法3条）にも出るので、財政法3条と独占禁止法の両方の意味を書いた。辞書の版は 20261215-10。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:e92f305521",
+          "title": "令和8年度の書き起こし（問1〜30）に「二重処罰」「重加算税」「併科」は無い。",
+          "body": "「課徴金」は問7に出るが、財政法3条の話で別の論点。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [],
+      "addedCards": [
+        "gyo-enforcement-sanction-double-jeopardy-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. 行政法総論の残り。余目町個室付浴場事件（行政権の濫用。令和3年問8肢3・令和6年問10肢1の2問で、どちらも令和）を、既にあるカードとの重なりを見てから決める。秩序罰の手続のカードの⑤に、令和7年問9アを足せるか見る。 2. 憲法の人権の残り（令和7年問3肢5を生存権のカードで数えられるか）。 3. 民法の債権の数え直し（負担付贈与・死因贈与、解除の不可分性）。次の民法の債権のカードは、動画の min-04c（今2枚）の末尾に足す。 4. 読みのたすけの辞書に「公有水面」「占用」「蓋然性」「同質性」を足す（86・88回目から）。辞書の版は今 20261215-10。上げるときは scripts/tools_quiz/build.py も一緒に直す。 5. 条例制定権の限界（令和7年問42。地方自治法の分野なので5回以上なら作る）と、憲法の統治の未集計（3回以上の論点）。 6. （急がない）法理・法原則のページの根拠の行にある判例の日付を courts.go.jp で確かめる。「信頼関係破壊の法理」の最判昭28.9.25・昭59.12.13、「二重処罰の禁止」の最判平10.10.13（102・103回目は詳細ページを見つけられなかった）。"
+    },
     {
       "id": "s:12119635db",
       "date": "2026-12-15",
@@ -11729,7 +11916,7 @@
         "一部済 2026-12-15（放置用）：債権譲渡の対抗要件のカード min-obligation-assignment-perfection-001 を足した（3回）。保証債務の範囲（2回）は作らない。次の候補は LOG の92回目",
         "一部済 2026-12-15（放置用）：相殺禁止のカードを数え直した（平成20年問34イ。2回→3回）。債権者代位の2回の論点などは LOG の93回目",
         "一部済 2026-12-15（放置用）：相殺禁止のカードの言い直し（509条の号）。444条は1回で、求償と通知のカードでは数えない。次は LOG の94回目",
-        "一部済 2026-12-15（放置用）：債権者代位の期限前の代位のカード min-obligation-creditor-subrogation-before-due-001 を足した（2回。1回が令和）。表現の自由を肢ごとに数えた（作るカードは無し。公務員の政治的行為のカードに令和5年問3肢ウを数えた）。宮本から君へ事件の判決日を最判令和5年11月17日に直した（4か所）。瑕疵の治癒のカード gyo-act-defect-cure-001 を足した（3回）。行政行為の無効のカードに令和5年問8イを数えた。解除と第三者のカード min-contract-termination-third-party-001 を足した（4回）。解除と使用利益の返還のカード min-contract-termination-use-benefit-001 を足した（3回。動画の回 min-04c を作った）。賃貸借の解除と信頼関係のカード min-contract-lease-trust-termination-001 を足した（3回。記述式を含む）。次は LOG の102回目"
+        "一部済 2026-12-15（放置用）：債権者代位の期限前の代位のカード min-obligation-creditor-subrogation-before-due-001 を足した（2回。1回が令和）。表現の自由を肢ごとに数えた（作るカードは無し。公務員の政治的行為のカードに令和5年問3肢ウを数えた）。宮本から君へ事件の判決日を最判令和5年11月17日に直した（4か所）。瑕疵の治癒のカード gyo-act-defect-cure-001 を足した（3回）。行政行為の無効のカードに令和5年問8イを数えた。解除と第三者のカード min-contract-termination-third-party-001 を足した（4回）。解除と使用利益の返還のカード min-contract-termination-use-benefit-001 を足した（3回。動画の回 min-04c を作った）。賃貸借の解除と信頼関係のカード min-contract-lease-trust-termination-001 を足した（3回。記述式を含む）。相殺禁止のカードの⑤の平成20年問34イに、誤りの箇所の印を足した。刑罰と行政上の措置の併科と二重処罰の禁止のカード gyo-enforcement-sanction-double-jeopardy-001 を足した（3回。憲法の問を含む）。次は LOG の103回目"
       ],
       "active": null
     },
