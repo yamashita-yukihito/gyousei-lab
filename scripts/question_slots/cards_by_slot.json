@@ -701,7 +701,8 @@
   "min-obligation-special-damages-001",
   "min-obligation-uncertain-term-delay-001",
   "min-security-retention-lien-001",
-  "min-tort-employer-liability-recourse-001"
+  "min-tort-employer-liability-recourse-001",
+  "min-tort-joint-tortfeasor-recourse-001"
  ],
  "34": [
   "min-tort-defamation-honor-001",
@@ -714,6 +715,7 @@
   "min-property-stolen-goods-recovery-001",
   "min-tort-benefit-deduction-001",
   "min-tort-comparative-negligence-001",
+  "min-tort-joint-tortfeasor-recourse-001",
   "min-tort-relatives-consolation-001",
   "min-tort-self-defense-necessity-001",
   "min-tort-structure-owner-001",

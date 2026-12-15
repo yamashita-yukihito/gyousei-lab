@@ -937,6 +937,12 @@
   "goukakudojyo:1634:choice:2": "国家賠償の対象とならないが、そのような訴訟上の手段がない立法不作為についてのみ",
   "goukakudojyo_archive:581:choice:ア": "同時履行の抗弁権を主張して代金の支払いを拒むことができる",
   "goukakudojyo:1482:choice:1": "同時履行の抗弁権を行使することができない",
-  "goukakudojyo:1662:choice:2": "相当期間を定めて支払の催告をしなければ"
+  "goukakudojyo:1662:choice:2": "相当期間を定めて支払の催告をしなければ",
+  "goukakudojyo:1244:choice:ア": "AはBに対してその全額を求償することができる",
+  "goukakudojyo:1244:choice:オ": "Qに求償することはできない",
+  "goukakudojyo_archive:584:choice:イ": "賠償額全額につきDに対して求償することができる",
+  "goukakudojyo_archive:584:choice:オ": "Bに対してのみ求償することができる",
+  "goukakudojyo:1363:choice:2": "均等の割合に限ってCに対して求償することができる",
+  "goukakudojyo:1363:choice:5": "均等の割合に限ってFに対して求償することができる"
  }
 }
