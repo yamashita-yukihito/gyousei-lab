@@ -7,8 +7,8 @@
   ],
   "latestDate": "2026-12-15",
   "summary": {
-    "sessionCount": 125,
-    "changeCount": 902,
+    "sessionCount": 126,
+    "changeCount": 923,
     "highlightCount": 51,
     "minorCount": 0,
     "questionCount": 1,
@@ -364,9 +364,10 @@
     {
       "id": "cards:2026-12-15",
       "date": "2026-12-15",
-      "title": "AIが足したカード 17枚",
+      "title": "AIが足したカード 18枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "min-contract-simultaneous-performance-001",
         "gyo-state-comp-legislative-act-001",
         "gyo-local-special-disposition-001",
         "gyo-act-designated-bidding-001",
@@ -387,8 +388,8 @@
       ],
       "links": [
         {
-          "label": "17枚をまとめて開く",
-          "href": "../?cardIds=gyo-state-comp-legislative-act-001,gyo-local-special-disposition-001,gyo-act-designated-bidding-001,gyo-enforcement-publication-001,gyo-act-abuse-of-power-001,gyo-enforcement-sanction-double-jeopardy-001,min-contract-lease-trust-termination-001,min-contract-termination-use-benefit-001,min-contract-termination-third-party-001,gyo-act-defect-cure-001,min-obligation-creditor-subrogation-before-due-001,min-obligation-assignment-perfection-001,min-obligation-guarantee-subsidiarity-001,min-obligation-co-guarantor-recourse-001,min-tort-benefit-deduction-001,gyo-litigation-injunction-serious-damage-001,gyo-act-classification-permit-001#study"
+          "label": "18枚をまとめて開く",
+          "href": "../?cardIds=min-contract-simultaneous-performance-001,gyo-state-comp-legislative-act-001,gyo-local-special-disposition-001,gyo-act-designated-bidding-001,gyo-enforcement-publication-001,gyo-act-abuse-of-power-001,gyo-enforcement-sanction-double-jeopardy-001,min-contract-lease-trust-termination-001,min-contract-termination-use-benefit-001,min-contract-termination-third-party-001,gyo-act-defect-cure-001,min-obligation-creditor-subrogation-before-due-001,min-obligation-assignment-perfection-001,min-obligation-guarantee-subsidiarity-001,min-obligation-co-guarantor-recourse-001,min-tort-benefit-deduction-001,gyo-litigation-injunction-serious-damage-001,gyo-act-classification-permit-001#study"
         }
       ]
     },
@@ -1006,6 +1007,217 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:ae8723805f",
+      "date": "2026-12-15",
+      "actor": "Claude Opus 5.5",
+      "title": "118回目：A7 同時履行の抗弁権のカードを足した（民法の債権、4回）",
+      "startState": "放置用の予約で開始（23:37。作業ツリーは clean、HEAD = ac832f6）。作業中の印は無かった。REVIEW_FOR_CLAUDE と AI_TEAM_NOTES は、12/15 03:31 から変わっていない。",
+      "changes": [
+        {
+          "id": "c:08d525131f",
+          "title": "カード min-contract-simultaneous-performance-001 を足した。",
+          "body": "民法・債権各論の○のカードで、受領を拒んだ後の滅失のカードの次に置いた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:ac25a10256",
+          "title": "数えた4問：",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:1aa4f27d50",
+          "title": "令和2年問32（問全体が同時履行の抗弁権）",
+          "body": "肢5（○）相手方の履行の提供があっても、提供が継続されない限り抗弁権を失わない。Aはこの原文。肢1（×）詐欺を行った当事者は、原状回復の義務について同時履行の抗弁権を行使できない、が誤り。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:1988187d7b",
+          "title": "平成27年問32",
+          "body": "肢1（○）売主が持参していなければ、買主に履行遅滞の損害賠償を問えない。肢2（○）一度持参して持ち帰った売主が、持参しないまま請求しても、買主は拒める。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:29b0bd0ffc",
+          "title": "平成25年問29",
+          "body": "肢2（×）転売先の第三者からの所有権に基づく引渡請求を、同時履行の抗弁権で拒める、が誤り（拒めるのは留置権）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:7d338cbe92",
+          "title": "平成18年問31",
+          "body": "ア（×）引渡しも移転登記も受けた買主が、同時履行の抗弁権で代金の支払いを拒める、が誤り。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:f945dc792d",
+          "title": "数えないもの",
+          "body": "令和2年問32の肢2〜4（造作・敷金・請負。敷金のカードと請負のカードの論点）、平成27年問32の肢3〜5（口頭の提供・催告解除）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:cd4e2a368e",
+          "title": "3〜4回なので候補にあたり、令和2年問32と平成27年問32は問全体がこの論点で、民法の債権（優先1）なので作った。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:657f70c4a4",
+          "title": "確認表で直したもの",
+          "body": "ひとこと、Aの印（物差し）、⑤の×の肢の印2つ（平成25年問29肢2は既にあった）、民法マップ（契約の「危険負担」の前に「同時履行の抗弁権」の枝。4回なので印は親の[重点]を受け継ぐ）、動画（min-04c の末尾。3枚になった）、出題枠（問29・31・32）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "○×学習（⑤を確認）",
+              "href": "../#study"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:d13c635a57",
+          "title": "確認表で足していないもの：",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:b1d8126fb4",
+          "title": "○のカードなので、card-hints の break は付けない。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:c9f14c59a2",
+          "title": "「同時履行の抗弁権」「双務契約」「留置権」「原状回復」「履行遅滞」は読みのたすけに既にあり、「履行の提供」はほかのカードでも使っている語なので、辞書は変えていない。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:19db51491d",
+          "title": "⑥は付けなかった。",
+          "body": "同時履行の抗弁権と留置権の比べは、留置権を転得者に主張できるかのカード（min-security-retention-lien-transferee-001）の本文にもうある。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:3eaa3c1f3f",
+          "title": "learningType は memorize にした（判例の結論そのものを覚える型で、口頭の提供のカードと同じ）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:1bfc7572a7",
+          "title": "確かめた範囲：",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:7f997a6c6b",
+          "title": "取得元の解説は、令和2年問32の肢1と肢5の部分を読んだ（提供の継続と、詐欺による取消し後の原状回復の判示を引いていた）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:7868347563",
+          "title": "旧10年の3問は、問題文と当時の正解で確かめた。",
+          "body": "平成18年問31は個数問題（第三者Cの放火で焼失した事案。正しいのは一つ）で、正しいのはオ（買主は代金の支払いを免れないが、Cに不法行為の損害賠償を請求できる）なので、アは×。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:5ee22637df",
+          "title": "民法533条・546条・567条・295条は e-Gov（2026-04-01）で読んだ。",
+          "body": "今の法律でも、平成18年問31アは×（567条1項）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:c5cf5bef88",
+          "title": "判例の日付は courts.go.jp で確かめていないので、カードには書いていない。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:1d298ddf60",
+          "title": "「同時履行」の語のほかに、場面の言い方（持参・支払を拒む・遅滞の責任を負わない・提供の継続など）でも民法の全問（記述式を含む）を引いた。ほかに同時履行の抗弁権を問う肢は無かった。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:8e95f0d96c",
+          "title": "令和8年度",
+          "body": "書き起こしは問1〜30だけで、問27〜30に同時履行の肢は無い。問31〜35と記述式（問44〜46）は書き起こしていないので、確かめていない。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [],
+      "addedCards": [
+        "min-contract-simultaneous-performance-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. 催告解除のカード（min-contract-termination-minor-breach-001、6回）の数え漏れの候補：平成27年問32肢4（○：売主が持参したのに買主が払わないとき、売主は原則として相当期間を定めて催告してからでないと解除できない）。どのカードの⑤にも無く、催告解除のカードもこの問を数えていない。 2. 平成18年問31イ（危険負担）の正誤が今の法律で変わっていないかを確かめる（引渡し後の滅失。567条1項）。危険負担のカードの⑤や数に関係するかも見る。 3. 民法の債権の残り：不法行為（問34）と契約各論（請負・委任・寄託・消費貸借）の⑤に無い肢を、論点ごとに数える（今回は語で引いただけ）。 4. 憲法の統治の未集計（3回以上の論点）。 5. 科目をまたぐ論点は、ほかの科目の問も語で引いて数える。 6. （急がない）判例の日付を courts.go.jp で確かめる（111回目の5と同じ）。読みのたすけの辞書に「踰越」「不信任」を足す（次に辞書の版を上げるときに一緒にする）。 7. （道具の注意）scripts/cloud_audit/law.py の短い名前に無い法律は、先に law.py find 名前 で lawid を引く。"
+    },
     {
       "id": "s:ce9b64422c",
       "date": "2026-12-15",
@@ -12472,7 +12684,7 @@
         "一部済 2026-12-15（放置用）：債権譲渡の対抗要件のカード min-obligation-assignment-perfection-001 を足した（3回）。保証債務の範囲（2回）は作らない。次の候補は LOG の92回目",
         "一部済 2026-12-15（放置用）：相殺禁止のカードを数え直した（平成20年問34イ。2回→3回）。債権者代位の2回の論点などは LOG の93回目",
         "一部済 2026-12-15（放置用）：相殺禁止のカードの言い直し（509条の号）。444条は1回で、求償と通知のカードでは数えない。次は LOG の94回目",
-        "一部済 2026-12-15（放置用）：債権者代位の期限前の代位のカード min-obligation-creditor-subrogation-before-due-001 を足した（2回。1回が令和）。表現の自由を肢ごとに数えた（作るカードは無し。公務員の政治的行為のカードに令和5年問3肢ウを数えた）。宮本から君へ事件の判決日を最判令和5年11月17日に直した（4か所）。瑕疵の治癒のカード gyo-act-defect-cure-001 を足した（3回）。行政行為の無効のカードに令和5年問8イを数えた。解除と第三者のカード min-contract-termination-third-party-001 を足した（4回）。解除と使用利益の返還のカード min-contract-termination-use-benefit-001 を足した（3回。動画の回 min-04c を作った）。賃貸借の解除と信頼関係のカード min-contract-lease-trust-termination-001 を足した（3回。記述式を含む）。相殺禁止のカードの⑤の平成20年問34イに、誤りの箇所の印を足した。刑罰と行政上の措置の併科と二重処罰の禁止のカード gyo-enforcement-sanction-double-jeopardy-001 を足した（3回。憲法の問を含む）。行政権の濫用（余目町の児童遊園の認可）のカード gyo-act-abuse-of-power-001 を足した（2回。2回とも令和で、法の一般原則の問の残りの肢）。安全配慮義務のカードに令和3年問8肢5を数えた（3回→4回）。秩序罰の手続のカードの⑤に令和7年問9アを載せた。行政契約のカードに平成24年問9・平成25年問10を数えた（2回→4回）。給水契約のカードに令和4年問9・平成25年問8を数えた（3回→5回）。違反事実の公表と行政手続法のカード gyo-enforcement-publication-001 を足した（3回。動画の gyo-01c は16枚になった）。行政上の法律関係のカードの⑤に取締法規の肢（平成30年問9肢2・令和5年問9ウ）を、法律の留保のカードの⑤に令和2年問8肢2・肢4を載せた（数は変わらない）。行政契約のカードに平成19年問24・平成29年問24を数えた（4回→6回。頻出になり、行政法マップで重点、暗記と思考の仕分けにも載せた）。指名競争入札の指名と裁量のカード gyo-act-designated-bidding-001 を足した（3回。動画の回 gyo-01d を作った）。読みのたすけに8語を足した。生存権のカードに令和7年問3を数えた（3回→4回）。民法の債権の負担付贈与・死因贈与（2回）と解除の不可分性（1回）は、数え直しても変わらないので作らない。一身専属性のカードに平成18年問8を数えた（5回→6回、頻出）。職権取消しのカードに平成30年問10と令和6年問8を数えた（3回→5回）。行政法総論の問8〜10の⑤に無い肢は、ほかに3回以上の論点が無かった。長の専決処分のカード gyo-local-special-disposition-001 を足した（地方自治法、5回。動画は gyo-08b）。再議のカードを数え直した（2回→5回。専決処分だけを問う肢は新しいカードで数える）。反則金の通告（2回）と転任処分の訴えの利益（2回）は、数え直しても2回なので作らない。行政法総論の問25・26と多肢選択（問42・43）の⑤に無い肢には、3回以上の新しい論点が無かった。団体の内部の紛争のカードに令和元年問26エ（行政法枠）を数えた（5回→6回、頻出）。一身専属性のカードに平成18年問26を数えた（6回→7回）。損失補償のカードに平成23年問26を数えた（8回→9回）。独立行政法人（4回。中心の論点は国の行政機関のカードにあり、残りは1回ずつ）は作らない。国会議員の立法行為と国家賠償のカードを足した（5回。行政法3問＋憲法2問。116回目の憲法の人権の見直しで見落としていた）。次は LOG の117回目"
+        "一部済 2026-12-15（放置用）：債権者代位の期限前の代位のカード min-obligation-creditor-subrogation-before-due-001 を足した（2回。1回が令和）。表現の自由を肢ごとに数えた（作るカードは無し。公務員の政治的行為のカードに令和5年問3肢ウを数えた）。宮本から君へ事件の判決日を最判令和5年11月17日に直した（4か所）。瑕疵の治癒のカード gyo-act-defect-cure-001 を足した（3回）。行政行為の無効のカードに令和5年問8イを数えた。解除と第三者のカード min-contract-termination-third-party-001 を足した（4回）。解除と使用利益の返還のカード min-contract-termination-use-benefit-001 を足した（3回。動画の回 min-04c を作った）。賃貸借の解除と信頼関係のカード min-contract-lease-trust-termination-001 を足した（3回。記述式を含む）。相殺禁止のカードの⑤の平成20年問34イに、誤りの箇所の印を足した。刑罰と行政上の措置の併科と二重処罰の禁止のカード gyo-enforcement-sanction-double-jeopardy-001 を足した（3回。憲法の問を含む）。行政権の濫用（余目町の児童遊園の認可）のカード gyo-act-abuse-of-power-001 を足した（2回。2回とも令和で、法の一般原則の問の残りの肢）。安全配慮義務のカードに令和3年問8肢5を数えた（3回→4回）。秩序罰の手続のカードの⑤に令和7年問9アを載せた。行政契約のカードに平成24年問9・平成25年問10を数えた（2回→4回）。給水契約のカードに令和4年問9・平成25年問8を数えた（3回→5回）。違反事実の公表と行政手続法のカード gyo-enforcement-publication-001 を足した（3回。動画の gyo-01c は16枚になった）。行政上の法律関係のカードの⑤に取締法規の肢（平成30年問9肢2・令和5年問9ウ）を、法律の留保のカードの⑤に令和2年問8肢2・肢4を載せた（数は変わらない）。行政契約のカードに平成19年問24・平成29年問24を数えた（4回→6回。頻出になり、行政法マップで重点、暗記と思考の仕分けにも載せた）。指名競争入札の指名と裁量のカード gyo-act-designated-bidding-001 を足した（3回。動画の回 gyo-01d を作った）。読みのたすけに8語を足した。生存権のカードに令和7年問3を数えた（3回→4回）。民法の債権の負担付贈与・死因贈与（2回）と解除の不可分性（1回）は、数え直しても変わらないので作らない。一身専属性のカードに平成18年問8を数えた（5回→6回、頻出）。職権取消しのカードに平成30年問10と令和6年問8を数えた（3回→5回）。行政法総論の問8〜10の⑤に無い肢は、ほかに3回以上の論点が無かった。長の専決処分のカード gyo-local-special-disposition-001 を足した（地方自治法、5回。動画は gyo-08b）。再議のカードを数え直した（2回→5回。専決処分だけを問う肢は新しいカードで数える）。反則金の通告（2回）と転任処分の訴えの利益（2回）は、数え直しても2回なので作らない。行政法総論の問25・26と多肢選択（問42・43）の⑤に無い肢には、3回以上の新しい論点が無かった。団体の内部の紛争のカードに令和元年問26エ（行政法枠）を数えた（5回→6回、頻出）。一身専属性のカードに平成18年問26を数えた（6回→7回）。損失補償のカードに平成23年問26を数えた（8回→9回）。独立行政法人（4回。中心の論点は国の行政機関のカードにあり、残りは1回ずつ）は作らない。国会議員の立法行為と国家賠償のカードを足した（5回。行政法3問＋憲法2問。116回目の憲法の人権の見直しで見落としていた）。同時履行の抗弁権のカードを足した（4回。民法の債権）。次は LOG の118回目"
       ],
       "active": null
     },
