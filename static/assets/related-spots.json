@@ -900,6 +900,8 @@
   "goukakudojyo_archive:459:choice:3": "善意であれば登記を備えなくても保護される",
   "goukakudojyo_archive:161:choice:エ": "C名義への移転登記が完了しているか否かに関わらず",
   "goukakudojyo_archive:159:choice:5": "拒むことはできない",
-  "goukakudojyo:1780:choice:1": "Aは、Cに対して甲の返還を求めることができる"
+  "goukakudojyo:1780:choice:1": "Aは、Cに対して甲の返還を求めることができる",
+  "goukakudojyo:1601:choice:4": "当該契約が他人物売買であったときは、買主は売主に対して使用利益の返還義務を負わない",
+  "goukakudojyo:1784:choice:2": "乙の使用利益相当額を支払う義務を負わない"
  }
 }

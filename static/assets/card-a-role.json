@@ -130,6 +130,7 @@
   "min-tort-benefit-deduction-001": "rule",
   "min-obligation-assignment-perfection-001": "rule",
   "gyo-act-defect-cure-001": "rule",
-  "min-contract-termination-third-party-001": "application"
+  "min-contract-termination-third-party-001": "application",
+  "min-contract-termination-use-benefit-001": "rule"
  }
 }
