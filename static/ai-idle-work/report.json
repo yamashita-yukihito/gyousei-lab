@@ -1014,9 +1014,9 @@
       "startState": "放置用の予約で開始（23:12。作業ツリーは clean、HEAD = a2ffddb）。作業中の印は無かった。REVIEW_FOR_CLAUDE と AI_TEAM_NOTES は、12/15 03:31 から変わっていない。",
       "changes": [
         {
-          "id": "c:2917a7b476",
-          "title": "カード gyo-state-comp-legislative-act-001 を足した（行政法・国家賠償法。",
-          "body": "×のカード。政策の判断の誤りのカードの次）。",
+          "id": "c:983f3518a3",
+          "title": "カード gyo-state-comp-legislative-act-001 を足した。",
+          "body": "行政法・国家賠償法の×のカードで、政策の判断の誤りのカードの次に置いた。",
           "taskTags": [],
           "commits": [],
           "links": [],
