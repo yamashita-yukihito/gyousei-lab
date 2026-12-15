@@ -34445,6 +34445,11 @@
           "choiceId": "goukakudojyo:1544:choice:2",
           "relation": "condition",
           "note": "令和3年問34肢2（○）。疾患に当たらない身体的特徴は、特段の事情がない限り考慮できない（最判平8.10.29）。"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:225:choice:ア",
+          "relation": "condition",
+          "note": "平成24年問34ア（○）。夫Bが運転する車の助手席にいた妻Cが、Aの車との衝突でけがをした。CがAに損害賠償を請求するとき、夫Bの過失も「被害者側の過失」として、原則として考慮される（722条2項・判例）。"
         }
       ],
       "review": {
@@ -34452,11 +34457,11 @@
         "humanReview": "goukakudojyo-result-plus-egov-2026-04-01"
       },
       "frequency": {
-        "label": "重要論点",
-        "occurrences": 2,
-        "yearCount": 2,
+        "label": "繰り返し出題",
+        "occurrences": 3,
+        "yearCount": 3,
         "recentOccurrences": 1,
-        "archiveOccurrences": 1,
+        "archiveOccurrences": 2,
         "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "過失相殺（722条2項：被害者の能力・被害者側の過失・被害者の素因）を問う問題を集計"
       },
