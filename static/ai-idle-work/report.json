@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-15",
   "summary": {
-    "sessionCount": 98,
-    "changeCount": 825,
-    "highlightCount": 43,
+    "sessionCount": 99,
+    "changeCount": 833,
+    "highlightCount": 44,
     "minorCount": 0,
     "questionCount": 1,
     "resolvedQuestionCount": 6,
@@ -195,6 +195,18 @@
   ],
   "highlights": [
     {
+      "id": "k:8a81cd467a",
+      "date": "2026-12-15",
+      "title": "カード min-obligation-guarantee-subsidiarity-001 を足した。",
+      "summary": "2回の論点（平成21年問30ウ、平成24年問45〈記述式〉）。1回が記述式で、保証の時効・共同保証人のカードと組にして覚えると点になるので作った。",
+      "links": [
+        {
+          "label": "カードを開く",
+          "href": "../?cardIds=min-obligation-guarantee-subsidiarity-001#study"
+        }
+      ]
+    },
+    {
       "id": "k:5f9d1571e5",
       "date": "2026-12-15",
       "title": "カード min-tort-benefit-deduction-001 を足した。",
@@ -264,9 +276,10 @@
     {
       "id": "cards:2026-12-15",
       "date": "2026-12-15",
-      "title": "AIが足したカード 4枚",
+      "title": "AIが足したカード 5枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "min-obligation-guarantee-subsidiarity-001",
         "min-obligation-co-guarantor-recourse-001",
         "min-tort-benefit-deduction-001",
         "gyo-litigation-injunction-serious-damage-001",
@@ -274,8 +287,8 @@
       ],
       "links": [
         {
-          "label": "4枚をまとめて開く",
-          "href": "../?cardIds=min-obligation-co-guarantor-recourse-001,min-tort-benefit-deduction-001,gyo-litigation-injunction-serious-damage-001,gyo-act-classification-permit-001#study"
+          "label": "5枚をまとめて開く",
+          "href": "../?cardIds=min-obligation-guarantee-subsidiarity-001,min-obligation-co-guarantor-recourse-001,min-tort-benefit-deduction-001,gyo-litigation-injunction-serious-damage-001,gyo-act-classification-permit-001#study"
         }
       ]
     },
@@ -893,6 +906,107 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:e94ec66455",
+      "date": "2026-12-15",
+      "actor": "Claude Opus 5.5",
+      "title": "91回目：A7 保証の催告・検索の抗弁のカードを足した（民法の債権・保証）",
+      "startState": "放置用の予約で開始（09:12。作業ツリーは clean、HEAD = 5352447）。作業中の印も、REVIEW_FOR_CLAUDE の未済の項目も、AI_TEAM_NOTES の新しい相談も無かった。",
+      "changes": [
+        {
+          "id": "c:6a2d2aa4fb",
+          "title": "90回目の「次の回」の1。",
+          "body": "催告の抗弁・検索の抗弁を20年分の問題で探し直した（「催告の抗弁」「検索の抗弁」「まず主たる債務者」「執行が容易」「分別の利益」など）。見つかったのは、90回目に数えた平成21年問30ウと平成24年問45（記述式）の2問だけだった。ほかに当たったのは、同時履行の抗弁権の問だけ。令和8年度の書き起こしと分析にも無い。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:312d84452a",
+          "title": "カード min-obligation-guarantee-subsidiarity-001 を足した",
+          "body": "（重要論点・2問）",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:c111f04d8d",
+          "title": "Aは平成21年問30ウの原文（○）。",
+          "body": "催告の抗弁を出されたのに、債権者が催告を怠った。そのあいだに主たる債務者の資産が悪くなったら、すぐ催告していれば弁済を受けられた限度で、保証人は免れる（455条）。肢の中でE・F・Gの事案が完結しているので、そのまま読める。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:f23e92dfbb",
+          "title": "平成24年問45（記述式）は、検索の抗弁の要件を書かせる問（主たる債務者に弁済をする資力があり、かつ、執行が容易であること。453条）。肢が無いので⑤には出さず、数にだけ入れた（AGENTS.md §5.3）。深掘りのひっかけ欄で、催告の抗弁では拒めない理由と、物上保証人の土地は関係しないことも書いた。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:0e0f413841",
+          "title": "旧10年で解説が無いので、452〜455条を e-Gov（2026-04-01）で読んで、今の正誤を確かめた。",
+          "body": "連帯保証人に2つの抗弁が無いこと（454条）も書いた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:329a309ce8",
+          "title": "⑥には、商事の保証との違いを書いた（商法511条2項。",
+          "body": "当然に連帯になるので抗弁が無い）。関連は商行為の連帯のカード。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:b54d405290",
+          "title": "確認表",
+          "body": "ひとこと、民法マップ（共同保証人の下。2問なので捨て候補）、動画の回（min-03b）、読みのたすけ（「単純保証」）、問番号スロット、件数の行。○のカードなので break と⑤の誤りの箇所は無い。判例のカードではないので、Aの物差しの印も付けていない。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:9f8e227a17",
+          "title": "保証の時効のカードの⑨（2026-10-29）が補充性を説明していたが、○×で解くカードは無かった。",
+          "body": "そちらの監査も2問を関連出題として数えている。数え方の決まりどおりなので、そのままにした。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [
+        {
+          "id": "k:8a81cd467a",
+          "title": "カード min-obligation-guarantee-subsidiarity-001 を足した。",
+          "why": "2回の論点（平成21年問30ウ、平成24年問45〈記述式〉）。1回が記述式で、保証の時効・共同保証人のカードと組にして覚えると点になるので作った。",
+          "links": [
+            {
+              "label": "カードを開く",
+              "href": "../?cardIds=min-obligation-guarantee-subsidiarity-001#study"
+            }
+          ]
+        }
+      ],
+      "addedCards": [
+        "min-obligation-guarantee-subsidiarity-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. 保証債務の範囲（447条。2回：平成22年問31肢1・肢4、令和6年問31肢4・肢5）を作るか決める。令和6年問31の肢4・肢5は、保証の時効のカードの⑤に比較として載っている。重なりが大きければ作らず、LOG に回数と出典を残す。 2. 民法の債権のほかの論点（債権譲渡・相殺・弁済・債務不履行・連帯債務など）も、肢ごとに数える。旧10年の肢は改正で正誤が変わったものを数えない。 3. 読みのたすけの辞書に「公有水面」「占用」「蓋然性」「同質性」をまとめて足す（86・88回目から）。「占用」は附款のカードのA（解く前に出る）に入っているので、説明に許可・特許・期限・条件などの分類を書かない。辞書の版を上げるときは scripts/tools_quiz/build.py も一緒に直す。 4. 条例制定権の限界（令和7年問42。地方自治法の分野なので5回以上なら作る）と、憲法の統治の未集計（3回以上の論点）。"
+    },
     {
       "id": "s:1aaaec02c5",
       "date": "2026-12-15",
@@ -11135,7 +11249,8 @@
         "一部済 2026-12-15（放置用）：令和7年問12を行政手続法のカード3枚に数え入れた（行政指導の中止等の求めのカードが最頻出に）。差止めのカードの言い回しを直した。行政法総論の未集計は尽きた。次の候補は LOG の87回目",
         "一部済 2026-12-15（放置用）：損益相殺のカード min-tort-benefit-deduction-001 を足した（2回。過失相殺のカードと組）。民法の債権の未集計で、カードにできる論点はこれだけだった。次の候補は LOG の88回目",
         "一部済 2026-12-15（放置用）：損益相殺のカードの⑤のひとことを直した。平成21年問32を費用償還のカードに数え入れた。優先1（憲法の人権・民法の債権・行政法総論）の未集計は一通り見た。次の候補は LOG の89回目",
-        "一部済 2026-12-15（放置用）：民法の保証の問を肢ごとに数え、共同保証人間の求償のカード min-obligation-co-guarantor-recourse-001 を足した（3回）。次の候補は LOG の90回目"
+        "一部済 2026-12-15（放置用）：民法の保証の問を肢ごとに数え、共同保証人間の求償のカード min-obligation-co-guarantor-recourse-001 を足した（3回）。次の候補は LOG の90回目",
+        "一部済 2026-12-15（放置用）：保証の催告・検索の抗弁のカード min-obligation-guarantee-subsidiarity-001 を足した（2回。1回が記述式）。次の候補は LOG の91回目"
       ],
       "active": null
     },
