@@ -69,7 +69,8 @@
   "con-prop-ordinance-001",
   "con-rel-purpose-effect-001",
   "con-soc-livelihood-001",
-  "con-vote-right-001"
+  "con-vote-right-001",
+  "gyo-enforcement-sanction-double-jeopardy-001"
  ],
  "6": [
   "con-vote-right-001",
@@ -164,6 +165,7 @@
   "gyo-aps-public-comment-draft-001",
   "gyo-aps-public-comment-scope-001",
   "gyo-enforcement-order-fine-001",
+  "gyo-enforcement-sanction-double-jeopardy-001",
   "gyo-legislation-circular-nature-001",
   "gyo-legislation-delegation-limit-001",
   "gyo-legislation-notice-and-directive-001",
