@@ -470,11 +470,12 @@
   "gyo-local-involvement-law-001",
   "gyo-local-ordinance-direct-request-001",
   "gyo-local-ordinance-penalty-001",
+  "gyo-local-reconsideration-001",
   "gyo-local-residents-audit-001",
+  "gyo-local-special-disposition-001",
   "gyo-local-designated-manager-001",
   "gyo-local-involvement-types-001",
   "gyo-local-public-facility-use-001",
-  "gyo-local-reconsideration-001",
   "gyo-local-resident-suit-neglect-001",
   "gyo-local-statutory-entrusted-ordinance-001",
   "gyo-local-town-assembly-001"
@@ -495,6 +496,7 @@
   "gyo-local-ordinance-penalty-001",
   "gyo-local-reconsideration-001",
   "gyo-local-residents-audit-001",
+  "gyo-local-special-disposition-001",
   "gyo-local-statutory-entrusted-ordinance-001",
   "gyo-local-town-assembly-001"
  ],
