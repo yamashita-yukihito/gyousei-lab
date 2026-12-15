@@ -7,7 +7,7 @@
   ],
   "latestDate": "2026-12-15",
   "summary": {
-    "sessionCount": 99,
+    "sessionCount": 100,
     "changeCount": 833,
     "highlightCount": 44,
     "minorCount": 0,
@@ -276,9 +276,10 @@
     {
       "id": "cards:2026-12-15",
       "date": "2026-12-15",
-      "title": "AIが足したカード 5枚",
+      "title": "AIが足したカード 6枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "min-obligation-assignment-perfection-001",
         "min-obligation-guarantee-subsidiarity-001",
         "min-obligation-co-guarantor-recourse-001",
         "min-tort-benefit-deduction-001",
@@ -287,8 +288,8 @@
       ],
       "links": [
         {
-          "label": "5枚をまとめて開く",
-          "href": "../?cardIds=min-obligation-guarantee-subsidiarity-001,min-obligation-co-guarantor-recourse-001,min-tort-benefit-deduction-001,gyo-litigation-injunction-serious-damage-001,gyo-act-classification-permit-001#study"
+          "label": "6枚をまとめて開く",
+          "href": "../?cardIds=min-obligation-assignment-perfection-001,min-obligation-guarantee-subsidiarity-001,min-obligation-co-guarantor-recourse-001,min-tort-benefit-deduction-001,gyo-litigation-injunction-serious-damage-001,gyo-act-classification-permit-001#study"
         }
       ]
     },
@@ -906,6 +907,22 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:82a44fac57",
+      "date": "2026-12-15",
+      "actor": "Claude Opus 5.5",
+      "title": "92回目：A7 債権譲渡の対抗要件のカードを足した（民法の債権。保証債務の範囲は作らない）",
+      "startState": "放置用の予約で開始（09:32。作業ツリーは clean、HEAD = 0b97de8）。作業中の印も、REVIEW_FOR_CLAUDE の未済の項目も、AI_TEAM_NOTES の新しい相談も無かった。",
+      "changes": [],
+      "confirms": [],
+      "addedCards": [
+        "min-obligation-assignment-perfection-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. 民法の債権のほかの論点を肢ごとに数える（弁済の充当・供託、連帯債務の求償と通知、債権者代位・詐害行為取消の要件など）。478条（1回）と相殺の要件（各1回）は作らない。旧10年の肢は、改正で正誤が変わったものを数えない。 2. 優先1のうち、憲法の人権と行政法総論も、肢ごとに数える。 3. 読みのたすけの辞書に「公有水面」「占用」「蓋然性」「同質性」をまとめて足す（86・88回目から）。「占用」は附款のカードのA（解く前に出る）に入っているので、説明に許可・特許・期限・条件などの分類を書かない。辞書の版は今 20261215-4。上げるときは scripts/tools_quiz/build.py も一緒に直す。 4. 条例制定権の限界（令和7年問42。地方自治法の分野なので5回以上なら作る）と、憲法の統治の未集計（3回以上の論点）。"
+    },
     {
       "id": "s:e94ec66455",
       "date": "2026-12-15",
@@ -11250,7 +11267,8 @@
         "一部済 2026-12-15（放置用）：損益相殺のカード min-tort-benefit-deduction-001 を足した（2回。過失相殺のカードと組）。民法の債権の未集計で、カードにできる論点はこれだけだった。次の候補は LOG の88回目",
         "一部済 2026-12-15（放置用）：損益相殺のカードの⑤のひとことを直した。平成21年問32を費用償還のカードに数え入れた。優先1（憲法の人権・民法の債権・行政法総論）の未集計は一通り見た。次の候補は LOG の89回目",
         "一部済 2026-12-15（放置用）：民法の保証の問を肢ごとに数え、共同保証人間の求償のカード min-obligation-co-guarantor-recourse-001 を足した（3回）。次の候補は LOG の90回目",
-        "一部済 2026-12-15（放置用）：保証の催告・検索の抗弁のカード min-obligation-guarantee-subsidiarity-001 を足した（2回。1回が記述式）。次の候補は LOG の91回目"
+        "一部済 2026-12-15（放置用）：保証の催告・検索の抗弁のカード min-obligation-guarantee-subsidiarity-001 を足した（2回。1回が記述式）。次の候補は LOG の91回目",
+        "一部済 2026-12-15（放置用）：債権譲渡の対抗要件のカード min-obligation-assignment-perfection-001 を足した（3回）。保証債務の範囲（2回）は作らない。次の候補は LOG の92回目"
       ],
       "active": null
     },
