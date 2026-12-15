@@ -641,6 +641,7 @@
  "32": [
   "min-contract-sublease-direct-rent-001",
   "min-obligation-creditor-subrogation-001",
+  "min-obligation-creditor-subrogation-before-due-001",
   "min-obligation-joint-liability-effects-001",
   "min-obligation-joint-notice-001",
   "min-contract-lease-deposit-surrender-order-001",

@@ -431,6 +431,7 @@
   "min-tort-benefit-deduction-001": "子を亡くした親に「養育費が**浮いた**」は通らない。賠償から**引かない**。",
   "min-obligation-co-guarantor-recourse-001": "連帯保証人どうしも**割り勘**。全額払った人は仲間に**求償できる**。",
   "min-obligation-guarantee-subsidiarity-001": "ふつうの保証人は「**まず本人に**」と言える。連帯保証人は**言えない**。",
-  "min-obligation-assignment-perfection-001": "同時に届いたら**引き分け**。どっちの譲受人も**全額**を請求できる。"
+  "min-obligation-assignment-perfection-001": "同時に届いたら**引き分け**。どっちの譲受人も**全額**を請求できる。",
+  "min-obligation-creditor-subrogation-before-due-001": "自分の債権が**期限前**なら代位は**お預け**。時効を止めるだけならOK。"
  }
 }

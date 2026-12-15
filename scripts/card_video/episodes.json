@@ -101,7 +101,8 @@
         "min-obligation-special-damages-001",
         "min-obligation-co-guarantor-recourse-001",
         "min-obligation-guarantee-subsidiarity-001",
-        "min-obligation-assignment-perfection-001"
+        "min-obligation-assignment-perfection-001",
+        "min-obligation-creditor-subrogation-before-due-001"
       ]
     },
     {
