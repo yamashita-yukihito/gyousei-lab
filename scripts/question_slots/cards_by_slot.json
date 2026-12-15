@@ -119,9 +119,9 @@
  ],
  "8": [
   "gyo-act-defect-001",
+  "gyo-act-ex-officio-cancellation-001",
   "gyo-act-cancellation-vs-withdrawal-001",
   "gyo-act-defect-cure-001",
-  "gyo-act-ex-officio-cancellation-001",
   "gyo-act-illegality-succession-001",
   "gyo-enforcement-immediate-compulsion-001",
   "con-finance-tax-circular-001",
@@ -189,6 +189,7 @@
   "gyo-state-comp-no-prior-cancel-001",
   "gyo-act-abuse-of-power-001",
   "gyo-act-administrative-contract-001",
+  "gyo-act-ex-officio-cancellation-001",
   "gyo-act-good-faith-tax-001",
   "gyo-act-incidental-terms-001",
   "gyo-act-investigation-general-001",
