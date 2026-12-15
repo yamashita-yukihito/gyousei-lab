@@ -162,7 +162,8 @@
         "min-contract-termination-use-benefit-001",
         "min-contract-lease-trust-termination-001",
         "min-contract-simultaneous-performance-001",
-        "min-tort-joint-tortfeasor-recourse-001"
+        "min-tort-joint-tortfeasor-recourse-001",
+        "min-tort-damages-inheritance-001"
       ]
     },
     {

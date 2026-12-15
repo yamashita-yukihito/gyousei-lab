@@ -138,6 +138,7 @@
   "gyo-act-designated-bidding-001": "rule",
   "gyo-state-comp-legislative-act-001": "rule",
   "min-contract-simultaneous-performance-001": "rule",
-  "min-tort-joint-tortfeasor-recourse-001": "application"
+  "min-tort-joint-tortfeasor-recourse-001": "application",
+  "min-tort-damages-inheritance-001": "rule"
  }
 }

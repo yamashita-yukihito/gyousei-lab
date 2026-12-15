@@ -943,6 +943,8 @@
   "goukakudojyo_archive:584:choice:イ": "賠償額全額につきDに対して求償することができる",
   "goukakudojyo_archive:584:choice:オ": "Bに対してのみ求償することができる",
   "goukakudojyo:1363:choice:2": "均等の割合に限ってCに対して求償することができる",
-  "goukakudojyo:1363:choice:5": "均等の割合に限ってFに対して求償することができる"
+  "goukakudojyo:1363:choice:5": "均等の割合に限ってFに対して求償することができる",
+  "goukakudojyo_archive:103:choice:1": "相続によって夫の逸失利益について損害賠償請求権を行使することはできない",
+  "goukakudojyo_archive:103:choice:3": "相続によって夫の慰謝料請求権を行使することはできない"
  }
 }
