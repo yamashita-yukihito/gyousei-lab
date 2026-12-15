@@ -929,6 +929,7 @@
   "goukakudojyo_archive:90:choice:イ": "再び不信任の議決を行うことはできない",
   "goukakudojyo:1534:choice:エ": "長が当該事件について処分（専決処分）を行うことはできない",
   "goukakudojyo:1773:choice:1": "議会が議決により知事の専決処分に委ねることはできない",
-  "goukakudojyo:1773:choice:4": "当該専決処分は無効となる"
+  "goukakudojyo:1773:choice:4": "当該専決処分は無効となる",
+  "goukakudojyo_archive:576:choice:4": "一身に専属する権利とはいえない"
  }
 }
