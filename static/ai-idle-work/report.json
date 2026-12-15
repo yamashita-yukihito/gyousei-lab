@@ -7,7 +7,7 @@
   ],
   "latestDate": "2026-12-15",
   "summary": {
-    "sessionCount": 107,
+    "sessionCount": 108,
     "changeCount": 857,
     "highlightCount": 47,
     "minorCount": 0,
@@ -316,9 +316,10 @@
     {
       "id": "cards:2026-12-15",
       "date": "2026-12-15",
-      "title": "AIが足したカード 8枚",
+      "title": "AIが足したカード 9枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "min-contract-termination-third-party-001",
         "gyo-act-defect-cure-001",
         "min-obligation-creditor-subrogation-before-due-001",
         "min-obligation-assignment-perfection-001",
@@ -330,8 +331,8 @@
       ],
       "links": [
         {
-          "label": "8枚をまとめて開く",
-          "href": "../?cardIds=gyo-act-defect-cure-001,min-obligation-creditor-subrogation-before-due-001,min-obligation-assignment-perfection-001,min-obligation-guarantee-subsidiarity-001,min-obligation-co-guarantor-recourse-001,min-tort-benefit-deduction-001,gyo-litigation-injunction-serious-damage-001,gyo-act-classification-permit-001#study"
+          "label": "9枚をまとめて開く",
+          "href": "../?cardIds=min-contract-termination-third-party-001,gyo-act-defect-cure-001,min-obligation-creditor-subrogation-before-due-001,min-obligation-assignment-perfection-001,min-obligation-guarantee-subsidiarity-001,min-obligation-co-guarantor-recourse-001,min-tort-benefit-deduction-001,gyo-litigation-injunction-serious-damage-001,gyo-act-classification-permit-001#study"
         }
       ]
     },
@@ -949,6 +950,22 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:386977a2dd",
+      "date": "2026-12-15",
+      "actor": "Claude Opus 5.5",
+      "title": "100回目：A7 解除と第三者のカードを足した（民法の債権）",
+      "startState": "放置用の予約で開始（12:12。作業ツリーは clean、HEAD = b01035d）。作業中の印も、REVIEW_FOR_CLAUDE の未済の項目も、AI_TEAM_NOTES の新しい相談も無かった。12:12 の回は論点を選んでいる途中で止まり、13:12 に予約が3回分まとめて届いたので、その回で同じ作業を続けた（作業中の印を付ける前だったので、戻すものは無かった）。",
+      "changes": [],
+      "confirms": [],
+      "addedCards": [
+        "min-contract-termination-third-party-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. 他人物売買を解除したときの使用利益の返還（平成25年問31オ○・令和4年問31肢4×・令和7年問34肢2×の3回。3肢とも、どのカードの⑤にも無い）。判例の日付は courts.go.jp で確かめてから書く。令和7年問34肢1（盗品を善意で買った人は使用利益を払わなくてよい）の min-property-stolen-goods-recovery-001 と⑥で比べられる。 2. 民法の債権の、⑤に無い肢の残り（回数はまだ数えていない）：負担付贈与・死因贈与の解除（平成23年問32・平成27年問33）、賃貸借の信頼関係の破壊と無催告解除（平成23年問32・令和4年問31）、解除の不可分性（平成25年問31ウ）など。 3. 行政法総論の残り（行政計画・行政契約・代執行・執行罰・秩序罰など。⑤に無い肢が20問・27肢）。 4. 憲法の人権の残り（経済的自由・人身の自由・社会権。⑤に無い肢が6問・10肢）。 5. 読みのたすけの辞書に「公有水面」「占用」「蓋然性」「同質性」をまとめて足す（86・88回目から）。「占用」は附款のカードのA（解く前に出る）に入っているので、説明に許可・特許・期限・条件などの分類を書かない。辞書の版は今 20261215-6。上げるときは scripts/tools_quiz/build.py も一緒に直す。 6. 条例制定権の限界（令和7年問42。地方自治法の分野なので5回以上なら作る）と、憲法の統治の未集計（3回以上の論点）。"
+    },
     {
       "id": "s:9475d43993",
       "date": "2026-12-15",
@@ -11678,7 +11695,7 @@
         "一部済 2026-12-15（放置用）：債権譲渡の対抗要件のカード min-obligation-assignment-perfection-001 を足した（3回）。保証債務の範囲（2回）は作らない。次の候補は LOG の92回目",
         "一部済 2026-12-15（放置用）：相殺禁止のカードを数え直した（平成20年問34イ。2回→3回）。債権者代位の2回の論点などは LOG の93回目",
         "一部済 2026-12-15（放置用）：相殺禁止のカードの言い直し（509条の号）。444条は1回で、求償と通知のカードでは数えない。次は LOG の94回目",
-        "一部済 2026-12-15（放置用）：債権者代位の期限前の代位のカード min-obligation-creditor-subrogation-before-due-001 を足した（2回。1回が令和）。表現の自由を肢ごとに数えた（作るカードは無し。公務員の政治的行為のカードに令和5年問3肢ウを数えた）。宮本から君へ事件の判決日を最判令和5年11月17日に直した（4か所）。瑕疵の治癒のカード gyo-act-defect-cure-001 を足した（3回）。行政行為の無効のカードに令和5年問8イを数えた。次は LOG の99回目"
+        "一部済 2026-12-15（放置用）：債権者代位の期限前の代位のカード min-obligation-creditor-subrogation-before-due-001 を足した（2回。1回が令和）。表現の自由を肢ごとに数えた（作るカードは無し。公務員の政治的行為のカードに令和5年問3肢ウを数えた）。宮本から君へ事件の判決日を最判令和5年11月17日に直した（4か所）。瑕疵の治癒のカード gyo-act-defect-cure-001 を足した（3回）。行政行為の無効のカードに令和5年問8イを数えた。解除と第三者のカード min-contract-termination-third-party-001 を足した（4回）。次は LOG の100回目"
       ],
       "active": null
     },
