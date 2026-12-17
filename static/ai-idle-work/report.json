@@ -7,30 +7,15 @@
   ],
   "latestDate": "2026-12-17",
   "summary": {
-    "sessionCount": 139,
-    "changeCount": 1002,
+    "sessionCount": 140,
+    "changeCount": 1006,
     "highlightCount": 57,
     "minorCount": 0,
-    "questionCount": 2,
-    "resolvedQuestionCount": 6,
+    "questionCount": 1,
+    "resolvedQuestionCount": 7,
     "activeTasks": []
   },
   "openQuestions": [
-    {
-      "id": "q:f6758362ff",
-      "date": "2026-12-17",
-      "actor": "Claude Opus 5.5",
-      "title": "使用者責任の求償のカード min-tort-employer-liability-recourse-001 のAを、平成28年問34アの原文に替えますか。",
-      "points": [
-        "今のAは自作の一般命題で、⑤にある平成28年問34ア（×）「使用者Aが、その事業の執行につき行った被用者Bの加害行為について、Cに対して使用者責任に基づき損害賠償金の全額を支払った場合には、AはBに…"
-      ],
-      "options": [],
-      "gallery": [],
-      "galleryNote": "",
-      "detail": "今のAは自作の一般命題で、⑤にある平成28年問34ア（×）「使用者Aが、その事業の執行につき行った被用者Bの加害行為について、Cに対して使用者責任に基づき損害賠償金の全額を支払った場合には、AはBに対してその全額を求償することができる」が同じ結論の原文。替えても、正解（×）・correction・B・Cの向きは変わらず、×の赤い印を原文の「その全額を求償することができる」へ移すだけ。 案：(a) 原文に替える（AGENTS §5 の「Aは過去問の肢の原文」にそろう）、(b) 今の自作のAのまま。",
-      "links": [],
-      "proposals": []
-    },
     {
       "id": "q:3488456db1",
       "date": "2026-12-11",
@@ -147,6 +132,18 @@
     }
   ],
   "resolvedQuestions": [
+    {
+      "id": "q:f6758362ff",
+      "title": "使用者責任の求償のカードのAを、平成28年問34アの原文に替えるか",
+      "decision": "替える（利用者が12/17に決定）→ Aを平成28年問34アの原文にし、×の赤い印を「その全額を求償することができる」へ移した。元問題の表示も平成30年問33肢1から平成28年問34アへ直した（○×・解説は変えていない）。",
+      "decidedAt": "2026-12-17",
+      "links": [
+        {
+          "label": "カードを開く",
+          "href": "../?cardIds=min-tort-employer-liability-recourse-001#study"
+        }
+      ]
+    },
     {
       "id": "q:29e6d29111",
       "title": "朝日訴訟のカードを「暗記だけ」の扱いにするか（取り下げ）",
@@ -1113,6 +1110,57 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:a3f06844cf",
+      "date": "2026-12-17",
+      "actor": "Claude Opus 5.5",
+      "title": "利用者の返事：使用者責任の求償のカードのAを原文に替えた",
+      "startState": "利用者との会話で開始（作業ツリーは clean、HEAD = 91b4a1f）。",
+      "changes": [
+        {
+          "id": "c:ba6c1d50c9",
+          "title": "min-tort-employer-liability-recourse-001 のAを、平成28年問34ア（×）の原文にした。B・C・correction・解説・正解（×）は変えていない。×の赤い印（card-hints.json の break.spot）を「その全額を求償することができる」へ移した。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:1e5c6ef093",
+          "title": "「元問題」の表示は sourceRefs の provider-explanation-primary から出る。このカードは 2026-07-30 に、合格道場の平成30年問33肢1（「故意または重大な過失があったときに限って求償できる」×）の解説を材料に作られ、Aは当時、自作の一般命題だった。そのため元問題が材料の肢のまま残り、Aの出どころと食い違っていた。元問題を平成28年問34アにし、平成30年問33肢1は related-past-question として残した（⑤はそのまま）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:77837ace82",
+          "title": "Aが⑤の肢の原文と一致するカードで、元問題が別の肢を指すものを数えた",
+          "body": "360枚中8枚。7枚は公式PDF由来の ID の書き方の違いだけで、実際に食い違うのは gyo-litigation-standing-001 の1枚（次の回で見る）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:6947d44325",
+          "title": "スクリプト",
+          "body": "非公開領域の idle_work/a7_20261217/fix_employer_a.py。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [],
+      "addedCards": [],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. gyo-litigation-standing-001 の元問題（goukakudojyo:1288 肢2）と、Aの出どころ（goukakudojyo:1655 肢1）の食い違いを見る。"
+    },
     {
       "id": "s:98216a938a",
       "date": "2026-12-17",

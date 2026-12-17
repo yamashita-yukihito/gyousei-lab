@@ -875,7 +875,7 @@
    "break": {
     "kind": "widen",
     "where": "求償できる範囲を「全額」まで広げています。",
-    "spot": "賠償した全額を求償することができる"
+    "spot": "その全額を求償することができる"
    }
   },
   "min-inheritance-deposit-division-001": {

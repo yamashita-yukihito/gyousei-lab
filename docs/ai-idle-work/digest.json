@@ -47,6 +47,18 @@
           "href": "../?cardIds=gyo-act-public-right-succession-001#study"
         }
       ]
+    },
+    "q:f6758362ff": {
+      "group": "employer-liability-a-original",
+      "title": "使用者責任の求償のカードのAを、平成28年問34アの原文に替えるか",
+      "decision": "替える（利用者が12/17に決定）→ Aを平成28年問34アの原文にし、×の赤い印を「その全額を求償することができる」へ移した。元問題の表示も平成30年問33肢1から平成28年問34アへ直した（○×・解説は変えていない）。",
+      "decidedAt": "2026-12-17",
+      "links": [
+        {
+          "label": "カードを開く",
+          "href": "../?cardIds=min-tort-employer-liability-recourse-001#study"
+        }
+      ]
     }
   },
   "questionOverrides": {
