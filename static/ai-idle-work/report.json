@@ -7,15 +7,28 @@
   ],
   "latestDate": "2026-12-17",
   "summary": {
-    "sessionCount": 138,
-    "changeCount": 1001,
+    "sessionCount": 139,
+    "changeCount": 1002,
     "highlightCount": 57,
     "minorCount": 0,
-    "questionCount": 2,
+    "questionCount": 3,
     "resolvedQuestionCount": 6,
     "activeTasks": []
   },
   "openQuestions": [
+    {
+      "id": "q:7ad747593a",
+      "date": "2026-12-17",
+      "actor": "Claude Opus 5.5",
+      "title": "125回目の使用者責任のカードのAと、B1 の選択は、まだ返事待ち。",
+      "points": [],
+      "options": [],
+      "gallery": [],
+      "galleryNote": "",
+      "detail": "",
+      "links": [],
+      "proposals": []
+    },
     {
       "id": "q:f6758362ff",
       "date": "2026-12-17",
@@ -1110,9 +1123,47 @@
       "taskTags": [],
       "links": [],
       "proposals": []
+    },
+    {
+      "id": "q:7ad747593a",
+      "title": "125回目の使用者責任のカードのAと、B1 の選択は、まだ返事待ち。",
+      "body": "125回目の使用者責任のカードのAと、B1 の選択は、まだ返事待ち。",
+      "sessionId": "s:98216a938a",
+      "sessionDate": "2026-12-17",
+      "sessionActor": "Claude Opus 5.5",
+      "sessionTitle": "放置用の予約のまとめ（2026-12-17 14:10〜17:00、124〜130回目）・予約を消した",
+      "taskTags": [
+        "B1"
+      ],
+      "links": [],
+      "proposals": []
     }
   ],
   "sessions": [
+    {
+      "id": "s:98216a938a",
+      "date": "2026-12-17",
+      "actor": "Claude Opus 5.5",
+      "title": "放置用の予約のまとめ（2026-12-17 14:10〜17:00、124〜130回目）・予約を消した",
+      "startState": "16:53 に予約から開始（作業ツリーは clean、HEAD = 236caae、作業中の印なし）。130回目の「次の回」の0（16:45 を過ぎて始まった回は期限の手順）に従い、新しい作業は始めなかった。",
+      "changes": [
+        {
+          "id": "c:a67e9f1e89",
+          "title": "追記",
+          "body": "予約 9bf17fc8（毎時7・27・47分）を CronList で確かめて CronDelete で消した。消したあとの CronList は空。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [],
+      "addedCards": [],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": ""
+    },
     {
       "id": "s:b616877ca6",
       "date": "2026-12-17",
