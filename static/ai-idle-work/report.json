@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-17",
   "summary": {
-    "sessionCount": 141,
-    "changeCount": 1011,
-    "highlightCount": 58,
+    "sessionCount": 142,
+    "changeCount": 1012,
+    "highlightCount": 59,
     "minorCount": 0,
     "questionCount": 0,
     "resolvedQuestionCount": 8,
@@ -108,6 +108,18 @@
   ],
   "highlights": [
     {
+      "id": "k:666c3f2ef2",
+      "date": "2026-12-17",
+      "title": "カード con-court-national-review-001 を足した（3回。",
+      "summary": "2回のうち1回が令和で、×の作り方そのものが問われたので作った）。",
+      "links": [
+        {
+          "label": "カードを開く",
+          "href": "../?cardIds=con-court-national-review-001#study"
+        }
+      ]
+    },
+    {
       "id": "k:58df5b85d2",
       "date": "2026-12-17",
       "title": "B1 を入れた。",
@@ -141,15 +153,16 @@
     {
       "id": "cards:2026-12-17",
       "date": "2026-12-17",
-      "title": "AIが足したカード 1枚",
+      "title": "AIが足したカード 2枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "con-court-national-review-001",
         "con-emperor-acts-001"
       ],
       "links": [
         {
-          "label": "1枚をまとめて開く",
-          "href": "../?cardIds=con-emperor-acts-001#study"
+          "label": "2枚をまとめて開く",
+          "href": "../?cardIds=con-court-national-review-001,con-emperor-acts-001#study"
         }
       ]
     },
@@ -1018,6 +1031,49 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:2f0a948a5b",
+      "date": "2026-12-17",
+      "actor": "Claude Opus 5.5",
+      "title": "利用者の依頼：国民審査の裏取りをして、カード con-court-national-review-001 を足した",
+      "startState": "利用者との会話で開始（B1 のコミットのあと）。利用者の言葉：「国民審査カード：確かめて」。",
+      "changes": [
+        {
+          "id": "c:dc89ee8e57",
+          "title": "カード con-court-national-review-001 を con-court-judge-discipline-001 の後に足した。Aは令和5年問5肢4の原文（×）。⑤は令和5年問5肢4と平成27年問48肢4（基礎知識。○）。平成28年問3（解職の制度の判決の空欄補充）は数にだけ入れた。3回で繰り返し出題（平成27年問48は監査の crossSubject に基礎知識枠で入れた）。③根拠資料に e-Gov の3本と、名簿のページ4本を付けた。⑥は裁判官の懲戒のカード（辞めさせる道：弾劾・心身の故障・国民審査）。ひとこと・ヒント（統治は条文・add）・×の印・憲法マップ・法律家の常識の「カード ::」・動画の回（con-03、16枚）・問番号ごとの傾向・読みのたすけ（国民審査。版を 20261217-3 に上げた）・README などの件数を直した。スクリプトは非公開領域の idle_work/a7_20261217/card_national_review.py、控えは canonical・curation の *.pre-national-review-20261217。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "法律家の常識",
+              "href": "../simple-rules/"
+            }
+          ],
+          "proposals": []
+        }
+      ],
+      "confirms": [
+        {
+          "id": "k:666c3f2ef2",
+          "title": "カード con-court-national-review-001 を足した（3回。",
+          "why": "2回のうち1回が令和で、×の作り方そのものが問われたので作った）。",
+          "links": [
+            {
+              "label": "カードを開く",
+              "href": "../?cardIds=con-court-national-review-001#study"
+            }
+          ]
+        }
+      ],
+      "addedCards": [
+        "con-court-national-review-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. gyo-litigation-standing-001 の元問題（goukakudojyo:1288 肢2）と、Aの出どころ（goukakudojyo:1655 肢1）の食い違いを見る。 2. 衆議院の優越は2回（平成21年問7・平成28年問5肢5）。令和の出題が増えたら作る。 3. 科目をまたぐ論点は、ほかの科目の問も語で引いて数える。"
+    },
     {
       "id": "s:63b0409a84",
       "date": "2026-12-17",
