@@ -11,24 +11,11 @@
     "changeCount": 1002,
     "highlightCount": 57,
     "minorCount": 0,
-    "questionCount": 3,
+    "questionCount": 2,
     "resolvedQuestionCount": 6,
     "activeTasks": []
   },
   "openQuestions": [
-    {
-      "id": "q:7ad747593a",
-      "date": "2026-12-17",
-      "actor": "Claude Opus 5.5",
-      "title": "125回目の使用者責任のカードのAと、B1 の選択は、まだ返事待ち。",
-      "points": [],
-      "options": [],
-      "gallery": [],
-      "galleryNote": "",
-      "detail": "",
-      "links": [],
-      "proposals": []
-    },
     {
       "id": "q:f6758362ff",
       "date": "2026-12-17",
@@ -1121,20 +1108,6 @@
       "sessionActor": "Claude Opus 5.5",
       "sessionTitle": "125回目：A7 使用者責任のカードのAを替えるかを利用者に聞く形にした・民法の契約各論（請負・委任・寄託・消費貸借）の⑤に無い肢を数えた（カードは変えていない）",
       "taskTags": [],
-      "links": [],
-      "proposals": []
-    },
-    {
-      "id": "q:7ad747593a",
-      "title": "125回目の使用者責任のカードのAと、B1 の選択は、まだ返事待ち。",
-      "body": "125回目の使用者責任のカードのAと、B1 の選択は、まだ返事待ち。",
-      "sessionId": "s:98216a938a",
-      "sessionDate": "2026-12-17",
-      "sessionActor": "Claude Opus 5.5",
-      "sessionTitle": "放置用の予約のまとめ（2026-12-17 14:10〜17:00、124〜130回目）・予約を消した",
-      "taskTags": [
-        "B1"
-      ],
       "links": [],
       "proposals": []
     }
