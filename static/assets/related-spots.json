@@ -945,6 +945,8 @@
   "goukakudojyo:1363:choice:2": "均等の割合に限ってCに対して求償することができる",
   "goukakudojyo:1363:choice:5": "均等の割合に限ってFに対して求償することができる",
   "goukakudojyo_archive:103:choice:1": "相続によって夫の逸失利益について損害賠償請求権を行使することはできない",
-  "goukakudojyo_archive:103:choice:3": "相続によって夫の慰謝料請求権を行使することはできない"
+  "goukakudojyo_archive:103:choice:3": "相続によって夫の慰謝料請求権を行使することはできない",
+  "goukakudojyo:1244:choice:イ": "犬が逃げ出した原因がE社製の飼育檻の強度不足にあることを証明したときは",
+  "goukakudojyo:1424:choice:4": "当該雇人は、現実に犬の散歩を行っていた以上、動物占有者の責任を負う"
  }
 }
