@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#183a34">
   <title>行政書士 過去問ラボ</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23183a34'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-size='39' fill='white'%3E%E8%A1%8C%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css?v=20261212-1">
+  <link rel="stylesheet" href="styles.css?v=20261217-1">
 </head>
 <body>
   <a class="skip-link" href="#main-content">本文へ移動</a>
@@ -42,24 +42,70 @@
 
     <nav class="app-tabs" aria-label="画面を切り替える">
       <button class="tab-button active" type="button" data-tab="study" aria-pressed="true"><span>○×学習</span><small id="study-tab-count">読込中</small></button>
-      <button class="tab-button" type="button" data-tab="diagrams" aria-pressed="false"><span>図で整理</span><small>解説図6枚</small></button>
-      <button class="tab-button" type="button" data-tab="quiz" aria-pressed="false"><span>過去問原文</span><small id="quiz-tab-count">読込中</small></button>
-      <button class="tab-button" type="button" data-tab="written" aria-pressed="false"><span>記述式</span><small id="written-tab-count">読込中</small></button>
-      <button class="tab-button" type="button" data-tab="cards" aria-pressed="false"><span>解説カード</span><small id="editorial-tab-count">読込中</small></button>
-      <button class="tab-button" type="button" data-tab="claude" aria-pressed="false"><span>Claude監査</span><small id="claude-tab-count">読込中</small></button>
-      <button class="tab-button" type="button" data-tab="similarity" aria-pressed="false"><span>類似確認</span><small id="similarity-tab-count">読込中</small></button>
-      <button class="tab-button" type="button" data-tab="about" aria-pressed="false"><span>データ状態</span><small>どこまで完成？</small></button>
-      <a class="tab-button architecture-link" href="minpo-d/"><span>民法演習D</span><small>答えから読む・25章200問</small></a>
-      <a class="tab-button architecture-link" href="gyosei-d/"><span>行政法演習D</span><small>答えから読む・15章120問</small></a>
-      <a class="tab-button architecture-link" href="kenpo-d/"><span>憲法演習D</span><small>答えから読む・10章80問</small></a>
-      <a class="tab-button architecture-link" href="shoho-d/"><span>商法演習D</span><small>設立と機関・2章16問</small></a>
-      <a class="tab-button architecture-link" href="kiso-d/"><span>基礎法学演習D</span><small>法の効力・1章8問</small></a>
-      <a class="tab-button architecture-link" href="chishiki-d/"><span>基礎知識演習D</span><small>諸法令・3章24問</small></a>
-      <a class="tab-button architecture-link" href="study-guide.html"><span>今日の学習の使い方</span><small>間隔反復とAnki</small></a><a class="tab-button architecture-link" href="score-plan-2027.html"><span>得点設計</span><small>令和9年度・164〜198点</small></a><a class="tab-button architecture-link" href="technique/"><span>絞り込みテクニック</span><small>形で肢を切る（語・長さ）</small></a><a class="tab-button architecture-link" href="simple-rules/"><span>法律家の常識</span><small>中身で考えて肢を切る</small></a><a class="tab-button architecture-link" href="legal-doctrines/"><span>法理・法原則</span><small>権利外観法理など</small></a><a class="tab-button architecture-link" href="case-phrases/"><span>判例の言い回し</span><small>この言葉はどの判例か</small></a><a class="tab-button architecture-link" href="tools/"><span>暗記クイズ</span><small>判例の○×・数字の二択</small></a><a class="tab-button architecture-link" href="numbers/"><span>数字の覚え方</span><small>正確に覚える数字だけ</small></a><a class="tab-button architecture-link" href="written-patterns/"><span>記述の型を読む</span><small>回答例と部分点のねらい方</small></a><a class="tab-button architecture-link" href="reading-schema/"><span>読めない文の読み方</span><small>先に枠を作る</small></a><a class="tab-button architecture-link" href="schedule-2027.html"><span>試験日までの予定</span><small>2027/11/14までの予定</small></a><a class="tab-button architecture-link" href="mock-exam/"><span>通し演習</span><small>1年度分を180分で</small></a><a class="tab-button architecture-link" href="exam-practice/"><span>本試験形式の練習</span><small>5肢で解く科目別セット</small></a><a class="tab-button architecture-link" href="question-slots/"><span>問番号ごとの出題傾向</span><small>問37は設立、など</small></a><a class="tab-button architecture-link" href="card-video/"><span>カード動画</span><small>聞きながら○×</small></a><a class="tab-button architecture-link" href="gyosei-map/"><span>科目別マップ</span><small>全6科目を1枚の木で</small></a>
-      <a class="tab-button architecture-link" href="architecture.html"><span>全体構成図</span><small>仕組みと今後</small></a>
-      <a class="tab-button architecture-link" href="docs/"><span>AIへの依頼文</span><small>調査依頼をDL</small></a>
-      <a class="tab-button architecture-link" href="ai-idle-work/"><span>自律作業のまとめ</span><small>変更点と判断待ち</small></a>
+      <details class="tab-menu menu-drill">
+        <summary class="tab-button"><span>演習D案 ▼</span><small>6科目から選ぶ</small></summary>
+        <div class="tab-menu-list" role="group" aria-label="演習D案">
+          <a class="tab-button architecture-link" href="minpo-d/"><span>民法演習D</span><small>答えから読む・25章200問</small></a>
+          <a class="tab-button architecture-link" href="gyosei-d/"><span>行政法演習D</span><small>答えから読む・15章120問</small></a>
+          <a class="tab-button architecture-link" href="kenpo-d/"><span>憲法演習D</span><small>答えから読む・10章80問</small></a>
+          <a class="tab-button architecture-link" href="shoho-d/"><span>商法演習D</span><small>設立と機関・2章16問</small></a>
+          <a class="tab-button architecture-link" href="kiso-d/"><span>基礎法学演習D</span><small>法の効力・1章8問</small></a>
+          <a class="tab-button architecture-link" href="chishiki-d/"><span>基礎知識演習D</span><small>諸法令・3章24問</small></a>
+        </div>
+      </details>
+      <a class="tab-button architecture-link" href="gyosei-map/"><span>科目別マップ</span><small>全6科目を1枚の木で</small></a>
+      <details class="tab-menu menu-memorize">
+        <summary class="tab-button"><span>覚える ▼</span><small>常識・法理・数字など</small></summary>
+        <div class="tab-menu-list" role="group" aria-label="覚える">
+          <a class="tab-button architecture-link" href="memorize-map/"><span>暗記と思考</span><small>覚えるか考えるか</small></a>
+          <a class="tab-button architecture-link" href="simple-rules/"><span>法律家の常識</span><small>中身で考えて肢を切る</small></a>
+          <a class="tab-button architecture-link" href="legal-doctrines/"><span>法理・法原則</span><small>権利外観法理など</small></a>
+          <a class="tab-button architecture-link" href="case-phrases/"><span>判例の言い回し</span><small>この言葉はどの判例か</small></a>
+          <a class="tab-button architecture-link" href="numbers/"><span>数字の覚え方</span><small>正確に覚える数字だけ</small></a>
+          <a class="tab-button architecture-link" href="tools/"><span>暗記クイズ</span><small>判例の○×・数字の二択</small></a>
+          <a class="tab-button architecture-link" href="card-video/"><span>カード動画</span><small>聞きながら○×</small></a>
+          <button class="tab-button" type="button" data-tab="diagrams" aria-pressed="false"><span>図で整理</span><small>解説図6枚</small></button>
+        </div>
+      </details>
+      <details class="tab-menu menu-practice">
+        <summary class="tab-button"><span>解く練習 ▼</span><small>本番形式・解き方</small></summary>
+        <div class="tab-menu-list" role="group" aria-label="解く練習">
+          <a class="tab-button architecture-link" href="mock-exam/"><span>通し演習</span><small>1年度分を180分で</small></a>
+          <a class="tab-button architecture-link" href="exam-practice/"><span>本試験形式の練習</span><small>5肢で解く科目別セット</small></a>
+          <a class="tab-button architecture-link" href="question-slots/"><span>問番号ごとの出題傾向</span><small>問37は設立、など</small></a>
+          <a class="tab-button architecture-link" href="technique/"><span>絞り込みテクニック</span><small>形で肢を切る（語・長さ）</small></a>
+          <a class="tab-button architecture-link" href="reading-schema/"><span>読めない文の読み方</span><small>先に枠を作る</small></a>
+          <a class="tab-button architecture-link" href="written-patterns/"><span>記述の型を読む</span><small>回答例と部分点のねらい方</small></a>
+          <button class="tab-button" type="button" data-tab="quiz" aria-pressed="false"><span>過去問原文</span><small id="quiz-tab-count">読込中</small></button>
+          <button class="tab-button" type="button" data-tab="written" aria-pressed="false"><span>記述式</span><small id="written-tab-count">読込中</small></button>
+        </div>
+      </details>
+      <a class="tab-button architecture-link" href="exam-analysis-2026/"><span>1問ずつの分析</span><small>令和8年度の本試験</small></a>
+      <details class="tab-menu menu-plan">
+        <summary class="tab-button"><span>計画 ▼</span><small>計画と振り返り</small></summary>
+        <div class="tab-menu-list" role="group" aria-label="計画">
+          <a class="tab-button architecture-link" href="plan-2027.html"><span>2027年の計画</span><small>81時間計画</small></a>
+          <a class="tab-button architecture-link" href="score-plan-2027.html"><span>得点設計</span><small>令和9年度・164〜198点</small></a>
+          <a class="tab-button architecture-link" href="schedule-2027.html"><span>試験日までの予定</span><small>2027/11/14までの予定</small></a>
+          <a class="tab-button architecture-link" href="study-guide.html"><span>今日の学習の使い方</span><small>間隔反復とAnki</small></a>
+          <a class="tab-button architecture-link" href="exam-result-2026.html"><span>令和8年度の結果</span><small>本試験の結果と採点</small></a>
+          <a class="tab-button architecture-link" href="level-2026.html"><span>知識レベル</span><small>いまどこまで分かるか</small></a>
+        </div>
+      </details>
+      <details class="tab-menu menu-admin">
+        <summary class="tab-button"><span>管理 ▼</span><small>カード・監査・構成</small></summary>
+        <div class="tab-menu-list" role="group" aria-label="管理">
+          <button class="tab-button" type="button" data-tab="cards" aria-pressed="false"><span>解説カード</span><small id="editorial-tab-count">読込中</small></button>
+          <button class="tab-button" type="button" data-tab="claude" aria-pressed="false"><span>Claude監査</span><small id="claude-tab-count">読込中</small></button>
+          <button class="tab-button" type="button" data-tab="similarity" aria-pressed="false"><span>類似確認</span><small id="similarity-tab-count">読込中</small></button>
+          <button class="tab-button" type="button" data-tab="about" aria-pressed="false"><span>データ状態</span><small>どこまで完成？</small></button>
+          <a class="tab-button architecture-link" href="architecture.html"><span>全体構成図</span><small>仕組みと今後</small></a>
+          <a class="tab-button architecture-link" href="docs/"><span>AIへの依頼文</span><small>調査依頼をDL</small></a>
+        </div>
+      </details>
+      <a class="tab-button architecture-link" href="ai-idle-work/"><span>自律作業</span><small>変更点と判断待ち</small></a>
     </nav>
+    <p class="all-pages-link"><a href="hub.html">すべてのページ（目的別の一覧）→</a></p>
 
     <div id="global-loading" class="message-card">本番データを読み込んでいます…</div>
     <div id="global-error" class="message-card error" hidden></div>
@@ -475,6 +521,6 @@
   <noscript>この画面の利用にはJavaScriptが必要です。</noscript>
   <script src="assets/plain-words.js?v=20261217-2"></script>
   <script src="assets/text-marks.js?v=20261101-4"></script>
-  <script src="app.js?v=20261212-1"></script>
+  <script src="app.js?v=20261217-1"></script>
 </body>
 </html>

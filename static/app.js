@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "20261212-1";
+  const APP_VERSION = "20261217-1";
   const API = "api";
   const PAGE_SIZE = 250;
   const MASTERY_SCORE = 3;
@@ -287,6 +287,27 @@
   function bindTabs() {
     document.querySelectorAll("[data-tab]").forEach((button) => {
       button.addEventListener("click", () => activateTab(button.dataset.tab));
+    });
+    bindTabMenus();
+  }
+
+  // 上部の ▼（<details class="tab-menu">）。2026-12-17 入口の整理（B1）で足した。
+  // 1つ開いたらほかは閉じ、中の項目を押したとき・外側を押したとき・Escで閉じる。
+  function bindTabMenus() {
+    const menus = Array.from(document.querySelectorAll(".app-tabs .tab-menu"));
+    if (!menus.length) return;
+    const closeAll = (except) => menus.forEach((menu) => { if (menu !== except) menu.open = false; });
+    menus.forEach((menu) => {
+      menu.addEventListener("toggle", () => { if (menu.open) closeAll(menu); });
+      menu.querySelectorAll(".tab-menu-list .tab-button").forEach((item) => {
+        item.addEventListener("click", () => { menu.open = false; });
+      });
+    });
+    document.addEventListener("click", (event) => {
+      if (!event.target.closest(".app-tabs .tab-menu")) closeAll(null);
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") closeAll(null);
     });
   }
 

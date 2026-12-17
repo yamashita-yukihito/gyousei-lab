@@ -59,6 +59,22 @@
           "href": "../?cardIds=min-tort-employer-liability-recourse-001#study"
         }
       ]
+    },
+    "q:3488456db1": {
+      "group": "b1-entry-reorg",
+      "title": "B1（入口の整理）：メイン画面のタブをどう整理するか",
+      "decision": "案Aに近い形（利用者が12/17に決定）→ 上部はPCで1行9個にし、ほかのページは▼の中へ入れた。全ページの一覧（すべてのページ）はタブの並びの外にリンクを置いた。",
+      "decidedAt": "2026-12-17",
+      "links": [
+        {
+          "label": "メイン画面",
+          "href": "../"
+        },
+        {
+          "label": "すべてのページ",
+          "href": "../hub.html"
+        }
+      ]
     }
   },
   "questionOverrides": {

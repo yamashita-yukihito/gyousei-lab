@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" type="image/svg+xml" href="assets/favicons/lab.svg">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183a34">
+  <title>すべてのページ | 行政書士 過去問ラボ</title>
+  <link rel="stylesheet" href="architecture.css?v=20261210-1">
+  <style>
+    /* 2026-12-17 入口の整理（B1）で作った。メイン画面の上部に出さないページも、ここから全部開ける */
+    .hub-main { width: min(1120px, calc(100% - 36px)); margin: auto; padding: 28px 0 60px; }
+    .hub-section { padding: 22px 0; border-bottom: 1px solid var(--line); }
+    .hub-section h2 { margin: 0; color: var(--deep); font-size: 20px; }
+    .hub-section > p { margin: 4px 0 12px; color: var(--muted); font-size: 13px; }
+    .hub-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+    .hub-item { display: grid; gap: 2px; padding: 11px 13px; border: 1px solid var(--line); border-radius: 11px;
+      background: var(--paper); color: var(--ink); text-decoration: none; }
+    .hub-item:hover { border-color: var(--green); background: var(--green-soft); }
+    .hub-item strong { color: var(--deep); font-size: 14px; }
+    .hub-item small { color: var(--muted); font-size: 11px; }
+    @media (max-width: 860px) { .hub-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">本文へ移動</a>
+  <header class="architecture-hero">
+    <div class="hero-inner">
+      <nav><a href="index.html">← 過去問ラボへ戻る</a><span>2026-12-17版</span></nav>
+      <p class="eyebrow">ALL PAGES</p>
+      <h1>すべてのページ</h1>
+      <p class="lead">このラボのページを、使う目的で7つに分けて並べました（48ページ）。メイン画面の上部と ▼ にも同じページが入っています。</p>
+    </div>
+  </header>
+  <main id="main-content" class="hub-main">
+      <section class="hub-section">
+        <h2>① 毎日の学習</h2>
+        <p>まず開くところ。カードを解き、演習D案で事例を読む。</p>
+        <div class="hub-grid">
+          <a class="hub-item" href="index.html#study"><strong>○×学習</strong><small>カードを解く（主役）</small></a>
+          <a class="hub-item" href="study-guide.html"><strong>今日の学習の使い方</strong><small>間隔反復とAnki</small></a>
+          <a class="hub-item" href="minpo-d/"><strong>民法演習D</strong><small>答えから読む・25章200問</small></a>
+          <a class="hub-item" href="gyosei-d/"><strong>行政法演習D</strong><small>答えから読む・15章120問</small></a>
+          <a class="hub-item" href="kenpo-d/"><strong>憲法演習D</strong><small>答えから読む・10章80問</small></a>
+          <a class="hub-item" href="shoho-d/"><strong>商法演習D</strong><small>設立と機関・2章16問</small></a>
+          <a class="hub-item" href="kiso-d/"><strong>基礎法学演習D</strong><small>法の効力・1章8問</small></a>
+          <a class="hub-item" href="chishiki-d/"><strong>基礎知識演習D</strong><small>諸法令・3章24問</small></a>
+        </div>
+      </section>
+      <section class="hub-section">
+        <h2>② 科目別マップ</h2>
+        <p>科目ごとの論点を1枚の木で見る。</p>
+        <div class="hub-grid">
+          <a class="hub-item" href="gyosei-map/"><strong>行政法マップ</strong></a>
+          <a class="hub-item" href="kenpo-map/"><strong>憲法マップ</strong></a>
+          <a class="hub-item" href="minpo-map/"><strong>民法マップ</strong></a>
+          <a class="hub-item" href="shoho-map/"><strong>商法・会社法マップ</strong></a>
+          <a class="hub-item" href="kiso-map/"><strong>基礎法学マップ</strong></a>
+          <a class="hub-item" href="chishiki-map/"><strong>基礎知識マップ</strong></a>
+        </div>
+      </section>
+      <section class="hub-section">
+        <h2>③ 覚える</h2>
+        <p>常識・法理・判例の言い回し・数字。</p>
+        <div class="hub-grid">
+          <a class="hub-item" href="memorize-map/"><strong>暗記と思考</strong><small>覚えるか考えるか</small></a>
+          <a class="hub-item" href="simple-rules/"><strong>法律家の常識</strong><small>中身で考えて肢を切る</small></a>
+          <a class="hub-item" href="legal-doctrines/"><strong>法理・法原則</strong><small>権利外観法理など</small></a>
+          <a class="hub-item" href="case-phrases/"><strong>判例の言い回し</strong><small>この言葉はどの判例か</small></a>
+          <a class="hub-item" href="numbers/"><strong>数字の覚え方</strong><small>正確に覚える数字だけ</small></a>
+          <a class="hub-item" href="tools/"><strong>暗記クイズ</strong><small>判例の○×・数字の二択</small></a>
+          <a class="hub-item" href="card-video/"><strong>カード動画</strong><small>聞きながら○×</small></a>
+          <a class="hub-item" href="index.html#diagrams"><strong>図で整理</strong><small>解説図6枚</small></a>
+        </div>
+      </section>
+      <section class="hub-section">
+        <h2>④ 解く練習</h2>
+        <p>本番の形で解く・解き方を身につける。</p>
+        <div class="hub-grid">
+          <a class="hub-item" href="mock-exam/"><strong>通し演習</strong><small>1年度分を180分で</small></a>
+          <a class="hub-item" href="exam-practice/"><strong>本試験形式の練習</strong><small>5肢で解く科目別セット</small></a>
+          <a class="hub-item" href="question-slots/"><strong>問番号ごとの出題傾向</strong><small>問37は設立、など</small></a>
+          <a class="hub-item" href="technique/"><strong>絞り込みテクニック</strong><small>形で肢を切る（語・長さ）</small></a>
+          <a class="hub-item" href="reading-schema/"><strong>読めない文の読み方</strong><small>先に枠を作る</small></a>
+          <a class="hub-item" href="written-patterns/"><strong>記述の型を読む</strong><small>回答例と部分点のねらい方</small></a>
+          <a class="hub-item" href="index.html#quiz"><strong>過去問原文</strong><small>過去問をそのまま解く</small></a>
+          <a class="hub-item" href="index.html#written"><strong>記述式</strong><small>実際に入力して確認</small></a>
+        </div>
+      </section>
+      <section class="hub-section">
+        <h2>⑤ 計画と振り返り</h2>
+        <p>令和8年度の振り返りと、令和9年度の計画。</p>
+        <div class="hub-grid">
+          <a class="hub-item" href="exam-analysis-2026/"><strong>1問ずつの分析</strong><small>令和8年度の本試験・作業メモ</small></a>
+          <a class="hub-item" href="plan-2027.html"><strong>2027年の計画</strong><small>81時間計画</small></a>
+          <a class="hub-item" href="score-plan-2027.html"><strong>得点設計</strong><small>令和9年度・164〜198点</small></a>
+          <a class="hub-item" href="schedule-2027.html"><strong>試験日までの予定</strong><small>2027/11/14までの予定</small></a>
+          <a class="hub-item" href="exam-result-2026.html"><strong>令和8年度の結果</strong><small>本試験の結果と採点</small></a>
+          <a class="hub-item" href="level-2026.html"><strong>知識レベル</strong><small>いまどこまで分かるか</small></a>
+        </div>
+      </section>
+      <section class="hub-section">
+        <h2>⑥ 管理</h2>
+        <p>カードの点検・データの状態・仕組み。</p>
+        <div class="hub-grid">
+          <a class="hub-item" href="index.html#cards"><strong>解説カード</strong><small>論点ごとの解説</small></a>
+          <a class="hub-item" href="index.html#claude"><strong>Claude監査</strong><small>法令監査の結果</small></a>
+          <a class="hub-item" href="index.html#similarity"><strong>類似確認</strong><small>似た問題の候補</small></a>
+          <a class="hub-item" href="index.html#about"><strong>データ状態</strong><small>どこまで完成？</small></a>
+          <a class="hub-item" href="architecture.html"><strong>全体構成図</strong><small>仕組みと今後</small></a>
+          <a class="hub-item" href="docs/"><strong>AIへの依頼文</strong><small>調査依頼をDL</small></a>
+          <a class="hub-item" href="ai-idle-work/"><strong>自律作業のまとめ</strong><small>変更点と判断待ち</small></a>
+        </div>
+      </section>
+      <section class="hub-section">
+        <h2>⑦ 古い記録・試作</h2>
+        <p>いまは使わないが残してあるもの。</p>
+        <div class="hub-grid">
+          <a class="hub-item" href="score-plan.html"><strong>得点設計（令和8年度）</strong><small>記録</small></a>
+          <a class="hub-item" href="schedule.html"><strong>予定（令和8年度）</strong><small>記録</small></a>
+          <a class="hub-item" href="minpo-a/"><strong>民法ドリル A案</strong><small>固定配役（試作）</small></a>
+          <a class="hub-item" href="minpo-b/"><strong>民法ドリル B案</strong><small>固定配役（試作）</small></a>
+          <a class="hub-item" href="minpo-c/"><strong>民法ドリル C案</strong><small>連続事例（試作）</small></a>
+        </div>
+      </section>
+  </main>
+</body>
+</html>

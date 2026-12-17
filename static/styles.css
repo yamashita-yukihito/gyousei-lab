@@ -171,6 +171,7 @@ a { color: var(--green); text-underline-offset: 3px; }
   color: inherit;
   text-align: center;
   text-decoration: none;
+  align-content: center;
 }
 .tab-button span { font-size: 14px; font-weight: 800; }
 .tab-button small { color: var(--muted); font-size: 10px; }
@@ -178,6 +179,32 @@ a { color: var(--green); text-underline-offset: 3px; }
 .tab-button.active { background: var(--deep); color: #fff; box-shadow: 0 5px 15px rgba(24,58,52,.18); }
 .tab-button.active small { color: #c8ded4; }
 .architecture-link { align-content: center; }
+
+/* 2026-12-17 入口の整理（B1・案Aに近い形。利用者が選んだ）：上部はPCで1行9個。ほかのページは ▼ の中、全ページの一覧は hub.html */
+.app-tabs { position: relative; }
+.tab-menu { position: relative; }
+.tab-menu > summary { list-style: none; height: 100%; align-content: center; }
+.tab-menu > summary::-webkit-details-marker { display: none; }
+.tab-menu[open] > summary { background: rgba(255,255,255,.8); }
+.tab-menu:has(.tab-button.active) > summary { box-shadow: inset 0 0 0 2px var(--deep); }
+.tab-menu-list {
+  position: absolute;
+  z-index: 30;
+  top: calc(100% + 6px);
+  left: 50%;
+  transform: translateX(-50%);
+  display: grid;
+  gap: 2px;
+  width: 230px;
+  padding: 6px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 12px 30px rgba(24,58,52,.16);
+}
+.tab-menu-list .tab-button { min-height: 50px; }
+.all-pages-link { margin: 6px 4px 0; text-align: right; font-size: 13px; }
+.all-pages-link a { color: var(--deep); font-weight: 700; }
 
 .message-card {
   margin: 24px 0;
@@ -673,7 +700,10 @@ a.past-exam-ref { color: inherit; text-decoration: underline; text-decoration-co
   .header-inner { grid-template-columns: 1fr; gap: 20px; }
   .exam-date-card { max-width: 400px; }
   .summary-grid { grid-template-columns: 1fr 1fr; }
-  .app-tabs { grid-template-columns: repeat(4, 1fr); }
+  .app-tabs { grid-template-columns: repeat(5, 1fr); }
+  /* 2段になるので、▼の中身はタブの並びの幅いっぱいに開く（右端の▼が画面の外へはみ出さないように） */
+  .tab-menu { position: static; }
+  .tab-menu-list { left: 8px; right: 8px; width: auto; transform: none; top: auto; margin-top: 6px; grid-template-columns: 1fr 1fr; }
   .section-heading { grid-template-columns: 1fr; gap: 8px; }
   .filter-bar { grid-template-columns: 1fr 1fr; }
   .split-layout { grid-template-columns: 1fr; }
@@ -701,6 +731,8 @@ a.past-exam-ref { color: inherit; text-decoration: underline; text-decoration-co
   .status-strip > div { white-space: normal; }
   .app-tabs { margin-inline: -3px; padding: 5px; gap: 3px; border-radius: 10px; }
   .app-tabs { grid-template-columns: repeat(3, 1fr); }
+  .tab-menu-list { left: 3px; right: 3px; }
+  .tab-menu-list .tab-button small { display: block; }
   .tab-button { min-height: 51px; padding: 5px 2px; }
   .tab-button span { font-size: 13px; }
   .tab-button small { display: none; }

@@ -7,130 +7,15 @@
   ],
   "latestDate": "2026-12-17",
   "summary": {
-    "sessionCount": 140,
-    "changeCount": 1006,
-    "highlightCount": 57,
+    "sessionCount": 141,
+    "changeCount": 1011,
+    "highlightCount": 58,
     "minorCount": 0,
-    "questionCount": 1,
-    "resolvedQuestionCount": 7,
+    "questionCount": 0,
+    "resolvedQuestionCount": 8,
     "activeTasks": []
   },
-  "openQuestions": [
-    {
-      "id": "q:3488456db1",
-      "date": "2026-12-11",
-      "actor": "Gemini 4 Neon・Antigravity",
-      "title": "B1（入口の整理）：メイン画面のタブをどう整理しますか（試作のスクショあり）",
-      "points": [
-        "今はタブが33個あり、スマホではタブだけで画面がほぼ埋まります。令和8〜9年度に増えた5ページ（1問ずつの分析・令和8年度の結果・知識レベル・2027年の計画・暗記と思考）には、メイン画面からの入口がありません。",
-        "どの案でも、今のURL（#quiz など）はそのまま開けます。"
-      ],
-      "options": [
-        "案A（おすすめ）：上部のタブを7つに絞り、残りは「すべてのページ」から開く（使う回数の少ない画面は1クリック増える）",
-        "案B：38個を3つのグループに分けて並べる（スマホではタブが画面1つ分を超える）",
-        "案C：今の33個に6個を足す（見た目はほぼ今のまま。タブの多さは変わらない）"
-      ],
-      "gallery": [
-        {
-          "label": "今（タブ33個）",
-          "images": [
-            {
-              "src": "b1/current-pc.png",
-              "alt": "今のメイン画面のタブ（PC幅）",
-              "caption": "PC幅",
-              "kind": "pc"
-            },
-            {
-              "src": "b1/current-sp.png",
-              "alt": "今のメイン画面のタブ（スマホ幅）",
-              "caption": "スマホ幅",
-              "kind": "sp"
-            }
-          ]
-        },
-        {
-          "label": "案A（おすすめ）：上部は7つ。残りは「すべてのページ」へ",
-          "images": [
-            {
-              "src": "b1/A-pc.png",
-              "alt": "案Aのタブ（PC幅）",
-              "caption": "PC幅",
-              "kind": "pc"
-            },
-            {
-              "src": "b1/A-open-pc.png",
-              "alt": "案Aで「演習D案▼」を開いたところ（PC幅）",
-              "caption": "PC幅・「演習D案▼」を開いたところ",
-              "kind": "pc"
-            },
-            {
-              "src": "b1/A-sp.png",
-              "alt": "案Aのタブ（スマホ幅）",
-              "caption": "スマホ幅",
-              "kind": "sp"
-            }
-          ]
-        },
-        {
-          "label": "案A・案Cで新しく作る「すべてのページ」（全40ページを目的で5つに分ける）",
-          "images": [
-            {
-              "src": "b1/hub-pc.png",
-              "alt": "すべてのページ（PC幅）",
-              "caption": "PC幅",
-              "kind": "pc"
-            },
-            {
-              "src": "b1/hub-sp.png",
-              "alt": "すべてのページ（スマホ幅）",
-              "caption": "スマホ幅",
-              "kind": "sp"
-            }
-          ]
-        },
-        {
-          "label": "案B：3つのグループ（毎日／理解・直前／分析・管理）で38個",
-          "images": [
-            {
-              "src": "b1/B-pc.png",
-              "alt": "案Bのタブ（PC幅）",
-              "caption": "PC幅",
-              "kind": "pc"
-            },
-            {
-              "src": "b1/B-sp.png",
-              "alt": "案Bのタブ（スマホ幅）",
-              "caption": "スマホ幅",
-              "kind": "sp"
-            }
-          ]
-        },
-        {
-          "label": "案C：今の33個に「すべてのページ」と5ページを足して39個",
-          "images": [
-            {
-              "src": "b1/C-pc.png",
-              "alt": "案Cのタブ（PC幅）",
-              "caption": "PC幅",
-              "kind": "pc"
-            },
-            {
-              "src": "b1/C-sp.png",
-              "alt": "案Cのタブ（スマホ幅）",
-              "caption": "スマホ幅",
-              "kind": "sp"
-            }
-          ]
-        }
-      ],
-      "galleryNote": "どれも試作です（本番の画面は変えていません）。点線は新しく足すタブ、タブより下の枠は、選んだ画面が出る場所です。画像を押すと大きく開きます。",
-      "detail": "docs/ai-idle-work/PROPOSAL_entry_reorg.md の案A（おすすめ・上部タブを毎日使う最小構成へ絞り入口ハブを新設）／案B（トップを用途別3グループへ整理）／案C（既存タブは維持し入口ハブと不足5ページだけ追加）のどれにするか。",
-      "links": [],
-      "proposals": [
-        "PROPOSAL_entry_reorg.md"
-      ]
-    }
-  ],
+  "openQuestions": [],
   "resolvedQuestions": [
     {
       "id": "q:f6758362ff",
@@ -153,6 +38,22 @@
         {
           "label": "カードを開く",
           "href": "../?cardIds=gyo-act-public-right-succession-001#study"
+        }
+      ]
+    },
+    {
+      "id": "q:3488456db1",
+      "title": "B1（入口の整理）：メイン画面のタブをどう整理するか",
+      "decision": "案Aに近い形（利用者が12/17に決定）→ 上部はPCで1行9個にし、ほかのページは▼の中へ入れた。全ページの一覧（すべてのページ）はタブの並びの外にリンクを置いた。",
+      "decidedAt": "2026-12-17",
+      "links": [
+        {
+          "label": "メイン画面",
+          "href": "../"
+        },
+        {
+          "label": "すべてのページ",
+          "href": "../hub.html"
         }
       ]
     },
@@ -206,6 +107,13 @@
     }
   ],
   "highlights": [
+    {
+      "id": "k:58df5b85d2",
+      "date": "2026-12-17",
+      "title": "B1 を入れた。",
+      "summary": "上部の並びと▼の分け方（覚える・解く練習・計画・管理）は AI が決めた。名前が長くて2行に折れた「計画と振り返り」「自律作業のまとめ」は、上部では「計画」「自律作業」にした。",
+      "links": []
+    },
     {
       "id": "k:8bc9948935",
       "date": "2026-12-17",
@@ -1110,6 +1018,80 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:63b0409a84",
+      "date": "2026-12-17",
+      "actor": "Claude Opus 5.5",
+      "title": "利用者の返事：B1（入口の整理）を案Aに近い形で入れた",
+      "startState": "利用者との会話で開始（HEAD = cf4a630、作業ツリーは clean）。",
+      "changes": [
+        {
+          "id": "c:cb20bbb421",
+          "title": "メイン画面（static/index.html）の上部を9個にした",
+          "body": "○×学習・演習D案▼・科目別マップ・覚える▼・解く練習▼・1問ずつの分析・計画▼・管理▼・自律作業。▼は <details class=\"tab-menu\"> で、1つ開くとほかは閉じ、中の項目・外側・Esc で閉じる（app.js の bindTabMenus）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:3ca97dec2e",
+          "title": "前の33個（SPA のタブ8個とリンク25個）と、入口の無かった5ページ（1問ずつの分析・令和8年度の結果・知識レベル・2027年の計画・暗記と思考）は、全部どれかの▼か上部に入れた（前後の集合の差を機械で見て0）。SPA のタブは要素を消さずに▼の中へ移しただけなので、#quiz などの直打ちはそのまま開け、その▼の見出しに枠が付く。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:b6080b4310",
+          "title": "全ページの一覧 static/hub.html（すべてのページ。",
+          "body": "7区分・48ページ。令和8年度の記録2ページと民法ドリルA〜C案の試作も入れた）を足し、タブの並びのすぐ下の右にリンクを置いた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:9e4e1a5a88",
+          "title": "スマホ幅では3列（3段）、861px 未満では5列（2段）。",
+          "body": "▼の中身はタブの並びの幅いっぱいに2列で開く。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:486c874f3b",
+          "title": "版を 20261217-1 に上げた（APP_VERSION・styles.css?v=・app.js?v=）。",
+          "body": "ARCHITECTURE.md（§7 と履歴）・architecture.html（独立ページの一覧）・本試験の分析の作業メモ「入口の整理」（done）・PROPOSAL・TASKS を直し、README の予約文の「B1 を実装しない」を外した。",
+          "taskTags": [
+            "B1"
+          ],
+          "commits": [],
+          "links": [
+            {
+              "label": "全体構成図",
+              "href": "../architecture.html"
+            }
+          ],
+          "proposals": []
+        }
+      ],
+      "confirms": [
+        {
+          "id": "k:58df5b85d2",
+          "title": "B1 を入れた。",
+          "why": "上部の並びと▼の分け方（覚える・解く練習・計画・管理）は AI が決めた。名前が長くて2行に折れた「計画と振り返り」「自律作業のまとめ」は、上部では「計画」「自律作業」にした。",
+          "links": []
+        }
+      ],
+      "addedCards": [],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. gyo-litigation-standing-001 の元問題（goukakudojyo:1288 肢2）と、Aの出どころ（goukakudojyo:1655 肢1）の食い違いを見る。"
+    },
     {
       "id": "s:a3f06844cf",
       "date": "2026-12-17",
@@ -13854,6 +13836,7 @@
       "name": "入口の整理",
       "status": "案作成済",
       "badges": [
+        "実装済 2026-12-17（利用者が案Aに近い形を選んだ。上部はPCで1行9個、ほかは▼の中、全ページの一覧 static/hub.html はタブの並びの外から）",
         "案作成済 2026-12-11：PROPOSAL_entry_reorg.md",
         "試作のスクショ済 2026-12-12（利用者の依頼）：案A〜C・入口ハブの試作を撮って、まとめページの B1 の質問に貼った（static/ai-idle-work/b1/、試作のもとは docs/ai-idle-work/prototypes/b1/）。メイン画面は変えていない"
       ],
