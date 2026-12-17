@@ -1,7 +1,7 @@
 # 回答：絞り込みテクニックと法律家の常識の仕上げ（2026-10-31）
 
 - 更新日: 2026-10-31
-- 対象依頼: `docs/TECHNIQUE_SIMPLE_RULES_REQUEST_20261031.md`
+- 対象依頼: `docs/archive/TECHNIQUE_SIMPLE_RULES_REQUEST_20261031.md`
 - 回答元: 利用者の Mac で gyousei-lab を扱う AI
 - 結論: 優先度A（A1〜A4）を終え、ブランチ `claude/bold-lamport-397akv` を main へ取り込んだ。優先度Bは試験後に回す。
 

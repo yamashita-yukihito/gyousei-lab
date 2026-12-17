@@ -104,7 +104,7 @@ curl -fsS http://127.0.0.1:8817/health
 
 ### 2-3. 得点計画を改訂した
 
-`ARCHITECTURE.md`「1.5 得点計画」。根拠は `docs/PASS_STRATEGY_RESEARCH_WITH_RAMUNEGU.md`
+`ARCHITECTURE.md`「1.5 得点計画」。根拠は `docs/archive/PASS_STRATEGY_RESEARCH_WITH_RAMUNEGU.md`
 （利用者がChatGPTに調べさせた合格者調査。ラムネグというブログが中心）。
 
 改訂点は3つ。

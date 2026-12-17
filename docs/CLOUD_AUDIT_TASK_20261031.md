@@ -157,7 +157,7 @@ python3 -c "import json,card_edit; d=json.load(open('content/explanation_cards.j
 - **JSONを整形し直さない。** 利用者が同じファイルへ質問ノートを足し続けている。直した行だけが差分になるようにする。`git diff --stat` で確かめる。
 - **public リポジトリである。** 新しく問題文や取得元の解説を貼らない。外部サイトの過去問を取得しない。秘密情報を書かない。
 - **蒸し返さない（利用者の決定）：** 記述式の作り込み、カードの削減、商法の深掘り、holdout、§4.1・§5.4 の「やらない」と決めたもの。
-- 新しいカード、新しい機能、依頼書 `docs/TECHNIQUE_SIMPLE_RULES_REQUEST_20261031.md` の優先度B（非公開データが要る）は、やらない。
+- 新しいカード、新しい機能、依頼書 `docs/archive/TECHNIQUE_SIMPLE_RULES_REQUEST_20261031.md` の優先度B（非公開データが要る）は、やらない。
 
 ## 6. 記録の形（`docs/CLOUD_AUDIT_PROGRESS.md`）
 
