@@ -118,6 +118,8 @@ PYTHONDONTWRITEBYTECODE=1 /opt/homebrew/bin/python3.12 scripts/check_card_sync.p
   カード以外のページは、同じフォルダの `pagecheck.mjs <出力フォルダ> <指定.json>`（出るはずの文・残っていてはいけない文・横はみ出し・JSエラー）。**`cardcheck.sh` は単独で流す。** ほかの `cardcheck.sh` や `pagecheck.mjs` と同時に流すと、APIへの接続があふれて読み込みに失敗し、「開けた=false」になる（APIが同時に受け付けられる接続は5本まで。2026-12-25に確かめた。直し方の案は `PROPOSAL_study_queue_speed.md`）。
 - **カードの無い論点を探す**（同じフォルダの `gap.py`。読み取りだけ。2026-12-25に追加）：20年分と令和8年度の書き起こしを、頻出度監査と⑤に突き合わせる。
   `gap.py uncounted 行政法`（どのカードも数えていない問）、`gap.py open 行政法 不服申立`（⑤に載っていない肢）、`gap.py grep 語`、`gap.py q 2012-q14 -x`（1問の全文と解説）、`gap.py card <カードID>`。
+- **条文・判例・役所の資料の原文を読む**（同じフォルダの `webtools/`。使い方は中の `README.txt`。読み取りだけ）：取ってきたものは `/tmp` の新しいフォルダへ置き、読む Python には `-I` を付ける。
+  **判決文を引くときは、その文が「理由」（裁判所の判断）にあるかを確かめる。** 「事実」「請求原因」「控訴人は」の中の文は、当事者の主張。検索の要約は、この2つを区別しないことがある（2026-12-25、審査庁側の主張を裁判所の判断と取り違えかけた）。
 - **テストを分けて同時に流す**（同じフォルダの `utshard.py <何組目(0から)> <組の数>`。2026-12-25に追加）：`tests/` をファイル単位で分ける。全組が OK なら `unittest discover` の全体 OK と同じ。
 - **push 前の点検**（同じフォルダの `prepush.py`。リポジトリの中で流す）：origin/main からの追加行に、ホームの絶対パス・接続先・鍵らしい文字と、令和8年度の問題文（書き起こしと15字以上同じ並び）が無いかを見る。
 - **`cards_by_slot.json` の再生成**（`scripts/question_slots/build_cards_by_slot.py`）：

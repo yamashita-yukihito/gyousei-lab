@@ -7,15 +7,13 @@
   ],
   "latestDate": "2026-12-25",
   "summary": {
-    "sessionCount": 148,
-    "changeCount": 1039,
+    "sessionCount": 149,
+    "changeCount": 1046,
     "highlightCount": 61,
     "minorCount": 0,
     "questionCount": 1,
     "resolvedQuestionCount": 8,
-    "activeTasks": [
-      "A7（作業中 Opus 5.6 2026-12-25 04:22…）"
-    ]
+    "activeTasks": []
   },
   "openQuestions": [
     {
@@ -136,9 +134,10 @@
     {
       "id": "cards:2026-12-25",
       "date": "2026-12-25",
-      "title": "AIが足したカード 6枚",
+      "title": "AIが足したカード 7枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "gyo-aia-correction-order-001",
         "gyo-aia-decision-binding-001",
         "gyo-aia-decision-form-reason-001",
         "gyo-aia-participant-001",
@@ -148,8 +147,8 @@
       ],
       "links": [
         {
-          "label": "6枚をまとめて開く",
-          "href": "../?cardIds=gyo-aia-decision-binding-001,gyo-aia-decision-form-reason-001,gyo-aia-participant-001,gyo-aia-filing-method-001,gyo-aia-standing-001,gyo-aia-scope-exclusion-001#study"
+          "label": "7枚をまとめて開く",
+          "href": "../?cardIds=gyo-aia-correction-order-001,gyo-aia-decision-binding-001,gyo-aia-decision-form-reason-001,gyo-aia-participant-001,gyo-aia-filing-method-001,gyo-aia-standing-001,gyo-aia-scope-exclusion-001#study"
         }
       ]
     },
@@ -1098,6 +1097,88 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:e2f4abad26",
+      "date": "2026-12-25",
+      "actor": "Claude Opus 5.6",
+      "title": "137回目：放置用の7回目 行政不服審査法のカードを1枚足した（審査請求書の不備と補正命令）",
+      "startState": "clean（HEAD = ebc400c）。",
+      "changes": [
+        {
+          "id": "c:6d996fd617",
+          "title": "カード gyo-aia-correction-order-001 を足した（455枚目。",
+          "body": "審査請求書の不備と補正命令＝23条、審理手続をしないでする却下＝24条。3問：平成18年問14・令和元年問15・令和5年問16。繰り返し出題）。Aは令和5年問16肢4の原文（×。不備があっても、審理員を指名して審理手続を開始しなければならない）。3問は「候補」だが、2問が問の答えそのもので、行政手続法7条（申請の不備。頻出）と答えが逆になる対の論点なので作った。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:00001f4558",
+          "title": "前の回で4問と見込んでいたうち、平成26年問15エは数えなかった。",
+          "body": "審査請求書の記載事項を誤って教示したときの話で、×になる理由は「記載事項は、教示することに入っていない」（82条1項）から。補正の義務を問う肢ではない。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:03c4e39f57",
+          "title": "平成18年問14肢4の今の文は、合格道場が法改正に合わせて前半を書き直したものだったので、⑤に「法改正に合わせた改題版」の印を付けた。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:f7403433e8",
+          "title": "行政手続法7条のカード gyo-aps-formal-defect-001 の⑤に、もう数えている平成24年問11肢5を足した（回数は変えていない）。⑥の「審査請求書の補正命令」との比較には、相手のカードが無くてリンクが無かったので、新しいカードへ結んだ。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:ff29afdc33",
+          "title": "読みのたすけの「補正」は「申請者に直してもらうこと」と書いてあり、審査請求書に合わなかったので直した。",
+          "body": "不適法・審理手続を足した（版は 20261225-4）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:4a42784052",
+          "title": "README.md §6 に、判決文を引くときの注意を足した。",
+          "body": "TASKS の B1 の状態の書き方を直した（まとめページで「案作成済」と出ていたのが「済」になった）。",
+          "taskTags": [
+            "B1"
+          ],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:fbf3704ed0",
+          "title": "スクリプトは非公開領域の idle_work/a7_20261225/card_aia_correction.py、控えは canonical・curation の *.pre-aia-correction-20261225。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [],
+      "addedCards": [
+        "gyo-aia-correction-order-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. A7 の続き。行政不服審査法で残っている論点（弁明書と反論書・職権の証拠調べ・閲覧と写し）は、語で引いた範囲ではどれも1〜2問なので作らない。次は gap.py open 行政法 <語> で、行政事件訴訟法・国家賠償法・行政手続法。そのあと民法の総則と物権・憲法の統治。 2. 小さな直し：教示の2枚（gyo-aia-guidance-omission-001・gyo-aia-guidance-request-001）が、数えているのに⑤に載せていない肢を足す。平成26年問15イ・エと、平成18年問19肢4・5。 3. 行政不服審査法のカードは○9枚・×22枚。科目の目安（○が3〜5割）は行政法全体で39％なので合っているが、次にこの法律で作るときは、問の答えになった○の肢を先に探す。 4. 衆議院の優越は2回（平成21年問7・平成28年問5肢5）。令和の出題が増えたら作る。科目をまたぐ論点は、ほかの科目の問も語で引いて数える。 5. B5 は返事待ち。返事が来たら、提案書の「入れる手順」のとおりにする。"
+    },
     {
       "id": "s:3c5fea80ff",
       "date": "2026-12-25",
@@ -14206,7 +14287,7 @@
       "group": "A",
       "code": "A7",
       "name": "来年のカード追加（作業ツリーが clean のときだけ）",
-      "status": "作業中",
+      "status": "一部済",
       "badges": [
         "一部済 2026-12-11：利用者が頼んだ2枚（併存的債務引受・種類債権の特定）を足した。遺留分は作らない（記述式を数えても1回。AGENTS.md §5.3、2026-12-11に数え直した）。次は優先1（憲法の人権・民法の債権・行政法総論）から、20年で2回以上出ている論点",
         "一部済 2026-12-12（放置用）：過失相殺（722条2項）のカード min-tort-comparative-negligence-001 を足した（378枚目。平成27年問34・令和3年問34）。次の候補は LOG の21回目",
@@ -14278,9 +14359,9 @@
         "一部済 2026-12-25（放置用・133回目）：優先1の3分野は数え終わっているので、5回以上は必ず作る決まりに従って行政不服審査法を洗い直し、頻出なのにカードが無かった2枚を足した（一般概括主義と適用除外 gyo-aia-scope-exclusion-001〔8問〕、処分について審査請求ができる人 gyo-aia-standing-001〔6問〕。449・450枚目）。行政不服審査法の残りの候補は、審査請求の方式と経由（6〜7問）・参加人（5問）・裁決の方式と理由（4〜5問）・裁決の拘束力（4問）・補正と却下（4問）。問の一覧は LOG の133回目",
         "一部済 2026-12-25（放置用・134回目）：行政不服審査法の2枚を足した（審査請求の出し方＝書面が原則と処分庁経由 gyo-aia-filing-method-001〔7問〕、参加人 gyo-aia-participant-001〔5問〕。451・452枚目）。残りの候補は、裁決の方式と理由（4〜5問）・裁決の拘束力（4問）・補正と却下（4問）。問の一覧は LOG の134回目。利用者の依頼でここで止めた。再開は /jiritsu start",
         "一部済 2026-12-25（放置用・135回目）：利用者の依頼で再開し、行政不服審査法の2枚を足した（裁決の方式と理由 gyo-aia-decision-form-reason-001〔5問〕、裁決の拘束力 gyo-aia-decision-binding-001〔4問〕。453・454枚目）。残りの候補は補正と却下（4問）。カードの追加が3回続いたので、次は B3、そのあと A7 の続き。LOG の135回目",
-        "作業中 Opus 5.6 2026-12-25 04:22（放置用）：行政不服審査法のカード1枚（審査請求書の補正命令と却下 gyo-aia-correction-order-001）。控えは canonical・curation の *.pre-aia-correction-20261225"
+        "一部済 2026-12-25（放置用・137回目）：行政不服審査法の1枚を足した（審査請求書の不備と補正命令 gyo-aia-correction-order-001〔3問〕。455枚目）。この法律の残りの論点は1〜2問なので作らない。次は行政事件訴訟法・国家賠償法・行政手続法、そのあと民法の総則と物権・憲法の統治。LOG の137回目"
       ],
-      "active": "作業中 Opus 5.6 2026-12-25 04:22（放置用）：行政不服審査法のカード1枚（審査請求書の補正命令と却下 gyo-aia-correction-order-001）。控えは canonical・curation の *.pre-aia-correction-20261225"
+      "active": null
     },
     {
       "group": "A",
