@@ -972,6 +972,18 @@
   "goukakudojyo_archive:148:choice:5": "書面によることが原則であり",
   "goukakudojyo:1704:choice:2": "審査請求に参加することは許されない",
   "goukakudojyo_archive:144:choice:4": "利害関係人の不服申立てへの参加について明示的には定めていない",
-  "goukakudojyo_archive:264:choice:5": "関係行政機関には、当該手続への参加を申し立てることが認められている"
+  "goukakudojyo_archive:264:choice:5": "関係行政機関には、当該手続への参加を申し立てることが認められている",
+  "goukakudojyo:1526:choice:エ": "異なることとなった理由を示すことまでは求められていない",
+  "goukakudojyo_archive:384:choice:1": "これが附されていなくとも、裁決が違法となることはない",
+  "goukakudojyo_archive:384:choice:3": "緊急を要する場合は、口頭ですることも許される",
+  "goukakudojyo_archive:83:choice:3": "理由の記載の不備のみのために裁決が取消されることはない",
+  "goukakudojyo_archive:564:choice:5": "決定により終了するのが原則",
+  "goukakudojyo:1645:choice:2": "同一の不利益処分を再び行うことができる",
+  "goukakudojyo:1645:choice:1": "当該不利益処分を取り消さなければならない",
+  "goukakudojyo:1645:choice:5": "当該申請に対する許認可処分とみなされる",
+  "goukakudojyo_archive:325:choice:5": "取消判決の拘束力に相当する規定は設けられていない",
+  "goukakudojyo_archive:328:choice:ア": "職権で取り消さなければならない",
+  "goukakudojyo_archive:328:choice:ウ": "国に所属する行政庁には、判決の拘束力は及ばない",
+  "goukakudojyo:1347:choice:3": "当然に申請を認める処分をしなければならない"
  }
 }
