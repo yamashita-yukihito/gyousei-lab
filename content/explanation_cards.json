@@ -9913,9 +9913,14 @@
       ],
       "sourceRefs": [
         {
+          "rawId": "goukakudojyo:1655",
+          "choiceNumber": 1,
+          "relationship": "provider-explanation-primary"
+        },
+        {
           "rawId": "goukakudojyo:1288",
           "choiceNumber": 2,
-          "relationship": "provider-explanation-primary"
+          "relationship": "related-past-question"
         }
       ],
       "relatedPastQuestions": [
