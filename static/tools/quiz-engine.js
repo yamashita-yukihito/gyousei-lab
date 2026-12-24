@@ -274,7 +274,8 @@
   }
 
   Promise.all([
-    fetch(root.dataset.set).then((res) => res.json()),
+    // 問題のデータはよく足すので、前に読んだ版が残っていても、変わっていないかを毎回確かめる。
+    fetch(root.dataset.set, { cache: "no-cache" }).then((res) => res.json()),
     fetch("../simple-rules/exam-links.json").then((res) => res.json()).catch(() => ({})),
   ]).then(([data, links]) => {
     questions = data.questions;

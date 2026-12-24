@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "20261225-6";
+  const APP_VERSION = "20261225-7";
   const API = "api";
   const PAGE_SIZE = 250;
   const MASTERY_SCORE = 3;
@@ -1994,7 +1994,7 @@
   let minpoDrillByCard = new Map();
   function loadMinpoDrillIndex() {
     Promise.all(DRILLS.map((drill) =>
-      fetch(drill.dir + "/chapters.json", { headers: { Accept: "application/json" } })
+      fetch(drill.dir + "/chapters.json", { cache: "no-cache", headers: { Accept: "application/json" } })
         .then((res) => {
           if (!res.ok) throw new Error("HTTP " + res.status);
           return res.json();

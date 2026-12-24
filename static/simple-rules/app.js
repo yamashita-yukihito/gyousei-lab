@@ -256,7 +256,8 @@
   showTab(hashTab() || "sense", false);
 
   function load(path, read) {
-    return fetch(path + "?v=20261101-4").then((res) => {
+    // 本文（content.md）はカードを足すたびに変わるので、前に読んだ版が残っていても、変わっていないかを毎回確かめる。
+    return fetch(path, { cache: "no-cache" }).then((res) => {
       if (!res.ok) throw new Error(path + ": HTTP " + res.status);
       return read(res);
     });

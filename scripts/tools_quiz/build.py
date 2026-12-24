@@ -8,6 +8,7 @@
 news（任意）は問題文の下に出す「ひとこと」（装飾を外して40字以内。カードと同じ装飾記法が使える。ニュースに詳しい人がピンとくる短い一言。日付や「衆議院の首相指名」のような重い語を並べない。答えが分かってもよい）。
 refs は「令和4年問6」の形で、simple-rules/exam-links.json にある問番号だけを使う。
 画面の動きは quiz-engine.js / quiz-engine.css の1か所だけに持つ。変えたら VERSION を上げて書き出し直す。
+data/*.json は毎回確かめてから読む（no-cache）ので、問題を足すだけなら VERSION は上げなくてよい。
 """
 import html
 import json
@@ -17,7 +18,7 @@ from pathlib import Path
 
 APP = Path(__file__).resolve().parents[2]
 TOOLS = APP / "static" / "tools"
-VERSION = "20261224-1"
+VERSION = "20261225-1"
 MARKUP = re.compile(r"(\*\*[^*\n]+\*\*|__[^_\n]+__|==[^=\n]+==|!![^!\n]+!!|%%[^%\n]+%%|@@[^@\n]+@@)")
 REF = re.compile(r"^(平成|令和)(元|\d+)年問\d+")
 
