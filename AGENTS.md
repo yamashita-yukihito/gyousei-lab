@@ -19,6 +19,7 @@
 - **残作業（利用者が「あとでやる」と決めた作業）の正本は `static/exam-analysis-2026/analysis.json` の `backlog` と、各問の `actions` の `status: "memo"`**（画面は本試験の分析ページの「作業メモ」欄）。利用者は忘れるので、後回しにした作業は必ずここへ足し、済んだら `done` にする（2026-11-09に利用者が依頼）。
 - **いま進んでいる作業（2026-11-17時点）は、令和8年度の本試験の1問ずつ分析**（決まりは `docs/rules/exam-analysis.md`）。番号順で、どこまで済んだかは `static/exam-analysis-2026/analysis.json` の `questions` で確かめる。利用者が問題の写真を1問ずつ渡すので、その問だけ進める。
 - **「余ったトークンで自律作業（最適化）をして」と頼まれたら `docs/ai-idle-work/README.md` を読む**（2026-12-10に利用者が依頼。作業の一覧は同じフォルダの `TASKS.md`、引き継ぎは `LOG.md`）。
+  **「自律作業を止めて」「再開して」と頼まれたら、`docs/ai-idle-work/jiritsu-skill/SKILL.md` のとおりにする**（利用者が打つ `/jiritsu stop`・`/jiritsu start` と同じ。2026-12-25に利用者が依頼）。
 - `rg` は `/opt/homebrew/bin/rg` にある（2026-11-17に確認。以前は未導入だった）。見つからない環境では `grep` と `find` を使う。
 
 ## 2. このサービスの目的
