@@ -51,7 +51,6 @@
 
   const script = document.currentScript;
   const base = script ? new URL(".", script.src).href : "";
-  const version = script ? (new URL(script.src).searchParams.get("v") || "") : "";
   let terms = null;
   let patterns = null;
   let observer = null;
@@ -276,7 +275,8 @@
   }
 
   function start() {
-    fetch(base + "plain-words.json" + (version ? "?v=" + encodeURIComponent(version) : ""))
+    // 辞書は毎回確かめてから読む（no-cache）。語を足す・直すだけなら、各ページの ?v= は上げなくてよい
+    fetch(base + "plain-words.json", { cache: "no-cache" })
       .then((response) => (response.ok ? response.json() : null))
       .then((data) => {
         if (!data) return;

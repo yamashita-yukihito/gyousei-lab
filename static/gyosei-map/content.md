@@ -271,8 +271,8 @@
 - 取消訴訟の訴訟要件 [重要] @gyosei-d/suit-gate
   - 処分性 [重要] [処分性の暗記ドリル](../tools/quiz3.html)
     - 判断基準 :: 公権力性・直接具体的に権利義務を形成・確定・外部への効果
-    - あり :: 保育所廃止条例、土地区画整理事業計画、病院開設中止の勧告、二項道路の一括指定 {gyo-litigation-nursery-ordinance-001} {gyo-litigation-land-readjustment-plan-001} {gyo-litigation-medical-recommendation-001} {gyo-litigation-road-designation-001}
-    - なし [重点] :: 用途地域の指定（一般的抽象的）、水道料金を改定する条例（みんなに向けた一般的な改定）、通達 {gyo-litigation-zoning-001} {gyo-litigation-water-rate-ordinance-001}
+    - あり :: 保育所廃止条例、土地区画整理事業計画、病院開設中止の勧告、二項道路の一括指定、登録免許税の還付通知を断る通知、税関長の輸入禁制品の通知 {gyo-litigation-nursery-ordinance-001} {gyo-litigation-land-readjustment-plan-001} {gyo-litigation-medical-recommendation-001} {gyo-litigation-road-designation-001} {gyo-litigation-refund-notice-refusal-001}
+    - なし [重点] :: 用途地域の指定（一般的抽象的）、水道料金を改定する条例（みんなに向けた一般的な改定）、反則金の納付の通告（納める義務が生じない）、通達 {gyo-litigation-zoning-001} {gyo-litigation-water-rate-ordinance-001}
   - 原告適格 [重要] {gyo-litigation-standing-001}
     - 基準 :: 「法律上の利益を有する者」＝法律上保護された利益説（9条1項）
     - 第三者の判定（9条2項） :: 法令の文言だけでなく、趣旨・目的、利益の内容・性質を考慮
@@ -294,7 +294,7 @@
     - 専門技術的判断 [重点] :: 審査基準と判断過程に不合理な点があるかを見る（伊方原発） {gyo-litigation-ikata-review-001}
   - 訴訟主体の役割 [重点]
     - 処分権主義・弁論主義 :: 民事訴訟と同じが基本
-    - 職権証拠調べ :: できる（24条）。ただし職権探知まではしない
+    - 職権証拠調べ [抑えめ] :: できる（24条）。訴訟要件のことにも、本案（処分が違法かどうか）のことにも使える。結果について当事者の意見をきく。ただし職権探知まではしない {gyo-litigation-ex-officio-evidence-001}
     - 釈明処分の特則 :: 処分の理由を明らかにする資料の提出を求められる
   - 審理過程の諸問題 [重点]
     - 関連請求の移送・併合 :: 関連する請求をまとめて審理できる

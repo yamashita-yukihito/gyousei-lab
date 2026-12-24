@@ -812,6 +812,9 @@
       "4": [
        "gyo-enforcement-immediate-compulsion-001",
        "gyo-enforcement-order-fine-001"
+      ],
+      "5": [
+       "gyo-litigation-refund-notice-refusal-001"
       ]
      },
      "near": {},
@@ -827,6 +830,10 @@
       {
        "id": "gyo-enforcement-order-fine-001",
        "label": "行政上の秩序罰を科す手続"
+      },
+      {
+       "id": "gyo-litigation-refund-notice-refusal-001",
+       "label": "処分性：登録免許税の還付通知を登記機関が断る通知は、簡単に早く返してもらう手続を使える地位を否定するので、行政処分に当たる（最判平17.4.14）"
       }
      ]
     },

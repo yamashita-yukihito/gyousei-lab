@@ -1004,6 +1004,19 @@
   "goukakudojyo:1768:choice:1": "とのただし書きは付されていない",
   "goukakudojyo:1768:choice:2": "当該開示文書が到達した日とされる",
   "goukakudojyo_archive:567:choice:3": "取消訴訟を提起することはできないとするのが行政事件訴訟法上の原則である",
-  "goukakudojyo_archive:567:choice:4": "却下裁決に対する取消訴訟を提起すべきこととなる"
+  "goukakudojyo_archive:567:choice:4": "却下裁決に対する取消訴訟を提起すべきこととなる",
+  "goukakudojyo:1767:choice:4": "法的効果を有さないため、行政処分にあたらない",
+  "goukakudojyo:1767:choice:2": "反則金を納付すべき法律上の義務を生じさせるものであるから、行政処分にあたる",
+  "goukakudojyo:1649:choice:1": "法的効果を有さないため、抗告訴訟の対象となる行政処分には当たらない",
+  "goukakudojyo:1228:choice:5": "取消訴訟を提起することは認められない",
+  "goukakudojyo_archive:208:choice:4": "行政処分に該当しない",
+  "goukakudojyo:1398:choice:5": "当該納付通知の取消訴訟を提起するかのいずれかを選択することができる",
+  "goukakudojyo:1409:choice:2": "訴訟要件に関するものに限られ、本案に関するものは含まれない",
+  "goukakudojyo_archive:148:choice:4": "職権で",
+  "goukakudojyo:1407:choice:1": "口頭弁論を経て行わなければならない",
+  "goukakudojyo:1407:choice:2": "裁判所が職権で行うことができる",
+  "goukakudojyo_archive:627:choice:3": "職権で処分の執行停止をすることができる",
+  "goukakudojyo:1528:choice:2": "原告の普通裁判籍の所在地",
+  "goukakudojyo_archive:85:choice:3": "仮の義務付けの規定の準用により、仮の義務付けを申し立てることができる"
  }
 }
