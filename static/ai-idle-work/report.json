@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-25",
   "summary": {
-    "sessionCount": 151,
-    "changeCount": 1068,
-    "highlightCount": 62,
+    "sessionCount": 152,
+    "changeCount": 1079,
+    "highlightCount": 64,
     "minorCount": 0,
     "questionCount": 1,
     "resolvedQuestionCount": 8,
@@ -132,6 +132,30 @@
   ],
   "highlights": [
     {
+      "id": "k:e1318f1fb0",
+      "date": "2026-12-25",
+      "title": "カード gyo-litigation-refund-notice-refusal-001 を足した。",
+      "summary": "カード gyo-litigation-ex-officio-evidence-001 を足した（出題は2回。1回が令和で、裁判所が職権でできるかを問う既存カードと組にすると肢が切れるので作った）。",
+      "links": [
+        {
+          "label": "2枚をまとめて開く",
+          "href": "../?cardIds=gyo-litigation-refund-notice-refusal-001,gyo-litigation-ex-officio-evidence-001#study"
+        }
+      ]
+    },
+    {
+      "id": "k:4d6a4dbdc4",
+      "date": "2026-12-25",
+      "title": "裁判所は、申立てがなくても証拠調べと訴訟参加はできる",
+      "summary": "カード gyo-litigation-stay-001 の⑦に「裁判所は当事者が申し立てた範囲でしか動かない」と書いていたのを、「処分を仮に止めるには、申立てが要る」に直した。前の文のとおりに覚えていたら、直してほしい。",
+      "links": [
+        {
+          "label": "カードを開く",
+          "href": "../?cardIds=gyo-litigation-stay-001#study"
+        }
+      ]
+    },
+    {
       "id": "k:d6e6d7f03a",
       "date": "2026-12-25",
       "title": "審査請求と取消訴訟は、どちらも「知った日」の翌日から数える",
@@ -146,9 +170,11 @@
     {
       "id": "cards:2026-12-25",
       "date": "2026-12-25",
-      "title": "AIが足したカード 11枚",
+      "title": "AIが足したカード 13枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "gyo-litigation-ex-officio-evidence-001",
+        "gyo-litigation-refund-notice-refusal-001",
         "gyo-litigation-water-rate-ordinance-001",
         "gyo-litigation-filing-period-after-review-001",
         "gyo-litigation-effects-other-suits-001",
@@ -163,8 +189,8 @@
       ],
       "links": [
         {
-          "label": "11枚をまとめて開く",
-          "href": "../?cardIds=gyo-litigation-water-rate-ordinance-001,gyo-litigation-filing-period-after-review-001,gyo-litigation-effects-other-suits-001,gyo-litigation-provisional-relief-requirements-001,gyo-aia-correction-order-001,gyo-aia-decision-binding-001,gyo-aia-decision-form-reason-001,gyo-aia-participant-001,gyo-aia-filing-method-001,gyo-aia-standing-001,gyo-aia-scope-exclusion-001#study"
+          "label": "13枚をまとめて開く",
+          "href": "../?cardIds=gyo-litigation-ex-officio-evidence-001,gyo-litigation-refund-notice-refusal-001,gyo-litigation-water-rate-ordinance-001,gyo-litigation-filing-period-after-review-001,gyo-litigation-effects-other-suits-001,gyo-litigation-provisional-relief-requirements-001,gyo-aia-correction-order-001,gyo-aia-decision-binding-001,gyo-aia-decision-form-reason-001,gyo-aia-participant-001,gyo-aia-filing-method-001,gyo-aia-standing-001,gyo-aia-scope-exclusion-001#study"
         }
       ]
     },
@@ -1113,6 +1139,151 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:200ce2f981",
+      "date": "2026-12-25",
+      "actor": "Claude Opus 5.6",
+      "title": "140回目：放置用の10回目 行政事件訴訟法のカードを2枚足した（登録免許税の還付通知を断る通知の処分性、裁判所の職権証拠調べ）",
+      "startState": "clean（HEAD = 51d6878）。06:11に始め、カードのスクリプトの試し流しまで進んだところで使用量の上限に当たり、印とメモを残して区切った。08:36に続きから再開した（スクリプトで書き込んだのは1回だけ）。",
+      "changes": [
+        {
+          "id": "c:8bf6c70c3b",
+          "title": "カード gyo-litigation-refund-notice-refusal-001 を足した（460枚目。",
+          "body": "登録免許税を払いすぎた人が「税務署に知らせてほしい」と頼み、登記機関が断る通知は、処分に当たる＝最判平17.4.14。3問：平成28年問18・令和5年問19・令和7年問17。繰り返し出題）。Aは令和7年問17肢4の原文（×）。処分性なので docs/rules/memorize-quiz.md のとおり短く書き、暗記クイズの入口（MEMORIZE_ONLY_CARD_IDS。10枚になった）にも足した。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:988058eb58",
+          "title": "カード gyo-litigation-ex-officio-evidence-001 を足した（461枚目。",
+          "body": "裁判所は、申立てがなくても証拠を調べられる。訴訟要件のことに限らない＝24条。2問：平成25年問18〔答え〕・令和元年問19。重要論点）。Aは令和元年問19肢2の原文（×）。⑦に、証拠調べ・訴訟参加（職権でできる）と、執行停止・仮の義務付けと差止め（申立てが必要）を並べた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:00b252a59f",
+          "title": "2問ずつだったほかの論点は、カードにしなかった。",
+          "body": "輸入禁制品の通知（処分に当たる）と反則金の納付の通告（当たらない）は、1枚目の⑤と⑥に入れた。管轄（12条。「原告の所在地」との入れ替え）は、被告のカード gyo-litigation-defendant-001 の②に入れた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:d5c856f2bc",
+          "title": "執行停止・被告・実質的当事者訴訟・仮の義務付けの4枚の⑤に、もう数えている問の肢を8肢足した（回数は変わらない）。執行停止のカードの②に「当事者の意見はきくが、口頭弁論は要らない（25条6項）」を足した。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:a5fc9c235c",
+          "title": "執行停止のカードの⑦の覚え方を直した（下の「確認してほしいこと」）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:9fc764ca85",
+          "title": "暗記クイズのひとことを直した（quiz2 の21番と、同じ問の quiz99 の113番）。",
+          "body": "「払いすぎた税が戻らない」と書いていたが、判例では、断られても国に直接返還を求められる。「簡単に返してもらう道が消える」にした。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:92517bd64a",
+          "title": "科目別マップ・暗記と思考の仕分け・法律家の常識（「裁判所が職権でできるのは…」「勧告や通知には法的効果がないから…」の2つ）を、同じ内容に合わせた。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "法律家の常識",
+              "href": "../simple-rules/"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:fee00d4fa0",
+          "title": "読みのたすけに11語を足した（訴訟要件・証拠調べ・口頭弁論・疎明・普通裁判籍・登録免許税・登記機関・還付通知・輸入禁制品・観念の通知・反則金）。「本案」の説明は「仮の救済ではなく…」だけで、「訴訟要件」と並べて使う肢では意味が通らなかったので、両方に通る文にした。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:3752c55b74",
+          "title": "読みのたすけの辞書と、暗記クイズの詳細・ひとことを、毎回サーバーに確かめてから使う形（no-cache）にした。",
+          "body": "139回目に直したデータと同じ理由。これからは、語や文を直すだけなら、31ページの版（?v=）を上げなくてよい（docs/rules/plain-words.md にも書いた）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:f5a7ca18ef",
+          "title": "本試験形式の練習を組み立て直した。",
+          "body": "令和元年問8の肢5に1枚目のカードが結ばれたので、絞り方の文も合わせた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:73db62325e",
+          "title": "スクリプトは非公開領域の idle_work/a7_20261225/card_gyoso_exofficio.py、控えは canonical・curation・exam_practice の *.pre-gyoso-exofficio-20261225。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [
+        {
+          "id": "k:e1318f1fb0",
+          "title": "カード gyo-litigation-refund-notice-refusal-001 を足した。",
+          "why": "カード gyo-litigation-ex-officio-evidence-001 を足した（出題は2回。1回が令和で、裁判所が職権でできるかを問う既存カードと組にすると肢が切れるので作った）。",
+          "links": [
+            {
+              "label": "2枚をまとめて開く",
+              "href": "../?cardIds=gyo-litigation-refund-notice-refusal-001,gyo-litigation-ex-officio-evidence-001#study"
+            }
+          ]
+        },
+        {
+          "id": "k:4d6a4dbdc4",
+          "title": "裁判所は、申立てがなくても証拠調べと訴訟参加はできる",
+          "why": "カード gyo-litigation-stay-001 の⑦に「裁判所は当事者が申し立てた範囲でしか動かない」と書いていたのを、「処分を仮に止めるには、申立てが要る」に直した。前の文のとおりに覚えていたら、直してほしい。",
+          "links": [
+            {
+              "label": "カードを開く",
+              "href": "../?cardIds=gyo-litigation-stay-001#study"
+            }
+          ]
+        }
+      ],
+      "addedCards": [
+        "gyo-litigation-refund-notice-refusal-001",
+        "gyo-litigation-ex-officio-evidence-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. A7 の続き。行政事件訴訟法は、138回目に挙げた残りを全部片付けた（作った・ほかのカードに入れた・作らないと決めた）。 2. 行政不服審査法：審理員意見書に書くこと（平成28年問15肢4・令和4年問14肢2＝答え）が候補（2問）。教示の2枚の⑤へ、数えているのに載せていない肢を足す（平成26年問15イ・平成18年問19肢5 → gyo-aia-guidance-omission-001、平成26年問15エ・平成18年問19肢4 → gyo-aia-guidance-request-001）。審理員が職権で調べること（33〜36条）は令和4年問15の1問だけなので作らない（職権証拠調べのカードの⑤に入れた）。 3. そのあとは国家賠償法・行政手続法（5回以上の見落としが無いかを洗い直す）、民法の総則と物権、憲法の統治。科目をまたぐ論点は、ほかの科目の問も語で引いて数える。衆議院の優越は2回なので、令和の出題が増えたら作る。 4. B5 は返事待ち。返事が来たら、提案書の「入れる手順」のとおりにする。 5. （小さい直し）法理・法原則と判例の言い回しのページは、まだ本文（content.md）を固定の版で読んでいる（static/legal-doctrines/app.js・static/case-phrases/app.js）。次に本文を変えるときに no-cache にする。"
+    },
     {
       "id": "s:6ac4a27486",
       "date": "2026-12-25",
@@ -14633,7 +14804,8 @@
         "一部済 2026-12-25（放置用・135回目）：利用者の依頼で再開し、行政不服審査法の2枚を足した（裁決の方式と理由 gyo-aia-decision-form-reason-001〔5問〕、裁決の拘束力 gyo-aia-decision-binding-001〔4問〕。453・454枚目）。残りの候補は補正と却下（4問）。カードの追加が3回続いたので、次は B3、そのあと A7 の続き。LOG の135回目",
         "一部済 2026-12-25（放置用・137回目）：行政不服審査法の1枚を足した（審査請求書の不備と補正命令 gyo-aia-correction-order-001〔3問〕。455枚目）。この法律の残りは、語で引いた範囲で1〜2問。2問のもの（弁明書と反論書の取り違え、審理員意見書に書くこと）は、中身で決める線なので、まだ決めていない。そのあとは行政事件訴訟法・国家賠償法・行政手続法、民法の総則と物権、憲法の統治。LOG の137回目",
         "一部済 2026-12-25（放置用・138回目）：行政事件訴訟法の2枚を足した（仮の救済の条件の違い gyo-litigation-provisional-relief-requirements-001〔7問〕、取消判決の効力をほかの訴訟でも使うか gyo-litigation-effects-other-suits-001〔8問〕。456・457枚目）。残りは、審査請求をしたときの出訴期間（3問）、処分性の3問のもの2つ、2問のもの4つ。くわしくは LOG の138回目。そのあとは国家賠償法・行政手続法、民法の総則と物権、憲法の統治",
-        "一部済 2026-12-25（放置用・139回目）：行政事件訴訟法の2枚を足した（審査請求をした人の取消訴訟の出訴期間 gyo-litigation-filing-period-after-review-001〔4問〕、水道料金を改定する条例の処分性 gyo-litigation-water-rate-ordinance-001〔4問〕。458・459枚目）。残りは、登録免許税の還付通知の拒否（処分性。3問）と、2問のもの3つ。くわしくは LOG の139回目。そのあとは行政不服審査法の審理員意見書、国家賠償法・行政手続法、民法の総則と物権、憲法の統治"
+        "一部済 2026-12-25（放置用・139回目）：行政事件訴訟法の2枚を足した（審査請求をした人の取消訴訟の出訴期間 gyo-litigation-filing-period-after-review-001〔4問〕、水道料金を改定する条例の処分性 gyo-litigation-water-rate-ordinance-001〔4問〕。458・459枚目）。残りは、登録免許税の還付通知の拒否（処分性。3問）と、2問のもの3つ。くわしくは LOG の139回目。そのあとは行政不服審査法の審理員意見書、国家賠償法・行政手続法、民法の総則と物権、憲法の統治",
+        "一部済 2026-12-25（放置用・140回目）：行政事件訴訟法の2枚を足した（登録免許税の還付通知を断る通知の処分性 gyo-litigation-refund-notice-refusal-001〔3問〕、裁判所の職権証拠調べ gyo-litigation-ex-officio-evidence-001〔2問〕。460・461枚目）。行政事件訴訟法の残りは片付いた。次は行政不服審査法の審理員意見書（2問）と教示の2枚の⑤、国家賠償法・行政手続法、民法の総則と物権、憲法の統治。くわしくは LOG の140回目"
       ],
       "active": null
     },
