@@ -107,6 +107,9 @@ PYTHONDONTWRITEBYTECODE=1 /opt/homebrew/bin/python3.12 scripts/check_card_sync.p
 PYTHONDONTWRITEBYTECODE=1 /opt/homebrew/bin/python3.12 scripts/check_card_sync.py --card <カードID>
 ```
 
+- **本番の学習画面の確認**（非公開領域の `authoring/idle_work/common/cardcheck.sh <出力フォルダ> <カードID>…`。2026-12-24に追加）：
+  カードを PC 幅とスマホ幅で開き、「答えを見る（回答しない）」まで押して、元問題のリンク・横はみ出し・記法の残り・壊れた画像・JSエラーを見る。
+  GET 以外は二重に止め、前後で本番DBの回答・印の件数が変わっていないことも見る（読み取りだけ）。
 - **`cards_by_slot.json` の再生成**（`scripts/question_slots/build_cards_by_slot.py`）：
   頻出度監査正本を更新したあと、`build_cards_by_slot.py --write` と `build.py --write` を順に流す。
 - **自律作業のまとめページの更新**（`scripts/build_idle_work_report.py`）：

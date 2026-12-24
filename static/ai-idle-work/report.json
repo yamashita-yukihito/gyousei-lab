@@ -5,10 +5,10 @@
     "docs/ai-idle-work/TASKS.md",
     "docs/ai-idle-work/digest.json"
   ],
-  "latestDate": "2026-12-17",
+  "latestDate": "2026-12-24",
   "summary": {
-    "sessionCount": 142,
-    "changeCount": 1012,
+    "sessionCount": 143,
+    "changeCount": 1013,
     "highlightCount": 59,
     "minorCount": 0,
     "questionCount": 0,
@@ -1031,6 +1031,30 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:054c2a7989",
+      "date": "2026-12-24",
+      "actor": "Claude Opus 5.6",
+      "title": "131回目：放置用の1回目 原告適格のカードの元問題を、Aの出どころへ直した",
+      "startState": "clean（HEAD = 325b2d6）。利用者が「12/26の12時までお願い」と頼んだので、放置用の予約を入れ直した（README §7）。",
+      "changes": [
+        {
+          "id": "c:518c98ec86",
+          "title": "sourceRefs の元問題を令和5年問25肢1にし、平成29年問18肢2は related-past-question として残した（使用者責任の求償のカードと同じ直し方）。A・B・C・正解・解説・⑤・頻出度は変えていない。スクリプトは非公開領域の idle_work/a7_20261224/fix_standing_source.py。変わる正本は Git の中だけなので、別の控えは作っていない。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [],
+      "addedCards": [],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. 来年向けの見直し（analysis.json の backlog『来年向けの見直し』の3項目。1回に1項目）。先に決定の新旧を確かめる：backlog の「地方自治法・家族法も来年はやる」は 2026-11-12 の調査がもとで、docs/rules/card-selection.md の「勉強しない分野」は 2026-12-14 の利用者の決定。backlog の全文・plan-2027.html・score-plan.md と日付を突き合わせ、食い違っていれば印は変えずに質問として書く。 2. 衆議院の優越は2回（平成21年問7・平成28年問5肢5）。令和の出題が増えたら作る。 3. 科目をまたぐ論点は、ほかの科目の問も語で引いて数える。"
+    },
     {
       "id": "s:2f0a948a5b",
       "date": "2026-12-17",
