@@ -2,7 +2,6 @@
   "use strict";
 
   // 「判例の言い回し」。正本は content.md。このページは何も書き込まない。
-  const VERSION = "20261109-2";
   const FIELD = /^\s*(?:-\s+)?(言い回し|判例|重さ|意味|ひっかけ|過去問|カード)\s*::\s*(.*)$/;
   const EXAM = /^((?:平成|令和)(?:元|\d+)年)度?問(\d+)(?:肢([^○×]+))?([○×])?$/;
   const ALL = "all";
@@ -151,15 +150,16 @@
   }
 
   function load(path, read) {
-    return fetch(path).then((res) => {
+    // 毎回サーバーに確かめてから使う（no-cache）。本文を直すだけなら、版は上げなくてよい
+    return fetch(path, { cache: "no-cache" }).then((res) => {
       if (!res.ok) throw new Error(path + ": HTTP " + res.status);
       return read(res);
     });
   }
 
   Promise.all([
-    load("content.md?v=" + VERSION, (res) => res.text()),
-    load("../simple-rules/exam-links.json?v=" + VERSION, (res) => res.json()),
+    load("content.md", (res) => res.text()),
+    load("../simple-rules/exam-links.json", (res) => res.json()),
     // カード名が取れなくても、本文とリンクは出す（名前の代わりにカードIDを出す）。
     load("../api/cards", (res) => res.json()).catch(() => null),
   ]).then(([text, links, cards]) => {

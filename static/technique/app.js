@@ -348,7 +348,7 @@
     });
   }
 
-  fetch("skip-fields.json?v=20261102-1").then((res) => {
+  fetch("skip-fields.json", { cache: "no-cache" }).then((res) => {
     if (!res.ok) throw new Error("skip-fields.json: HTTP " + res.status);
     return res.json();
   }).then(renderSkip).catch((error) => {
@@ -357,7 +357,7 @@
     message.textContent = "3分野の表を読み込めませんでした（" + error.message + "）。";
   });
 
-  fetch("word-signals.json?v=20261031-4").then((res) => {
+  fetch("word-signals.json", { cache: "no-cache" }).then((res) => {
     if (!res.ok) throw new Error("word-signals.json: HTTP " + res.status);
     return res.json();
   }).then((data) => {
