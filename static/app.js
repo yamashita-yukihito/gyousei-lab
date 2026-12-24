@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "20261217-1";
+  const APP_VERSION = "20261224-1";
   const API = "api";
   const PAGE_SIZE = 250;
   const MASTERY_SCORE = 3;
@@ -1492,7 +1492,7 @@
       const label = [ref.eraYear, ref.questionNumber ? "問" + ref.questionNumber : null, ref.choiceNumber ? "肢" + ref.choiceNumber : null].filter(Boolean).join(" ");
       // 旧10年（平成18〜27年度）は取得元の解説が無く、現行法での正誤をe-Govで確かめている。
       // 2026-10-24から合格道場の問題ページへのリンクも出すが、その印は残す
-      const recheck = ref.sourceEra === "archive" ? "（現行法で再確認済み）" : ref.sourceEra === "exam_transcript" ? "（今年の本試験）" : "";
+      const recheck = ref.sourceEra === "archive" ? "（現行法で再確認済み）" : ref.sourceEra === "exam_transcript" ? "（本試験の書き起こし）" : "";
       if (safeUrl(ref.providerUrl)) {
         nodes.push(make("a", { href: ref.providerUrl, className: "source-link", target: "_blank", rel: "noopener noreferrer" }, "元問題" + (label ? " " + label : "") + recheck + " ↗"));
       }
@@ -1619,7 +1619,7 @@
     exact: "★ 数字まで正確に覚える数字です。",
     effect: "○ 数字は感覚でよく、そのあと何が起きるかを覚えます。",
     exists: "△ その制度に数字（期間・人数など）があるか無いかを覚えます。",
-    skip: "× 数字ページでは今年は覚えない側に入れた数字です。このカードを解く分だけ押さえます。"
+    skip: "× 数字ページでは覚えない側に入れた数字です。このカードを解く分だけ押さえます。"
   };
   let cardHints = { rules: new Map(), cards: {}, kinds: {}, words: [], hitokoto: {} };
   // 本文の「平成20年問14」を合格道場の問題ページへ結ぶ（2026-11-09に利用者が依頼）。
@@ -2398,6 +2398,7 @@
     }
     refs.forEach((ref) => {
       const evidence = state.evidenceById.get(ref.choiceId) || ref;
+      const url = ref.sourceUrl || evidence.sourceUrl;
       const article = make("article", { className: "study-related-item" });
       const statement = evidence.statementText || evidence.officialOriginalText || ref.statementText || ref.text || "関連する過去問肢";
       // 語句だけの肢は、何を問われたのかが分からないので設問の文脈を添える
@@ -2425,16 +2426,15 @@
         meta.appendChild(make("span", { className: "rechecked" }, "現行法で再確認済み"));
       }
       // 受験したばかりの本試験（令和8年度）の肢は、利用者の問題用紙から書き起こしたもの。
-      // 合格道場に問題ページができるまでは出典リンクが無いので、その旨を出す
+      // 合格道場に問題ページができるまでは出典リンクが無いので、リンクが無い肢だけその旨を添える
       if ((ref.sourceEra || evidence.sourceEra) === "exam_transcript") {
-        meta.appendChild(make("span", { className: "rechecked" }, "今年の本試験（書き起こし・リンクは公開後）"));
+        meta.appendChild(make("span", { className: "rechecked" }, "本試験の書き起こし" + (safeUrl(url) ? "" : "（リンクは公開後）")));
       }
       meta.appendChild(make("span", {}, relationLabel(ref.relation)));
       // 判例の肢が「今後も使う一般論」か「この事件の結論」か（2026-11-09に利用者が依頼）。
       // 一緒に正誤が決まる当てはめの肢を見分け、肢の向きをそろえて読むための印
       if (ref.role === "rule") meta.appendChild(make("span", { className: "role-rule", title: "判例が示した、ほかの事件にも使う一般論" }, "物差し（一般論）"));
       if (ref.role === "application") meta.appendChild(make("span", { className: "role-application", title: "その事件に物差しを当てはめた結論" }, "当てはめ（この事件の結論）"));
-      const url = ref.sourceUrl || evidence.sourceUrl;
       if (safeUrl(url)) meta.appendChild(make("a", { href: url, target: "_blank", rel: "noopener noreferrer" }, "出典を見る ↗"));
       article.appendChild(meta);
       // カードを作った側の「ひとこと」（この肢がカードとどう関係するか）。回答後の⑤にだけ出る

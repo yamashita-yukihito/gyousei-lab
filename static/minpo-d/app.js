@@ -225,7 +225,7 @@ function renderHome() {
     );
     if (rec.readRounds >= 2 && !rec.sessions.solve.length) meta.append(chip('3周目：解く推奨', true));
     const skippable = chapter.questions.filter((question) => question.skipNote).length;
-    if (skippable) meta.append(el('span', 'meta-chip skip', `△ ${chapter.questions.length}問中${skippable}問は今年は飛ばしてよい`));
+    if (skippable) meta.append(el('span', 'meta-chip skip', `△ ${chapter.questions.length}問中${skippable}問は飛ばしてよい（令和8年度の判断）`));
     if (chapter.guide) meta.append(el('span', 'meta-chip guide', '◆ 勘で解くコツあり'));
     body.appendChild(meta);
 
@@ -374,7 +374,7 @@ function renderQuestionCard(chapter, question, index, options = {}) {
   } else {
     badges.appendChild(el('span', 'badge topic', '本番変換'));
   }
-  if (question.skipNote) badges.appendChild(el('span', 'badge skip', '△ 今年は飛ばしてよい'));
+  if (question.skipNote) badges.appendChild(el('span', 'badge skip', '△ 飛ばしてよい（令和8年度の判断）'));
   // 問のID。押すとその問を直接開くリンクになる（分析ページなどからIDで指せるように）。
   const meta = el('div', 'q-meta');
   const idLink = el('a', 'q-id', question.id);

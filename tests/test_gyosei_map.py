@@ -155,7 +155,7 @@ class LawMapTest(unittest.TestCase):
             self.assertEqual([], demoted, f"{directory}: 頻出なのに重点でないカード")
 
     def test_drill_skip_marks_match_the_map(self) -> None:
-        # 演習D案の「今年は飛ばしてよい」（skipNote）は、マップの優先度とずれないようにする。
+        # 演習D案の「飛ばしてよい」（skipNote）は、マップの優先度とずれないようにする。
         # 重点のカードの問を飛ばさせない。捨て候補のカードの問は必ず飛ばせる。
         drills = {
             "minpo-d": "minpo-map", "gyosei-d": "gyosei-map", "kenpo-d": "kenpo-map",

@@ -167,7 +167,7 @@
 |---|---|---|
 | §5（続き） | `docs/rules/cards.md` | カードの図（⑧）・⑤実際の肢・⑥・⑦・深掘り・ひとことを足す・直す、学習画面（`static/app.js` のカード表示・回答ボタンまわり・「答えを見る」「解く前に答え」）を触る、編集／書き出し／取り込み・`POST /api/card-source`・`card_edit.py`、スクリプトでカードを足す・直す（bundle前の検証） |
 | §5.1 | `docs/rules/memorize-quiz.md` | 処分性・原告適格・訴えの利益のカード、暗記クイズ（`static/tools/`、`scripts/tools_quiz/`）、ひとこと（`news`） |
-| §5.2〜5.2.3 | `docs/rules/drill-d.md` | 演習D案（`static/minpo-a/`〜`minpo-d/`、`static/*-d/`、`scripts/drill_d/`）、「今年は飛ばしてよい」（`skipNote`）、勘で解くコツ（`guide`）、捨てる3分野（`scripts/simple_rules/skip_fields.py`） |
+| §5.2〜5.2.3 | `docs/rules/drill-d.md` | 演習D案（`static/minpo-a/`〜`minpo-d/`、`static/*-d/`、`scripts/drill_d/`）、「飛ばしてよい」（`skipNote`）、勘で解くコツ（`guide`）、捨てる3分野（`scripts/simple_rules/skip_fields.py`） |
 | §5.3 | `docs/rules/card-selection.md` | カードにするかを決める、論点の出題回数を数える（記述式・令和8年度の数え方、出題0〜1回でも作る例外、一般知識を作らない決まり、旧10年の⑤） |
 | §5.4 | `docs/rules/score-plan.md` | 得点設計（`static/score-plan.html`）・勉強時間・カードの増減の話、商法・会社法のカードの扱い |
 | §5.5 | `docs/rules/mock-exam.md` | 本試験形式の通し演習（`static/mock-exam/`、`mock_exam_results`、学習画面の `?cardIds=`） |

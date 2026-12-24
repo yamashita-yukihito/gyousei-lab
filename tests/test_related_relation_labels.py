@@ -27,6 +27,17 @@ class RelatedRelationLabelTest(unittest.TestCase):
         )
         self.assertEqual(unknown, [])
 
+    def test_notes_name_the_exam_year(self) -> None:
+        # 「今年の問8」と書くと、年が変わったときに誤りになる（2026-12-24に40件を「令和8年度の問8」へ直した）。
+        cards = json.loads((ROOT / "content/explanation_cards.json").read_text(encoding="utf-8"))["items"]
+        stale = [
+            f"{card['id']} {ref.get('choiceId')}"
+            for card in cards
+            for ref in card.get("relatedPastQuestions", [])
+            if "今年" in ref.get("note", "")
+        ]
+        self.assertEqual(stale, [])
+
 
 if __name__ == "__main__":
     unittest.main()
