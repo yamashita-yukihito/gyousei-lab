@@ -46,8 +46,13 @@ class CheckCardSyncTest(unittest.TestCase):
                         "crossFieldComparisons": [
                             {"title": "比較", "explanation": "__記法漏れ__", "memoryCue": "メモ"}
                         ],
+                        "sourceRefs": [
+                            {"rawId": "goukakudojyo:1", "choiceNumber": "2", "relationship": "provider-explanation-primary"},
+                            {"rawId": "official-r1-q1", "choiceNumber": 5, "relationship": "direct-topic"},
+                        ],
                         "relatedPastQuestions": [
-                            {"choiceId": "exam2026:q8:choice:1", "role": "rule"}
+                            {"choiceId": "exam2026:q8:choice:1", "role": "rule"},
+                            {"choiceId": "goukakudojyo:1:choice:3", "relation": "same_topic", "role": "rule"},
                         ],
                     }
                 ]
@@ -94,6 +99,30 @@ class CheckCardSyncTest(unittest.TestCase):
                 encoding="utf-8",
             )
 
+            # 練習の問は、肢1に前のカードの結びが残り、肢2に今のカードが無い。肢3（近い論点）・肢4（結びなし）・肢5（official の出典）は合っている
+            (root / "static" / "exam-practice").mkdir(parents=True)
+            (root / "static" / "exam-practice" / "sets.json").write_text(
+                json.dumps(
+                    {
+                        "sets": [
+                            {
+                                "questions": [
+                                    {
+                                        "questionId": "goukakudojyo:1",
+                                        "exam": "令和元年問1",
+                                        "notes": {"1": "× a", "2": "× b", "3": "○ c", "4": "× d", "5": "× e"},
+                                        "links": {"1": ["gyo-old-case-001"], "5": ["gyo-test-case-001"]},
+                                        "near": {"3": ["gyo-test-case-001"]},
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    ensure_ascii=False,
+                ),
+                encoding="utf-8",
+            )
+
             ctx = check_card_sync.load_context(root=root, private_root=root / "no-private")
             result = check_card_sync.inspect_all(ctx)
 
@@ -114,12 +143,15 @@ class CheckCardSyncTest(unittest.TestCase):
             self.assertIn("card_a_role_candidate", warn_checks)
             self.assertIn("exam2026_rpq_note", warn_checks)
             self.assertIn("memorize_only_candidate", warn_checks)
+            stale = {w["target"] for w in result["warnings"] if w["check"] == "exam_practice_links"}
+            self.assertEqual(stale, {"令和元年問1肢1", "令和元年問1肢2"})
 
             single = check_card_sync.inspect_single_card(ctx, "gyo-test-case-001")
             self.assertTrue(single["exists"])
             statuses = {label: status for status, label, _ in single["rows"]}
             self.assertEqual(statuses["ひとこと (card-hitokoto)"], "MISS")
             self.assertEqual(statuses["⑥の装飾記法チェック"], "MISS")
+            self.assertEqual(statuses["本試験形式の練習 (sets.json)"], "WARN")
 
 
 if __name__ == "__main__":

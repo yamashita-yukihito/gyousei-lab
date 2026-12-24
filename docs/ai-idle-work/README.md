@@ -129,6 +129,9 @@ PYTHONDONTWRITEBYTECODE=1 /opt/homebrew/bin/python3.12 scripts/check_card_sync.p
 - **push 前の点検**（同じフォルダの `prepush.py`。リポジトリの中で流す）：origin/main からの追加行に、ホームの絶対パス・接続先・鍵らしい文字と、令和8年度の問題文（書き起こしと15字以上同じ並び）が無いかを見る。
 - **`cards_by_slot.json` の再生成**（`scripts/question_slots/build_cards_by_slot.py`）：
   頻出度監査正本を更新したあと、`build_cards_by_slot.py --write` と `build.py --write` を順に流す。
+- **本試験形式の練習の組み立て直し**（非公開領域の `authoring/exam_practice/assemble.py`。`docs/rules/exam-practice.md`）：
+  カードを足したら、`ship.sh` のあとに1回流す（差し替えたあとの bundle を読むので、順番を守る）。`git diff static/exam-practice/sets.json` で変わった問を見て、「絞り方」（`route`）の「カードで分かるのは…」が今のカードと合うように、同じフォルダの `verify_*.json` も直す。
+  流し忘れると、`scripts/check_card_sync.py` に `exam_practice_links` の警告が出る（2026-12-25に追加）。
 - **自律作業のまとめページの更新**（`scripts/build_idle_work_report.py`）：
   `LOG.md`・`TASKS.md`・`PROPOSAL_*.md` を更新したら、`PYTHONDONTWRITEBYTECODE=1 /opt/homebrew/bin/python3.12 scripts/build_idle_work_report.py --write` で `static/ai-idle-work/report.json` を書き出す。画面は `/services/gyousei-lab/ai-idle-work/`。
   `docs/ai-idle-work/digest.json` は、回答済み質問の整理（`resolvedQuestions`）、質問の書き直しと画像（`questionOverrides`。`gallery` に `static/ai-idle-work/` からの相対パスの画像を並べられる）、手で選んだ「確認してほしいこと」（`highlights`）を持つ任意ファイル。新しく `LOG.md` に足した質問は、`digest.json` を触らなくても自動で「いま返事が必要」へ出る。

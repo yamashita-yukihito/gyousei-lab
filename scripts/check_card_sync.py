@@ -32,6 +32,7 @@ EPISODES_PATH = ROOT / "scripts" / "card_video" / "episodes.json"
 SLOTS_PATH = ROOT / "scripts" / "question_slots" / "cards_by_slot.json"
 MEMORIZE_MAP_PATH = ROOT / "static" / "memorize-map" / "content.md"
 ANALYSIS_PATH = ROOT / "static" / "exam-analysis-2026" / "analysis.json"
+PRACTICE_PATH = ROOT / "static" / "exam-practice" / "sets.json"
 
 SUBJECT_MAP_PATH = {
     "administrative-law": ROOT / "static" / "gyosei-map" / "content.md",
@@ -55,6 +56,11 @@ MARKUP_RE = re.compile(r"(__|@@|\*\*|==|~~)")
 CARD_ID_IN_MD_RE = re.compile(r"[a-z]+-[a-z0-9-]+-\d{3}")
 MEMORIZE_KEYWORDS = ("処分性", "原告適格", "訴えの利益")
 FINANCE_ARTICLE_HINTS = ("ファイナンス", "財務省の資料", "財務省広報誌")
+# 本試験形式の練習で、肢に「正面から扱うカード」として結ぶ⑤の relation と出典の relationship。
+# 組み立ての道具（非公開領域の exam_practice/assemble.py）の MAIN_RELATIONS・MAIN_SOURCES と同じにしておく。
+PRACTICE_MAIN_RELATIONS = {"same_rule", "opposite_claim", "wording_variant", "exception", "condition", "application", "parallel_rule", "contrast"}
+PRACTICE_MAIN_SOURCES = {"provider-explanation-primary", "direct-topic", "repeated-wording"}
+PRACTICE_REBUILD = "sets.json を組み立て直す（非公開領域の exam_practice/assemble.py。bundle の差し替えのあと）"
 
 # 警告を確かめて「対象外」と決めたもの。(check, カードID) → 判断の日付と理由。
 # ここに入れた組は警告の一覧から外し、件数だけを「確認済み・対象外」として出す。
@@ -154,6 +160,58 @@ def _strip_markup(text: str) -> str:
     return re.sub(r"(\*\*|==|__|@@|~~)", "", text)
 
 
+def _practice_key(raw_id: str) -> str:
+    """出典の rawId のうち `official-r6-q11` の形は、練習の問の書き方（令和6年問11）に直す。ほかはそのまま。"""
+    m = re.fullmatch(r"official-([hr])(\d+)-q(\d+)", raw_id)
+    if not m:
+        return raw_id
+    return f"{'平成' if m[1] == 'h' else '令和'}{'元' if m[2] == '1' else m[2]}年問{m[3]}"
+
+
+def practice_links(cards: list[dict]) -> dict[tuple[str, str], dict[str, bool]]:
+    """{(問ID か「令和6年問11」, 肢): {カードID: 正面から扱うか}} を、カードの⑤と出典（sourceRefs）の両方から作る。"""
+    out: dict[tuple[str, str], dict[str, bool]] = {}
+    for c in cards:
+        pairs = []
+        for r in c.get("relatedPastQuestions") or []:
+            qid, sep, label = (r.get("choiceId") or "").partition(":choice:")
+            if sep:
+                pairs.append((qid, label, r.get("relation") in PRACTICE_MAIN_RELATIONS))
+        for r in c.get("sourceRefs") or []:
+            if r.get("rawId") and r.get("choiceNumber"):
+                pairs.append((_practice_key(r["rawId"]), str(r["choiceNumber"]), r.get("relationship") in PRACTICE_MAIN_SOURCES))
+        for qid, label, main in pairs:
+            row = out.setdefault((qid, label), {})
+            row[c["id"]] = row.get(c["id"], False) or main
+    return out
+
+
+def _practice_cards(ctx: dict, question: dict, label: str) -> dict[str, bool]:
+    """練習の1つの肢に結ばれるはずのカード。{カードID: 正面から扱うか}"""
+    out: dict[str, bool] = {}
+    for key in (question["questionId"], question["exam"]):
+        for cid, main in ctx["practice_links"].get((key, label), {}).items():
+            out[cid] = out.get(cid, False) or main
+    return out
+
+
+def practice_gaps(ctx: dict) -> list[tuple[str, str, set[str], set[str]]]:
+    """本試験形式の練習の肢で、カードとの結びが今の⑤・出典と違うもの。[(年度と問番号, 肢, 足りないカード, 余分なカード)]"""
+    gaps = []
+    for group in (ctx["practice"] or {}).get("sets", []):
+        for q in group.get("questions", []):
+            for label in q.get("notes") or {}:
+                want = _practice_cards(ctx, q, label)
+                main = {cid for cid, is_main in want.items() if is_main}
+                have = set((q.get("links") or {}).get(label, []))
+                near = set((q.get("near") or {}).get(label, []))
+                if have != main:
+                    gaps.append((q["exam"], label, main - have, have - main))
+                elif not main and (bool(near) != bool(want) or near - set(want)):  # 近い論点のカードは、正面から扱うカードが無い肢だけに2枚まで出す
+                    gaps.append((q["exam"], label, set() if near else set(want), near - set(want)))
+    return gaps
+
+
 def load_context(root: Path = ROOT, private_root: Path | None = None) -> dict:
     priv = private_root if private_root is not None else data_root()
     cards = json.loads((root / "content" / "explanation_cards.json").read_text(encoding="utf-8"))["items"]
@@ -191,6 +249,7 @@ def load_context(root: Path = ROOT, private_root: Path | None = None) -> dict:
         else set()
     )
     analysis = _load_json(root / "static" / "exam-analysis-2026" / "analysis.json")
+    practice = _load_json(root / "static" / "exam-practice" / "sets.json")
 
     audit_raw = _load_json(priv / "curation" / "card_frequency_2006_2025.json")
     audit_map = (
@@ -220,6 +279,8 @@ def load_context(root: Path = ROOT, private_root: Path | None = None) -> dict:
         "memorize_map": memorize_map,
         "memorize_only_ids": memorize_only_ids,
         "analysis": analysis,
+        "practice": practice,
+        "practice_links": practice_links(cards),
         "audit_map": audit_map,
         "rqs_choices": rqs_choices,
     }
@@ -369,6 +430,16 @@ def inspect_all(ctx: dict) -> dict:
         for orphan in sorted(id_set - card_ids):
             errors.append({"check": "orphan_id", "target": orphan, "message": f"{name} に実在しないカードIDがある"})
 
+    # 4. 本試験形式の練習の、肢とカードの結び（カードの⑤・出典を直したら組み立て直す。docs/rules/exam-practice.md §5.12）
+    for exam, label, lack, extra in practice_gaps(ctx):
+        parts = [f"足りない {', '.join(sorted(lack))}"] if lack else []
+        parts += [f"余分 {', '.join(sorted(extra))}"] if extra else []
+        warnings.append({
+            "check": "exam_practice_links",
+            "target": f"{exam}肢{label}",
+            "message": f"本試験形式の練習のカードの結びが古い（{' / '.join(parts)}）。{PRACTICE_REBUILD}",
+        })
+
     if missing_spots_exam2026:
         for item in missing_spots_exam2026:
             warnings.append({
@@ -507,6 +578,22 @@ def inspect_single_card(ctx: dict, cid: str) -> dict:
             if MARKUP_RE.search(comp.get(field, "")):
                 leaks.append(f"[{idx}].{field}")
     rows.append(("MISS" if leaks else "OK", "⑥の装飾記法チェック", ", ".join(leaks) if leaks else "混入なし"))
+
+    # 12. 本試験形式の練習（この問の肢を⑤に載せているのに、練習の側に出ていないもの）
+    used = {
+        (q["exam"], label)
+        for group in (ctx["practice"] or {}).get("sets", [])
+        for q in group.get("questions", [])
+        for label in q.get("notes") or {}
+        if _practice_cards(ctx, q, label).get(cid)
+    }
+    stale = {(exam, label) for exam, label, lack, _ in practice_gaps(ctx) if cid in lack}
+    if stale:
+        rows.append(("WARN", "本試験形式の練習 (sets.json)", f"{', '.join(f'{e}肢{l}' for e, l in sorted(stale))} に出ていない。{PRACTICE_REBUILD}"))
+    elif used:
+        rows.append(("OK", "本試験形式の練習 (sets.json)", ", ".join(f"{e}肢{l}" for e, l in sorted(used))))
+    else:
+        rows.append(("--", "本試験形式の練習 (sets.json)", "練習に出ている問の肢は⑤に無い"))
 
     return {"cardId": cid, "exists": True, "subtopic": card.get("subtopic", ""), "rows": rows}
 
