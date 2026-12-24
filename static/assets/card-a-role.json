@@ -140,6 +140,7 @@
   "min-contract-simultaneous-performance-001": "rule",
   "min-tort-joint-tortfeasor-recourse-001": "application",
   "min-tort-damages-inheritance-001": "rule",
-  "gyo-aia-standing-001": "rule"
+  "gyo-aia-standing-001": "rule",
+  "gyo-litigation-water-rate-ordinance-001": "application"
  }
 }

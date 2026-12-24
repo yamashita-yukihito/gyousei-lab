@@ -272,7 +272,7 @@
   - 処分性 [重要] [処分性の暗記ドリル](../tools/quiz3.html)
     - 判断基準 :: 公権力性・直接具体的に権利義務を形成・確定・外部への効果
     - あり :: 保育所廃止条例、土地区画整理事業計画、病院開設中止の勧告、二項道路の一括指定 {gyo-litigation-nursery-ordinance-001} {gyo-litigation-land-readjustment-plan-001} {gyo-litigation-medical-recommendation-001} {gyo-litigation-road-designation-001}
-    - なし [重点] :: 用途地域の指定（一般的抽象的）、通達 {gyo-litigation-zoning-001}
+    - なし [重点] :: 用途地域の指定（一般的抽象的）、水道料金を改定する条例（みんなに向けた一般的な改定）、通達 {gyo-litigation-zoning-001} {gyo-litigation-water-rate-ordinance-001}
   - 原告適格 [重要] {gyo-litigation-standing-001}
     - 基準 :: 「法律上の利益を有する者」＝法律上保護された利益説（9条1項）
     - 第三者の判定（9条2項） :: 法令の文言だけでなく、趣旨・目的、利益の内容・性質を考慮
@@ -284,6 +284,7 @@
   - 裁判管轄 [抑えめ] :: 被告の所在地または処分した行政庁の所在地の地方裁判所など
   - 不服申立前置 :: 原則不要（自由選択主義）。個別法に定めがあるときだけ前置 {gyo-litigation-review-prerequisite-001}
   - 出訴期間 :: 知った日から6か月・処分の日から1年（正当な理由があれば例外） {gyo-litigation-filing-period-001}
+    - 審査請求をした人 :: 裁決を知った日から6か月・裁決の日から1年（14条3項）。審査請求の前置がある処分でも、ない処分でも同じ {gyo-litigation-filing-period-after-review-001}
 - 審理 [重要]
   - 審理の対象
     - 主張の制限 [重点] :: 自分の法律上の利益に関係のない違法は主張できない（10条1項） {gyo-litigation-claim-restriction-001}

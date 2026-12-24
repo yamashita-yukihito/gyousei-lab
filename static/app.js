@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "20261225-5";
+  const APP_VERSION = "20261225-6";
   const API = "api";
   const PAGE_SIZE = 250;
   const MASTERY_SCORE = 3;
@@ -1909,6 +1909,7 @@
   // カード正本とbundleには書かない（編集者向けの方針をカードの本文へ入れない、§5.1）。
   const MEMORIZE_ONLY_CARD_IDS = new Set([
     "gyo-litigation-nursery-ordinance-001",
+    "gyo-litigation-water-rate-ordinance-001",
     "gyo-litigation-land-readjustment-plan-001",
     "gyo-litigation-zoning-001",
     "gyo-litigation-road-designation-001",
@@ -1932,6 +1933,7 @@
     "con-diet-autonomy-discipline-001": "kenpo-ratio",
     "gyo-aia-review-period-001": "numbers",
     "gyo-litigation-filing-period-001": "numbers",
+    "gyo-litigation-filing-period-after-review-001": "numbers",
     "gyo-litigation-no-filing-period-001": "numbers",
     "min-general-capacity-demand-001": "numbers",
     "min-general-prescription-life-body-five-years-001": "numbers",

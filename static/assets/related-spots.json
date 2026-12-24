@@ -992,6 +992,18 @@
   "goukakudojyo:1769:choice:オ": "処分差止めの訴えを提起する前においても申し立てることができる",
   "goukakudojyo:1708:choice:オ": "取消訴訟以外の抗告訴訟には準用されない",
   "goukakudojyo_archive:568:choice:5": "第三者に対しても効力を有することが明文上認められた",
-  "goukakudojyo:1648:choice:ウ": "義務付け訴訟にも差止訴訟にも準用されている"
+  "goukakudojyo:1648:choice:ウ": "義務付け訴訟にも差止訴訟にも準用されている",
+  "goukakudojyo_archive:83:choice:5": "当該処分を知った日",
+  "goukakudojyo_archive:567:choice:5": "処分の時点を基準として",
+  "goukakudojyo:1767:choice:3": "行政処分にあたる",
+  "goukakudojyo:1235:choice:4": "無効確認を求める抗告訴訟を提起することが許される",
+  "goukakudojyo_archive:208:choice:2": "行政処分に該当する",
+  "goukakudojyo:1356:choice:3": "一般的に抗告訴訟の対象となる行政処分に当たる",
+  "goukakudojyo_archive:208:choice:3": "行政処分に該当する",
+  "goukakudojyo:1767:choice:5": "行政処分にあたる",
+  "goukakudojyo:1768:choice:1": "とのただし書きは付されていない",
+  "goukakudojyo:1768:choice:2": "当該開示文書が到達した日とされる",
+  "goukakudojyo_archive:567:choice:3": "取消訴訟を提起することはできないとするのが行政事件訴訟法上の原則である",
+  "goukakudojyo_archive:567:choice:4": "却下裁決に対する取消訴訟を提起すべきこととなる"
  }
 }
