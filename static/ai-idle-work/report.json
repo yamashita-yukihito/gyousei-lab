@@ -8,7 +8,7 @@
   "latestDate": "2026-12-25",
   "summary": {
     "sessionCount": 147,
-    "changeCount": 1032,
+    "changeCount": 1033,
     "highlightCount": 61,
     "minorCount": 0,
     "questionCount": 0,
@@ -1096,6 +1096,15 @@
           "id": "c:668c3c7994",
           "title": "読みのたすけに、裁決書・答申書・関係行政庁・主文・審理関係人・記名押印・福祉事務所を足した（版は 20261225-3）。",
           "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:f0cec2d89f",
+          "title": "一度 push したあとで、裁決の方式と理由のカードの⑦を差し替えた。",
+          "body": "はじめは「審査請求で出てくる書面はだれが書くか」の一覧にしていたが、⑦は同じ場面で結論が分かれる論点だけに付ける決まり（docs/rules/cards.md）に合わなかった。「役所が結論を伝えるとき、書面でなければならないか」（行政指導・処分・裁決・再調査の決定）の比較にした。",
           "taskTags": [],
           "commits": [],
           "links": [],
