@@ -965,6 +965,13 @@
   "goukakudojyo_archive:324:choice:4": "処分の相手方に限られ",
   "goukakudojyo_archive:264:choice:1": "日本国籍を有する者に限られる",
   "goukakudojyo_archive:264:choice:2": "違法な点があると知った者は誰でも",
-  "goukakudojyo_archive:625:choice:3": "対象となる処分に利害関係を有さない者であっても"
+  "goukakudojyo_archive:625:choice:3": "対象となる処分に利害関係を有さない者であっても",
+  "goukakudojyo_archive:324:choice:1": "書面でしなければならない旨の定めがある場合を除き、口頭ですることができる",
+  "goukakudojyo_archive:564:choice:1": "審査請求人が求めたときは",
+  "goukakudojyo_archive:148:choice:1": "処分行政庁を経由しても訴訟を提起することができる",
+  "goukakudojyo_archive:148:choice:5": "書面によることが原則であり",
+  "goukakudojyo:1704:choice:2": "審査請求に参加することは許されない",
+  "goukakudojyo_archive:144:choice:4": "利害関係人の不服申立てへの参加について明示的には定めていない",
+  "goukakudojyo_archive:264:choice:5": "関係行政機関には、当該手続への参加を申し立てることが認められている"
  }
 }

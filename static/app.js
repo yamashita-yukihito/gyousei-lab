@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "20261225-1";
+  const APP_VERSION = "20261225-2";
   const API = "api";
   const PAGE_SIZE = 250;
   const MASTERY_SCORE = 3;
@@ -5069,7 +5069,8 @@
         url.hostname === "elaws.e-gov.go.jp" || url.hostname === "laws.e-gov.go.jp" ||
         url.hostname === "www.courts.go.jp" || url.hostname === "www.pro.goukakudojyo.com" ||
         url.hostname === "gyosei-shiken.or.jp" || url.hostname === "www.gyosei-shiken.or.jp" ||
-        url.hostname === "www.city.nerima.tokyo.jp" || url.hostname === "yuhikaku.com"
+        url.hostname === "www.city.nerima.tokyo.jp" || url.hostname === "yuhikaku.com" ||
+        url.hostname === "ir.library.osaka-u.ac.jp"
       );
     } catch (_) { return false; }
   }
