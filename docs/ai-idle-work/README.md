@@ -110,6 +110,8 @@ PYTHONDONTWRITEBYTECODE=1 /opt/homebrew/bin/python3.12 scripts/check_card_sync.p
 - **本番の学習画面の確認**（非公開領域の `authoring/idle_work/common/cardcheck.sh <出力フォルダ> <カードID>…`。2026-12-24に追加）：
   カードを PC 幅とスマホ幅で開き、「答えを見る（回答しない）」まで押して、元問題のリンク・横はみ出し・記法の残り・壊れた画像・JSエラーを見る。
   GET 以外は二重に止め、前後で本番DBの回答・印の件数が変わっていないことも見る（読み取りだけ）。
+  カード以外のページは、同じフォルダの `pagecheck.mjs <出力フォルダ> <指定.json>`（出るはずの文・残っていてはいけない文・横はみ出し・JSエラー）。並行で流すときは片方に `CDP_PORT=9334` を付ける。
+- **push 前の点検**（同じフォルダの `prepush.py`。リポジトリの中で流す）：origin/main からの追加行に、ホームの絶対パス・接続先・鍵らしい文字と、令和8年度の問題文（書き起こしと15字以上同じ並び）が無いかを見る。
 - **`cards_by_slot.json` の再生成**（`scripts/question_slots/build_cards_by_slot.py`）：
   頻出度監査正本を更新したあと、`build_cards_by_slot.py --write` と `build.py --write` を順に流す。
 - **自律作業のまとめページの更新**（`scripts/build_idle_work_report.py`）：
