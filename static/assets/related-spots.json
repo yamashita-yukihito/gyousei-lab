@@ -986,6 +986,12 @@
   "goukakudojyo_archive:328:choice:ウ": "国に所属する行政庁には、判決の拘束力は及ばない",
   "goukakudojyo:1347:choice:3": "当然に申請を認める処分をしなければならない",
   "goukakudojyo:1646:choice:4": "審理員を指名し、審理手続を開始しなければならず",
-  "goukakudojyo_archive:201:choice:5": "補正を求めなければならず、直ちに申請を拒否する処分をすることは許されない"
+  "goukakudojyo_archive:201:choice:5": "補正を求めなければならず、直ちに申請を拒否する処分をすることは許されない",
+  "goukakudojyo_archive:387:choice:2": "取消訴訟または無効等確認訴訟を提起しなくても、単独で",
+  "goukakudojyo:1407:choice:4": "本案について理由があるとみえる場合でなければ",
+  "goukakudojyo:1769:choice:オ": "処分差止めの訴えを提起する前においても申し立てることができる",
+  "goukakudojyo:1708:choice:オ": "取消訴訟以外の抗告訴訟には準用されない",
+  "goukakudojyo_archive:568:choice:5": "第三者に対しても効力を有することが明文上認められた",
+  "goukakudojyo:1648:choice:ウ": "義務付け訴訟にも差止訴訟にも準用されている"
  }
 }

@@ -306,7 +306,7 @@
     - 内閣総理大臣の異議 [重点] :: 執行停止の前後を問わず述べられる。裁判所は従う {gyo-litigation-pm-objection-001}
     - 民事保全法の仮処分 [重点] :: できない（44条） {gyo-litigation-no-provisional-disposition-001}
   - 仮の義務付け・仮の差止め
-    - 要件 :: 償うことのできない損害を避けるため緊急の必要＋本案に理由があるとみえる
+    - 要件 :: 償うことのできない損害を避けるため緊急の必要＋本案に理由があるとみえる。執行停止（重大な損害＋本案に理由がないとみえなければよい）より重い {gyo-litigation-provisional-relief-requirements-001}
     - 本案の係属 :: 義務付け・差止めの訴えを出していることが前提 {gyo-litigation-provisional-mandate-main-action-001}
     - 申立てが必要 [抑えめ] :: 職権ではできない {gyo-litigation-provisional-injunction-application-001}
     - 公共の福祉に重大な影響 [抑えめ] :: あればできない {gyo-litigation-provisional-injunction-public-001}
@@ -320,6 +320,7 @@
     - 第三者効 :: 取消判決は第三者にも効く（32条）
     - 既判力 :: 同じ争いを蒸し返せない
     - 拘束力 :: 処分庁と関係行政庁を縛る（33条）。同じ理由で同じ処分をできない
+    - ほかの訴訟への準用 :: 拘束力は、ほかの抗告訴訟にも当事者訴訟にも準用あり。第三者効（32条1項）は、どちらにも準用なし（38条1項・41条1項） {gyo-litigation-effects-other-suits-001}
   - 棄却判決の効力 :: 既判力だけ
 
 # 国家賠償・損失補償 | 損害を金銭で埋める [重点]

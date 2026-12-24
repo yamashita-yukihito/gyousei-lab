@@ -411,6 +411,7 @@
         "gyo-litigation-pm-objection-001",
         "gyo-litigation-invalidity-subsidiarity-001",
         "gyo-litigation-cancel-judgment-effects-001",
+        "gyo-litigation-effects-other-suits-001",
         "gyo-litigation-interest-after-effect-001",
         "gyo-litigation-document-evidence-interest-001",
         "gyo-litigation-substantive-party-action-001",
@@ -430,6 +431,7 @@
       "description": "行政事件訴訟法の9枚。うち頻出以上2枚。",
       "cardIds": [
         "gyo-litigation-provisional-mandate-main-action-001",
+        "gyo-litigation-provisional-relief-requirements-001",
         "gyo-litigation-no-filing-period-001",
         "gyo-litigation-injunction-serious-damage-001",
         "gyo-litigation-provisional-injunction-public-001",

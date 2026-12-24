@@ -375,6 +375,7 @@
   "gyo-litigation-filing-period-001",
   "gyo-litigation-invalidity-subsidiarity-001",
   "gyo-litigation-nonaction-standing-001",
+  "gyo-litigation-provisional-relief-requirements-001",
   "gyo-litigation-stay-001",
   "gyo-aia-stay-effect-subsidiarity-001",
   "gyo-enforcement-immediate-compulsion-001",
@@ -393,6 +394,7 @@
  "18": [
   "gyo-litigation-filing-period-001",
   "gyo-litigation-defendant-001",
+  "gyo-litigation-effects-other-suits-001",
   "gyo-litigation-no-filing-period-001",
   "gyo-litigation-standing-001",
   "gyo-litigation-cancel-judgment-effects-001",
@@ -413,8 +415,10 @@
  "19": [
   "gyo-litigation-provisional-mandate-main-action-001",
   "gyo-litigation-cancel-judgment-effects-001",
+  "gyo-litigation-effects-other-suits-001",
   "gyo-litigation-injunction-serious-damage-001",
   "gyo-litigation-nonapplication-mandamus-001",
+  "gyo-litigation-provisional-relief-requirements-001",
   "gyo-litigation-road-designation-001",
   "gyo-litigation-zoning-001",
   "gyo-written-h30-duty-inaction-001",

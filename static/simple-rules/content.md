@@ -61,7 +61,7 @@
   理由 :: 制度には作られた目的があります。目的に反する結論は、まず誤りです。不服申立ては国民を救う制度なので、申し立てた人を前より不利にする結論にはなりません。
   使い方 :: 細部を思い出せないときは、「この制度は誰を守るためにあるか」を考え、その人が損をする肢を切ります。
   過去問 :: 令和3年問16肢ウ○ 平成27年問14肢3× 令和5年問20肢1×
-  カード :: gyo-aia-examiner-affiliation-001 gyo-aia-scope-exclusion-001 gyo-aia-standing-001 gyo-aia-participant-001 gyo-aia-decision-form-reason-001 gyo-aia-decision-binding-001
+  カード :: gyo-aia-examiner-affiliation-001 gyo-aia-scope-exclusion-001 gyo-aia-standing-001 gyo-aia-participant-001 gyo-aia-decision-form-reason-001 gyo-aia-decision-binding-001 gyo-litigation-effects-other-suits-001
 
 - 概念 :: 名前ではなく中身で判断する
   目安 :: 処分性の問題で特に効きます
@@ -82,7 +82,7 @@
   理由 :: 取り返しのつかない結果ほど、慎重に決めなければなりません。軽い結果にまで重い手続を求めると、制度が回らなくなります。
   使い方 :: 手続の重さで迷ったら、結果の重さで判定します。資格がなくなるなら聴聞、止まるだけなら弁明、まだ何も奪っていない申請の拒否なら意見を聴く手続は不要です。
   過去問 :: 令和2年問12肢2× 平成30年問11肢3× 令和7年問13肢4×
-  カード :: gyo-aps-hearing-classification-001 gyo-aps-hearing-002 gyo-aps-hearing-file-access-001
+  カード :: gyo-aps-hearing-classification-001 gyo-aps-hearing-002 gyo-aps-hearing-file-access-001 gyo-litigation-provisional-relief-requirements-001
 
 - 概念 :: 国民に義務を課すには、法律の根拠が要る
   目安 :: 憲法と行政法をつなぐ考え方です
