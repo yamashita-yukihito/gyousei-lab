@@ -984,6 +984,8 @@
   "goukakudojyo_archive:325:choice:5": "取消判決の拘束力に相当する規定は設けられていない",
   "goukakudojyo_archive:328:choice:ア": "職権で取り消さなければならない",
   "goukakudojyo_archive:328:choice:ウ": "国に所属する行政庁には、判決の拘束力は及ばない",
-  "goukakudojyo:1347:choice:3": "当然に申請を認める処分をしなければならない"
+  "goukakudojyo:1347:choice:3": "当然に申請を認める処分をしなければならない",
+  "goukakudojyo:1646:choice:4": "審理員を指名し、審理手続を開始しなければならず",
+  "goukakudojyo_archive:201:choice:5": "補正を求めなければならず、直ちに申請を拒否する処分をすることは許されない"
  }
 }

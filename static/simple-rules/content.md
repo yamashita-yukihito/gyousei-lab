@@ -484,7 +484,7 @@
   解説 :: 処分性・原告適格・訴えの利益・出訴期間などの要件を欠けば、裁判所は訴えを却下します。審理した結果、原告の主張に理由がなければ、裁判所は請求を棄却します。
   具体例 :: 通達の取消しを求める訴えは、処分ではないので却下です。無効確認訴訟で無効の原因がなかったときや、公務員個人を訴えたときは、棄却です。
   過去問 :: 令和4年問19肢1× 平成29年問17肢4× 令和2年問20肢ウ×
-  カード :: gyo-litigation-dismissal-rejection-001 gyo-aia-decision-kinds-001 gyo-litigation-claim-restriction-001
+  カード :: gyo-litigation-dismissal-rejection-001 gyo-aia-decision-kinds-001 gyo-litigation-claim-restriction-001 gyo-aia-correction-order-001
 
 - 概念 :: 通達は内部の命令で、国民を拘束せず、処分でもない
   解説 :: 通達は、上級行政機関が下級行政機関に出す命令です。内容が国民の権利に大きく関わっていても、外に向けた行為ではないので、取消訴訟の対象になりません。
