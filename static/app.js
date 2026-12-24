@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "20261224-1";
+  const APP_VERSION = "20261225-1";
   const API = "api";
   const PAGE_SIZE = 250;
   const MASTERY_SCORE = 3;
@@ -5058,6 +5058,8 @@
     });
   }
 
+  // 外部リンクは、ここに挙げた先だけをリンクにする。ほかの先は、③根拠資料でもリンクにならず文字のまま出る。
+  // カードで新しい先を使うときはここに足す（tests/test_basis_links.py が、③のURLが全部リンクになるかを見る）。
   function safeUrl(value) {
     if (!value) return false;
     try {
@@ -5066,7 +5068,8 @@
         /\.go\.jp$/i.test(url.hostname) || /\.lg\.jp$/i.test(url.hostname) ||
         url.hostname === "elaws.e-gov.go.jp" || url.hostname === "laws.e-gov.go.jp" ||
         url.hostname === "www.courts.go.jp" || url.hostname === "www.pro.goukakudojyo.com" ||
-        url.hostname === "gyosei-shiken.or.jp" || url.hostname === "www.gyosei-shiken.or.jp"
+        url.hostname === "gyosei-shiken.or.jp" || url.hostname === "www.gyosei-shiken.or.jp" ||
+        url.hostname === "www.city.nerima.tokyo.jp" || url.hostname === "yuhikaku.com"
       );
     } catch (_) { return false; }
   }
