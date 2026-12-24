@@ -950,6 +950,21 @@
   "goukakudojyo:1424:choice:4": "当該雇人は、現実に犬の散歩を行っていた以上、動物占有者の責任を負う",
   "goukakudojyo_archive:617:choice:4": "憲法上、天皇の国事行為とされている",
   "goukakudojyo_archive:75:choice:2": "内閣総理大臣の指名に基づき、天皇が任命する",
-  "goukakudojyo:1635:choice:4": "長官として改めて国民の審査に付される"
+  "goukakudojyo:1635:choice:4": "長官として改めて国民の審査に付される",
+  "goukakudojyo:1705:choice:3": "行審法の規定は適用されない",
+  "goukakudojyo:1705:choice:1": "行審法の規定は適用されない",
+  "goukakudojyo:1705:choice:5": "自己の法律上の利益にかかわらない資格でするものについても規定している",
+  "goukakudojyo:1284:choice:2": "行政不服審査条例が適用され、行政不服審査法は適用されない",
+  "goukakudojyo:1284:choice:3": "行政不服審査法に基づく審査請求をした後でなければ当該処分の取消訴訟を提起することができない",
+  "goukakudojyo_archive:445:choice:3": "条例に基づいてする処分を適用除外としている",
+  "goukakudojyo_archive:445:choice:4": "別に個別の法令で特別な不服申立制度を規定することはできない",
+  "goukakudojyo_archive:504:choice:2": "不服申立てをすることができない処分を、同法は列挙していない",
+  "goukakudojyo_archive:204:choice:2": "不服申立てをすることができない処分を列挙してはいない",
+  "goukakudojyo_archive:625:choice:2": "国会および裁判所が行う処分以外には、適用除外とされている処分はない",
+  "goukakudojyo_archive:204:choice:3": "処分の相手方に限られ",
+  "goukakudojyo_archive:324:choice:4": "処分の相手方に限られ",
+  "goukakudojyo_archive:264:choice:1": "日本国籍を有する者に限られる",
+  "goukakudojyo_archive:264:choice:2": "違法な点があると知った者は誰でも",
+  "goukakudojyo_archive:625:choice:3": "対象となる処分に利害関係を有さない者であっても"
  }
 }
