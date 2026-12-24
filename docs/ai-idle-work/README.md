@@ -109,8 +109,12 @@ PYTHONDONTWRITEBYTECODE=1 /opt/homebrew/bin/python3.12 scripts/check_card_sync.p
 
 - **本番の学習画面の確認**（非公開領域の `authoring/idle_work/common/cardcheck.sh <出力フォルダ> <カードID>…`。2026-12-24に追加）：
   カードを PC 幅とスマホ幅で開き、「答えを見る（回答しない）」まで押して、元問題のリンク・横はみ出し・記法の残り・壊れた画像・JSエラーを見る。
-  GET 以外は二重に止め、前後で本番DBの回答・印の件数が変わっていないことも見る（読み取りだけ）。
+  GET 以外は二重に止め、前後で本番DBの回答・印の件数が変わっていないことも見る（読み取りだけ）。zsh 用なので `/bin/zsh …/cardcheck.sh` と書いて流す。
+  目で見たいときは `SEL='#study-card'` を付けると、その部分だけを上から 1800px ずつ切って撮る（`名前-1.png`…、1枚のカードにつき8枚まで。スマホ幅は長いので、`SEL='#study-cross-field'` のように見たい欄を選ぶ）。90秒で終わらないときは自分で止まる。
   カード以外のページは、同じフォルダの `pagecheck.mjs <出力フォルダ> <指定.json>`（出るはずの文・残っていてはいけない文・横はみ出し・JSエラー）。並行で流すときは片方に `CDP_PORT=9334` を付ける。
+- **カードの無い論点を探す**（同じフォルダの `gap.py`。読み取りだけ。2026-12-25に追加）：20年分と令和8年度の書き起こしを、頻出度監査と⑤に突き合わせる。
+  `gap.py uncounted 行政法`（どのカードも数えていない問）、`gap.py open 行政法 不服申立`（⑤に載っていない肢）、`gap.py grep 語`、`gap.py q 2012-q14 -x`（1問の全文と解説）、`gap.py card <カードID>`。
+- **テストを分けて同時に流す**（同じフォルダの `utshard.py <何組目(0から)> <組の数>`。2026-12-25に追加）：`tests/` をファイル単位で分ける。全組が OK なら `unittest discover` の全体 OK と同じ。
 - **push 前の点検**（同じフォルダの `prepush.py`。リポジトリの中で流す）：origin/main からの追加行に、ホームの絶対パス・接続先・鍵らしい文字と、令和8年度の問題文（書き起こしと15字以上同じ並び）が無いかを見る。
 - **`cards_by_slot.json` の再生成**（`scripts/question_slots/build_cards_by_slot.py`）：
   頻出度監査正本を更新したあと、`build_cards_by_slot.py --write` と `build.py --write` を順に流す。
