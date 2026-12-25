@@ -1307,6 +1307,12 @@
   "goukakudojyo_archive:326:choice:イ": "補償額の増額を求める",
   "goukakudojyo_archive:326:choice:ウ": "収用裁決の無効を前提とした所有権の確認",
   "goukakudojyo_archive:266:choice:2": "この訴訟は、抗告訴訟である",
-  "goukakudojyo_archive:625:choice:5": "審査請求が審査庁によって認容されたとみなされる"
+  "goukakudojyo_archive:625:choice:5": "審査請求が審査庁によって認容されたとみなされる",
+  "goukakudojyo:1338:choice:ウ": "執行罰、直接強制、その他民事執行の例により相当な手段をとることができる旨の規定が置かれている",
+  "goukakudojyo:1338:choice:エ": "通知においては、相当の履行期限を定め",
+  "goukakudojyo:1338:choice:オ": "代執行の手続を開始しなければならない",
+  "goukakudojyo_archive:318:choice:1": "法律よりも簡易な手続で代執行を実施する",
+  "goukakudojyo_archive:380:choice:1": "行政代執行法は適用されない",
+  "goukakudojyo_archive:214:choice:4": "行政代執行法の定めによる代執行によって"
  }
 }
