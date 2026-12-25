@@ -158,6 +158,7 @@
   "gyo-litigation-invalidity-subsidiarity-001",
   "gyo-litigation-issue-suit-001",
   "gyo-litigation-medical-recommendation-001",
+  "gyo-litigation-substantive-party-action-001",
   "gyo-local-money-claim-prescription-001",
   "gyo-local-water-supply-refusal-001",
   "gyo-state-comp-no-prior-cancel-001"
@@ -192,6 +193,7 @@
   "gyo-litigation-invalidity-subsidiarity-001",
   "gyo-litigation-issue-suit-001",
   "gyo-litigation-review-prerequisite-001",
+  "gyo-litigation-substantive-party-action-001",
   "gyo-local-water-supply-refusal-001"
  ],
  "10": [
@@ -217,6 +219,7 @@
   "gyo-legislation-delegation-limit-001",
   "gyo-litigation-issue-suit-001",
   "gyo-litigation-legal-dispute-001",
+  "gyo-litigation-substantive-party-action-001",
   "gyo-litigation-takarazuka-duty-suit-001",
   "gyo-local-money-claim-prescription-001",
   "gyo-state-comp-tax-correction-duty-001"
@@ -408,6 +411,7 @@
   "gyo-litigation-reason-substitution-001",
   "gyo-litigation-refund-notice-refusal-001",
   "gyo-litigation-standing-001",
+  "gyo-litigation-substantive-party-action-001",
   "gyo-litigation-water-rate-ordinance-001",
   "gyo-litigation-zoning-001",
   "gyo-written-h30-duty-inaction-001",
@@ -420,6 +424,7 @@
   "gyo-litigation-filing-period-after-review-001",
   "gyo-litigation-no-filing-period-001",
   "gyo-litigation-standing-001",
+  "gyo-litigation-substantive-party-action-001",
   "gyo-litigation-cancel-judgment-effects-001",
   "gyo-litigation-formal-party-action-001",
   "gyo-litigation-intervention-001",
@@ -434,7 +439,6 @@
   "gyo-litigation-refund-notice-refusal-001",
   "gyo-litigation-review-prerequisite-001",
   "gyo-litigation-special-circumstances-001",
-  "gyo-litigation-substantive-party-action-001",
   "gyo-litigation-water-rate-ordinance-001",
   "gyo-litigation-zoning-001",
   "gyo-state-comp-no-prior-cancel-001"
@@ -498,6 +502,7 @@
  "21": [
   "gyo-loss-compensation-project-restriction-value-001",
   "gyo-litigation-formal-party-action-001",
+  "gyo-litigation-substantive-party-action-001",
   "gyo-loss-expropriation-scope-001",
   "gyo-state-comp-designated-inspection-001",
   "gyo-state-comp-fire-liability-001",
@@ -505,7 +510,6 @@
   "gyo-state-comp-public-official-liability-001",
   "gyo-state-comp-public-power-scope-001",
   "gyo-state-comp-regulatory-inaction-001",
-  "gyo-litigation-substantive-party-action-001",
   "gyo-loss-administrative-property-revocation-001",
   "gyo-state-comp-acquittal-001",
   "gyo-state-comp-cost-bearer-001",
@@ -907,6 +911,7 @@
   "gyo-aps-disposition-standard-001",
   "gyo-aps-reason-degree-001",
   "gyo-litigation-dismissal-rejection-001",
+  "gyo-litigation-formal-party-action-001",
   "gyo-litigation-popular-vs-agency-suit-001",
   "gyo-loss-compensation-project-restriction-value-001",
   "gyo-loss-vaccination-gap-001",

@@ -1303,6 +1303,9 @@
   "goukakudojyo:1703:choice:4": "備え付けることのみが認められており",
   "goukakudojyo:1459:choice:3": "当該課税処分が当然に無効となることはない",
   "goukakudojyo:1279:choice:2": "取消訴訟は不適法とされる",
-  "goukakudojyo:1340:choice:1": "取消訴訟を提起することはできない"
+  "goukakudojyo:1340:choice:1": "取消訴訟を提起することはできない",
+  "goukakudojyo_archive:326:choice:イ": "補償額の増額を求める",
+  "goukakudojyo_archive:326:choice:ウ": "収用裁決の無効を前提とした所有権の確認",
+  "goukakudojyo_archive:266:choice:2": "この訴訟は、抗告訴訟である"
  }
 }
