@@ -16101,6 +16101,11 @@
           "choiceId": "goukakudojyo:1470:choice:イ",
           "relation": "contrast",
           "note": "令和2年問20イ（○）。取消判決が有っても、それだけでは足りない、という例。税務署長が必要な注意をしていたなら、国家賠償法上は違法ではない（最判平5.3.11）。"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:210:choice:3",
+          "relation": "contrast",
+          "note": "平成24年問20肢3（×）。判決で取り消されても、それだけで「直ちに」国家賠償法上も違法、とはならない（最判平5.3.11）。"
         }
       ],
       "review": {
@@ -16109,10 +16114,10 @@
       },
       "frequency": {
         "label": "最頻出",
-        "occurrences": 11,
-        "yearCount": 9,
+        "occurrences": 12,
+        "yearCount": 10,
         "recentOccurrences": 7,
-        "archiveOccurrences": 4,
+        "archiveOccurrences": 5,
         "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "独立再監査済み。問題単位で同一・逆向き・条件・例外・比較を集計"
       },
