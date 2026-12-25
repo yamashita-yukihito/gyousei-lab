@@ -79,7 +79,7 @@
   "min-property-good-faith-acquisition-001": "占有改定は**見た目が何も変わらない**。だから即時取得なし。",
   "min-property-registration-bad-faith-001": "**嫌がらせ目的の悪いやつ**は、登記があっても勝てない。",
   "min-property-prescription-registration-001": "時効が完成する**前**の相手には、登記なしで勝てる。",
-  "min-property-co-ownership-claims-001": "明渡しも、権利の無い人の登記を消すのも**1人でOK**。お金は**自分の持分だけ**。",
+  "min-property-co-ownership-claims-001": "権利の無い人が相手なら、明渡しも登記を消すのも**1人でOK**。お金は**自分の持分だけ**。",
   "min-security-subrogation-attachment-001": "保険金が払われる**前に差し押さえ**ないとダメ。",
   "min-security-collective-movables-001": "倉庫の在庫まるごと担保、**範囲が分かれば**OK。",
   "min-security-revolving-mortgage-001": "根抵当の範囲変更、後順位の**OKは要らない**。",
