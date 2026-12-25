@@ -16096,6 +16096,11 @@
           "choiceId": "goukakudojyo_archive:507:choice:5",
           "relation": "application",
           "note": "平成19年問17肢5（×）。農地の買収の事件（最判昭36.4.21）を、そのまま事例にした肢。"
+        },
+        {
+          "choiceId": "goukakudojyo:1470:choice:イ",
+          "relation": "contrast",
+          "note": "令和2年問20イ（○）。取消判決が有っても、それだけでは足りない、という例。税務署長が必要な注意をしていたなら、国家賠償法上は違法ではない（最判平5.3.11）。"
         }
       ],
       "review": {
@@ -16104,9 +16109,9 @@
       },
       "frequency": {
         "label": "最頻出",
-        "occurrences": 10,
+        "occurrences": 11,
         "yearCount": 9,
-        "recentOccurrences": 6,
+        "recentOccurrences": 7,
         "archiveOccurrences": 4,
         "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "独立再監査済み。問題単位で同一・逆向き・条件・例外・比較を集計"
