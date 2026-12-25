@@ -7,8 +7,8 @@
   ],
   "latestDate": "2026-12-25",
   "summary": {
-    "sessionCount": 154,
-    "changeCount": 1111,
+    "sessionCount": 155,
+    "changeCount": 1121,
     "highlightCount": 66,
     "minorCount": 0,
     "questionCount": 1,
@@ -189,9 +189,10 @@
     {
       "id": "cards:2026-12-25",
       "date": "2026-12-25",
-      "title": "AIが足したカード 16枚",
+      "title": "AIが足したカード 17枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "gyo-litigation-popular-vs-agency-suit-001",
         "gyo-litigation-guidance-duty-001",
         "gyo-aia-no-injunction-mandamus-001",
         "gyo-aia-factual-act-decision-001",
@@ -211,8 +212,8 @@
       ],
       "links": [
         {
-          "label": "16枚をまとめて開く",
-          "href": "../?cardIds=gyo-litigation-guidance-duty-001,gyo-aia-no-injunction-mandamus-001,gyo-aia-factual-act-decision-001,gyo-litigation-ex-officio-evidence-001,gyo-litigation-refund-notice-refusal-001,gyo-litigation-water-rate-ordinance-001,gyo-litigation-filing-period-after-review-001,gyo-litigation-effects-other-suits-001,gyo-litigation-provisional-relief-requirements-001,gyo-aia-correction-order-001,gyo-aia-decision-binding-001,gyo-aia-decision-form-reason-001,gyo-aia-participant-001,gyo-aia-filing-method-001,gyo-aia-standing-001,gyo-aia-scope-exclusion-001#study"
+          "label": "17枚をまとめて開く",
+          "href": "../?cardIds=gyo-litigation-popular-vs-agency-suit-001,gyo-litigation-guidance-duty-001,gyo-aia-no-injunction-mandamus-001,gyo-aia-factual-act-decision-001,gyo-litigation-ex-officio-evidence-001,gyo-litigation-refund-notice-refusal-001,gyo-litigation-water-rate-ordinance-001,gyo-litigation-filing-period-after-review-001,gyo-litigation-effects-other-suits-001,gyo-litigation-provisional-relief-requirements-001,gyo-aia-correction-order-001,gyo-aia-decision-binding-001,gyo-aia-decision-form-reason-001,gyo-aia-participant-001,gyo-aia-filing-method-001,gyo-aia-standing-001,gyo-aia-scope-exclusion-001#study"
         }
       ]
     },
@@ -1161,6 +1162,118 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:956552563d",
+      "date": "2026-12-25",
+      "actor": "Claude Opus 5.6",
+      "title": "143回目：放置用の13回目 民衆訴訟と機関訴訟の見分けのカードを1枚足し、42条のカードの数え方を分けた",
+      "startState": "clean（HEAD = 072f910）。10:17に始めた。",
+      "changes": [
+        {
+          "id": "c:df3a0bbbd9",
+          "title": "カード gyo-litigation-popular-vs-agency-suit-001 を足した（465枚目。民衆訴訟と機関訴訟の見分け＝行政事件訴訟法5条・6条。9問で頻出：平成18年問42・平成19年問19・平成21年問18・平成23年問7〔憲法枠〕・平成27年問21・平成28年問17・平成30年問18・令和元年問43・令和6年問19）。Aは令和6年問19肢4の原文（×）。選挙の訴訟を「機関訴訟」と書くひっかけは、3回出ている（平成23年・平成30年・令和6年）。⑦に、4つの訴訟を「だれが・どの資格で・何を求めるか」で並べた。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:7e2e4a7542",
+          "title": "「5回以上は必ず作る」の線に当たる。",
+          "body": "今までのカード gyo-litigation-objective-suits-001 が聞くのは「だれでも起こせるか」（42条）だけで、「この訴訟はどれに当たるか」を聞くカードが無かった。見分けを問う肢は、住民訴訟・当事者訴訟・法律上の利益・憲法の選挙の問に散らばっていた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:70c69bedaa",
+          "title": "42条のカードは、数え方を「起こせる場合と人（42条）・準用（43条・7条）」に絞った（4問→3問。",
+          "body": "繰り返し出題のまま）。当てはめだけを問う平成30年問18・令和元年問43を新しいカードへ移し、平成24年問21（肢5）を足した。⑤に3肢（令和6年問19肢1・肢5、平成24年問21肢5）、⑥に新しいカードへの項目を足した。②に「平成30年問18は選挙の効力を並べた」とあったのを、「当選の効力」に直した。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:a527a3980d",
+          "title": "形式的当事者訴訟のカード gyo-litigation-formal-party-action-001 に、数え漏れの平成30年問21を足した（肢5○で、この問の答え。6問→7問。頻出のまま）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:6fe48fadd7",
+          "title": "実質的当事者訴訟のカード gyo-litigation-substantive-party-action-001 の⑤に、もう数えている問の肢を3つ足した（回数は変わらない）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:6c24b632f1",
+          "title": "「役所どうしの裁判＝機関訴訟」と覚えると、平成30年問18の肢3（国が、県知事の公開決定の取消しを求める）と肢5（県が市に賠償金の分担を求める）を間違える。カード・マップ・暗記マップでは「機関どうしの、権限の争い」と書き、行政法マップの「行政機関どうしの争い」と、読みのたすけの「役所どうしの権限争い」も直した。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:e9b7f144fa",
+          "title": "法律家の常識「裁判で争えるのは、自分の権利に関わることだけ」に、例外（法律が特に認めた民衆訴訟と機関訴訟）を書き足した。「まず『誰と誰の争いか』を決める」と「理由と結論は別々に判定する」に、新しいカードを結んだ。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "法律家の常識",
+              "href": "../simple-rules/"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:5fb2de0506",
+          "title": "読みのたすけに、主観訴訟・選挙人・代執行訴訟・国の関与・選挙管理委員会・中央選挙管理会の6語を足した（「代執行」の説明が「代執行訴訟」に当たらないようにするため、別の語にした）。暗記と思考の仕分け・動画の回（gyo-06）・問番号の枠にも入れた。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:655fb8f20d",
+          "title": "過去問を引く道具（非公開領域の idle_work/common/gap.py・topic.py）が、多肢選択式の語群を見ていなかったので、見るように直した。平成18年問42の答え（民衆・客観）や、令和6年問43の語群は、前のままだと語で引いても出てこない。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:d8e21b6b49",
+          "title": "スクリプトは非公開領域の idle_work/a7_20261225/card_gyoso_suittype.py（流し終えた。二度と流さない）、控えは canonical・curation・exam_practice の *.pre-gyoso-suittype-20261225。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [],
+      "addedCards": [
+        "gyo-litigation-popular-vs-agency-suit-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. A7 の続き。国家賠償法・行政手続法（⑤に無い肢を洗い出して、5回以上の見落としが無いかを見る。多肢選択式は、語が本文と語群に分かれているので、「民衆訴訟」ではなく「民衆」のように短い語でも引く）。そのあとは民法の総則と物権、憲法の統治。科目をまたぐ論点は、ほかの科目の問も語で引いて数える。衆議院の優越は2回なので、令和の出題が増えたら作る。 2. ついでのときに（どれも、もう数えている問の肢）：gyo-litigation-legal-dispute-001 の⑤に平成24年問21肢4×。gyo-local-resident-suit-neglect-001 の⑤に平成27年問21ア×。実質的当事者訴訟のカードの⑤に「抗告訴訟を当事者訴訟と書く」肢（平成21年問18肢4×など）。gyo-aia-oral-opinion-001 の⑤に、書面審理が原則かを問う平成20年問14肢5×・平成24年問14肢4×・平成25年問15肢5○。 3. （急がない）Aが自作の文のカード86枚のうち、いまは⑤に同じ論点の原文の肢があるものは、決まり（AGENTS.md §5）ではAを原文にする。例：gyo-aia-no-adverse-change-001（平成27年問14肢3がほぼ同じ文）。Aを替えたら「確認してほしいこと」に書く。 4. B5 は返事待ち。返事が来たら、提案書の「入れる手順」のとおりにする。"
+    },
     {
       "id": "s:fc7af34fdd",
       "date": "2026-12-25",
@@ -15181,7 +15294,8 @@
         "一部済 2026-12-25（放置用・139回目）：行政事件訴訟法の2枚を足した（審査請求をした人の取消訴訟の出訴期間 gyo-litigation-filing-period-after-review-001〔4問〕、水道料金を改定する条例の処分性 gyo-litigation-water-rate-ordinance-001〔4問〕。458・459枚目）。残りは、登録免許税の還付通知の拒否（処分性。3問）と、2問のもの3つ。くわしくは LOG の139回目。そのあとは行政不服審査法の審理員意見書、国家賠償法・行政手続法、民法の総則と物権、憲法の統治",
         "一部済 2026-12-25（放置用・140回目）：行政事件訴訟法の2枚を足した（登録免許税の還付通知を断る通知の処分性 gyo-litigation-refund-notice-refusal-001〔3問〕、裁判所の職権証拠調べ gyo-litigation-ex-officio-evidence-001〔2問〕。460・461枚目）。行政事件訴訟法の残りは片付いた。次は行政不服審査法の審理員意見書（2問）と教示の2枚の⑤、国家賠償法・行政手続法、民法の総則と物権、憲法の統治。くわしくは LOG の140回目",
         "一部済 2026-12-25（放置用・141回目）：行政不服審査法の2枚を足した（事実上の行為についての審査請求を認める裁決 gyo-aia-factual-act-decision-001〔5問〕、差止め・義務付けの申立てが無いこと gyo-aia-no-injunction-mandamus-001〔4問〕。462・463枚目）。次は行政不服審査法の教示の2枚の⑤と審理員意見書（2問）、国家賠償法・行政手続法の洗い出し、民法の総則と物権、憲法の統治。くわしくは LOG の141回目",
-        "一部済 2026-12-25（放置用・142回目）：取消訴訟の教示のカードを足した（行政事件訴訟法46条 gyo-litigation-guidance-duty-001〔5問〕。464枚目）。教示まわりなど既存カード8枚の⑤も埋めた。審理員意見書は作らない（2問。諮問のカードが流れを説明している）。次は民衆訴訟・機関訴訟・当事者訴訟の見分けの数え直し、国家賠償法・行政手続法の洗い出し、民法の総則と物権、憲法の統治。くわしくは LOG の142回目"
+        "一部済 2026-12-25（放置用・142回目）：取消訴訟の教示のカードを足した（行政事件訴訟法46条 gyo-litigation-guidance-duty-001〔5問〕。464枚目）。教示まわりなど既存カード8枚の⑤も埋めた。審理員意見書は作らない（2問。諮問のカードが流れを説明している）。次は民衆訴訟・機関訴訟・当事者訴訟の見分けの数え直し、国家賠償法・行政手続法の洗い出し、民法の総則と物権、憲法の統治。くわしくは LOG の142回目",
+        "一部済 2026-12-25（放置用・143回目）：民衆訴訟と機関訴訟の見分けのカードを足した（行政事件訴訟法5条・6条 gyo-litigation-popular-vs-agency-suit-001〔9問〕。465枚目）。42条のカードは、起こせる場合と人だけを数えるように絞った（4問→3問）。形式的当事者訴訟のカードに、数え漏れの1問を足した（6問→7問）。次は国家賠償法・行政手続法の洗い出し、民法の総則と物権、憲法の統治。くわしくは LOG の143回目"
       ],
       "active": null
     },
