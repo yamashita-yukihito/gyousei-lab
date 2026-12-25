@@ -573,6 +573,7 @@
  "25": [
   "gyo-act-guidance-education-levy-001",
   "gyo-act-illegality-succession-001",
+  "gyo-discretion-judicial-review-001",
   "gyo-litigation-injunction-serious-damage-001",
   "gyo-litigation-interest-after-effect-001",
   "gyo-local-water-supply-refusal-001",
@@ -588,7 +589,6 @@
   "gyo-act-school-discipline-review-001",
   "gyo-aps-due-process-narita-001",
   "gyo-aps-guidance-application-001",
-  "gyo-discretion-judicial-review-001",
   "gyo-legislation-circular-nature-001",
   "gyo-litigation-dismissal-rejection-001",
   "gyo-litigation-document-evidence-interest-001",
@@ -605,6 +605,7 @@
   "gyo-state-comp-public-facility-001"
  ],
  "26": [
+  "gyo-discretion-judicial-review-001",
   "gyo-act-school-discipline-review-001",
   "con-court-internal-dispute-001",
   "con-hr-holder-001",
@@ -622,7 +623,6 @@
   "gyo-aia-review-period-001",
   "gyo-aps-immigration-exemption-001",
   "gyo-aps-scope-001",
-  "gyo-discretion-judicial-review-001",
   "gyo-enforcement-ordinance-substitution-001",
   "gyo-litigation-defendant-001",
   "gyo-litigation-filing-period-001",
@@ -889,6 +889,7 @@
   "gyo-aps-public-comment-draft-001",
   "gyo-aps-purpose-001",
   "gyo-aps-refusal-reason-001",
+  "gyo-discretion-judicial-review-001",
   "gyo-enforcement-immediate-compulsion-001",
   "gyo-enforcement-order-fine-001",
   "gyo-legislation-circular-nature-001",
@@ -910,6 +911,7 @@
   "gyo-aps-adverse-reason-timing-001",
   "gyo-aps-disposition-standard-001",
   "gyo-aps-reason-degree-001",
+  "gyo-discretion-judicial-review-001",
   "gyo-litigation-dismissal-rejection-001",
   "gyo-litigation-formal-party-action-001",
   "gyo-litigation-popular-vs-agency-suit-001",

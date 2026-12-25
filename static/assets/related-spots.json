@@ -1313,6 +1313,10 @@
   "goukakudojyo:1338:choice:オ": "代執行の手続を開始しなければならない",
   "goukakudojyo_archive:318:choice:1": "法律よりも簡易な手続で代執行を実施する",
   "goukakudojyo_archive:380:choice:1": "行政代執行法は適用されない",
-  "goukakudojyo_archive:214:choice:4": "行政代執行法の定めによる代執行によって"
+  "goukakudojyo_archive:214:choice:4": "行政代執行法の定めによる代執行によって",
+  "goukakudojyo_archive:217:choice:1": "建築主事に委ねられた都市計画上の合理的な裁量に基づいて",
+  "goukakudojyo_archive:138:choice:ウ": "行政庁の専門技術的な知識経験や公益上の判断を必要としない",
+  "goukakudojyo_archive:378:choice:3": "重大な事実誤認の有無の審査に限られる",
+  "goukakudojyo:1519:choice:エ": "厚生労働大臣に政策的な見地からの裁量権は認められない"
  }
 }
