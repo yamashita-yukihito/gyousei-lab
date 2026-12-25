@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-25",
   "summary": {
-    "sessionCount": 156,
-    "changeCount": 1136,
-    "highlightCount": 66,
+    "sessionCount": 157,
+    "changeCount": 1148,
+    "highlightCount": 67,
     "minorCount": 0,
     "questionCount": 1,
     "resolvedQuestionCount": 8,
@@ -132,6 +132,18 @@
   ],
   "highlights": [
     {
+      "id": "k:e2a11df3d0",
+      "date": "2026-12-25",
+      "title": "カード gyo-state-comp-facility-avoidability-001 を足した。",
+      "summary": "カード gyo-state-comp-facility-scope-001 を足した。gyo-state-comp-public-facility-001 のAを、自作の文から平成21年問19肢2の原文に替えた（×のまま）。",
+      "links": [
+        {
+          "label": "3枚をまとめて開く",
+          "href": "../?cardIds=gyo-state-comp-facility-avoidability-001,gyo-state-comp-facility-scope-001,gyo-state-comp-public-facility-001#study"
+        }
+      ]
+    },
+    {
       "id": "k:81bd447338",
       "date": "2026-12-25",
       "title": "教示をまちがえたときの救済の条文があるのは、審査請求の教示のほう",
@@ -189,9 +201,11 @@
     {
       "id": "cards:2026-12-25",
       "date": "2026-12-25",
-      "title": "AIが足したカード 19枚",
+      "title": "AIが足したカード 21枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "gyo-state-comp-facility-scope-001",
+        "gyo-state-comp-facility-avoidability-001",
         "gyo-state-comp-police-chase-001",
         "gyo-state-comp-tax-correction-duty-001",
         "gyo-litigation-popular-vs-agency-suit-001",
@@ -214,8 +228,8 @@
       ],
       "links": [
         {
-          "label": "19枚をまとめて開く",
-          "href": "../?cardIds=gyo-state-comp-police-chase-001,gyo-state-comp-tax-correction-duty-001,gyo-litigation-popular-vs-agency-suit-001,gyo-litigation-guidance-duty-001,gyo-aia-no-injunction-mandamus-001,gyo-aia-factual-act-decision-001,gyo-litigation-ex-officio-evidence-001,gyo-litigation-refund-notice-refusal-001,gyo-litigation-water-rate-ordinance-001,gyo-litigation-filing-period-after-review-001,gyo-litigation-effects-other-suits-001,gyo-litigation-provisional-relief-requirements-001,gyo-aia-correction-order-001,gyo-aia-decision-binding-001,gyo-aia-decision-form-reason-001,gyo-aia-participant-001,gyo-aia-filing-method-001,gyo-aia-standing-001,gyo-aia-scope-exclusion-001#study"
+          "label": "21枚をまとめて開く",
+          "href": "../?cardIds=gyo-state-comp-facility-scope-001,gyo-state-comp-facility-avoidability-001,gyo-state-comp-police-chase-001,gyo-state-comp-tax-correction-duty-001,gyo-litigation-popular-vs-agency-suit-001,gyo-litigation-guidance-duty-001,gyo-aia-no-injunction-mandamus-001,gyo-aia-factual-act-decision-001,gyo-litigation-ex-officio-evidence-001,gyo-litigation-refund-notice-refusal-001,gyo-litigation-water-rate-ordinance-001,gyo-litigation-filing-period-after-review-001,gyo-litigation-effects-other-suits-001,gyo-litigation-provisional-relief-requirements-001,gyo-aia-correction-order-001,gyo-aia-decision-binding-001,gyo-aia-decision-form-reason-001,gyo-aia-participant-001,gyo-aia-filing-method-001,gyo-aia-standing-001,gyo-aia-scope-exclusion-001#study"
         }
       ]
     },
@@ -1164,6 +1178,149 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:473db0436d",
+      "date": "2026-12-25",
+      "actor": "Claude Opus 5.6",
+      "title": "145回目：放置用の15回目 国家賠償法2条のカードを2枚足し、営造物の瑕疵のカードのAを過去問の原文に替えた",
+      "startState": "clean（HEAD = dde6245）。13:56に始めた。",
+      "changes": [
+        {
+          "id": "c:93a8b8fbef",
+          "title": "カード gyo-state-comp-facility-avoidability-001 を足した（468枚目。",
+          "body": "道路が危険になってから、直す時間があったか。6問で頻出：平成19年問20・平成22年問20・平成23年問19・平成30年問25・令和元年問21・令和5年問20）。Aは令和5年問20肢2の原文（×）。事故の直前に倒された赤いランプ（最判昭和50年6月26日。瑕疵なし）と、約87時間置きっぱなしの故障車（最判昭和50年7月25日。瑕疵あり）を並べた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:fc52ea2772",
+          "title": "カード gyo-state-comp-facility-scope-001 を足した（469枚目。",
+          "body": "「公の営造物」に入る物。5問で繰り返し出題：平成19年問20・平成21年問19・平成23年問19・平成25年問19・令和6年問20）。Aは平成23年問19肢1の原文（×）。動産・川や海岸・事実上管理しているだけの物は入り、公の目的に使っていない国有財産は入らない。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:ea2d252e06",
+          "title": "2枚とも「5回以上は必ず作る」の線に当たる。",
+          "body": "国家賠償法2条の問は、「営造物の設置・管理の瑕疵」のカードがまとめて数えていて、肢ごとの論点はどのカードの⑤にも無かった。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:0493658cfd",
+          "title": "営造物の瑕疵のカード gyo-state-comp-public-facility-001 のAを、自作の文から平成21年問19肢2の原文に替えた（×のまま）。B・C・わな・背景・③も書き直した。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:ee12421a02",
+          "title": "数え漏れを足した",
+          "body": "営造物の瑕疵 8→11問（平成22年問20・平成25年問19・令和3年問26。最頻出へ）、供用関連瑕疵 5→6問（平成21年問19。頻出へ）、費用負担者 5→8問（平成27年問20・平成28年問20・令和3年問26。頻出へ）、先に取消判決は要らない 10→11問（平成28年問18）、公権力の行使 19→21問（平成22年問9・平成26年問19）。この5枚の⑤に、肢を25個足した。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:72983248ab",
+          "title": "費用負担者のカードの背景に、国家賠償法3条の「もまた」の話を足した。",
+          "body": "政府の案では「費用を負担する者が」責任を負う、だったのを、1947年に参議院が「費用を負担する者もまた」に直した。平成21年問19肢4（費用負担者に限られる、×）は、直す前の案と同じ形。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:ee663bd961",
+          "title": "法律家の常識3つに、「直す時間が無かったときは別」と「公の営造物と土地の工作物は違う」を書き足した。",
+          "body": "前のままだと、「2条は過失が要らない」だけを見て、平成22年問20肢5（○）を×と答えやすい。",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "法律家の常識",
+              "href": "../simple-rules/"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:54d2024443",
+          "title": "暗記クイズ「国家賠償法",
+          "body": "あたるか・誰が払うか」に7問を足した（計29問）。144回目に足した2枚（税金の更正、パトカーの追跡）の分も入れた。学習画面のカードから暗記クイズへの入口を、国家賠償のカード9枚に付けた（版は 20261225-9）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:afb54be693",
+          "title": "読みのたすけに13語（土地の工作物・自然公物・普通財産・結果責任・回避可能性など）を足し、「瑕疵」の説明を「処分や物などにある、欠陥や誤り」にした。前は「処分などにある欠陥や誤り」で、道路の瑕疵に合わなかった。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:1dbe632c82",
+          "title": "演習D案の2問に新しいカードを結び、本試験形式の練習の令和5年問20・平成28年問20を組み直した。",
+          "body": "行政法マップ・暗記と思考の仕分け・動画の回（gyo-07b）・問番号の枠にも入れた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:62aa4f032d",
+          "title": "肢を問ごとに並べて、数えているカードと⑤を見る道具 qlist.py を、非公開領域の idle_work/common/ に置いた。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:dce85c3dc4",
+          "title": "スクリプトは非公開領域の idle_work/a7_20261225/card_kokubai_eizobutsu.py（流し終えた。二度と流さない）、控えは canonical・curation・exam_practice の *.pre-kokubai-eizobutsu-20261225。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [
+        {
+          "id": "k:e2a11df3d0",
+          "title": "カード gyo-state-comp-facility-avoidability-001 を足した。",
+          "why": "カード gyo-state-comp-facility-scope-001 を足した。gyo-state-comp-public-facility-001 のAを、自作の文から平成21年問19肢2の原文に替えた（×のまま）。",
+          "links": [
+            {
+              "label": "3枚をまとめて開く",
+              "href": "../?cardIds=gyo-state-comp-facility-avoidability-001,gyo-state-comp-facility-scope-001,gyo-state-comp-public-facility-001#study"
+            }
+          ]
+        }
+      ],
+      "addedCards": [
+        "gyo-state-comp-facility-avoidability-001",
+        "gyo-state-comp-facility-scope-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. A7 の続き。国家賠償法の候補が残っている。中身を見て、作るか、今のカードの⑤へ足すだけにするかを決める。 - 複数の公務員が一緒に加害したときの求償（連帯。最判令和2年7月14日）：令和6年問21肢3○（答え）・令和7年問21肢2×。令和5年問21は、同じ判決の補足意見の空欄補充 - 加害公務員を特定できなくても賠償を求められるか（最判昭和57年4月1日。裁判所の番号54225）：平成24年問20肢5×・令和2年問20ア×・令和7年問21肢5× - 裁判官の裁判が違法になるとき（最判昭和57年3月12日。54239）：平成20年問20肢1×・平成29年問20肢3×・令和2年問21肢4× - 外国人が被害者のとき（6条。相互の保証）：平成20年問19肢2×・平成23年問19肢3×・平成28年問20肢2× - 水俣病の認定の返事が遅れたとき（最判平成3年4月26日。52726）：平成24年問13肢2×（答え）・平成30年問20ウ○・令和2年問21肢3× - 2問のもの：建築主事の確認（最判平成25年3月26日。83104）。1問のもの：選任監督の注意で責任を免れるか（平成28年問20肢4○）、国会議員の発言（平成18年問20肢3×）、不起訴処分（平成21年問20肢5○）など 2. 費用負担者のカードの「具体的な場面」（国が補助金を出して県が管理する国立公園の施設）は、補助金を出せば必ず責任を負うように読める。最判昭和50年11月28日の条件（負担額が同じくらい、など）を、ついでのときに1文足す。 3. そのあとは行政手続法の洗い出し（qlist.py で肢ごとに見る）、民法の総則と物権、憲法の統治。多肢選択式は、短い語でも引く。科目をまたぐ論点は、ほかの科目の問も語で引いて数える。衆議院の優越は2回なので、令和の出題が増えたら作る。 4. ついでのときに（どれも、もう数えている問の肢）：gyo-litigation-legal-dispute-001 の⑤に平成24年問21肢4×・平成30年問18肢3×。gyo-local-resident-suit-neglect-001 の⑤に平成27年問21ア×。実質的当事者訴訟のカードの⑤に「抗告訴訟を当事者訴訟と書く」肢（平成21年問18肢4×など）。gyo-aia-oral-opinion-001 の⑤に、書面審理が原則かを問う平成20年問14肢5×・平成24年問14肢4×・平成25年問15肢5○。 5. （急がない）Aが自作の文のカード85枚のうち、いまは⑤に同じ論点の原文の肢があるものは、決まり（AGENTS.md §5）ではAを原文にする。例：gyo-aia-no-adverse-change-001（平成27年問14肢3がほぼ同じ文）。Aを替えたら「確認してほしいこと」に書く。 6. （急がない）③の条文のリンクに、古いアドレス（elaws.e-gov.go.jp）が96本（86枚）残っている。カードを触るときに、条番号まで開く新しいリンクに替える。 7. B5 は返事待ち。返事が来たら、提案書の「入れる手順」のとおりにする。"
+    },
     {
       "id": "s:3ca4017f92",
       "date": "2026-12-25",
@@ -15456,7 +15613,8 @@
         "一部済 2026-12-25（放置用・141回目）：行政不服審査法の2枚を足した（事実上の行為についての審査請求を認める裁決 gyo-aia-factual-act-decision-001〔5問〕、差止め・義務付けの申立てが無いこと gyo-aia-no-injunction-mandamus-001〔4問〕。462・463枚目）。次は行政不服審査法の教示の2枚の⑤と審理員意見書（2問）、国家賠償法・行政手続法の洗い出し、民法の総則と物権、憲法の統治。くわしくは LOG の141回目",
         "一部済 2026-12-25（放置用・142回目）：取消訴訟の教示のカードを足した（行政事件訴訟法46条 gyo-litigation-guidance-duty-001〔5問〕。464枚目）。教示まわりなど既存カード8枚の⑤も埋めた。審理員意見書は作らない（2問。諮問のカードが流れを説明している）。次は民衆訴訟・機関訴訟・当事者訴訟の見分けの数え直し、国家賠償法・行政手続法の洗い出し、民法の総則と物権、憲法の統治。くわしくは LOG の142回目",
         "一部済 2026-12-25（放置用・143回目）：民衆訴訟と機関訴訟の見分けのカードを足した（行政事件訴訟法5条・6条 gyo-litigation-popular-vs-agency-suit-001〔9問〕。465枚目）。42条のカードは、起こせる場合と人だけを数えるように絞った（4問→3問）。形式的当事者訴訟のカードに、数え漏れの1問を足した（6問→7問）。次は国家賠償法・行政手続法の洗い出し、民法の総則と物権、憲法の統治。くわしくは LOG の143回目",
-        "一部済 2026-12-25（放置用・144回目）：国家賠償法の2枚を足した（取り消された処分でも国家賠償法上は当然に違法とはいえない gyo-state-comp-tax-correction-duty-001〔6問〕、パトカーの追跡で第三者がけがをしたとき gyo-state-comp-police-chase-001〔5問〕。466・467枚目）。規制権限の不行使のカードに、数え漏れの平成27年問19を足した（3問→4問）。次は国家賠償法の3問の候補4つ（加害公務員の特定、裁判官の裁判、外国人の相互の保証、水俣病の認定の遅れ）、行政手続法の洗い出し、民法の総則と物権、憲法の統治。くわしくは LOG の144回目"
+        "一部済 2026-12-25（放置用・144回目）：国家賠償法の2枚を足した（取り消された処分でも国家賠償法上は当然に違法とはいえない gyo-state-comp-tax-correction-duty-001〔6問〕、パトカーの追跡で第三者がけがをしたとき gyo-state-comp-police-chase-001〔5問〕。466・467枚目）。規制権限の不行使のカードに、数え漏れの平成27年問19を足した（3問→4問）。次は国家賠償法の3問の候補4つ（加害公務員の特定、裁判官の裁判、外国人の相互の保証、水俣病の認定の遅れ）、行政手続法の洗い出し、民法の総則と物権、憲法の統治。くわしくは LOG の144回目",
+        "一部済 2026-12-25（放置用・145回目）：国家賠償法2条の2枚を足した（道路が危険になってから、直す時間があったか gyo-state-comp-facility-avoidability-001〔6問〕、公の営造物に入る物 gyo-state-comp-facility-scope-001〔5問〕。468・469枚目）。営造物の瑕疵のカードのAを、平成21年問19肢2の原文に替えた。既存カード5枚の数え漏れも足した。暗記クイズ「国家賠償法」に7問を足した。次は国家賠償法の残りの候補（公務員への求償の連帯、加害公務員の特定、裁判官の裁判、外国人の相互の保証、水俣病の認定の遅れ）、行政手続法の洗い出し、民法の総則と物権、憲法の統治。くわしくは LOG の145回目"
       ],
       "active": null
     },
