@@ -1112,6 +1112,17 @@
   "goukakudojyo:1471:choice:3": "直ちに国家賠償法1条1項の適用上違法の評価を受ける",
   "goukakudojyo:1230:choice:5": "Yに対して民法上の損害賠償を求めることができる",
   "goukakudojyo_archive:449:choice:1": "当該処分が違法であることを確定しておかなければならない",
-  "goukakudojyo_archive:210:choice:1": "失火責任法の適用はない"
+  "goukakudojyo_archive:210:choice:1": "失火責任法の適用はない",
+  "goukakudojyo:1582:choice:4": "行政不服審査法に基づく審査請求をすることができる",
+  "goukakudojyo_archive:141:choice:4": "行政不服審査法による審査請求をすることができ",
+  "goukakudojyo_archive:561:choice:4": "行政不服審査法による審査請求をすることはできない",
+  "goukakudojyo_archive:501:choice:5": "行政不服審査法による審査請求をすることができない",
+  "goukakudojyo:1701:choice:1": "基礎となった事実が消滅した旨の届出に対する応答としてなされる",
+  "goukakudojyo_archive:263:choice:2": "又は申請を拒否する処分",
+  "goukakudojyo_archive:141:choice:5": "速やかにこれらの手続を執らなければならない",
+  "goukakudojyo_archive:80:choice:4": "処分後に当該手続をとることを求めることができる",
+  "goukakudojyo_archive:94:choice:2": "弁明の機会の付与の手続をとらなければならない",
+  "goukakudojyo_archive:442:choice:1": "不利益処分の一種である",
+  "goukakudojyo_archive:381:choice:5": "不利益処分に該当するので、弁明の機会の付与を行わなければならない"
  }
 }

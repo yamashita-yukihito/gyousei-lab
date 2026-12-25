@@ -46,8 +46,8 @@
   目安 :: 原則を例外に、例外を原則にひっくり返した肢が定番です
   理由 :: 条文はまず原則を書き、特別な理由があるときだけ例外を置きます。原則さえ覚えていれば、例外の細部を忘れても、肢の向きは判定できます。
   使い方 :: 「それは原則か、例外か」と問います。処分の執行は止まらないのが原則で、止まるのが原則と書いた肢は誤りです。黙秘は詐術でないのが原則で、他の言動が加わると例外的に詐術になります。
-  過去問 :: 平成24年問16肢3× 平成19年問18肢3× 平成26年問28肢5× 令和2年問27肢5○ 令和2年問21肢4×
-  カード :: leg-procedure-principle-001 gyo-act-good-faith-tax-001 gyo-aia-filing-method-001 gyo-state-comp-judge-ruling-001
+  過去問 :: 平成24年問16肢3× 平成19年問18肢3× 平成26年問28肢5× 令和2年問27肢5○ 令和2年問21肢4× 令和4年問12肢4×
+  カード :: leg-procedure-principle-001 gyo-act-good-faith-tax-001 gyo-aia-filing-method-001 gyo-state-comp-judge-ruling-001 gyo-aps-hearing-no-review-001
 
 - 概念 :: 両方の言い分を天秤にかける
   目安 :: 民法の第三者の問題は、ほとんどこの形です
@@ -60,8 +60,8 @@
   目安 :: 条文を忘れたときに使う考え方です
   理由 :: 制度には作られた目的があります。目的に反する結論は、まず誤りです。不服申立ては国民を救う制度なので、申し立てた人を前より不利にする結論にはなりません。
   使い方 :: 細部を思い出せないときは、「この制度は誰を守るためにあるか」を考え、その人が損をする肢を切ります。
-  過去問 :: 令和3年問16肢ウ○ 平成27年問14肢3× 令和5年問20肢1× 令和6年問16肢イ×
-  カード :: gyo-aia-examiner-affiliation-001 gyo-aia-scope-exclusion-001 gyo-aia-standing-001 gyo-aia-participant-001 gyo-aia-decision-form-reason-001 gyo-aia-decision-binding-001 gyo-litigation-effects-other-suits-001 gyo-litigation-guidance-duty-001
+  過去問 :: 令和3年問16肢ウ○ 平成27年問14肢3× 令和5年問20肢1× 令和6年問16肢イ× 令和5年問11肢2○
+  カード :: gyo-aia-examiner-affiliation-001 gyo-aia-scope-exclusion-001 gyo-aia-standing-001 gyo-aia-participant-001 gyo-aia-decision-form-reason-001 gyo-aia-decision-binding-001 gyo-litigation-effects-other-suits-001 gyo-litigation-guidance-duty-001 gyo-aps-adverse-definition-001
 
 - 概念 :: 名前ではなく中身で判断する
   目安 :: 処分性の問題で特に効きます

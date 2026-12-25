@@ -5,7 +5,7 @@
   "gyo-aps-hearing-001": "弁明でも、**代理人**は頼める。",
   "gyo-aps-hearing-002": "資料の閲覧は、重い**聴聞だけ**。",
   "gyo-aps-scope-001": "自治体の処分でも、**国の法律が根拠なら**行手法がかかる。",
-  "gyo-aps-hearing-exception-001": "判決書で資格なしが**明らか**なら、聞くまでもない。",
+  "gyo-aps-hearing-exception-001": "**緊急・お金・判決書で明らか**。聴聞も弁明もなし、**あとからも**なし。",
   "gyo-act-defect-001": "**パッと見で**分かる間違いなら、明白。",
   "gyo-act-withdrawal-001": "「書いてないから撤回できません」じゃ、**行政が回らない**。",
   "gyo-act-incidental-terms-001": "日付は**必ず来る**から、条件じゃなく期限。",
@@ -473,6 +473,8 @@
   "gyo-state-comp-unidentified-official-001": "だれのミスか不明でも、**全員が市の職員**なら市は逃げられない。",
   "gyo-state-comp-judge-ruling-001": "裁判官が**わざと曲げた**判決なら、国の賠償もありえる。",
   "gyo-state-comp-foreigner-reciprocity-001": "**1条も2条も**、その国が**日本人に**賠償するなら、日本も賠償。",
-  "gyo-state-comp-delayed-response-001": "待たせすぎない義務は**ある**。でも、**遅れただけ**では違法でない。"
+  "gyo-state-comp-delayed-response-001": "待たせすぎない義務は**ある**。でも、**遅れただけ**では違法でない。",
+  "gyo-aps-hearing-no-review-001": "聴聞の**途中の決定**は審査請求できない。**最後の処分**には、できる。",
+  "gyo-aps-adverse-definition-001": "本人が**承知のうえ**の処分は、不利益処分じゃない。**申請の拒否**もね。"
  }
 }

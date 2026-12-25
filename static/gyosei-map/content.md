@@ -163,10 +163,11 @@
 - 不利益処分 [重要] @gyosei-d/adverse-disposition
   - 処分基準 :: 定めるのも公にするのも努力義務 {gyo-aps-disposition-standard-001}
   - 理由の提示 [重点] :: 処分と同時に。差し迫った必要があれば後で {gyo-aps-adverse-reason-timing-001}
+  - 不利益処分に入らないもの [重点] :: 申請の拒否・相手の同意が前提の処分・廃業などの届出による取消し（2条4号）。相手に不意打ちにならない {gyo-aps-adverse-definition-001}
   - 意見陳述の振り分け [重要] {gyo-aps-hearing-classification-001}
     - 聴聞 :: 許認可の取消し・資格や地位の剝奪・役員の解任命令など重いもの
     - 弁明の機会 :: それ以外。原則は書面（行政庁が認めれば口頭）
-    - 例外 [抑えめ] :: 緊急・金銭の納付命令など、どちらも要らない場合 {gyo-aps-hearing-exception-001}
+    - 例外 [重点] :: 緊急・金銭の納付命令・資格を失ったことが判決書などで明らか、などは、どちらも要らない。あとからする義務も無い {gyo-aps-hearing-exception-001}
   - 聴聞の手続
     - 主宰者 [重点] :: 行政庁が指名する職員など。当事者・その親族などは主宰できない（処分に関与した職員はなれる。外すのは審理員） {gyo-aps-hearing-presider-001}
     - 参加人 :: 主宰者が必要と認めるとき、利害関係のある者に参加を求め・許可する。弁明の機会には参加人の制度がない {gyo-aps-hearing-participant-001}
@@ -175,6 +176,7 @@
     - 期日の質問 :: 意見・証拠書類はそのまま出せる。行政庁の職員への質問は主宰者の許可を得て {gyo-aps-hearing-question-permission-001}
     - 欠席したとき [重点] :: 正当な理由なく出頭しなければ、聴聞を終結できる {gyo-aps-hearing-absence-001}
     - 調書・報告書 [重点] :: 主宰者が作る（調書は期日ごと、報告書は終結後）。行政庁は報告書の意見を十分に参酌する {gyo-aps-hearing-report-001}
+    - 審査請求との関係 [重点] :: 途中の決定（資料を見せない・参加を認めない）には審査請求できない（27条）。最後の不利益処分には、できる {gyo-aps-hearing-no-review-001}
 - 届出 :: 形式上の要件を満たして提出先に到達したときに、義務を果たしたことになる {gyo-aps-notification-arrival-001} @gyosei-d/guidance-notification
 - 行政指導 [重要] @gyosei-d/guidance-notification
   - 定義 :: 特定の者に、任務・所掌事務の範囲内で、処分に当たらないお願い {gyo-aps-guidance-definition-001}

@@ -329,7 +329,9 @@
         "gyo-aps-purpose-001",
         "gyo-aps-immigration-exemption-001",
         "gyo-aps-civil-servant-exemption-001",
-        "gyo-aps-grant-no-reason-001"
+        "gyo-aps-grant-no-reason-001",
+        "gyo-aps-adverse-definition-001",
+        "gyo-aps-hearing-no-review-001"
       ]
     },
     {
