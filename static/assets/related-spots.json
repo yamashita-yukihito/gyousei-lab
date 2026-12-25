@@ -1270,6 +1270,11 @@
   "goukakudojyo_archive:228:choice:オ": "定款を変更して、目的となる財産、その価額および譲渡人の氏名または名称を定款に記載または記録しなければ",
   "goukakudojyo:1427:choice:オ": "設立時募集株式の引受人が金銭以外の財産により出資の履行をする場合",
   "goukakudojyo:1787:choice:3": "当該現物出資財産を給付した引受人は",
-  "goukakudojyo:1787:choice:4": "発起人の全員の同意または創立総会の決議によって当該事項を決定することができる"
+  "goukakudojyo:1787:choice:4": "発起人の全員の同意または創立総会の決議によって当該事項を決定することができる",
+  "goukakudojyo_archive:503:choice:1": "法律に基づくものについては、行政手続法の行政指導に関する規定が適用される",
+  "goukakudojyo_archive:503:choice:3": "自治事務に該当する場合には、行政手続法の不利益処分に関する規定は適用されない",
+  "goukakudojyo_archive:503:choice:5": "国の法定受託事務に該当する場合に限り",
+  "goukakudojyo_archive:82:choice:2": "その根拠となる規定が条例に定められているものであっても",
+  "goukakudojyo_archive:623:choice:2": "行政手続法の規定は適用されません"
  }
 }
