@@ -7,8 +7,8 @@
   ],
   "latestDate": "2026-12-25",
   "summary": {
-    "sessionCount": 167,
-    "changeCount": 1232,
+    "sessionCount": 168,
+    "changeCount": 1240,
     "highlightCount": 72,
     "minorCount": 0,
     "questionCount": 0,
@@ -249,9 +249,10 @@
     {
       "id": "cards:2026-12-25",
       "date": "2026-12-25",
-      "title": "AIが足したカード 35枚",
+      "title": "AIが足したカード 36枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "min-property-co-ownership-partition-001",
         "min-general-prescription-renewal-scope-001",
         "min-general-void-restitution-001",
         "min-general-prescription-acquisition-invoker-001",
@@ -290,8 +291,8 @@
       ],
       "links": [
         {
-          "label": "35枚をまとめて開く",
-          "href": "../?cardIds=min-general-prescription-renewal-scope-001,min-general-void-restitution-001,min-general-prescription-acquisition-invoker-001,min-general-subagent-001,min-general-prescription-acquisition-period-001,min-property-easement-001,gyo-aps-correction-request-001,gyo-aps-hearing-notice-001,gyo-aps-adverse-definition-001,gyo-aps-hearing-no-review-001,gyo-state-comp-delayed-response-001,gyo-state-comp-foreigner-reciprocity-001,gyo-state-comp-judge-ruling-001,gyo-state-comp-unidentified-official-001,gyo-state-comp-facility-scope-001,gyo-state-comp-facility-avoidability-001,gyo-state-comp-police-chase-001,gyo-state-comp-tax-correction-duty-001,gyo-litigation-popular-vs-agency-suit-001,gyo-litigation-guidance-duty-001,gyo-aia-no-injunction-mandamus-001,gyo-aia-factual-act-decision-001,gyo-litigation-ex-officio-evidence-001,gyo-litigation-refund-notice-refusal-001,gyo-litigation-water-rate-ordinance-001,gyo-litigation-filing-period-after-review-001,gyo-litigation-effects-other-suits-001,gyo-litigation-provisional-relief-requirements-001,gyo-aia-correction-order-001,gyo-aia-decision-binding-001,gyo-aia-decision-form-reason-001,gyo-aia-participant-001,gyo-aia-filing-method-001,gyo-aia-standing-001,gyo-aia-scope-exclusion-001#study"
+          "label": "36枚をまとめて開く",
+          "href": "../?cardIds=min-property-co-ownership-partition-001,min-general-prescription-renewal-scope-001,min-general-void-restitution-001,min-general-prescription-acquisition-invoker-001,min-general-subagent-001,min-general-prescription-acquisition-period-001,min-property-easement-001,gyo-aps-correction-request-001,gyo-aps-hearing-notice-001,gyo-aps-adverse-definition-001,gyo-aps-hearing-no-review-001,gyo-state-comp-delayed-response-001,gyo-state-comp-foreigner-reciprocity-001,gyo-state-comp-judge-ruling-001,gyo-state-comp-unidentified-official-001,gyo-state-comp-facility-scope-001,gyo-state-comp-facility-avoidability-001,gyo-state-comp-police-chase-001,gyo-state-comp-tax-correction-duty-001,gyo-litigation-popular-vs-agency-suit-001,gyo-litigation-guidance-duty-001,gyo-aia-no-injunction-mandamus-001,gyo-aia-factual-act-decision-001,gyo-litigation-ex-officio-evidence-001,gyo-litigation-refund-notice-refusal-001,gyo-litigation-water-rate-ordinance-001,gyo-litigation-filing-period-after-review-001,gyo-litigation-effects-other-suits-001,gyo-litigation-provisional-relief-requirements-001,gyo-aia-correction-order-001,gyo-aia-decision-binding-001,gyo-aia-decision-form-reason-001,gyo-aia-participant-001,gyo-aia-filing-method-001,gyo-aia-standing-001,gyo-aia-scope-exclusion-001#study"
         }
       ]
     },
@@ -1240,6 +1241,100 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:0f37c07899",
+      "date": "2026-12-25",
+      "actor": "Claude Opus 5.6",
+      "title": "155回目：放置用の25回目 共有物の分割のカードを足し、失踪宣告と共有物の明渡しのカードの出題数を直した",
+      "startState": "clean（HEAD = 442fd9c）。17:56に始めた。",
+      "changes": [
+        {
+          "id": "c:eeee3da6e2",
+          "title": "カード min-property-co-ownership-partition-001 を足した（484枚目。",
+          "body": "共有物の分割。民法256条・258条。3問で繰り返し出題：平成18年問30肢5×・平成22年問29の全部〔答えはイ・ウ〕・平成28年問29エ×）。Aは平成22年問29アの原文（×）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:cbbc81198d",
+          "title": "失踪宣告のカード min-general-disappearance-declaration-001 の数え漏れを足した（2問→4問）。平成22年問35ウ（遺言の効力は7年の満了時から。○。答えの肢）と、平成24年問27肢2（取消し前の行為の効力。×）。⑤に6肢を足した（令和3年問28肢4は、その問の答えなのに載っていなかった）。覚え方に「取消し前に善意でした行為は有効」「返すのは残っている利益だけ」、解説に「売った人と買った人の両方が善意」「本人の権利能力は無くならない」を足し、ひとことも直した。正解・A・条文の数字は変えていない。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:2c5cd4df0c",
+          "title": "平成22年問35のエ（無権代理と相続）とオ（失踪宣告の後の再婚）は⑤に載せていない。",
+          "body": "エは別の論点。オは32条の条文だけでは理由を書き切れず、旧10年なので取得元の解説も無い。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:fdaad1a4f8",
+          "title": "明渡しのカード min-property-co-ownership-claims-001 から、平成22年問29を外した（5問→4問）。ア〜オが全部、分割の話で、明渡しも損害賠償も出てこない。③の古いリンクも替えた。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:596a45ff95",
+          "title": "組合のカードの⑥の行き先を、明渡しのカードから新しい分割のカードへ替えた。",
+          "body": "明渡しのカードと、森林法の判例が載っている con-prop-ordinance-001 とも⑥で結んだ。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:50c17d8ac0",
+          "title": "演習D案の minpo-d-co-004〜006 を新しいカードに結んだ。",
+          "body": "この3問は「飛ばしてよい」なので、民法マップの「分割」は［抑えめ］にした（◎重点のままだとテストが落ちる。すでにある印は変えていない）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "民法演習D",
+              "href": "../minpo-d/"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:ca0f9dbe28",
+          "title": "暗記マップ、動画の回 min-02（これで16枚。",
+          "body": "満杯なので、次の物権のカードは別の回に入れる）、問番号の枠、読みのたすけ（全面的価額賠償・共有物の分割）にも入れた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:3ed2e5494e",
+          "title": "スクリプトは非公開領域の idle_work/a7_20261225/card_minpo_bunkatsu.py（二度と流さない）、控えは canonical・curation・exam_practice の *.pre-minpo-bunkatsu-20261225。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [],
+      "addedCards": [
+        "min-property-co-ownership-partition-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. A7 の続き。共有物の変更と管理（令和元年問45の記述式：建替えは全員の同意、修繕等は過半数）を1枚にできるか、出題数を数える。いまは明渡しのカードで数えているが、そのカードには答えの中身が無い。カードにしたら、明渡しのカードから外す。平成26年問29ア（管理費用）・イ（登記の抹消を単独で求める）、令和3年問35、平成28年問29イも見る。 2. 2問の候補（権利能力なき社団、相続人がいない共有者の持分、胎児、抵当権の消滅）は、151回目の候補のまま。 3. 「物権変動」「質権」の一覧を肢ごとに見る。そのあと憲法の統治。 4. 国家賠償法の2問以下のもの、ついでのときに⑤へ足す肢、Aが自作の文のカード、古い elaws のリンクは、147回目の「次の回はここから」の2〜5のまま。 5. （小さい直し）本試験の分析ページの、スマホ幅の表 score-table のはみ出し（8px）。"
+    },
     {
       "id": "s:badb9e2ebb",
       "date": "2026-12-25",
@@ -16715,7 +16810,8 @@
         "一部済 2026-12-25（放置用）：地役権のカード min-property-easement-001 を足した（478枚目。5問）。相隣関係のカードに令和元年問30の数え漏れを足した（3→4問）。次の候補は LOG の151回目",
         "一部済 2026-12-25（放置用）：取得時効の期間と占有の承継のカード min-general-prescription-acquisition-period-001 を足した（479枚目。4問）。登記のカードの数え過ぎ（4→2問）と、援用のカードの数え漏れ（4→5問）を直した。次の候補は LOG の152回目",
         "一部済 2026-12-25（放置用）：復代理のカード min-general-subagent-001 と、取得時効を援用できる人のカード min-general-prescription-acquisition-invoker-001 を足した（481枚目まで。3問ずつ）。次の候補は LOG の153回目",
-        "一部済 2026-12-25（放置用）：無効・取消しの後の返還のカード min-general-void-restitution-001 と、時効の更新が及ぶ人のカード min-general-prescription-renewal-scope-001 を足した（483枚目まで。3問ずつ）。次の候補は LOG の154回目"
+        "一部済 2026-12-25（放置用）：無効・取消しの後の返還のカード min-general-void-restitution-001 と、時効の更新が及ぶ人のカード min-general-prescription-renewal-scope-001 を足した（483枚目まで。3問ずつ）。",
+        "一部済 2026-12-25（放置用）：共有物の分割のカード min-property-co-ownership-partition-001 を足した（484枚目。3問）。失踪宣告のカードは4問、共有物の明渡しのカードは4問に数え直した。次の候補は LOG の155回目"
       ],
       "active": null
     },
