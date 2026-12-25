@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-25",
   "summary": {
-    "sessionCount": 184,
-    "changeCount": 1267,
-    "highlightCount": 85,
+    "sessionCount": 185,
+    "changeCount": 1268,
+    "highlightCount": 86,
     "minorCount": 0,
     "questionCount": 0,
     "resolvedQuestionCount": 9,
@@ -120,10 +120,22 @@
   ],
   "highlights": [
     {
+      "id": "k:b9a98e5301",
+      "date": "2026-12-25",
+      "title": "gyo-state-comp-no-prior-cancel-001 の出題回数は12問が正しい。",
+      "summary": "171回目に「二重に数えていた」として11問から10問に減らしたのは誤りだった。あわせて、1つの肢が2つの論点を比べて聞いているときは両方のカードで数える、という読み方を docs/rules/card-selection.md に書いた（AIの判断）。",
+      "links": [
+        {
+          "label": "カードを開く",
+          "href": "../?cardIds=gyo-state-comp-no-prior-cancel-001#study"
+        }
+      ]
+    },
+    {
       "id": "k:4665f13201",
       "date": "2026-12-25",
       "title": "カード3枚のAを過去問の原文に替えた（どれも×のまま）。",
-      "summary": "gyo-state-comp-no-prior-cancel-001（平成20年問19肢1。「請求するには」が「勝訴するためには」になった。出題回数は11問から10問）、gyo-litigation-review-prerequisite-001（令和3年問18肢5。「特別の定めがなくても」が「特段の定めがない限り」になった。出題回数は6問から7問）、gk-pip-public-private-001（令和5年問57エ。「デジタル改革関連法の一部として」が付いた）。",
+      "summary": "gyo-state-comp-no-prior-cancel-001（平成20年問19肢1。「請求するには」が「勝訴するためには」になった。出題回数を10問にしたのは誤りで、172回目に12問に直した）、gyo-litigation-review-prerequisite-001（令和3年問18肢5。「特別の定めがなくても」が「特段の定めがない限り」になった。出題回数は6問から7問）、gk-pip-public-private-001（令和5年問57エ。「デジタル改革関連法の一部として」が付いた）。",
       "links": [
         {
           "label": "3枚をまとめて開く",
@@ -1400,6 +1412,42 @@
   ],
   "sessions": [
     {
+      "id": "s:dd361c5652",
+      "date": "2026-12-25",
+      "actor": "Claude Opus 5.6",
+      "title": "172回目：放置用の42回目 1つの肢を2枚のカードで数えている組を洗い出し、前回の誤りを直す",
+      "startState": "clean（HEAD = 7dcba4d2）。23:36に始めた。171回目の「次の回はここから」の3。新しいカードは無い。",
+      "changes": [
+        {
+          "id": "c:37848f6cb0",
+          "title": "追記",
+          "body": "スクリプトは非公開領域の idle_work/a7_20261225/fix_count172.py と fix_count172b.py（流し終えた。二度と流さない）、控えは canonical・curation・exam_practice の *.pre-count172-20261225。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [
+        {
+          "id": "k:b9a98e5301",
+          "title": "gyo-state-comp-no-prior-cancel-001 の出題回数は12問が正しい。",
+          "why": "171回目に「二重に数えていた」として11問から10問に減らしたのは誤りだった。あわせて、1つの肢が2つの論点を比べて聞いているときは両方のカードで数える、という読み方を docs/rules/card-selection.md に書いた（AIの判断）。",
+          "links": [
+            {
+              "label": "カードを開く",
+              "href": "../?cardIds=gyo-state-comp-no-prior-cancel-001#study"
+            }
+          ]
+        }
+      ],
+      "addedCards": [],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. ⑤の札が「同じテーマ」だけなのに数えている所の見直し。回数が変わるとラベルも変わるカードから見る：con-court-judge-discipline-001（3問のうち2問）、gyo-act-administrative-contract-001（6問のうち2問）、gyo-aps-refusal-reason-001（10問のうち2問）、gyo-aps-guidance-stop-001（10問のうち令和7年問12）、gyo-aia-guidance-omission-001（6問のうち平成29年問26）、com-inc-distributable-amount-001・min-security-subrogation-attachment-001・gyo-state-comp-facility-use-related-001・gyo-enforcement-ordinance-direct-coercion-001・gyo-state-comp-designated-inspection-001（どれも6問のうち1問）。問の全部の肢と監査の notes を読み、論点を聞いているなら札を直し、聞いていないときだけ回数を直す。 2. 数えているのに⑤に肢が無い所へ、肢を足す。多いカードから：gyo-aps-public-comment-draft-001（13）、gyo-state-comp-public-power-scope-001（12。⑤は最大18）、gyo-litigation-interest-after-effect-001（10）。 3. A7 の優先1（憲法の人権・民法の債権・行政法総論）で、まだ見ていない一覧があれば gap.py uncounted で探す。 4. 動画の min-03b は16枚で満杯。担保物権・債権総論のカードを次に足すときは、新しい回を作る。 5. （小さい直し）本試験の分析ページの、スマホ幅の表 score-table のはみ出し（8px）。"
+    },
+    {
       "id": "s:11c100c335",
       "date": "2026-12-25",
       "actor": "Claude Opus 5.6",
@@ -1429,7 +1477,7 @@
         {
           "id": "k:4665f13201",
           "title": "カード3枚のAを過去問の原文に替えた（どれも×のまま）。",
-          "why": "gyo-state-comp-no-prior-cancel-001（平成20年問19肢1。「請求するには」が「勝訴するためには」になった。出題回数は11問から10問）、gyo-litigation-review-prerequisite-001（令和3年問18肢5。「特別の定めがなくても」が「特段の定めがない限り」になった。出題回数は6問から7問）、gk-pip-public-private-001（令和5年問57エ。「デジタル改革関連法の一部として」が付いた）。",
+          "why": "gyo-state-comp-no-prior-cancel-001（平成20年問19肢1。「請求するには」が「勝訴するためには」になった。出題回数を10問にしたのは誤りで、172回目に12問に直した）、gyo-litigation-review-prerequisite-001（令和3年問18肢5。「特別の定めがなくても」が「特段の定めがない限り」になった。出題回数は6問から7問）、gk-pip-public-private-001（令和5年問57エ。「デジタル改革関連法の一部として」が付いた）。",
           "links": [
             {
               "label": "3枚をまとめて開く",
@@ -17628,7 +17676,7 @@
         "一部済 2026-12-25（放置用）：抵当権が消える場面のカード min-security-mortgage-extinction-001 を足した（486枚目。4問）。質権のカードを3問、根抵当権のカードを3問に数え直した。次の候補は LOG の157回目",
         "済 2026-12-25（放置用）：絞り込みテクニックの語を、意味の合う肢だけで数え直した。次の候補は LOG の158回目",
         "一部済 2026-12-25（放置用）：min-property-good-faith-acquisition-scope-001（即時取得の要件と届く範囲。6問）を足し、占有改定を8→4問、盗品を2→3問に数え直した。物権変動の一覧は見終えた。次の候補は LOG の159回目",
-        "一部済 2026-12-25（放置用）：min-security-statutory-lien-priority-001（先取特権の順位。3問）を足し、動産の先取特権のカードを5→7問に数え直した。161回目に min-security-title-retention-001（所有権留保。4問）を足し、集合動産譲渡担保のカードの数える問を入れ替えた（5問のまま）。162回目に、憲法の統治の con-diet-convocation-001（国会の召集。3問）と con-gov-treaty-rank-001（条約。4問）を足した。163回目に con-diet-sole-legislature-001（唯一の立法機関。2問）を足し、憲法の統治は見終えた。164回目に、国家賠償法の gyo-state-comp-building-check-duty-001（建築主事の建築確認。2問）を足し、国家賠償法の2問以下の論点も見終えた。165回目に、あと回しにしていた肢12を、行政法の既存カード5枚の⑤へ足した。166回目に、不利益変更の禁止と、取得時効と登記のカードのAを、過去問の原文に替えた。167回目に、どのカードにも無かった民法の肢3つ（平成24年問30の肢1・4、平成19年問30オ）を⑤へ足し、委任命令と即時強制のカードのAを原文に替えた。168回目に、カード4枚（審査会への諮問・預金と遺産分割・条例の罰則・法定受託事務と条例）のAを原文に替えた。169回目に、カード3枚（行政書士の欠格事由・個人情報保護委員会・第三者提供）のAを原文に替えた。170回目に、カード3枚（行政書士の懲戒・登録の抹消・条例の直接請求）のAを原文に替え、条例の直接請求の⑤に7肢を足した。171回目に、カード3枚（国賠と取消判決・審査請求前置・個人情報保護法の一元化）のAを原文に替えた。Aの原文化はこれで終わり。次の候補は LOG の171回目"
+        "一部済 2026-12-25（放置用）：min-security-statutory-lien-priority-001（先取特権の順位。3問）を足し、動産の先取特権のカードを5→7問に数え直した。161回目に min-security-title-retention-001（所有権留保。4問）を足し、集合動産譲渡担保のカードの数える問を入れ替えた（5問のまま）。162回目に、憲法の統治の con-diet-convocation-001（国会の召集。3問）と con-gov-treaty-rank-001（条約。4問）を足した。163回目に con-diet-sole-legislature-001（唯一の立法機関。2問）を足し、憲法の統治は見終えた。164回目に、国家賠償法の gyo-state-comp-building-check-duty-001（建築主事の建築確認。2問）を足し、国家賠償法の2問以下の論点も見終えた。165回目に、あと回しにしていた肢12を、行政法の既存カード5枚の⑤へ足した。166回目に、不利益変更の禁止と、取得時効と登記のカードのAを、過去問の原文に替えた。167回目に、どのカードにも無かった民法の肢3つ（平成24年問30の肢1・4、平成19年問30オ）を⑤へ足し、委任命令と即時強制のカードのAを原文に替えた。168回目に、カード4枚（審査会への諮問・預金と遺産分割・条例の罰則・法定受託事務と条例）のAを原文に替えた。169回目に、カード3枚（行政書士の欠格事由・個人情報保護委員会・第三者提供）のAを原文に替えた。170回目に、カード3枚（行政書士の懲戒・登録の抹消・条例の直接請求）のAを原文に替え、条例の直接請求の⑤に7肢を足した。171回目に、カード3枚（国賠と取消判決・審査請求前置・個人情報保護法の一元化）のAを原文に替えた。Aの原文化はこれで終わり。172回目に、1つの肢を2枚のカードで数えている組を洗い出し、国賠と取消判決のカードの出題回数を12問に直した。次の候補は LOG の172回目"
       ],
       "active": null
     },
