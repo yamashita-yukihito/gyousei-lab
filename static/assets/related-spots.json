@@ -1248,6 +1248,10 @@
   "goukakudojyo:1647:choice:ウ": "出訴期間の徒過を理由として却下されることはない",
   "goukakudojyo_archive:205:choice:1": "棄却裁決を行う",
   "goukakudojyo:1464:choice:イ": "その初日が算入される",
-  "goukakudojyo:1344:choice:3": "申請がなされてから「相当の期間」が経過した時点から起算される"
+  "goukakudojyo:1344:choice:3": "申請がなされてから「相当の期間」が経過した時点から起算される",
+  "goukakudojyo_archive:584:choice:ウ": "賠償額全額につきAに対して求償することができる",
+  "goukakudojyo_archive:404:choice:3": "事業の執行につき加えた損害に該当せず",
+  "goukakudojyo_archive:404:choice:4": "注文者と請負人の間には使用関係が認められる",
+  "goukakudojyo_archive:225:choice:ウ": "事情のいかんにかかわらずCに賠償した全額を求償することができる"
  }
 }
