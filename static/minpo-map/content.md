@@ -59,7 +59,7 @@
   - 相続と登記 :: 相続放棄は登記なしで対抗できる。遺産分割・遺贈、法定相続分を超える部分の取得は登記が要る {min-inheritance-renunciation-registration-001}
   - 建物収去・土地明渡しの相手方 :: 建物を実際に所有する人。ただし自分の意思で建物の登記を得た人は、建物を譲渡しても登記名義を持っている限り、土地所有者に対して収去義務を免れない {min-property-removal-claim-registrant-001}
 - 即時取得 [重要] @minpo-d/good-faith-acquisition
-  - 要件 :: 動産を、取引によって、平穏・公然・善意無過失で占有を始めた
+  - 要件 :: 動産を、取引によって、平穏・公然・善意無過失で占有を始めた。善意無過失は推定される。相続・未成年の取消し・無権代理・登録済みの自動車には使えない {min-property-good-faith-acquisition-scope-001}
   - 占有改定 [ひっかけ] :: 外から見て占有が変わらないので、即時取得できない {min-property-good-faith-acquisition-001}
   - 盗品・遺失物 [捨て候補] :: 盗まれた人は2年間、取得した人に対して返還を請求できる。取得者が商人から買っていたら代価を弁償する。弁償を受けるまでは、取得者は物を使ってよい {min-property-stolen-goods-recovery-001}
 - 占有の訴え [捨て候補] @minpo-d/possession-easement

@@ -1453,12 +1453,28 @@
       }
      },
      "links": {
+      "ア": [
+       "min-property-good-faith-acquisition-scope-001"
+      ],
+      "イ": [
+       "min-property-good-faith-acquisition-scope-001"
+      ],
+      "ウ": [
+       "min-property-good-faith-acquisition-scope-001"
+      ],
+      "エ": [
+       "min-property-good-faith-acquisition-001"
+      ],
       "オ": [
        "min-property-good-faith-acquisition-001"
       ]
      },
      "near": {},
      "cards": [
+      {
+       "id": "min-property-good-faith-acquisition-scope-001",
+       "label": "即時取得の要件と届く範囲（相続・未成年の取消し・無権代理・登録自動車）"
+      },
       {
        "id": "min-property-good-faith-acquisition-001",
        "label": "即時取得と占有改定"

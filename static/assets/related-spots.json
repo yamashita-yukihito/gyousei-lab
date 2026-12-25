@@ -1165,6 +1165,17 @@
   "goukakudojyo_archive:98:choice:イ": "単独でDに対してCD間の移転登記の抹消を求めることはできない",
   "goukakudojyo_archive:399:choice:ア": "根抵当権は確定的に消滅する",
   "goukakudojyo_archive:399:choice:ウ": "残存元本に加えて、最後の2年分の利息および遅延損害金を支払った場合",
-  "goukakudojyo:1780:choice:3": "Eに先立って優先弁済を受けることができる"
+  "goukakudojyo:1780:choice:3": "Eに先立って優先弁済を受けることができる",
+  "goukakudojyo:1779:choice:ア": "Aは甲を即時取得する",
+  "goukakudojyo:1779:choice:イ": "Aは乙を即時取得する",
+  "goukakudojyo:1779:choice:ウ": "丙が登録済みであるか否かにかかわらず",
+  "goukakudojyo_archive:279:choice:ア": "Cの所有権はBから承継取得したものである",
+  "goukakudojyo_archive:279:choice:イ": "無過失は推定されないので",
+  "goukakudojyo_archive:279:choice:ウ": "一応即時取得によりカメラの所有権を取得する",
+  "goukakudojyo_archive:520:choice:ア": "先取特権を即時取得することはできない",
+  "goukakudojyo_archive:519:choice:1": "買取りの日から2年以内であれば",
+  "goukakudojyo_archive:519:choice:2": "買取りの日から2年以内であれば",
+  "goukakudojyo_archive:519:choice:4": "保管に要した費用を支払って",
+  "goukakudojyo_archive:519:choice:5": "オークションの日から2年を超えても"
  }
 }

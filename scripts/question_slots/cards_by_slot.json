@@ -639,7 +639,6 @@
   "min-general-incapacitated-agent-001",
   "min-general-mistake-gross-negligence-001",
   "min-general-subagent-001",
-  "min-property-good-faith-acquisition-001",
   "min-family-conflict-of-interest-001",
   "min-general-agency-defect-001",
   "min-general-apparent-agency-beyond-authority-001",
@@ -652,6 +651,8 @@
   "min-general-void-restitution-001",
   "min-general-voluntary-guardianship-001",
   "min-inheritance-holograph-will-001",
+  "min-property-good-faith-acquisition-001",
+  "min-property-good-faith-acquisition-scope-001",
   "min-property-possession-recovery-001",
   "min-property-prescription-registration-001",
   "min-property-registration-bad-faith-001",
@@ -672,6 +673,7 @@
   "min-property-co-ownership-partition-001",
   "min-property-easement-001",
   "min-property-good-faith-acquisition-001",
+  "min-property-good-faith-acquisition-scope-001",
   "min-property-neighbor-branches-roots-001",
   "min-property-neighbor-rules-001",
   "min-property-registration-bad-faith-001",
@@ -720,7 +722,7 @@
   "min-obligation-oral-tender-001",
   "min-obligation-setoff-tort-001",
   "min-obligation-substitute-performance-001",
-  "min-property-good-faith-acquisition-001",
+  "min-property-good-faith-acquisition-scope-001",
   "min-property-possession-recovery-001",
   "min-property-removal-claim-registrant-001",
   "min-security-mortgage-interference-001",
@@ -750,7 +752,7 @@
   "min-obligation-fraudulent-act-specific-claim-001",
   "min-obligation-oral-tender-001",
   "min-obligation-setoff-attachment-001",
-  "min-property-good-faith-acquisition-001"
+  "min-property-good-faith-acquisition-scope-001"
  ],
  "33": [
   "min-contract-lease-necessary-expenses-001",
