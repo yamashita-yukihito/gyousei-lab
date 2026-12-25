@@ -344,10 +344,12 @@
   - 公務員個人の責任 [重点] :: 被害者に直接は負わない。国は故意・重過失のときだけ求償 {gyo-state-comp-public-official-liability-001}
   - 取消訴訟との関係 :: 先に取消判決は要らない {gyo-state-comp-no-prior-cancel-001}
 - 国賠法2条（営造物） [重要] @gyosei-d/state-comp-facility
+  - 公の営造物とは [抑えめ] :: 公の目的に使っている物。動産も、川や海岸も、事実上管理しているだけの物も入る。国の物でも、公の目的に使っていなければ民法 {gyo-state-comp-facility-scope-001}
   - 瑕疵 :: 通常有すべき安全性を欠く。過失は要らない（無過失責任） {gyo-state-comp-public-facility-001}
   - 予算がない [抑えめ] :: 免責されない（高知落石事件） {gyo-state-comp-facility-budget-001}
-  - 供用関連瑕疵 [抑えめ] :: 騒音など周辺住民への被害も含む（大阪空港・国道43号） {gyo-state-comp-facility-use-related-001}
-- 費用負担者（3条） [抑えめ] :: 管理者と費用を負担する者の両方が責任を負う {gyo-state-comp-cost-bearer-001}
+  - 直す時間がない [重点] :: 事故の直前に工事の赤いランプが倒された → 瑕疵なし（最判昭50.6.26）。故障車を約87時間放置 → 瑕疵あり（最判昭50.7.25） {gyo-state-comp-facility-avoidability-001}
+  - 供用関連瑕疵 [重点] :: 騒音など周辺住民への被害も含む（大阪空港・国道43号） {gyo-state-comp-facility-use-related-001}
+- 費用負担者（3条） [重点] :: 管理者と費用を負担する者の両方が責任を負う {gyo-state-comp-cost-bearer-001}
 - 民法・失火責任法（4条） [重点] :: 消防職員の消火ミスにも失火責任法が適用される（重過失が必要） {gyo-state-comp-fire-liability-001}
 - 相互保証（6条） [抑えめ] :: 外国人は、その国が日本人に賠償する場合だけ
 - 損失補償 [抑えめ]

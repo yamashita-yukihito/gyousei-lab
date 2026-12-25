@@ -144,6 +144,8 @@
   "gyo-litigation-water-rate-ordinance-001": "application",
   "gyo-litigation-refund-notice-refusal-001": "application",
   "gyo-state-comp-tax-correction-duty-001": "rule",
-  "gyo-state-comp-police-chase-001": "rule"
+  "gyo-state-comp-police-chase-001": "rule",
+  "gyo-state-comp-facility-avoidability-001": "application",
+  "gyo-state-comp-public-facility-001": "rule"
  }
 }

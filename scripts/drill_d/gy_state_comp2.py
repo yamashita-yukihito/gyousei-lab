@@ -96,7 +96,7 @@ CHAPTER["questions"] = [
        "長時間放置された故障車を放っておいた→管理の瑕疵○",
        "危険が生じたのが事故の直前だったら。"),
       [E("国家賠償法2条")],
-      ["平成22年問20肢3", "平成30年問25肢4"],
+      ["平成22年問20肢3", "平成30年問25肢4"], card="gyo-state-comp-facility-avoidability-001",
       hidden=["doraemon"], labels={"suneo": "故障車の持ち主"}),
 
     Q("gyosei-d-sc2-004", "事故の直前に倒された標識", "trap",
@@ -117,7 +117,7 @@ CHAPTER["questions"] = [
        "危険が事故の直前に生じ、直す時間がなかった→瑕疵×",
        "道路の工事費を国も負担していたら、のび太は国にも請求できるか。"),
       [E("国家賠償法2条")],
-      ["令和5年問20肢2"],
+      ["令和5年問20肢2"], card="gyo-state-comp-facility-avoidability-001",
       hidden=["doraemon"], labels={"suneo": "標識を倒した車"}),
 
     Q("gyosei-d-sc2-005", "費用を負担する者の責任", "straight",
