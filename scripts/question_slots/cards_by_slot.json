@@ -285,6 +285,7 @@
  "13": [
   "gyo-aps-disposition-standard-001",
   "gyo-aps-refusal-reason-001",
+  "gyo-aps-review-criteria-001",
   "gyo-aps-formal-defect-001",
   "gyo-aps-standard-period-001",
   "gyo-aps-guidance-guideline-001",
@@ -293,7 +294,6 @@
   "gyo-aps-public-comment-draft-001",
   "gyo-aps-public-comment-exemption-001",
   "gyo-aps-refusal-hearing-001",
-  "gyo-aps-review-criteria-001",
   "gyo-aps-adverse-definition-001",
   "gyo-aps-adverse-reason-timing-001",
   "gyo-aps-correction-request-001",
