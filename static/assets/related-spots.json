@@ -1152,6 +1152,15 @@
   "goukakudojyo_archive:278:choice:5": "Bもその時効を援用することができる",
   "goukakudojyo:1718:choice:1": "その目的物の現存利益の返還では足りない",
   "goukakudojyo_archive:577:choice:1": "相手方は、制限行為能力を理由とする取消しであることを理由に、現に利益を受けている限度で返還をすれば足りる",
-  "goukakudojyo:1302:choice:3": "Bは、Cに対して消滅時効を援用することはできない"
+  "goukakudojyo:1302:choice:3": "Bは、Cに対して消滅時効を援用することはできない",
+  "goukakudojyo_archive:339:choice:ア": "同契約は無効であり",
+  "goukakudojyo_archive:339:choice:エ": "価格を賠償させる方法をとらなければならない",
+  "goukakudojyo_archive:339:choice:オ": "分割を請求することはできない",
+  "goukakudojyo:1239:choice:エ": "全面的価額賠償の方法によって分割しなければならない",
+  "goukakudojyo_archive:580:choice:5": "相互に5年間は乙建物の分割を請求することはできない",
+  "goukakudojyo_archive:218:choice:2": "すべて効力を生じない",
+  "goukakudojyo:1538:choice:4": "失踪の宣告を受けた時に死亡したものとみなされる",
+  "goukakudojyo:1717:choice:2": "失踪の宣告が取り消されなければ、損害賠償請求権は発生しない",
+  "goukakudojyo:1717:choice:5": "第三者が悪意であっても、甲土地の売買契約による所有権移転の効果に影響しない"
  }
 }
