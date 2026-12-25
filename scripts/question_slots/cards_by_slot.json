@@ -494,7 +494,6 @@
   "gyo-state-comp-unidentified-official-001"
  ],
  "21": [
-  "gyo-state-comp-public-power-scope-001",
   "gyo-loss-compensation-project-restriction-value-001",
   "gyo-litigation-formal-party-action-001",
   "gyo-loss-expropriation-scope-001",
@@ -502,6 +501,7 @@
   "gyo-state-comp-fire-liability-001",
   "gyo-state-comp-public-facility-001",
   "gyo-state-comp-public-official-liability-001",
+  "gyo-state-comp-public-power-scope-001",
   "gyo-state-comp-regulatory-inaction-001",
   "gyo-litigation-substantive-party-action-001",
   "gyo-loss-administrative-property-revocation-001",
