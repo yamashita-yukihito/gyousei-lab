@@ -1320,6 +1320,15 @@
   "goukakudojyo:1519:choice:エ": "厚生労働大臣に政策的な見地からの裁量権は認められない",
   "goukakudojyo_archive:378:choice:4": "当然に受忍すべきとはいえない特別の犠牲である",
   "goukakudojyo:1351:choice:1": "収用裁決を行った収用委員会が所属する都道府県",
-  "goukakudojyo_archive:89:choice:5": "代替地の提供によって金銭による補償を免れるといった方法は認められない"
+  "goukakudojyo_archive:89:choice:5": "代替地の提供によって金銭による補償を免れるといった方法は認められない",
+  "goukakudojyo_archive:78:choice:ウ": "委任の範囲を逸脱した違法な規定と解することはできない",
+  "goukakudojyo_archive:78:choice:エ": "許される範囲を超えたものとはいえない",
+  "goukakudojyo:1520:choice:1": "当該委任は憲法41条に反し許されない",
+  "goukakudojyo:1520:choice:3": "立法過程における議論を考慮したり、根拠規定以外の諸規定を参照して判断をすることは許されない",
+  "goukakudojyo:1520:choice:4": "政令制定者の裁量の範囲内に属するものであり、違憲、違法ではない",
+  "goukakudojyo:1520:choice:5": "法の委任の範囲を超えるものといえ、当該登録規則の規定は無効である",
+  "goukakudojyo_archive:259:choice:5": "罰則を設けることは認められていない",
+  "goukakudojyo_archive:502:choice:ア": "審査基準も法規命令の一種である",
+  "goukakudojyo:1535:choice:1": "原則として、法規の性質をもつものであり"
  }
 }
