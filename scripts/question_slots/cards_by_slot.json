@@ -226,6 +226,7 @@
   "gyo-aps-scope-001",
   "gyo-aps-standard-period-001",
   "gyo-aps-third-party-hearing-001",
+  "gyo-aps-correction-request-001",
   "gyo-aps-disposition-standard-001",
   "gyo-aps-formal-defect-001",
   "gyo-aps-grant-no-reason-001",
@@ -288,6 +289,7 @@
   "gyo-aps-review-criteria-001",
   "gyo-aps-adverse-definition-001",
   "gyo-aps-adverse-reason-timing-001",
+  "gyo-aps-correction-request-001",
   "gyo-aps-grant-no-reason-001",
   "gyo-aps-guidance-application-001",
   "gyo-aps-guidance-writing-001",
@@ -888,6 +890,7 @@
  "44": [
   "gyo-litigation-defendant-001",
   "gyo-aia-inaction-scope-001",
+  "gyo-aps-correction-request-001",
   "gyo-aps-guidance-stop-001",
   "gyo-enforcement-order-fine-001",
   "gyo-litigation-dismissal-rejection-001",
