@@ -16,7 +16,7 @@ Co-Authored-By: Gemini 4 Neon <noreply@google.com>
 - `Co-Authored-By` は、**版の数字まで**書く（「Gemini」「Opus」だけでは、版どうしを比べられない）。自分の版が分からないときは、画面や設定で確かめる。推測で書かない。
 - `AI-Via` は経路。`Claude Code`・`agy`・`Web版 Gemini`・`そのほか` のどれか。agy では Claude も動くので、モデル名とは別に書く。
 - 下書きと取り込みが別のモデルなら、`Co-Authored-By` を2行並べ、どちらが何をしたかを本文に1行書く。`AI-Via` は、コミットしたほうの経路。
-- 利用者が自分でしたコミットには要らない。
+- 利用者が自分でしたコミットには要らない。`check` に出ても、**直すのは自分のコミットだけ**。利用者のコミットは書き換えない。
 - push 前に `scripts/ai_authors.py check` を流す。push 済みのコミットは書き換えない。
 
 ## カード

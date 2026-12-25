@@ -101,7 +101,7 @@ def cmd_check(_: argparse.Namespace) -> int:
     for card_id in cards:
         print(f"作成者の記録が無いカード: {card_id}")
     for row in unpushed:
-        print(f"印の無いコミット（push 前。直せる）: {row['commit']} {row['subject'][:60]}")
+        print(f"印の無いコミット（push 前。自分のコミットなら直す。利用者のコミットなら、そのままでよい）: {row['commit']} {row['subject'][:60]}")
     for row in pushed:
         print(f"参考：印の無いコミット（push 済み。書き換えない）: {row['commit']} {row['subject'][:60]}")
     print(f"カード {len(cards)}件・push 前のコミット {len(unpushed)}件")
