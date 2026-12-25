@@ -425,6 +425,7 @@
   "gyo-litigation-invalidity-subsidiarity-001",
   "gyo-litigation-issue-suit-001",
   "gyo-litigation-land-readjustment-plan-001",
+  "gyo-litigation-legal-dispute-001",
   "gyo-litigation-nonaction-period-001",
   "gyo-litigation-nonapplication-mandamus-001",
   "gyo-litigation-nursery-ordinance-001",
@@ -871,6 +872,7 @@
   "con-court-internal-dispute-001",
   "con-eq-nonmarital-inheritance-001",
   "con-soc-labor-union-control-001",
+  "gyo-litigation-legal-dispute-001",
   "leg-lay-judge-001"
  ],
  "42": [

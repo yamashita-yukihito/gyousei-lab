@@ -1284,6 +1284,11 @@
   "goukakudojyo:1660:choice:ウ": "相殺の援用",
   "goukakudojyo_archive:463:choice:オ": "Aの負担部分については、BおよびCも、その債務を免れる",
   "goukakudojyo_archive:401:choice:イ": "Aは、B、Cに20万円ずつ求償することができる",
-  "goukakudojyo_archive:401:choice:エ": "B、Cは、40万円ずつの連帯債務を負うことになる"
+  "goukakudojyo_archive:401:choice:エ": "B、Cは、40万円ずつの連帯債務を負うことになる",
+  "goukakudojyo_archive:616:choice:3": "法的に不可能であるから、そもそも法律上の争訟の解決という司法権の埒外にあり",
+  "goukakudojyo_archive:618:choice:3": "法律上の争訟には該当しない",
+  "goukakudojyo_archive:618:choice:5": "法律上の争訟として当然に裁判所の審判の対象となるわけではない",
+  "goukakudojyo_archive:199:choice:5": "法律上の争訟に該当せず、不適法である",
+  "goukakudojyo_archive:150:choice:ア": "法律上の争訟に当たらず、不適法な訴えとして却下される"
  }
 }
