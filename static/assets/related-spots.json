@@ -1123,6 +1123,17 @@
   "goukakudojyo_archive:80:choice:4": "処分後に当該手続をとることを求めることができる",
   "goukakudojyo_archive:94:choice:2": "弁明の機会の付与の手続をとらなければならない",
   "goukakudojyo_archive:442:choice:1": "不利益処分の一種である",
-  "goukakudojyo_archive:381:choice:5": "不利益処分に該当するので、弁明の機会の付与を行わなければならない"
+  "goukakudojyo_archive:381:choice:5": "不利益処分に該当するので、弁明の機会の付与を行わなければならない",
+  "goukakudojyo_archive:261:choice:2": "差し迫った必要がある場合には、書面によらず口頭でこれを行うことができる",
+  "goukakudojyo_archive:501:choice:2": "聴聞の通知や掲示を省略することができる",
+  "goukakudojyo_archive:141:choice:2": "当該処分の原因となる事実を通知しないことができる",
+  "goukakudojyo:1523:choice:ア": "根拠規定が法律に置かれているものに限られる",
+  "goukakudojyo:1523:choice:エ": "行政手続法の規定は適用される",
+  "goukakudojyo:1702:choice:イ": "行政指導に関する行政手続法の規定が適用される",
+  "goukakudojyo_archive:501:choice:4": "報告書の記載に反して不利益処分をすることは許されない",
+  "goukakudojyo_archive:261:choice:3": "これを書面で交付しなければならない",
+  "goukakudojyo_archive:261:choice:4": "弁明を記載した書面ですることを認めたときを除き、口頭で行う",
+  "goukakudojyo_archive:141:choice:1": "弁明の機会を付与する場合を列挙し、それら列挙する場合に該当しないときには聴聞を行う",
+  "goukakudojyo_archive:261:choice:5": "書面で通知しなければならない"
  }
 }

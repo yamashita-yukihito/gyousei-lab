@@ -4,7 +4,7 @@
   "gyo-aps-hearing-classification-001": "聴聞のリストに**当たらなければ**、弁明。",
   "gyo-aps-hearing-001": "弁明でも、**代理人**は頼める。",
   "gyo-aps-hearing-002": "資料の閲覧は、重い**聴聞だけ**。",
-  "gyo-aps-scope-001": "自治体の処分でも、**国の法律が根拠なら**行手法がかかる。",
+  "gyo-aps-scope-001": "自治体の**処分**は、根拠しだい。**行政指導**は、いつも行手法の外。",
   "gyo-aps-hearing-exception-001": "**緊急・お金・判決書で明らか**。聴聞も弁明もなし、**あとからも**なし。",
   "gyo-act-defect-001": "**パッと見で**分かる間違いなら、明白。",
   "gyo-act-withdrawal-001": "「書いてないから撤回できません」じゃ、**行政が回らない**。",
@@ -48,7 +48,7 @@
   "gyo-litigation-defendant-001": "訴える相手は**国や市そのもの**。役所の部署じゃない。",
   "gyo-aps-review-criteria-001": "審査基準は**必須**。ないと何を出せばいいか分からない。",
   "gyo-aps-disposition-standard-001": "処分基準は**努力**。悪い人に抜け道を教えちゃうから。",
-  "gyo-aps-guidance-writing-001": "口頭の指導、「**書面でちょうだい**」と言われたら出す義務。",
+  "gyo-aps-guidance-writing-001": "口頭でも、**求められたら書面**。許可の権限を持ち出すなら、**根拠も示す**。",
   "gyo-aps-notification-arrival-001": "届出は、窓口に**届いた時点**でOK。",
   "gyo-aia-review-period-001": "役所への文句は**3か月**、知らなくても**1年**で終わり。",
   "gyo-aia-no-adverse-change-001": "文句を言ったら**もっと悪くなった**、はナシ。",
@@ -475,6 +475,7 @@
   "gyo-state-comp-foreigner-reciprocity-001": "**1条も2条も**、その国が**日本人に**賠償するなら、日本も賠償。",
   "gyo-state-comp-delayed-response-001": "待たせすぎない義務は**ある**。でも、**遅れただけ**では違法でない。",
   "gyo-aps-hearing-no-review-001": "聴聞の**途中の決定**は審査請求できない。**最後の処分**には、できる。",
-  "gyo-aps-adverse-definition-001": "**同意が条件**の処分・**廃業の届出**・**申請の拒否**は、不利益処分の外。"
+  "gyo-aps-adverse-definition-001": "**同意が条件**の処分・**廃業の届出**・**申請の拒否**は、不利益処分の外。",
+  "gyo-aps-hearing-notice-001": "聴聞の通知は、**急ぎでも書面**。**原因も書く**。居場所が不明でも**省けない**。"
  }
 }

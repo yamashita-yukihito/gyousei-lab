@@ -121,6 +121,9 @@ REVIEWED_NOT_APPLICABLE: dict[tuple[str, str], str] = {
     ("cards_by_slot", "gyo-act-ministry-posts-001"):
         "2026-12-14 出題は旧10年の平成21年問26・平成25年問25だけで、どちらも平成28年度の並び替えで問番号がずれた行政法の枠（問11〜26）なので、"
         "問番号ごとの索引には入れない（build_cards_by_slot.py の SHIFTED_ARCHIVE_SLOTS）",
+    ("cards_by_slot", "gyo-aps-hearing-notice-001"):
+        "2026-12-25 出題は旧10年の平成19年・平成23年・平成25年の各問11だけで、どれも平成28年度の並び替えで問番号がずれた行政法の枠（問11〜26）なので、"
+        "問番号ごとの索引には入れない（build_cards_by_slot.py の SHIFTED_ARCHIVE_SLOTS）",
 }
 
 

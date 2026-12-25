@@ -81,8 +81,8 @@
   目安 :: 行政手続と会社法で共通する感覚です
   理由 :: 取り返しのつかない結果ほど、慎重に決めなければなりません。軽い結果にまで重い手続を求めると、制度が回らなくなります。
   使い方 :: 手続の重さで迷ったら、結果の重さで判定します。資格がなくなるなら聴聞、止まるだけなら弁明、まだ何も奪っていない申請の拒否なら意見を聴く手続は不要です。
-  過去問 :: 令和2年問12肢2× 平成30年問11肢3× 令和7年問13肢4×
-  カード :: gyo-aps-hearing-classification-001 gyo-aps-hearing-002 gyo-aps-hearing-file-access-001 gyo-litigation-provisional-relief-requirements-001
+  過去問 :: 令和2年問12肢2× 平成30年問11肢3× 令和7年問13肢4× 平成23年問11肢2×
+  カード :: gyo-aps-hearing-classification-001 gyo-aps-hearing-002 gyo-aps-hearing-file-access-001 gyo-litigation-provisional-relief-requirements-001 gyo-aps-hearing-notice-001
 
 - 概念 :: 国民に義務を課すには、法律の根拠が要る
   目安 :: 憲法と行政法をつなぐ考え方です
