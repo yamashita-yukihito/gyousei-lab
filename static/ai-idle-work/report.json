@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-25",
   "summary": {
-    "sessionCount": 152,
-    "changeCount": 1083,
-    "highlightCount": 64,
+    "sessionCount": 153,
+    "changeCount": 1094,
+    "highlightCount": 65,
     "minorCount": 0,
     "questionCount": 1,
     "resolvedQuestionCount": 8,
@@ -132,6 +132,13 @@
   ],
   "highlights": [
     {
+      "id": "k:a948e204af",
+      "date": "2026-12-25",
+      "title": "審査請求の事情裁決は、処分が違法なときだけでなく、不当なときにもできる",
+      "summary": "読みのたすけの「事情裁決」の説明が「違法だが…」だけだったのを直した。裁判の事情判決は、違法なときだけ。",
+      "links": []
+    },
+    {
       "id": "k:e1318f1fb0",
       "date": "2026-12-25",
       "title": "カード gyo-litigation-refund-notice-refusal-001 を足した。",
@@ -170,9 +177,11 @@
     {
       "id": "cards:2026-12-25",
       "date": "2026-12-25",
-      "title": "AIが足したカード 13枚",
+      "title": "AIが足したカード 15枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "gyo-aia-no-injunction-mandamus-001",
+        "gyo-aia-factual-act-decision-001",
         "gyo-litigation-ex-officio-evidence-001",
         "gyo-litigation-refund-notice-refusal-001",
         "gyo-litigation-water-rate-ordinance-001",
@@ -189,8 +198,8 @@
       ],
       "links": [
         {
-          "label": "13枚をまとめて開く",
-          "href": "../?cardIds=gyo-litigation-ex-officio-evidence-001,gyo-litigation-refund-notice-refusal-001,gyo-litigation-water-rate-ordinance-001,gyo-litigation-filing-period-after-review-001,gyo-litigation-effects-other-suits-001,gyo-litigation-provisional-relief-requirements-001,gyo-aia-correction-order-001,gyo-aia-decision-binding-001,gyo-aia-decision-form-reason-001,gyo-aia-participant-001,gyo-aia-filing-method-001,gyo-aia-standing-001,gyo-aia-scope-exclusion-001#study"
+          "label": "15枚をまとめて開く",
+          "href": "../?cardIds=gyo-aia-no-injunction-mandamus-001,gyo-aia-factual-act-decision-001,gyo-litigation-ex-officio-evidence-001,gyo-litigation-refund-notice-refusal-001,gyo-litigation-water-rate-ordinance-001,gyo-litigation-filing-period-after-review-001,gyo-litigation-effects-other-suits-001,gyo-litigation-provisional-relief-requirements-001,gyo-aia-correction-order-001,gyo-aia-decision-binding-001,gyo-aia-decision-form-reason-001,gyo-aia-participant-001,gyo-aia-filing-method-001,gyo-aia-standing-001,gyo-aia-scope-exclusion-001#study"
         }
       ]
     },
@@ -1139,6 +1148,135 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:dfc97679e3",
+      "date": "2026-12-25",
+      "actor": "Claude Opus 5.6",
+      "title": "141回目：放置用の11回目 行政不服審査法のカードを2枚足した（事実上の行為についての裁決、差止め・義務付けの申立てが無いこと）",
+      "startState": "clean（HEAD = 823d8a7）。08:56に始めた。",
+      "changes": [
+        {
+          "id": "c:b8707fda70",
+          "title": "カード gyo-aia-factual-act-decision-001 を足した（462枚目。",
+          "body": "役所が物を預かり続けるなどの「事実上の行為」への審査請求を認めるとき、審査庁は何をするか＝47条。5問：平成22年問15・平成27年問14〔答え〕・令和元年問14・令和5年問15〔答え〕・令和8年度の問15〔答え〕。繰り返し出題）。Aは令和5年問15肢3の原文（○）。⑦に、処分庁・上級行政庁・どちらでもない審査庁・再審査庁の4つを並べた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:3f1cca92e8",
+          "title": "カード gyo-aia-no-injunction-mandamus-001 を足した（463枚目。",
+          "body": "行政不服審査法には、差止め・義務付けの申立ても、仮の義務付け・仮の差止めも無い。4問：平成18年問15・平成25年問14・令和5年問14・令和6年問16。繰り返し出題）。Aは令和6年問16オの原文（○）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:a74b2640f0",
+          "title": "1枚目は「5回以上は必ず作る」の線に当たる。",
+          "body": "⑤に無い肢を洗い出して見つけた数え漏れ。2枚目は3〜4回の候補で、「裁判にはあるが、審査請求には無い」でまとめて覚えられるので作った。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:f201db330a",
+          "title": "不利益変更の禁止・裁決の種類・不作為の裁決・事情判決・取消しの理由の制限・審査請求の取下げ・審査請求の期間・内閣総理大臣の異議・審査請求の執行停止・行政指導の中止の求めの10枚の⑤に、もう数えている問の肢を14肢足した（回数は変わらない）。再審査請求の裁決と、差止めの訴えのカードの⑥から、新しいカードへ結んだ。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:2aebd580c1",
+          "title": "法律家の常識に2項目を足した（「審査庁が『した本人か、上司か、よその役所か』で、できることが変わる」「審査請求は、されたあとの見直し。『出させないで』『出させて』は裁判所へ」）。科目別マップ・暗記と思考の仕分けにも1行ずつ足した。カード動画は、行政不服審査法の回が2つとも16枚で埋まったので、3つめの回 gyo-04c を作った（書き出しはしていない）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "法律家の常識",
+              "href": "../simple-rules/"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:bb00a067c1",
+          "title": "読みのたすけに6語を足した（事実上の行為・撤廃・上級行政庁・最上級行政庁・差止め・明文）。",
+          "body": "前からあった「事情裁決」の説明は「違法」だけだったので、「違法または不当」に直した（行政不服審査法45条3項）。「仮の救済」には「審査請求にあるのは執行停止だけ」を足した。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:74649d4a0d",
+          "title": "本試験形式の練習",
+          "body": "令和4年問14の肢4にカードの結びが付いたので、絞り方の文も合わせた（「残る2択」が「残るのは2だけ」になった）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:d81819f1f6",
+          "title": "画面を見ていて見つけた2つを、別のコミットで直した。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:e43daed7bd",
+          "title": "文章の色分けが「内閣｜総理｜大臣」「再｜審査庁」と途中で切れていた。",
+          "body": "語を長い順に並べるときに、先読みの記号まで長さに数えていたため（static/assets/text-marks.js）。全データで前後を比べ、変わったのは狙った語だけ（110文）。テストも足した。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:5280c0b5db",
+          "title": "⑤の説明文が「平成28年度以降の実際の肢を…」のままだった。",
+          "body": "平成18〜27年度の肢も208枚に載せているので、「平成18年度からの本試験の肢を…」に直した。authoring/README.md の同じ記述も直した。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:728dc24345",
+          "title": "スクリプトは非公開領域の idle_work/a7_20261225/card_aia_factual.py（流し終えた。二度と流さない）、控えは canonical・curation・exam_practice の *.pre-aia-factual-20261225。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [
+        {
+          "id": "k:a948e204af",
+          "title": "審査請求の事情裁決は、処分が違法なときだけでなく、不当なときにもできる",
+          "why": "読みのたすけの「事情裁決」の説明が「違法だが…」だけだったのを直した。裁判の事情判決は、違法なときだけ。",
+          "links": []
+        }
+      ],
+      "addedCards": [
+        "gyo-aia-factual-act-decision-001",
+        "gyo-aia-no-injunction-mandamus-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. A7 の続き。行政不服審査法：教示の2枚の⑤へ、数えているのに載せていない肢を足す（gyo-aia-guidance-omission-001：平成26年問15イ○・平成18年問19肢5×・令和6年問16イ×、gyo-aia-guidance-request-001：平成18年問19肢4×）。平成18年問19（goukakudojyo_archive:569）は出典の記録が無いので、先に記録を作る。平成26年問15エ×は、23条の補正との関係で×の理由があいまいなので入れない。審理員意見書に書くこと（平成28年問15肢4・令和4年問14肢2＝答え）が候補（2問）。 2. そのあとは国家賠償法・行政手続法（⑤に無い肢を洗い出して、5回以上の見落としが無いかを見る。今回の1枚目は、この洗い出しで見つかった）、民法の総則と物権、憲法の統治。科目をまたぐ論点は、ほかの科目の問も語で引いて数える。衆議院の優越は2回なので、令和の出題が増えたら作る。 3. （急がない）Aが自作の文のカードが86枚ある（377枚は過去問の原文）。いまは⑤に同じ論点の原文の肢があるものは、決まり（AGENTS.md §5）ではAを原文にする。例：gyo-aia-no-adverse-change-001（平成27年問14肢3がほぼ同じ文）。Aを替えたら「確認してほしいこと」に書く。 4. B5 は返事待ち。返事が来たら、提案書の「入れる手順」のとおりにする。"
+    },
     {
       "id": "s:200ce2f981",
       "date": "2026-12-25",
@@ -14841,7 +14979,8 @@
         "一部済 2026-12-25（放置用・137回目）：行政不服審査法の1枚を足した（審査請求書の不備と補正命令 gyo-aia-correction-order-001〔3問〕。455枚目）。この法律の残りは、語で引いた範囲で1〜2問。2問のもの（弁明書と反論書の取り違え、審理員意見書に書くこと）は、中身で決める線なので、まだ決めていない。そのあとは行政事件訴訟法・国家賠償法・行政手続法、民法の総則と物権、憲法の統治。LOG の137回目",
         "一部済 2026-12-25（放置用・138回目）：行政事件訴訟法の2枚を足した（仮の救済の条件の違い gyo-litigation-provisional-relief-requirements-001〔7問〕、取消判決の効力をほかの訴訟でも使うか gyo-litigation-effects-other-suits-001〔8問〕。456・457枚目）。残りは、審査請求をしたときの出訴期間（3問）、処分性の3問のもの2つ、2問のもの4つ。くわしくは LOG の138回目。そのあとは国家賠償法・行政手続法、民法の総則と物権、憲法の統治",
         "一部済 2026-12-25（放置用・139回目）：行政事件訴訟法の2枚を足した（審査請求をした人の取消訴訟の出訴期間 gyo-litigation-filing-period-after-review-001〔4問〕、水道料金を改定する条例の処分性 gyo-litigation-water-rate-ordinance-001〔4問〕。458・459枚目）。残りは、登録免許税の還付通知の拒否（処分性。3問）と、2問のもの3つ。くわしくは LOG の139回目。そのあとは行政不服審査法の審理員意見書、国家賠償法・行政手続法、民法の総則と物権、憲法の統治",
-        "一部済 2026-12-25（放置用・140回目）：行政事件訴訟法の2枚を足した（登録免許税の還付通知を断る通知の処分性 gyo-litigation-refund-notice-refusal-001〔3問〕、裁判所の職権証拠調べ gyo-litigation-ex-officio-evidence-001〔2問〕。460・461枚目）。行政事件訴訟法の残りは片付いた。次は行政不服審査法の審理員意見書（2問）と教示の2枚の⑤、国家賠償法・行政手続法、民法の総則と物権、憲法の統治。くわしくは LOG の140回目"
+        "一部済 2026-12-25（放置用・140回目）：行政事件訴訟法の2枚を足した（登録免許税の還付通知を断る通知の処分性 gyo-litigation-refund-notice-refusal-001〔3問〕、裁判所の職権証拠調べ gyo-litigation-ex-officio-evidence-001〔2問〕。460・461枚目）。行政事件訴訟法の残りは片付いた。次は行政不服審査法の審理員意見書（2問）と教示の2枚の⑤、国家賠償法・行政手続法、民法の総則と物権、憲法の統治。くわしくは LOG の140回目",
+        "一部済 2026-12-25（放置用・141回目）：行政不服審査法の2枚を足した（事実上の行為についての審査請求を認める裁決 gyo-aia-factual-act-decision-001〔5問〕、差止め・義務付けの申立てが無いこと gyo-aia-no-injunction-mandamus-001〔4問〕。462・463枚目）。次は行政不服審査法の教示の2枚の⑤と審理員意見書（2問）、国家賠償法・行政手続法の洗い出し、民法の総則と物権、憲法の統治。くわしくは LOG の141回目"
       ],
       "active": null
     },
