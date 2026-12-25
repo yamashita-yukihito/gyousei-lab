@@ -78,6 +78,13 @@ console.log(JSON.stringify({
         self.assertEqual(result["b"], ["自己の法律上の利益にかかわらない資格"])
         self.assertEqual(result["c"], ["重大な損害"])
 
+    def test_negated_words_have_their_own_entry(self) -> None:
+        """「不動産」の中の「動産」に、逆の意味の説明を付けない（2026-12-25に見つけた）。"""
+        words = {word for term in DICT["terms"] for word in term["w"]}
+        for whole, inner in (("不動産", "動産"), ("非公開会社", "公開会社"), ("無催告解除", "催告解除"), ("未成年後見人", "成年後見人")):
+            self.assertIn(inner, words)
+            self.assertIn(whole, words, f"{inner} の説明が {whole} の中に出てしまう")
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -219,6 +219,7 @@
 - [考] 帰責性の物差し：虚偽表示は本人がうそを作ったので、第三者は**善意だけ**で守られる（無過失は不要）。{min-general-false-representation-third-party-001}
 - [考] 制限行為能力者が「能力者だ」とだましたら、保護に値しないので取り消せない（21条）。{min-general-capacity-fraud-001}
 - [考] 無権代理人が本人を相続したら、自分でした行為の追認を拒むのは信義に反するので拒めない。本人が無権代理人を相続したら拒める。{min-general-unauthorized-agency-succession-001}
+- [考] 取得時効は、**善意無過失で始めたら10年**、ほかは**20年**。前の占有者の分は足しても足さなくてもよい。足すなら、**最初の人が始めた時**で判定する（187条）。{min-general-prescription-acquisition-period-001}
 - [考] 時効を援用できるのは「時効で**直接**得をする人」。保証人・物上保証人・第三取得者は○、後順位抵当権者は順位が上がるだけなので×。{min-general-prescription-invoker-001}
 - [暗] 錯誤は**取消し**。表意者に重過失があっても、相手方が**知っていた・重過失で知らなかった**、**同じ錯誤**なら取り消せる（95条3項）。{min-general-mistake-gross-negligence-001}
 - [暗] 補助は**同意権も代理権も審判で選んで付ける**。本人以外の請求なら**本人の同意**。{min-general-assistance-consent-agency-001}

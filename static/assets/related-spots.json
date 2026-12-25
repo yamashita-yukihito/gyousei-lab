@@ -1142,6 +1142,9 @@
   "goukakudojyo_archive:220:choice:5": "Cは背信的悪意者にあたるので",
   "goukakudojyo_archive:98:choice:ウ": "自己の持分については、単独で同地役権を消滅させることができる",
   "goukakudojyo:1420:choice:ア": "丙建物全部の収去および甲土地の明渡しを求めることができる",
-  "goukakudojyo:1420:choice:ウ": "甲土地の所有者でないため、Bとの間で乙土地の通行利用のため賃貸借契約を結ぶ必要がある"
+  "goukakudojyo:1420:choice:ウ": "甲土地の所有者でないため、Bとの間で乙土地の通行利用のため賃貸借契約を結ぶ必要がある",
+  "goukakudojyo_archive:579:choice:1": "Bの所有であると知りつつ所有の意思をもって平穏かつ公然に10年間占有した",
+  "goukakudojyo_archive:278:choice:2": "C自身が占有開始時に悪意であったときは",
+  "goukakudojyo:1300:choice:3": "Bが悪意で5年間、Aが善意無過失で5年間"
  }
 }
