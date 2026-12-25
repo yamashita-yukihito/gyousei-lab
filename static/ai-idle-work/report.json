@@ -7,14 +7,14 @@
   ],
   "latestDate": "2026-12-25",
   "summary": {
-    "sessionCount": 158,
-    "changeCount": 1160,
+    "sessionCount": 159,
+    "changeCount": 1168,
     "highlightCount": 67,
     "minorCount": 0,
     "questionCount": 1,
     "resolvedQuestionCount": 8,
     "activeTasks": [
-      "A7（作業中 Opus 5.6 2026-12-25 15:02…）"
+      "A7（作業中 Opus 5.6 2026-12-25 15:18…）"
     ]
   },
   "openQuestions": [
@@ -203,9 +203,11 @@
     {
       "id": "cards:2026-12-25",
       "date": "2026-12-25",
-      "title": "AIが足したカード 23枚",
+      "title": "AIが足したカード 25枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "gyo-state-comp-delayed-response-001",
+        "gyo-state-comp-foreigner-reciprocity-001",
         "gyo-state-comp-judge-ruling-001",
         "gyo-state-comp-unidentified-official-001",
         "gyo-state-comp-facility-scope-001",
@@ -232,8 +234,8 @@
       ],
       "links": [
         {
-          "label": "23枚をまとめて開く",
-          "href": "../?cardIds=gyo-state-comp-judge-ruling-001,gyo-state-comp-unidentified-official-001,gyo-state-comp-facility-scope-001,gyo-state-comp-facility-avoidability-001,gyo-state-comp-police-chase-001,gyo-state-comp-tax-correction-duty-001,gyo-litigation-popular-vs-agency-suit-001,gyo-litigation-guidance-duty-001,gyo-aia-no-injunction-mandamus-001,gyo-aia-factual-act-decision-001,gyo-litigation-ex-officio-evidence-001,gyo-litigation-refund-notice-refusal-001,gyo-litigation-water-rate-ordinance-001,gyo-litigation-filing-period-after-review-001,gyo-litigation-effects-other-suits-001,gyo-litigation-provisional-relief-requirements-001,gyo-aia-correction-order-001,gyo-aia-decision-binding-001,gyo-aia-decision-form-reason-001,gyo-aia-participant-001,gyo-aia-filing-method-001,gyo-aia-standing-001,gyo-aia-scope-exclusion-001#study"
+          "label": "25枚をまとめて開く",
+          "href": "../?cardIds=gyo-state-comp-delayed-response-001,gyo-state-comp-foreigner-reciprocity-001,gyo-state-comp-judge-ruling-001,gyo-state-comp-unidentified-official-001,gyo-state-comp-facility-scope-001,gyo-state-comp-facility-avoidability-001,gyo-state-comp-police-chase-001,gyo-state-comp-tax-correction-duty-001,gyo-litigation-popular-vs-agency-suit-001,gyo-litigation-guidance-duty-001,gyo-aia-no-injunction-mandamus-001,gyo-aia-factual-act-decision-001,gyo-litigation-ex-officio-evidence-001,gyo-litigation-refund-notice-refusal-001,gyo-litigation-water-rate-ordinance-001,gyo-litigation-filing-period-after-review-001,gyo-litigation-effects-other-suits-001,gyo-litigation-provisional-relief-requirements-001,gyo-aia-correction-order-001,gyo-aia-decision-binding-001,gyo-aia-decision-form-reason-001,gyo-aia-participant-001,gyo-aia-filing-method-001,gyo-aia-standing-001,gyo-aia-scope-exclusion-001#study"
         }
       ]
     },
@@ -1182,6 +1184,101 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:a0d66eb007",
+      "date": "2026-12-25",
+      "actor": "Claude Opus 5.6",
+      "title": "147回目：放置用の17回目 国家賠償法のカードを2枚足した（外国人が被害者のとき・認定申請の返事が遅れたとき）",
+      "startState": "clean（HEAD = c231a4c）。15:16に始めた。",
+      "changes": [
+        {
+          "id": "c:7cbc0b0c51",
+          "title": "カード gyo-state-comp-foreigner-reciprocity-001 を足した（472枚目。",
+          "body": "外国人が被害者のとき。国家賠償法6条の相互の保証。3問で繰り返し出題：平成20年問19・平成23年問19・平成28年問20）。Aは平成20年問19肢2の原文（×）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:8b80060fac",
+          "title": "カード gyo-state-comp-delayed-response-001 を足した（473枚目。",
+          "body": "水俣病の認定申請の返事が遅れたとき。3問で繰り返し出題：平成24年問13・平成30年問20・令和2年問21）。Aは平成30年問20ウの原文（○）。最判平成3年4月26日。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:299d33630b",
+          "title": "どちらも「3〜4回＝候補」。",
+          "body": "6条の3問は、いちばん新しくても平成28年度。それでも作ったのは、3問とも誤らせ方が違い（区別しない・1条だけ・その国の国民に対して）、条文1つを覚えれば3つとも判定できるから。認定の遅れは、3問のうち2問が平成30年度以降で、×の2肢の向きが逆（義務は無い・直ちに違法）なので、両方を1枚で覚えられるようにした。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:3fdfafac43",
+          "title": "既存カードの⑤に、もう数えている問の肢を6つ足した（回数は変わらない）",
+          "body": "公務員個人の責任に平成28年問20肢4○・肢5×、先に取消判決は要らないに平成20年問19肢1×、消防職員の失火に平成18年問20肢4○・平成20年問19肢3○・平成24年問20肢1×。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:c787e5f4b5",
+          "title": "⑥で結んだ",
+          "body": "社会保障と外国人、税金の更正、規制権限の不行使、不作為の違法確認の4枚から、新しい2枚へ。規制権限の不行使のカードには、「水俣病だから違法」と覚えると令和2年問21肢3を○と答えてしまうことを書いた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:9ad5224fa4",
+          "title": "暗記クイズ「国家賠償法」に2問（相手の国がだれに賠償を認めていればよいか・認定申請の遅れ）を足した（計33問）。",
+          "body": "外国人の問の説明を、肢の言葉どおり（「1条の責任についてのみ」）に直した。新しい2枚から暗記クイズへの入口を付けた（版は 20261225-11）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:ee53fe5e80",
+          "title": "法律家の常識2つ（理由と結論は別々・結果が悪ければ国家賠償でも違法になる）、行政法マップ、暗記と思考の仕分け、読みのたすけ（相互の保証・条理・作為義務・内心の静穏な感情・焦燥・応答処分・衡平の7語）、動画の回（gyo-07b。12枚）、問番号の枠、本試験形式の練習にも入れた。演習D案の国家賠償の章に、この2つの論点の問は無い。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "法律家の常識",
+              "href": "../simple-rules/"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:bc07dbdb0d",
+          "title": "スクリプトは非公開領域の idle_work/a7_20261225/card_kokubai_gaikoku.py（流し終えた。二度と流さない）、控えは canonical・curation・exam_practice の *.pre-kokubai-gaikoku-20261225。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [],
+      "addedCards": [
+        "gyo-state-comp-foreigner-reciprocity-001",
+        "gyo-state-comp-delayed-response-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. A7 の続き。行政手続法の洗い出し（qlist.py で104問を肢ごとに見る）。そのあと民法の総則と物権、憲法の統治。多肢選択式は、短い語でも引く。科目をまたぐ論点は、ほかの科目の問も語で引いて数える。衆議院の優越は2回なので、令和の出題が増えたら作る。 2. 国家賠償法で残っているのは、2問以下のものだけ：建築主事の確認（最判平成25年3月26日。83104。平成30年問20ア×・令和7年問25肢5×）、国会議員の発言（平成18年問20肢3×）、不起訴処分（平成21年問20肢5○）など。建築主事の確認は、2問のうち1問が令和なので、中身を見て決める。 3. ついでのときに（どれも、もう数えている問の肢）：gyo-litigation-legal-dispute-001 の⑤に平成24年問21肢4×・平成30年問18肢3×。gyo-local-resident-suit-neglect-001 の⑤に平成27年問21ア×。実質的当事者訴訟のカードの⑤に「抗告訴訟を当事者訴訟と書く」肢（平成21年問18肢4×など）。gyo-aia-oral-opinion-001 の⑤に、書面審理が原則かを問う平成20年問14肢5×・平成24年問14肢4×・平成25年問15肢5○。 4. （急がない）Aが自作の文のカード85枚のうち、いまは⑤に同じ論点の原文の肢があるものは、決まり（AGENTS.md §5）ではAを原文にする。例：gyo-aia-no-adverse-change-001（平成27年問14肢3がほぼ同じ文）。Aを替えたら「確認してほしいこと」に書く。 5. （急がない）③の条文のリンクに、古いアドレス（elaws.e-gov.go.jp）が95本（85枚）残っている。カードを触るときに、条番号まで開く新しいリンクに替える。 6. B5 は返事待ち。返事が来たら、提案書の「入れる手順」のとおりにする。"
+    },
     {
       "id": "s:4c0c790e64",
       "date": "2026-12-25",
@@ -15756,9 +15853,10 @@
         "一部済 2026-12-25（放置用・144回目）：国家賠償法の2枚を足した（取り消された処分でも国家賠償法上は当然に違法とはいえない gyo-state-comp-tax-correction-duty-001〔6問〕、パトカーの追跡で第三者がけがをしたとき gyo-state-comp-police-chase-001〔5問〕。466・467枚目）。規制権限の不行使のカードに、数え漏れの平成27年問19を足した（3問→4問）。次は国家賠償法の3問の候補4つ（加害公務員の特定、裁判官の裁判、外国人の相互の保証、水俣病の認定の遅れ）、行政手続法の洗い出し、民法の総則と物権、憲法の統治。くわしくは LOG の144回目",
         "一部済 2026-12-25（放置用・145回目）：国家賠償法2条の2枚を足した（道路が危険になってから、直す時間があったか gyo-state-comp-facility-avoidability-001〔6問〕、公の営造物に入る物 gyo-state-comp-facility-scope-001〔5問〕。468・469枚目）。営造物の瑕疵のカードのAを、平成21年問19肢2の原文に替えた。既存カード5枚の数え漏れも足した。暗記クイズ「国家賠償法」に8問を足した。次は国家賠償法の残りの候補（公務員への求償の連帯、加害公務員の特定、裁判官の裁判、外国人の相互の保証、水俣病の認定の遅れ）、行政手続法の洗い出し、民法の総則と物権、憲法の統治。くわしくは LOG の145回目",
         "一部済 2026-12-25（放置用・146回目）：国家賠償法1条の2枚を足した（どの公務員の行為か特定できないとき gyo-state-comp-unidentified-official-001〔3問〕、裁判官の裁判 gyo-state-comp-judge-ruling-001〔3問〕。470・471枚目）。公務員個人の責任のカードに、求償の連帯を足した。次は国家賠償法の残りの候補（外国人の相互の保証、水俣病の認定の遅れ）、行政手続法の洗い出し、民法の総則と物権、憲法の統治。くわしくは LOG の146回目",
-        "作業中 Opus 5.6 2026-12-25 15:02（放置用）：146回目の見直し"
+        "一部済 2026-12-25（放置用・147回目）：国家賠償法の2枚を足した（外国人が被害者のとき gyo-state-comp-foreigner-reciprocity-001〔3問〕、水俣病の認定申請の返事が遅れたとき gyo-state-comp-delayed-response-001〔3問〕。472・473枚目）。国家賠償法の3問以上の候補は、これで終わり。次は行政手続法の洗い出し、民法の総則と物権、憲法の統治。くわしくは LOG の147回目",
+        "作業中 Opus 5.6 2026-12-25 15:18（放置用）：国家賠償法のカード2枚〔外国人が被害者のとき（6条）・認定申請の返事が遅れたとき（最判平3.4.26）〕。控えは *.pre-kokubai-gaikoku-20261225"
       ],
-      "active": "作業中 Opus 5.6 2026-12-25 15:02（放置用）：146回目の見直し"
+      "active": "作業中 Opus 5.6 2026-12-25 15:18（放置用）：国家賠償法のカード2枚〔外国人が被害者のとき（6条）・認定申請の返事が遅れたとき（最判平3.4.26）〕。控えは *.pre-kokubai-gaikoku-20261225"
     },
     {
       "group": "A",
