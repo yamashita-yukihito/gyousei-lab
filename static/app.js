@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "20261225-8";
+  const APP_VERSION = "20261225-9";
   const API = "api";
   const PAGE_SIZE = 250;
   const MASTERY_SCORE = 3;
@@ -1959,6 +1959,15 @@
     "gyo-state-comp-facility-use-related-001": "kokubai",
     "gyo-state-comp-cost-bearer-001": "kokubai",
     "gyo-state-comp-fire-liability-001": "kokubai",
+    "gyo-state-comp-facility-avoidability-001": "kokubai",
+    "gyo-state-comp-facility-scope-001": "kokubai",
+    "gyo-state-comp-tax-correction-duty-001": "kokubai",
+    "gyo-state-comp-police-chase-001": "kokubai",
+    "gyo-state-comp-public-power-scope-001": "kokubai",
+    "gyo-state-comp-legislative-act-001": "kokubai",
+    "gyo-state-comp-objective-appearance-001": "kokubai",
+    "gyo-state-comp-designated-inspection-001": "kokubai",
+    "gyo-state-comp-private-delegation-001": "kokubai",
     "con-eq-family-name-001": "iken",
     "con-due-process-standing-001": "iken",
     "con-civil-servant-political-act-001": "iken"
