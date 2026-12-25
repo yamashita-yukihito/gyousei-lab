@@ -1278,6 +1278,12 @@
   "goukakudojyo_archive:623:choice:2": "行政手続法の規定は適用されません",
   "goukakudojyo_archive:281:choice:ウ": "他の連帯債務者はこれを援用して時効が完成した債務の全額について自己の債務を免れることができる",
   "goukakudojyo:1721:choice:2": "行為能力者でなければならない",
-  "goukakudojyo:1417:choice:オ": "消滅時効を援用しなければならない"
+  "goukakudojyo:1417:choice:オ": "消滅時効を援用しなければならない",
+  "goukakudojyo:1660:choice:ア": "混同",
+  "goukakudojyo:1660:choice:イ": "代物弁済",
+  "goukakudojyo:1660:choice:ウ": "相殺の援用",
+  "goukakudojyo_archive:463:choice:オ": "Aの負担部分については、BおよびCも、その債務を免れる",
+  "goukakudojyo_archive:401:choice:イ": "Aは、B、Cに20万円ずつ求償することができる",
+  "goukakudojyo_archive:401:choice:エ": "B、Cは、40万円ずつの連帯債務を負うことになる"
  }
 }
