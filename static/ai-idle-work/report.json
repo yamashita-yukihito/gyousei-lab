@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-25",
   "summary": {
-    "sessionCount": 164,
-    "changeCount": 1205,
-    "highlightCount": 69,
+    "sessionCount": 165,
+    "changeCount": 1213,
+    "highlightCount": 70,
     "minorCount": 0,
     "questionCount": 0,
     "resolvedQuestionCount": 9,
@@ -120,6 +120,18 @@
   ],
   "highlights": [
     {
+      "id": "k:bc898b372c",
+      "date": "2026-12-25",
+      "title": "取得時効と登記のカード min-property-prescription-registration-001 の出題数を、4問から2問に直した。登記を聞いていない2問を、新しいカードの数に移したため。",
+      "summary": "",
+      "links": [
+        {
+          "label": "カードを開く",
+          "href": "../?cardIds=min-property-prescription-registration-001#study"
+        }
+      ]
+    },
+    {
       "id": "k:2705135c7b",
       "date": "2026-12-25",
       "title": "カード gyo-aps-hearing-notice-001 を足した（3問とも平成19〜25年度の出題。",
@@ -213,9 +225,10 @@
     {
       "id": "cards:2026-12-25",
       "date": "2026-12-25",
-      "title": "AIが足したカード 30枚",
+      "title": "AIが足したカード 31枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "min-general-prescription-acquisition-period-001",
         "min-property-easement-001",
         "gyo-aps-correction-request-001",
         "gyo-aps-hearing-notice-001",
@@ -249,8 +262,8 @@
       ],
       "links": [
         {
-          "label": "30枚をまとめて開く",
-          "href": "../?cardIds=min-property-easement-001,gyo-aps-correction-request-001,gyo-aps-hearing-notice-001,gyo-aps-adverse-definition-001,gyo-aps-hearing-no-review-001,gyo-state-comp-delayed-response-001,gyo-state-comp-foreigner-reciprocity-001,gyo-state-comp-judge-ruling-001,gyo-state-comp-unidentified-official-001,gyo-state-comp-facility-scope-001,gyo-state-comp-facility-avoidability-001,gyo-state-comp-police-chase-001,gyo-state-comp-tax-correction-duty-001,gyo-litigation-popular-vs-agency-suit-001,gyo-litigation-guidance-duty-001,gyo-aia-no-injunction-mandamus-001,gyo-aia-factual-act-decision-001,gyo-litigation-ex-officio-evidence-001,gyo-litigation-refund-notice-refusal-001,gyo-litigation-water-rate-ordinance-001,gyo-litigation-filing-period-after-review-001,gyo-litigation-effects-other-suits-001,gyo-litigation-provisional-relief-requirements-001,gyo-aia-correction-order-001,gyo-aia-decision-binding-001,gyo-aia-decision-form-reason-001,gyo-aia-participant-001,gyo-aia-filing-method-001,gyo-aia-standing-001,gyo-aia-scope-exclusion-001#study"
+          "label": "31枚をまとめて開く",
+          "href": "../?cardIds=min-general-prescription-acquisition-period-001,min-property-easement-001,gyo-aps-correction-request-001,gyo-aps-hearing-notice-001,gyo-aps-adverse-definition-001,gyo-aps-hearing-no-review-001,gyo-state-comp-delayed-response-001,gyo-state-comp-foreigner-reciprocity-001,gyo-state-comp-judge-ruling-001,gyo-state-comp-unidentified-official-001,gyo-state-comp-facility-scope-001,gyo-state-comp-facility-avoidability-001,gyo-state-comp-police-chase-001,gyo-state-comp-tax-correction-duty-001,gyo-litigation-popular-vs-agency-suit-001,gyo-litigation-guidance-duty-001,gyo-aia-no-injunction-mandamus-001,gyo-aia-factual-act-decision-001,gyo-litigation-ex-officio-evidence-001,gyo-litigation-refund-notice-refusal-001,gyo-litigation-water-rate-ordinance-001,gyo-litigation-filing-period-after-review-001,gyo-litigation-effects-other-suits-001,gyo-litigation-provisional-relief-requirements-001,gyo-aia-correction-order-001,gyo-aia-decision-binding-001,gyo-aia-decision-form-reason-001,gyo-aia-participant-001,gyo-aia-filing-method-001,gyo-aia-standing-001,gyo-aia-scope-exclusion-001#study"
         }
       ]
     },
@@ -1199,6 +1212,107 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:473afb3e26",
+      "date": "2026-12-25",
+      "actor": "Claude Opus 5.6",
+      "title": "152回目：放置用の22回目 取得時効の期間のカードを1枚足し、登記のカードの数え過ぎと援用のカードの数え漏れを直した",
+      "startState": "clean（HEAD = f739cad）。16:59に始めた。",
+      "changes": [
+        {
+          "id": "c:e8de4022cb",
+          "title": "カード min-general-prescription-acquisition-period-001 を足した（479枚目。取得時効の期間〔民法162条〕と占有の承継〔187条〕。4問で繰り返し出題：平成18年問29肢1×、平成19年問27肢2○、平成23年問28肢2×、平成29年問30の全肢）。Aは平成23年問28肢2の原文（×）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:4926eff5aa",
+          "title": "取得時効と登記のカード min-property-prescription-registration-001 の数え過ぎを直した（4→2問。繰り返し出題→重要論点）。平成23年問28と平成29年問30には、登記を聞く肢が無い。⑤の肢は残した。マップの印は変えていない（付け直しは60問の分析が終わってから利用者に確かめる決まり）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:f072b6a160",
+          "title": "援用のカード min-general-prescription-invoker-001 に、平成21年問28（Dの相談＝後順位抵当権者）の数え漏れを足した（4→5問。ラベルは同じ）。相談の形で肢に切り出せないので、⑤には載せていない。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:f1e3a026da",
+          "title": "登記のカードの⑨ qa-20261104-1 の誤りを直した。",
+          "body": "「占有の承継を正面から問うたのは平成23年問28だけ」と書いていたが、平成29年問30も問うている。直した日付も本文に書いた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:209102fd5c",
+          "title": "所有の意思のカードと登記のカードから、新しいカードへ⑥で結んだ。",
+          "body": "登記のカードは③の古いリンクも替えた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:40c8a34586",
+          "title": "民法マップの「取得時効」の行、暗記マップ、動画の回 min-01b（6枚）、問番号の枠にも入れた。",
+          "body": "図は、登記のカードの⑨の図をそのまま使った。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:374801bc51",
+          "title": "読みのたすけ",
+          "body": "善意無過失 を足した。また「不動産」の中の「動産」に点線が付き、「土地と建物以外の物」と逆の説明が出ていたのを、「不動産」の項目を足して直した。同じ形の 非公開会社・無催告解除・未成年後見人 も直した。調べた範囲は、カードと演習D案の本文で、前に「不・無・非・未・反」が付く語だけ。足したテストは、この4語が辞書にあることを見るもので、別の語で同じことが起きても見つけない。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:5d6a96b7ef",
+          "title": "スクリプトは非公開領域の idle_work/a7_20261225/card_minpo_shutoku.py（流し終えた。二度と流さない。数から外す形・⑨の訂正の形があるので、次のひな形にする）、控えは canonical・curation・exam_practice の *.pre-minpo-shutoku-20261225。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [
+        {
+          "id": "k:bc898b372c",
+          "title": "取得時効と登記のカード min-property-prescription-registration-001 の出題数を、4問から2問に直した。登記を聞いていない2問を、新しいカードの数に移したため。",
+          "why": "",
+          "links": [
+            {
+              "label": "カードを開く",
+              "href": "../?cardIds=min-property-prescription-registration-001#study"
+            }
+          ]
+        }
+      ],
+      "addedCards": [
+        "min-general-prescription-acquisition-period-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. A7 の続き。民法の候補を、問の全文と答えで数え直して作る。 - 取得時効を援用できる人：平成21年問28のB、平成25年問32ア、令和元年問27ウ。平成25年問32は個数を答える問（答えは二つ）なので、答えだけではアの正誤が決まらない。アを×とする根拠は最判昭44.7.15（裁判所の番号54069。全文を読んだ）。 - 復代理：平成24年問28肢5・令和元年問28エ・令和7年問28イ。 - 取消し・無効の後の返還：平成18年問27肢1・平成23年問27オ・令和6年問28肢1・2。 - 時効の更新・完成猶予：平成21年問28のA・平成22年問28肢1・2・平成29年問32肢3。 - 失踪宣告のカードの数え漏れ、共有物の分割、2問のものは、151回目の候補のまま。 2. 「物権変動」「質権」の一覧を肢ごとに見る。そのあと憲法の統治。 3. 国家賠償法の2問以下のもの、ついでのときに⑤へ足す肢、Aが自作の文のカード、古い elaws のリンクは、147回目の「次の回はここから」の2〜5のまま。 4. （小さい直し）本試験の分析ページの、スマホ幅の表 score-table のはみ出し（8px）。"
+    },
     {
       "id": "s:554372ca12",
       "date": "2026-12-25",
@@ -16334,7 +16448,8 @@
         "一部済 2026-12-25（放置用・148回目）：行政手続法の2枚を足した（聴聞の途中の決定と審査請求 gyo-aps-hearing-no-review-001〔4問〕、不利益処分に入らない処分 gyo-aps-adverse-definition-001〔4問〕。474・475枚目）。聴聞の例外 gyo-aps-hearing-exception-001 の数え漏れを直した（1問→4問）。次は聴聞の通知（15条）、行政指導の34条・32条2項、民法の総則と物権、憲法の統治。くわしくは LOG の148回目",
         "一部済 2026-12-25（放置用・149回目）：聴聞の通知 gyo-aps-hearing-notice-001〔15条。3問〕を足した（476枚目）。行政指導の書面 gyo-aps-guidance-writing-001 の数え漏れを直した（7問→8問）。次は民法の総則と物権、憲法の統治。くわしくは LOG の149回目",
         "一部済 2026-12-25 Opus 5.6 150回目：行政手続法の処分等の求め（36条の3）のカードを1枚足した。くわしくは LOG の150回目",
-        "一部済 2026-12-25（放置用）：地役権のカード min-property-easement-001 を足した（478枚目。5問）。相隣関係のカードに令和元年問30の数え漏れを足した（3→4問）。次の候補は LOG の151回目"
+        "一部済 2026-12-25（放置用）：地役権のカード min-property-easement-001 を足した（478枚目。5問）。相隣関係のカードに令和元年問30の数え漏れを足した（3→4問）。次の候補は LOG の151回目",
+        "一部済 2026-12-25（放置用）：取得時効の期間と占有の承継のカード min-general-prescription-acquisition-period-001 を足した（479枚目。4問）。登記のカードの数え過ぎ（4→2問）と、援用のカードの数え漏れ（4→5問）を直した。次の候補は LOG の152回目"
       ],
       "active": null
     },
