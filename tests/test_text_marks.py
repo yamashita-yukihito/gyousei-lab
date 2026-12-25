@@ -43,6 +43,8 @@ out.who = kinds('内閣府と住民票と行政書士法と第三者提供。', 
 out.bad = kinds('背信的悪意者です。', {}).includes('underline');
 out.first = T.segments('○。訴えは残りません（5条）。').map((p) => [p.kind || '', p.text]);
 out.fallback = kinds('×。保証債務は利息などをすべて含むものです。', {});
+out.longest = T.segments('内閣総理大臣は、再審査請求について、再審査庁に意見を述べる。').filter((p) => p.kind).map((p) => p.text);
+out.minister = T.segments('総務大臣と内閣は協議する。').filter((p) => p.kind).map((p) => p.text);
 console.log(JSON.stringify(out));
 """
 
@@ -106,6 +108,9 @@ class TextMarksTest(unittest.TestCase):
         # 別の語の一部を「だれ」として塗らない。背信的悪意者の「悪意」に下線を引かない。
         self.assertEqual([], out["who"])
         self.assertFalse(out["bad"])
+        # 長い語を短い語で切らない（「内閣｜総理｜大臣」「再｜審査庁」にしない）。
+        self.assertEqual(["内閣総理大臣", "再審査請求", "再審査庁"], out["longest"])
+        self.assertEqual(["総務大臣", "内閣"], out["minister"])
         # 解説の冒頭には必ず黄色が付く。
         self.assertIn("mark", out["fallback"])
 
