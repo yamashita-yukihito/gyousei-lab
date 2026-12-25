@@ -68,6 +68,15 @@
       ]
     },
     {
+      "id": "min-02b",
+      "group": "民法",
+      "title": "民法 追加回　物権（その2）",
+      "description": "自律作業で足した物権のカード（第2回が16枚で埋まったため）。",
+      "cardIds": [
+        "min-property-co-ownership-management-001"
+      ]
+    },
+    {
       "id": "min-03",
       "group": "民法",
       "title": "民法 第3回　担保物権・債権総論",
