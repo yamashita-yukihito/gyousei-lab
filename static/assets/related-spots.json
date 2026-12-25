@@ -1241,6 +1241,10 @@
   "goukakudojyo:1402:choice:イ": "通常要すべき標準的な期間を定め、これを当該聴聞の当事者*に通知するよう努めなければならない",
   "goukakudojyo:1403:choice:イ": "そのことを理由として直ちに",
   "goukakudojyo:1463:choice:オ": "拒否処分がなされたものとみなされる",
-  "goukakudojyo:1643:choice:エ": "公にしておくこと"
+  "goukakudojyo:1643:choice:エ": "公にしておくこと",
+  "goukakudojyo_archive:566:choice:3": "90日",
+  "goukakudojyo_archive:508:choice:4": "取消訴訟の出訴期間の規定が準用される",
+  "goukakudojyo_archive:206:choice:1": "取消訴訟、無効確認訴訟ともに",
+  "goukakudojyo:1647:choice:ウ": "出訴期間の徒過を理由として却下されることはない"
  }
 }
