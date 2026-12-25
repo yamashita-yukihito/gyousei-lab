@@ -7,8 +7,8 @@
   ],
   "latestDate": "2026-12-25",
   "summary": {
-    "sessionCount": 162,
-    "changeCount": 1192,
+    "sessionCount": 163,
+    "changeCount": 1200,
     "highlightCount": 69,
     "minorCount": 0,
     "questionCount": 1,
@@ -225,9 +225,10 @@
     {
       "id": "cards:2026-12-25",
       "date": "2026-12-25",
-      "title": "AIが足したカード 29枚",
+      "title": "AIが足したカード 30枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "min-property-easement-001",
         "gyo-aps-correction-request-001",
         "gyo-aps-hearing-notice-001",
         "gyo-aps-adverse-definition-001",
@@ -260,8 +261,8 @@
       ],
       "links": [
         {
-          "label": "29枚をまとめて開く",
-          "href": "../?cardIds=gyo-aps-correction-request-001,gyo-aps-hearing-notice-001,gyo-aps-adverse-definition-001,gyo-aps-hearing-no-review-001,gyo-state-comp-delayed-response-001,gyo-state-comp-foreigner-reciprocity-001,gyo-state-comp-judge-ruling-001,gyo-state-comp-unidentified-official-001,gyo-state-comp-facility-scope-001,gyo-state-comp-facility-avoidability-001,gyo-state-comp-police-chase-001,gyo-state-comp-tax-correction-duty-001,gyo-litigation-popular-vs-agency-suit-001,gyo-litigation-guidance-duty-001,gyo-aia-no-injunction-mandamus-001,gyo-aia-factual-act-decision-001,gyo-litigation-ex-officio-evidence-001,gyo-litigation-refund-notice-refusal-001,gyo-litigation-water-rate-ordinance-001,gyo-litigation-filing-period-after-review-001,gyo-litigation-effects-other-suits-001,gyo-litigation-provisional-relief-requirements-001,gyo-aia-correction-order-001,gyo-aia-decision-binding-001,gyo-aia-decision-form-reason-001,gyo-aia-participant-001,gyo-aia-filing-method-001,gyo-aia-standing-001,gyo-aia-scope-exclusion-001#study"
+          "label": "30枚をまとめて開く",
+          "href": "../?cardIds=min-property-easement-001,gyo-aps-correction-request-001,gyo-aps-hearing-notice-001,gyo-aps-adverse-definition-001,gyo-aps-hearing-no-review-001,gyo-state-comp-delayed-response-001,gyo-state-comp-foreigner-reciprocity-001,gyo-state-comp-judge-ruling-001,gyo-state-comp-unidentified-official-001,gyo-state-comp-facility-scope-001,gyo-state-comp-facility-avoidability-001,gyo-state-comp-police-chase-001,gyo-state-comp-tax-correction-duty-001,gyo-litigation-popular-vs-agency-suit-001,gyo-litigation-guidance-duty-001,gyo-aia-no-injunction-mandamus-001,gyo-aia-factual-act-decision-001,gyo-litigation-ex-officio-evidence-001,gyo-litigation-refund-notice-refusal-001,gyo-litigation-water-rate-ordinance-001,gyo-litigation-filing-period-after-review-001,gyo-litigation-effects-other-suits-001,gyo-litigation-provisional-relief-requirements-001,gyo-aia-correction-order-001,gyo-aia-decision-binding-001,gyo-aia-decision-form-reason-001,gyo-aia-participant-001,gyo-aia-filing-method-001,gyo-aia-standing-001,gyo-aia-scope-exclusion-001#study"
         }
       ]
     },
@@ -1210,6 +1211,105 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:82045e04d3",
+      "date": "2026-12-25",
+      "actor": "Claude Opus 5.6",
+      "title": "151回目：放置用の21回目 地役権のカードを1枚足した（民法の総則・物権を肢ごとに見た）",
+      "startState": "clean（HEAD = ed7b007）。16:36に始めた。",
+      "changes": [
+        {
+          "id": "c:7f6dd065b4",
+          "title": "カード min-property-easement-001 を足した（478枚目。",
+          "body": "地役権。民法280条〜293条。5問で繰り返し出題：平成22年問28肢3○・肢4×、平成24年問29肢4×・肢5×、平成26年問29ウ×、平成29年問29オ○、令和元年問30ア×・イ○）。Aは平成29年問29オの原文（○）。どのカードも地役権を扱っていなかった。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:cfa98a9283",
+          "title": "5問は1つの論点ではなく、制度のまとまりで数えた（相隣関係のカードと同じ数え方）。",
+          "body": "時効取得だけなら3問で、ラベルは同じ。内訳は監査の正本に書いた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:e672d98705",
+          "title": "相隣関係のカード min-property-neighbor-rules-001 に、令和元年問30ウ×（袋地の地上権者も通行できる。267条）の数え漏れを足した（3→4問。ラベルは同じ）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:9e0a8400b4",
+          "title": "177条の第三者のカード min-property-registration-bad-faith-001 と相隣関係のカードから、新しいカードへ⑥で結んだ。前のカードは③の古いリンクも替えた。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:bb77b51bac",
+          "title": "⑦に「自分の土地を売ったら、買った人も隣の土地を通れるか」（袋地の通行権・地役権・賃貸借）を置いた。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:d11044fbe0",
+          "title": "民法マップ（抑えめ）、暗記マップ、法律家の常識「みんなの財産は、一人で全部は決められない」、読みのたすけ（要役地・承役地）、動画の回 min-02（15枚）、問番号の枠にも入れた。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "法律家の常識",
+              "href": "../simple-rules/"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:a8aeddf062",
+          "title": "演習D案の minpo-d-pe-005〜008 の「飛ばしてよい」の理由が、「直近10年で令和元年問30だけ」となっていた。平成29年問29・令和8年度問29もあるので、書き直した。飛ばす印は変えていない（来年の計画も、物権は対抗要件と抵当権の基本だけのため）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "民法演習D",
+              "href": "../minpo-d/"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:5c7fa90115",
+          "title": "スクリプトは非公開領域の idle_work/a7_20261225/card_minpo_chieki.py（流し終えた。二度と流さない）、控えは canonical・curation・exam_practice の *.pre-minpo-chieki-20261225。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [],
+      "addedCards": [
+        "min-property-easement-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. A7 の続き。上の候補を、取得時効の要件と占有の承継から順に、問の全文と答えで数え直して作る。失踪宣告のカードの数え漏れも確かめる。「物権変動」「質権」の一覧も肢ごとに見る。そのあと憲法の統治。 2. カードを足したら scripts/ai_authors.py add、push 前に scripts/ai_authors.py check。 3. 国家賠償法の2問以下のもの、ついでのときに⑤へ足す肢、Aが自作の文のカード、古い elaws のリンクは、147回目の「次の回はここから」の2〜5のまま。 4. B5 は返事待ち。返事が来たら、提案書の「入れる手順」のとおりにする。"
+    },
     {
       "id": "s:92a445deaa",
       "date": "2026-12-25",
@@ -16183,7 +16283,8 @@
         "一部済 2026-12-25（放置用・147回目）：国家賠償法の2枚を足した（外国人が被害者のとき gyo-state-comp-foreigner-reciprocity-001〔3問〕、水俣病の認定申請の返事が遅れたとき gyo-state-comp-delayed-response-001〔3問〕。472・473枚目）。国家賠償法の3問以上の候補は、これで終わり。次は行政手続法の洗い出し、民法の総則と物権、憲法の統治。くわしくは LOG の147回目",
         "一部済 2026-12-25（放置用・148回目）：行政手続法の2枚を足した（聴聞の途中の決定と審査請求 gyo-aps-hearing-no-review-001〔4問〕、不利益処分に入らない処分 gyo-aps-adverse-definition-001〔4問〕。474・475枚目）。聴聞の例外 gyo-aps-hearing-exception-001 の数え漏れを直した（1問→4問）。次は聴聞の通知（15条）、行政指導の34条・32条2項、民法の総則と物権、憲法の統治。くわしくは LOG の148回目",
         "一部済 2026-12-25（放置用・149回目）：聴聞の通知 gyo-aps-hearing-notice-001〔15条。3問〕を足した（476枚目）。行政指導の書面 gyo-aps-guidance-writing-001 の数え漏れを直した（7問→8問）。次は民法の総則と物権、憲法の統治。くわしくは LOG の149回目",
-        "一部済 2026-12-25 Opus 5.6 150回目：行政手続法の処分等の求め（36条の3）のカードを1枚足した。くわしくは LOG の150回目"
+        "一部済 2026-12-25 Opus 5.6 150回目：行政手続法の処分等の求め（36条の3）のカードを1枚足した。くわしくは LOG の150回目",
+        "一部済 2026-12-25（放置用）：地役権のカード min-property-easement-001 を足した（478枚目。5問）。相隣関係のカードに令和元年問30の数え漏れを足した（3→4問）。次の候補は LOG の151回目"
       ],
       "active": null
     },
