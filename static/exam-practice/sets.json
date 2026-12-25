@@ -1638,7 +1638,14 @@
        "min-obligation-guarantee-prescription-001"
       ]
      },
-     "near": {},
+     "near": {
+      "1": [
+       "min-obligation-guarantee-prescription-001"
+      ],
+      "2": [
+       "min-obligation-guarantee-prescription-001"
+      ]
+     },
      "cards": [
       {
        "id": "min-general-prescription-renewal-scope-001",

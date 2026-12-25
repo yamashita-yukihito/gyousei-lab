@@ -259,7 +259,7 @@
 
 ## 債権
 - [暗★] 連帯債務の絶対効は**弁済・更改・相殺・混同**だけ。請求・免除・時効は相対効（2020年改正）。{min-obligation-joint-liability-effects-001}
-- [暗★] 主たる債務者への請求や時効の更新は**保証人にも効く**。保証人への請求は主たる債務者に効かない（457条1項）。{min-obligation-guarantee-prescription-001}
+- [暗] 主たる債務者への請求や時効の更新は**保証人にも効く**（457条1項）。保証人への請求は、原則として主たる債務者に効かない（連帯保証人でも同じ）。{min-obligation-guarantee-prescription-001}
 - [暗] 譲渡制限の意思表示があっても**債権譲渡は有効**。悪意・重過失の譲受人には、債務者は履行を拒める（466条2項・3項）。{min-obligation-assignment-restriction-001}
 - [暗] 請負の報酬は**目的物の引渡しと同時**（633条）。賃借人の必要費は**直ちに**、有益費は**賃貸借の終了時**に請求（608条）。{min-contract-work-remuneration-timing-001} {min-contract-lease-necessary-expenses-001}
 - [暗] 契約不適合は、まず**追完**を求め、催告しても直らなければ**代金減額**（563条）。{min-contract-nonconformity-remedy-001}

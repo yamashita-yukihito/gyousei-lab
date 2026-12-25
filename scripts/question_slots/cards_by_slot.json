@@ -635,14 +635,14 @@
   "min-general-declaration-arrival-001",
   "min-general-false-representation-third-party-001",
   "min-general-prescription-invoker-001",
+  "min-obligation-guarantee-prescription-001",
   "min-contract-partnership-partition-001",
   "min-contract-partnership-withdrawal-001",
   "min-general-disappearance-declaration-001",
   "min-general-fraud-rescission-third-party-001",
   "min-general-mental-reservation-001",
   "min-general-prescription-acquisition-invoker-001",
-  "min-general-prescription-life-body-five-years-001",
-  "min-obligation-guarantee-prescription-001"
+  "min-general-prescription-life-body-five-years-001"
  ],
  "28": [
   "min-general-incapacitated-agent-001",

@@ -1275,6 +1275,9 @@
   "goukakudojyo_archive:503:choice:3": "自治事務に該当する場合には、行政手続法の不利益処分に関する規定は適用されない",
   "goukakudojyo_archive:503:choice:5": "国の法定受託事務に該当する場合に限り",
   "goukakudojyo_archive:82:choice:2": "その根拠となる規定が条例に定められているものであっても",
-  "goukakudojyo_archive:623:choice:2": "行政手続法の規定は適用されません"
+  "goukakudojyo_archive:623:choice:2": "行政手続法の規定は適用されません",
+  "goukakudojyo_archive:281:choice:ウ": "他の連帯債務者はこれを援用して時効が完成した債務の全額について自己の債務を免れることができる",
+  "goukakudojyo:1721:choice:2": "行為能力者でなければならない",
+  "goukakudojyo:1417:choice:オ": "消滅時効を援用しなければならない"
  }
 }
