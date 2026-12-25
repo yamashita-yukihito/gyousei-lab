@@ -1245,6 +1245,9 @@
   "goukakudojyo_archive:566:choice:3": "90日",
   "goukakudojyo_archive:508:choice:4": "取消訴訟の出訴期間の規定が準用される",
   "goukakudojyo_archive:206:choice:1": "取消訴訟、無効確認訴訟ともに",
-  "goukakudojyo:1647:choice:ウ": "出訴期間の徒過を理由として却下されることはない"
+  "goukakudojyo:1647:choice:ウ": "出訴期間の徒過を理由として却下されることはない",
+  "goukakudojyo_archive:205:choice:1": "棄却裁決を行う",
+  "goukakudojyo:1464:choice:イ": "その初日が算入される",
+  "goukakudojyo:1344:choice:3": "申請がなされてから「相当の期間」が経過した時点から起算される"
  }
 }
