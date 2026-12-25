@@ -1306,6 +1306,7 @@
   "goukakudojyo:1340:choice:1": "取消訴訟を提起することはできない",
   "goukakudojyo_archive:326:choice:イ": "補償額の増額を求める",
   "goukakudojyo_archive:326:choice:ウ": "収用裁決の無効を前提とした所有権の確認",
-  "goukakudojyo_archive:266:choice:2": "この訴訟は、抗告訴訟である"
+  "goukakudojyo_archive:266:choice:2": "この訴訟は、抗告訴訟である",
+  "goukakudojyo_archive:625:choice:5": "審査請求が審査庁によって認容されたとみなされる"
  }
 }

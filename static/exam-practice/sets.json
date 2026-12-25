@@ -369,7 +369,11 @@
        "gyo-aia-order-disposition-001"
       ]
      },
-     "near": {},
+     "near": {
+      "ウ": [
+       "gyo-aia-decision-kinds-001"
+      ]
+     },
      "cards": [
       {
        "id": "gyo-aia-decision-kinds-001",
