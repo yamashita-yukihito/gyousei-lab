@@ -1182,6 +1182,10 @@
   "goukakudojyo:1780:choice:2": "Dに先立って優先弁済を受けることができる",
   "goukakudojyo:1303:choice:3": "動産保存の先取特権を行使することができる",
   "goukakudojyo_archive:99:choice:3": "当該転売代金債権を差し押さえて物上代位権を行使することができる",
-  "goukakudojyo_archive:159:choice:1": "甲につき先取特権を行使することができる"
+  "goukakudojyo_archive:159:choice:1": "甲につき先取特権を行使することができる",
+  "goukakudojyo:1539:choice:5": "被担保債権の弁済期到来の前後を問わず",
+  "goukakudojyo_archive:159:choice:3": "Cが甲の所有権を承継取得することを何ら妨げるものではない",
+  "goukakudojyo:1299:choice:ウ": "一括して譲渡担保の目的とすることは認められない",
+  "goukakudojyo:1478:choice:オ": "占有改定による引渡しは含まれない"
  }
 }

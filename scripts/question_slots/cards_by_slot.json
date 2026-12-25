@@ -662,10 +662,11 @@
   "min-security-pledge-001"
  ],
  "29": [
-  "min-inheritance-renunciation-registration-001",
   "min-security-collective-movables-001",
+  "min-inheritance-renunciation-registration-001",
   "min-security-revolving-mortgage-001",
   "min-security-revolving-reduction-001",
+  "min-security-title-retention-001",
   "min-general-unauthorized-agency-succession-001",
   "min-inheritance-specific-succession-registration-001",
   "min-obligation-subrogation-by-payment-001",
@@ -697,7 +698,6 @@
   "min-obligation-uncertain-term-delay-001",
   "min-property-easement-001",
   "min-property-neighbor-rules-001",
-  "min-security-collective-movables-001",
   "min-security-mortgage-interference-001",
   "min-security-mortgage-lessee-grace-001",
   "min-security-movables-sale-preference-third-party-001",
@@ -705,7 +705,8 @@
   "min-security-retention-lien-001",
   "min-security-retention-lien-transferee-001",
   "min-security-statutory-superficies-same-owner-001",
-  "min-security-subrogation-setoff-001"
+  "min-security-subrogation-setoff-001",
+  "min-security-title-retention-001"
  ],
  "31": [
   "min-obligation-co-guarantor-recourse-001",

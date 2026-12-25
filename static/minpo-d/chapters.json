@@ -7995,7 +7995,8 @@
           "examRefs": [
             "令和5年問29肢3",
             "平成24年問30肢3"
-          ]
+          ],
+          "cardId": "min-security-collective-movables-001"
         },
         {
           "id": "minpo-d-tsec-005",
@@ -8136,7 +8137,8 @@
           "examRefs": [
             "令和5年問29肢5",
             "令和7年問30肢5"
-          ]
+          ],
+          "cardId": "min-security-title-retention-001"
         },
         {
           "id": "minpo-d-tsec-007",

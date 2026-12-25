@@ -121,7 +121,8 @@
         "min-obligation-assignment-perfection-001",
         "min-obligation-creditor-subrogation-before-due-001",
         "min-security-mortgage-extinction-001",
-        "min-security-statutory-lien-priority-001"
+        "min-security-statutory-lien-priority-001",
+        "min-security-title-retention-001"
       ]
     },
     {

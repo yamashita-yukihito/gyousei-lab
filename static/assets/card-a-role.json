@@ -153,6 +153,7 @@
   "min-general-prescription-acquisition-period-001": "rule",
   "min-general-prescription-acquisition-invoker-001": "rule",
   "min-general-prescription-renewal-scope-001": "rule",
-  "min-security-mortgage-extinction-001": "rule"
+  "min-security-mortgage-extinction-001": "rule",
+  "min-security-title-retention-001": "rule"
  }
 }
