@@ -7,7 +7,7 @@
   ],
   "latestDate": "2026-12-25",
   "summary": {
-    "sessionCount": 173,
+    "sessionCount": 174,
     "changeCount": 1256,
     "highlightCount": 76,
     "minorCount": 0,
@@ -292,9 +292,10 @@
     {
       "id": "cards:2026-12-25",
       "date": "2026-12-25",
-      "title": "AIが足したカード 40枚",
+      "title": "AIが足したカード 41枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "min-security-title-retention-001",
         "min-security-statutory-lien-priority-001",
         "min-property-good-faith-acquisition-scope-001",
         "min-security-mortgage-extinction-001",
@@ -338,8 +339,8 @@
       ],
       "links": [
         {
-          "label": "40枚をまとめて開く",
-          "href": "../?cardIds=min-security-statutory-lien-priority-001,min-property-good-faith-acquisition-scope-001,min-security-mortgage-extinction-001,min-property-co-ownership-management-001,min-property-co-ownership-partition-001,min-general-prescription-renewal-scope-001,min-general-void-restitution-001,min-general-prescription-acquisition-invoker-001,min-general-subagent-001,min-general-prescription-acquisition-period-001,min-property-easement-001,gyo-aps-correction-request-001,gyo-aps-hearing-notice-001,gyo-aps-adverse-definition-001,gyo-aps-hearing-no-review-001,gyo-state-comp-delayed-response-001,gyo-state-comp-foreigner-reciprocity-001,gyo-state-comp-judge-ruling-001,gyo-state-comp-unidentified-official-001,gyo-state-comp-facility-scope-001,gyo-state-comp-facility-avoidability-001,gyo-state-comp-police-chase-001,gyo-state-comp-tax-correction-duty-001,gyo-litigation-popular-vs-agency-suit-001,gyo-litigation-guidance-duty-001,gyo-aia-no-injunction-mandamus-001,gyo-aia-factual-act-decision-001,gyo-litigation-ex-officio-evidence-001,gyo-litigation-refund-notice-refusal-001,gyo-litigation-water-rate-ordinance-001,gyo-litigation-filing-period-after-review-001,gyo-litigation-effects-other-suits-001,gyo-litigation-provisional-relief-requirements-001,gyo-aia-correction-order-001,gyo-aia-decision-binding-001,gyo-aia-decision-form-reason-001,gyo-aia-participant-001,gyo-aia-filing-method-001,gyo-aia-standing-001,gyo-aia-scope-exclusion-001#study"
+          "label": "41枚をまとめて開く",
+          "href": "../?cardIds=min-security-title-retention-001,min-security-statutory-lien-priority-001,min-property-good-faith-acquisition-scope-001,min-security-mortgage-extinction-001,min-property-co-ownership-management-001,min-property-co-ownership-partition-001,min-general-prescription-renewal-scope-001,min-general-void-restitution-001,min-general-prescription-acquisition-invoker-001,min-general-subagent-001,min-general-prescription-acquisition-period-001,min-property-easement-001,gyo-aps-correction-request-001,gyo-aps-hearing-notice-001,gyo-aps-adverse-definition-001,gyo-aps-hearing-no-review-001,gyo-state-comp-delayed-response-001,gyo-state-comp-foreigner-reciprocity-001,gyo-state-comp-judge-ruling-001,gyo-state-comp-unidentified-official-001,gyo-state-comp-facility-scope-001,gyo-state-comp-facility-avoidability-001,gyo-state-comp-police-chase-001,gyo-state-comp-tax-correction-duty-001,gyo-litigation-popular-vs-agency-suit-001,gyo-litigation-guidance-duty-001,gyo-aia-no-injunction-mandamus-001,gyo-aia-factual-act-decision-001,gyo-litigation-ex-officio-evidence-001,gyo-litigation-refund-notice-refusal-001,gyo-litigation-water-rate-ordinance-001,gyo-litigation-filing-period-after-review-001,gyo-litigation-effects-other-suits-001,gyo-litigation-provisional-relief-requirements-001,gyo-aia-correction-order-001,gyo-aia-decision-binding-001,gyo-aia-decision-form-reason-001,gyo-aia-participant-001,gyo-aia-filing-method-001,gyo-aia-standing-001,gyo-aia-scope-exclusion-001#study"
         }
       ]
     },
@@ -1288,6 +1289,22 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:2274b7274e",
+      "date": "2026-12-25",
+      "actor": "Claude Opus 5.6",
+      "title": "161回目：放置用の31回目 所有権留保のカードと、集合動産譲渡担保のカードの数え直し",
+      "startState": "clean（HEAD = f5f282c）。19:56に始めた。160回目の「次の回はここから」の1。",
+      "changes": [],
+      "confirms": [],
+      "addedCards": [
+        "min-security-title-retention-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. A7 の続き。憲法の統治の一覧を肢ごとに見る（多肢選択式は短い語でも引く）。 2. 国家賠償法の2問以下のもの、ついでのときに⑤へ足す肢、Aが自作の文のカード（取得時効と登記も候補）、古い elaws のリンクは、147回目の「次の回はここから」の2〜5のまま。平成19年問30オ（314条）と、平成24年問30の肢1（不動産の譲渡担保の受戻し）・肢4（集合債権）は、どのカードにも載っていない。 3. 動画の min-03b は16枚で満杯。担保物権・債権総論のカードを次に足すときは、新しい回を作る。 4. （小さい直し）本試験の分析ページの、スマホ幅の表 score-table のはみ出し（8px）。"
+    },
     {
       "id": "s:e901c966f1",
       "date": "2026-12-25",
@@ -17140,7 +17157,7 @@
         "一部済 2026-12-25（放置用）：抵当権が消える場面のカード min-security-mortgage-extinction-001 を足した（486枚目。4問）。質権のカードを3問、根抵当権のカードを3問に数え直した。次の候補は LOG の157回目",
         "済 2026-12-25（放置用）：絞り込みテクニックの語を、意味の合う肢だけで数え直した。次の候補は LOG の158回目",
         "一部済 2026-12-25（放置用）：min-property-good-faith-acquisition-scope-001（即時取得の要件と届く範囲。6問）を足し、占有改定を8→4問、盗品を2→3問に数え直した。物権変動の一覧は見終えた。次の候補は LOG の159回目",
-        "一部済 2026-12-25（放置用）：min-security-statutory-lien-priority-001（先取特権の順位。3問）を足し、動産の先取特権のカードを5→7問に数え直した。次の候補は LOG の160回目"
+        "一部済 2026-12-25（放置用）：min-security-statutory-lien-priority-001（先取特権の順位。3問）を足し、動産の先取特権のカードを5→7問に数え直した。161回目に min-security-title-retention-001（所有権留保。4問）を足し、集合動産譲渡担保のカードの数える問を入れ替えた（5問のまま）。次の候補は LOG の161回目"
       ],
       "active": null
     },
