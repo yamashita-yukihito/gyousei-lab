@@ -1252,6 +1252,10 @@
   "goukakudojyo_archive:584:choice:ウ": "賠償額全額につきAに対して求償することができる",
   "goukakudojyo_archive:404:choice:3": "事業の執行につき加えた損害に該当せず",
   "goukakudojyo_archive:404:choice:4": "注文者と請負人の間には使用関係が認められる",
-  "goukakudojyo_archive:225:choice:ウ": "事情のいかんにかかわらずCに賠償した全額を求償することができる"
+  "goukakudojyo_archive:225:choice:ウ": "事情のいかんにかかわらずCに賠償した全額を求償することができる",
+  "goukakudojyo_archive:568:choice:4": "義務付け訴訟のいずれかを選択して提起することができる",
+  "goukakudojyo_archive:446:choice:2": "義務付け訴訟も併合して提起しなければならない",
+  "goukakudojyo_archive:214:choice:2": "取消訴訟のみを単独で提起することは許されない",
+  "goukakudojyo_archive:85:choice:2": "申請型義務付け訴訟を単独で提起することもでき"
  }
 }
