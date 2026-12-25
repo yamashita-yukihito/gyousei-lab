@@ -4482,10 +4482,11 @@
               "url": "https://laws.e-gov.go.jp/law/129AC0000000089?occasion_date=20260401"
             }
           ],
+          "cardId": "min-property-easement-001",
           "examRefs": [
             "令和元年問30イ"
           ],
-          "skipNote": "地役権・相隣。直近10年で出たのは、平成29年問29・令和元年問30・令和8年度問29の3問"
+          "skipNote": "地役権・相隣。令和9年度の計画でも、物権は対抗要件と抵当権の基本だけ（3時間）"
         },
         {
           "id": "minpo-d-pe-006",
@@ -4556,10 +4557,11 @@
               "url": "https://laws.e-gov.go.jp/law/129AC0000000089?occasion_date=20260401"
             }
           ],
+          "cardId": "min-property-easement-001",
           "examRefs": [
             "平成26年問29ウ"
           ],
-          "skipNote": "地役権・相隣。直近10年で出たのは、平成29年問29・令和元年問30・令和8年度問29の3問"
+          "skipNote": "地役権・相隣。令和9年度の計画でも、物権は対抗要件と抵当権の基本だけ（3時間）"
         },
         {
           "id": "minpo-d-pe-007",
@@ -4622,10 +4624,11 @@
               "url": "https://laws.e-gov.go.jp/law/129AC0000000089?occasion_date=20260401"
             }
           ],
+          "cardId": "min-property-neighbor-branches-roots-001",
           "examRefs": [
             "平成27年問29肢3"
           ],
-          "skipNote": "地役権・相隣。直近10年で出たのは、平成29年問29・令和元年問30・令和8年度問29の3問"
+          "skipNote": "地役権・相隣。令和9年度の計画でも、物権は対抗要件と抵当権の基本だけ（3時間）"
         },
         {
           "id": "minpo-d-pe-008",
@@ -4695,10 +4698,11 @@
               "url": "https://laws.e-gov.go.jp/law/129AC0000000089?occasion_date=20260401"
             }
           ],
+          "cardId": "min-property-neighbor-rules-001",
           "examRefs": [
             "令和元年問30ウ"
           ],
-          "skipNote": "地役権・相隣。直近10年で出たのは、平成29年問29・令和元年問30・令和8年度問29の3問"
+          "skipNote": "地役権・相隣。令和9年度の計画でも、物権は対抗要件と抵当権の基本だけ（3時間）"
         }
       ]
     },
