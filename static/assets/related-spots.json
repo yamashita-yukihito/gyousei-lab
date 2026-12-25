@@ -1207,6 +1207,10 @@
   "goukakudojyo_archive:388:choice:4": "当事者訴訟である",
   "goukakudojyo_archive:444:choice:5": "口頭弁論主義が原則とされている",
   "goukakudojyo_archive:204:choice:4": "口頭弁論主義が原則とされている",
-  "goukakudojyo_archive:324:choice:2": "審査請求人が民法上の制限行為能力者である場合に限られる"
+  "goukakudojyo_archive:324:choice:2": "審査請求人が民法上の制限行為能力者である場合に限られる",
+  "goukakudojyo_archive:158:choice:2": "登記がなければ時効取得をもって対抗することができない",
+  "goukakudojyo_archive:158:choice:3": "特段の事情がない限り、異ならない",
+  "goukakudojyo_archive:158:choice:4": "起算点を自由に選択して取得時効を援用することは妨げられない",
+  "goukakudojyo_archive:158:choice:5": "占有者が取得時効の成立に必要な要件を充足していることについて認識していたこと"
  }
 }
