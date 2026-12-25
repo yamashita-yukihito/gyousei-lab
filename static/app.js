@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "20261225-9";
+  const APP_VERSION = "20261225-10";
   const API = "api";
   const PAGE_SIZE = 250;
   const MASTERY_SCORE = 3;
@@ -1954,6 +1954,8 @@
     "gyo-aps-hearing-file-access-001": "tetsuzuki",
     "gyo-aps-hearing-report-001": "tetsuzuki",
     "gyo-state-comp-public-official-liability-001": "kokubai",
+    "gyo-state-comp-unidentified-official-001": "kokubai",
+    "gyo-state-comp-judge-ruling-001": "kokubai",
     "gyo-state-comp-public-facility-001": "kokubai",
     "gyo-state-comp-facility-budget-001": "kokubai",
     "gyo-state-comp-facility-use-related-001": "kokubai",
