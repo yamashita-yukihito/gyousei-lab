@@ -149,6 +149,17 @@ def _fsrs_modules():
     return Card, Rating, Scheduler
 
 
+def _new_fsrs_card(Card):
+    """FSRSのカードを、番号を渡して作る。
+
+    番号を渡さないと、ライブラリは番号の重なりを避けるために1ミリ秒待つ（fsrs/card.py）。
+    サービスは launchd の Background 扱いで動くので、macOS がこの待ちを約60ミリ秒に延ばし、
+    解いた枚数ぶん積み重なる（2026-12-25の実測で、211枚のとき13秒）。
+    番号は回答の記録（ReviewLog）へ写されるだけで、期日の計算には使われない。
+    """
+    return Card(card_id=0)
+
+
 def _parse_moment(value: object) -> datetime | None:
     if not isinstance(value, str) or not value.strip():
         return None
@@ -314,7 +325,7 @@ def _replay(
         rating_value = rating_for(
             bool(row["is_correct"]), confidence.get(row["event_id"])
         )
-        card = fsrs_cards.get(card_id) or Card()
+        card = fsrs_cards.get(card_id) or _new_fsrs_card(Card)
         card, _log = scheduler_for(reviewed_at).review_card(
             card, Rating(rating_value), review_datetime=reviewed_at
         )
@@ -375,7 +386,7 @@ def rating_previews(
     for label, value in (("again", 1), ("hard", 2), ("good", 3), ("easy", 4)):
         # 履歴から作った実体をそのまま複製して1手進める。段階（learning / review /
         # relearning）もそのまま持つので、実際に選んだときと同じ日が出る。
-        card = copy.deepcopy(current) if current is not None else Card()
+        card = copy.deepcopy(current) if current is not None else _new_fsrs_card(Card)
         moved, _log = scheduler.review_card(card, Rating(value), review_datetime=moment)
         gap = min(moved.due, exam_at.astimezone(timezone.utc)) - moment
         minutes = max(1, round(gap.total_seconds() / 60))

@@ -3864,10 +3864,19 @@ class ProductionHandler(BaseHTTPRequestHandler):
             super().log_message(format_string, *args)
 
 
+class LabHTTPServer(ThreadingHTTPServer):
+    """受け付け待ちの列を長くした ThreadingHTTPServer。
+
+    既定の列は5本で、画面をいくつも同時に開くとあふれる。あふれた接続は切られ、画面の読み込みが失敗する。
+    """
+
+    daemon_threads = True
+    request_queue_size = 128
+
+
 def main() -> None:
     init_database()
-    server = ThreadingHTTPServer((HOST, PORT), ProductionHandler)
-    server.daemon_threads = True
+    server = LabHTTPServer((HOST, PORT), ProductionHandler)
     server.serve_forever()
 
 

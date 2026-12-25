@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "20261225-14";
+  const APP_VERSION = "20261225-15";
   const API = "api";
   const PAGE_SIZE = 250;
   const MASTERY_SCORE = 3;
@@ -3176,7 +3176,10 @@
     return true;
   }
 
+  // 何度送っても通らない回答か。APIが断るときは、必ず {"error": …} のJSONが付く。
+  // APIが止まっている間は、nginx がJSONでない404を返す。それは「いまは送れない」だけなので、残して送り直す。
   function isPermanentCardAttemptError(error) {
+    if (!(error && error.payload && error.payload.error)) return false;
     const status = Number(error && error.status);
     return status >= 400 && status < 500 && status !== 408 && status !== 429;
   }

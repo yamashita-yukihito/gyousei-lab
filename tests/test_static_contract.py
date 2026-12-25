@@ -150,7 +150,7 @@ const console = {{ warn() {{}} }};
 const normalizeProgress = (raw) => raw;
 const sent = [];
 async function postJson(url, payload) {{
-  if (payload.eventId === "e2") {{ const e = new Error("conflict"); e.status = 409; throw e; }}
+  if (payload.eventId === "e2") {{ const e = new Error("conflict"); e.status = 409; e.payload = {{ error: "conflict" }}; throw e; }}
   if (payload.eventId === "e4") throw new TypeError("network down");
   sent.push(payload.eventId);
   return {{}};
@@ -169,6 +169,30 @@ const state = {{ pendingAttempts: ["e1", "e2", "e3", "e4", "e5"].map((eventId) =
     && countPendingFailedAttempts() === 1;
   if (!ok) {{ process.stderr.write(JSON.stringify({{ sent, left, stored, quarantined }})); process.exit(1); }}
 }})();
+"""
+        completed = subprocess.run(
+            ["/opt/homebrew/bin/node", "-e", script],
+            check=False,
+            capture_output=True,
+            text=True,
+        )
+        self.assertEqual(completed.returncode, 0, completed.stderr)
+
+    def test_answers_are_kept_while_the_api_is_down(self) -> None:
+        """APIが止まっている間は、nginx がJSONでない404を返す。回答を退けず、残して送り直す。"""
+        source = (ROOT / "static" / "app.js").read_text(encoding="utf-8")
+        start = source.index("  function isPermanentCardAttemptError(error)")
+        permanent = source[start:source.index("\n  }\n", start) + 5]
+        script = permanent + """
+const cases = [
+  [{ status: 404, payload: null }, false],
+  [{ status: 400, payload: { error: "invalid" } }, true],
+  [{ status: 429, payload: { error: "busy" } }, false],
+  [{ status: 500, payload: { error: "internal server error" } }, false],
+  [new TypeError("network down"), false],
+];
+const wrong = cases.filter(([error, expected]) => isPermanentCardAttemptError(error) !== expected);
+if (wrong.length) { process.stderr.write(JSON.stringify(wrong)); process.exit(1); }
 """
         completed = subprocess.run(
             ["/opt/homebrew/bin/node", "-e", script],

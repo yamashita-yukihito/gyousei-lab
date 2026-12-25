@@ -17,6 +17,7 @@ import sys
 import tempfile
 import unittest
 import uuid
+from unittest import mock
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -486,6 +487,22 @@ class StudyQueueTest(unittest.TestCase):
             version.startswith(self.study_queue.SUPPORTED_FSRS),
             f"想定外の py-fsrs {version}。requirements-runtime.txt と揃えてください",
         )
+
+    def test_fsrs_cards_are_made_without_waiting(self) -> None:
+        """番号なしの Card() は1ミリ秒待つ。Background のサービスでは約60ミリ秒に延びて、枚数ぶん積み重なる。"""
+        self.attempt("card-1", True, BASE)
+        with mock.patch(
+            "fsrs.card.time.sleep",
+            side_effect=AssertionError("Card() を番号なしで作っている"),
+        ):
+            self.study_queue.build_queue(
+                self.connection, [{"id": "card-1"}, {"id": "card-2"}],
+                now=BASE + timedelta(days=3),
+            )
+            for card_id in ("card-1", "card-2"):
+                self.study_queue.rating_previews(
+                    self.connection, card_id, now=BASE + timedelta(days=3)
+                )
 
     def test_limit_bounds_the_queue(self) -> None:
         for index in range(5):

@@ -9,6 +9,8 @@
 - **FSRSの状態を保存しない。** `card_attempts` と `card_marks` から毎回導出する（schemaを足さない）。
   そのため `fsrs` の版を固定し（`requirements-runtime.txt`・`SUPPORTED_FSRS`。違えば `SchedulerVersionError`）、
   `enable_fuzzing` を切り、パラメータは既定値のまま使う（最適化は回答が1000件ほど溜まるまで走らせない）。
+- **FSRSの `Card()` は、番号を渡して作る（`_new_fsrs_card`）。** 番号なしだと部品が1枚ごとに1ミリ秒待ち、Background のサービスでは約60ミリ秒に延びて、
+  解いた枚数ぶん積み重なる（211枚で13秒。2026-12-25に利用者の了承で直した。`test_fsrs_cards_are_made_without_waiting`）。
 - `fsrs` は `pip install --user --break-system-packages` で入れた（`~/Library/Python/3.12/lib/python/site-packages`）。
   venvへ移すならplistの `ProgramArguments` を、リポジトリ側とインストール済みの両方で直す。
 - **時刻は `created_at_server`、並びは `ORDER BY created_at_server, id`。** `answered_at_client` は表示と所要時間の分析だけに使う
