@@ -5252,3 +5252,24 @@
   2. A7 の優先1（憲法の人権・民法の債権・行政法総論）で、まだ見ていない一覧があれば `gap.py uncounted` で探す。
   3. 動画の `min-03b` は16枚で満杯。担保物権・債権総論のカードを次に足すときは、新しい回を作る。
   4. （小さい直し）本試験の分析ページの、スマホ幅の表 `score-table` のはみ出し（8px）。
+
+## 2026-12-25（Claude Opus 5.6）168回目：放置用の38回目 カード4枚のAを、過去問の原文に替える
+
+- 開始時の状態：clean（`HEAD = a6ee20b2`）。22:16に始めた。167回目の「次の回はここから」の1。新しいカードは無い。
+- Aを替えたカード（どれも×のまま。回数は変えていない。B・Cと、③の古い elaws のリンクも直した）：
+  - `gyo-aia-review-board-consultation-001`：平成28年問15肢5。
+  - `min-inheritance-deposit-division-001`：令和4年問35肢3。③に最大決平28.12.19（86354）のリンクを足した。
+  - `gyo-local-ordinance-penalty-001`：令和6年問24肢2。
+  - `gyo-local-statutory-entrusted-ordinance-001`：令和6年問22肢3。167回目に候補にした平成30年問24肢1ではなく、こちらを選んだ。前のAの「理由を付けて、誤った結論へつなげる」形が、そのまま残るため。
+- 助言役の指摘で直したこと：法定受託事務のカードの解説が「国」だけだったので、「国や都道府県」にそろえた。預金のカードのAの赤い印と、「分割債権」の説明を直した。条例の罰則のカードの令和3年問23肢2の札を、「逆の言い方」から「聞き方違い」に替えた。
+- 読みのたすけに「分割債権」を足した。
+- 確かめたもの：最大決平28.12.19 は、裁判所のサイトの判決文の該当する部分。条文は地方自治法2条9項・14条、行政不服審査法43条。
+- スクリプトは非公開領域の `idle_work/a7_20261225/swap_a_genbun4.py` と `fix_swap_a_genbun4.py`（流し終えた。二度と流さない。Aの原文化だけのひな形）、控えは canonical・curation・exam_practice の `*.pre-genbun3-20261225`。
+- 検証結果：validate 493枚・問題0、`tests/` 405件 OK、`check_card_sync --strict` エラー0・警告0、`measure.py --check` 食い違い0（確かめた肢400）、`ship.sh 493`（cards=493、evidence=2085、api=493、authoring 173 OK）。本番の画面で、カード4枚を PC 幅とスマホ幅で開いた（はみ出しなし、JSエラーなし、GET 以外は0件。回答・印の件数は変わっていない）。
+- 確認してほしいこと：カード4枚のAを過去問の原文に替えた（どれも×のまま）。`gyo-aia-review-board-consultation-001`（平成28年問15肢5）、`min-inheritance-deposit-division-001`（令和4年問35肢3）、`gyo-local-ordinance-penalty-001`（令和6年問24肢2。「自主条例」が「条例」になった）、`gyo-local-statutory-entrusted-ordinance-001`（令和6年問22肢3。「地方公共団体」が「市町村」になった）。
+- 利用者に聞きたいこと：なし
+- 次の回はここから：
+  1. Aの原文化の残り3枚：`gk-gyosei-law-disqualification-001`（⑤の `goukakudojyo:1742` 肢4）、`gk-pip-commission-scope-001`（`1807` 肢3）、`gk-pip-third-party-exception-001`（`1507` 肢3）。ひな形は `swap_a_genbun4.py`。
+  2. A7 の優先1（憲法の人権・民法の債権・行政法総論）で、まだ見ていない一覧があれば `gap.py uncounted` で探す。
+  3. 動画の `min-03b` は16枚で満杯。担保物権・債権総論のカードを次に足すときは、新しい回を作る。
+  4. （小さい直し）本試験の分析ページの、スマホ幅の表 `score-table` のはみ出し（8px）。
