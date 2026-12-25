@@ -154,6 +154,37 @@ class LawMapTest(unittest.TestCase):
             demoted = sorted(card for card, prio in best.items() if card in frequent and prio != "重点")
             self.assertEqual([], demoted, f"{directory}: 頻出なのに重点でないカード")
 
+    def test_focus_laws_raise_repeated_cards(self) -> None:
+        # 行政手続法・行政不服審査法・行政事件訴訟法は印を1段上げる（2026-10-30に利用者が示した科目ごとの方針。
+        # docs/rules/subject-maps.md）。3問以上出たカードを、抑えめや捨て候補の項目にだけ置かない。
+        cards = json.loads((ROOT / "content" / "explanation_cards.json").read_text(encoding="utf-8"))["items"]
+        repeated = {card["id"] for card in cards if card["frequency"]["label"] in ("最頻出", "頻出", "繰り返し出題")}
+        laws = ("行政手続法", "行政不服審査法", "行政事件訴訟法")
+        placed: dict[str, set[str]] = {}
+        seen: set[str] = set()
+        law = branch = ""
+        stack: list[str] = []
+        for _, line in content_lines("gyosei-map"):
+            if line.startswith("# "):
+                law = next((name for name in laws if line[2:].startswith(name)), "")
+                seen.add(law)
+                branch = PRIORITY.search(line).group(1)
+                stack = []
+                continue
+            m = re.match(r"^( *)-\s+(.+)$", line)
+            if not m:
+                continue
+            stack = stack[:len(m.group(1)) // 2]
+            own = PRIORITY.search(m.group(2))
+            prio = own.group(1) if own else (stack[-1] if stack else branch)
+            stack.append(prio)
+            if law:
+                for card in re.findall(r"\{([^{}]+)\}", m.group(2)):
+                    placed.setdefault(card, set()).add(prio)
+        self.assertLessEqual(set(laws), seen, "3つの法律の枝の名前が変わった")
+        demoted = sorted(card for card, marks in placed.items() if card in repeated and "重点" not in marks)
+        self.assertEqual([], demoted, "重点科目で3問以上出ているのに、重点でないカード")
+
     def test_drill_skip_marks_match_the_map(self) -> None:
         # 演習D案の「飛ばしてよい」（skipNote）は、マップの優先度とずれないようにする。
         # 重点のカードの問を飛ばさせない。捨て候補のカードの問は必ず飛ばせる。
