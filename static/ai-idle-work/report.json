@@ -7,40 +7,28 @@
   ],
   "latestDate": "2026-12-25",
   "summary": {
-    "sessionCount": 163,
-    "changeCount": 1200,
+    "sessionCount": 164,
+    "changeCount": 1205,
     "highlightCount": 69,
     "minorCount": 0,
-    "questionCount": 1,
-    "resolvedQuestionCount": 8,
+    "questionCount": 0,
+    "resolvedQuestionCount": 9,
     "activeTasks": []
   },
-  "openQuestions": [
+  "openQuestions": [],
+  "resolvedQuestions": [
     {
       "id": "q:8173acc7d9",
-      "date": "2026-12-25",
-      "actor": "Claude Opus 5.6",
-      "title": "「今日の学習」を開くと13秒待つのを直してよいですか（APIを1回再起動します）",
-      "points": [
-        "原因は計算の重さではなく、部品がカード1枚ごとに入れている短い待ちでした。解いたカードが増えるほど長くなります（いま211枚で13秒。454枚すべてを解くと約28秒の見込み）。",
-        "写しで直すと0.3秒以下になり、出てくるカードと期日は1つも変わりませんでした。本番はまだ変えていません。",
-        "調べる途中で、直しておくとよい点が2つ見つかりました。APIが止まっている数秒の間に押した回答が、あとで送り直されないことと、画面をいくつも同時に開くと読み込みに失敗することがあることです。どちらも、これまでに困った記録はありません。"
-      ],
-      "options": [
-        "案A（おすすめ）：13秒の待ちと、見つかった2つをまとめて直す",
-        "案B：13秒の待ちだけ直す",
-        "案C：いまは直さない（待ちは、解いたカードが増えるほど長くなる）"
-      ],
-      "gallery": [],
-      "galleryNote": "",
-      "detail": "案A（おすすめ）：13秒の待ちと、見つかった2つをまとめて直す。案B：13秒の待ちだけ直す。案C：いまは直さない。どれでも、出てくるカードと期日は変わらない。くわしくは PROPOSAL_study_queue_speed.md。",
-      "links": [],
-      "proposals": [
-        "PROPOSAL_study_queue_speed.md"
+      "title": "「今日の学習」を開くと13秒待つのを直すか",
+      "decision": "案A（利用者が12/25に決定）→ 13秒の待ちを無くし（いまは0.2秒ほど）、APIが止まっている間の回答を送り直すようにし、同時に受け付けられる接続を増やした。出てくるカードと期日は変わっていない。",
+      "decidedAt": "2026-12-25",
+      "links": [
+        {
+          "label": "今日の学習を開く",
+          "href": "../#study"
+        }
       ]
-    }
-  ],
-  "resolvedQuestions": [
+    },
     {
       "id": "q:f6758362ff",
       "title": "使用者責任の求償のカードのAを、平成28年問34アの原文に替えるか",
@@ -1211,6 +1199,68 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:554372ca12",
+      "date": "2026-12-25",
+      "actor": "Claude Opus 5.6",
+      "title": "利用者の返事：B5（「今日の学習」の13秒の待ち）を案Aで直した",
+      "startState": "利用者との会話で開始（作業ツリーは clean、HEAD = 67442d1）。",
+      "changes": [
+        {
+          "id": "c:0fe994b997",
+          "title": "PROPOSAL_study_queue_speed.md の差分をそのまま当て、APIを1回再起動した（復帰まで2.4秒）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": [
+            "PROPOSAL_study_queue_speed.md"
+          ]
+        },
+        {
+          "id": "c:fae362f14f",
+          "title": "study_queue.py",
+          "body": "FSRSのカードを、番号を渡して作る。1枚ごとの待ちが無くなった。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:07e29f392e",
+          "title": "static/app.js",
+          "body": "APIが止まっている間に押した回答を「要確認データ」へ移さず、端末に残して送り直す。版は 20261225-15。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:a8924344e8",
+          "title": "server.py",
+          "body": "同時に受け付けられる接続を、5本から128本に増やした。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:a10ca5ed8f",
+          "title": "docs/rules/study-queue.md に「Card() は番号を渡して作る」を足した。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [],
+      "addedCards": [],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "151回目の「次の回はここから」の1〜3と5のまま（4の B5 は済んだ）。"
+    },
     {
       "id": "s:82045e04d3",
       "date": "2026-12-25",
@@ -16364,9 +16414,9 @@
       "group": "B",
       "code": "B5",
       "name": "「今日の学習」を開くと13秒待つ（study-queue）",
-      "status": "案作成済",
+      "status": "済",
       "badges": [
-        "案作成済 2026-12-25：PROPOSAL_study_queue_speed.md。利用者の返事待ち"
+        "済 2026-12-25：利用者が案Aを選び、本番に入れて再起動した（13.1秒→0.23秒）。PROPOSAL_study_queue_speed.md"
       ],
       "active": null
     }
