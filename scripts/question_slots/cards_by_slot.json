@@ -631,12 +631,14 @@
   "min-general-disappearance-declaration-001",
   "min-general-fraud-rescission-third-party-001",
   "min-general-mental-reservation-001",
+  "min-general-prescription-acquisition-invoker-001",
   "min-general-prescription-life-body-five-years-001",
   "min-obligation-guarantee-prescription-001"
  ],
  "28": [
   "min-general-incapacitated-agent-001",
   "min-general-mistake-gross-negligence-001",
+  "min-general-subagent-001",
   "min-property-good-faith-acquisition-001",
   "min-family-conflict-of-interest-001",
   "min-general-agency-defect-001",

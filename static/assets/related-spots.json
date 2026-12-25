@@ -1145,6 +1145,10 @@
   "goukakudojyo:1420:choice:ウ": "甲土地の所有者でないため、Bとの間で乙土地の通行利用のため賃貸借契約を結ぶ必要がある",
   "goukakudojyo_archive:579:choice:1": "Bの所有であると知りつつ所有の意思をもって平穏かつ公然に10年間占有した",
   "goukakudojyo_archive:278:choice:2": "C自身が占有開始時に悪意であったときは",
-  "goukakudojyo:1300:choice:3": "Bが悪意で5年間、Aが善意無過失で5年間"
+  "goukakudojyo:1300:choice:3": "Bが悪意で5年間、Aが善意無過失で5年間",
+  "goukakudojyo_archive:219:choice:5": "本人に無断で復代理人を選任することは認められない",
+  "goukakudojyo:1418:choice:エ": "これを代理人に対してではなく、本人に対して引き渡す義務を負う",
+  "goukakudojyo_archive:162:choice:ア": "Cは、Bに対して甲土地にかかるAの取得時効を援用することができる",
+  "goukakudojyo_archive:278:choice:5": "Bもその時効を援用することができる"
  }
 }
