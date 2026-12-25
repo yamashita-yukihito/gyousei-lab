@@ -1457,7 +1457,7 @@
       "verified": [],
       "notFound": [],
       "notes": [],
-      "nextFrom": "1. 数えているのに⑤に肢が無い所へ、肢を足す。多いカードから：gyo-aps-public-comment-draft-001（13）、gyo-state-comp-public-power-scope-001（12。⑤は最大18）、gyo-litigation-interest-after-effect-001（10）、gyo-aps-standard-period-001・gyo-litigation-filing-period-001（8）。足すときに、その問が本当にカードの点を聞いているかも見る。 2. A7 の優先1（憲法の人権・民法の債権・行政法総論）で、まだ見ていない一覧があれば gap.py uncounted で探す。 3. 動画の min-03b は16枚で満杯。担保物権・債権総論のカードを次に足すときは、新しい回を作る。 4. （小さい直し）本試験の分析ページの、スマホ幅の表 score-table のはみ出し（8px）。"
+      "nextFrom": "0. 令和8年度の問で、⑤の札が「同じテーマ」だけなのに数えている24枚の見直し（same_topic.py で一覧が出る）。173回目と同じ基準で、札を直すか、回数を直す。回数が変わるとラベルも変わるカードを先に見る：gk-gen-foreigner-001・gk-joho-kokai-personal-identification-001・gk-joho-kokai-requester-001・min-general-declaration-arrival-001・gyo-local-municipality-type-001（3問）、gyo-discretion-judicial-review-001 ほか。 1. 数えているのに⑤に肢が無い所へ、肢を足す。多いカードから：gyo-aps-public-comment-draft-001（13）、gyo-state-comp-public-power-scope-001（12。⑤は最大18）、gyo-litigation-interest-after-effect-001（10）、gyo-aps-standard-period-001・gyo-litigation-filing-period-001（8）。足すときに、その問が本当にカードの点を聞いているかも見る。 2. A7 の優先1（憲法の人権・民法の債権・行政法総論）で、まだ見ていない一覧があれば gap.py uncounted で探す。 3. 動画の min-03b は16枚で満杯。担保物権・債権総論のカードを次に足すときは、新しい回を作る。 4. （小さい直し）本試験の分析ページの、スマホ幅の表 score-table のはみ出し（8px）。"
     },
     {
       "id": "s:dd361c5652",
