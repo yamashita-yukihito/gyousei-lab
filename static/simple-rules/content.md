@@ -95,8 +95,8 @@
   目安 :: 誤りの肢の作り方の1つです
   理由 :: 法律の結論は、条文と判例から決まります。一般論として正しい理由が付いていても、結論が正しいとは限りません。誤りの肢は、もっともな理屈を足して誤った結論を自然に見せます。
   使い方 :: 理由に納得しても、理由を手で隠して結論だけを判定します。
-  過去問 :: 令和4年問35肢3× 令和4年問22肢2× 令和元年問19肢3× 平成30年問5肢4×
-  カード :: gyo-aia-reinvestigation-stay-001 gyo-aia-inaction-examiner-001 gyo-litigation-invalidity-stay-001 gyo-state-comp-facility-budget-001 gyo-local-statutory-entrusted-ordinance-001 min-inheritance-deposit-division-001 con-vote-right-001 con-diet-investigation-001 con-edu-content-001 leg-law-enforcement-date-001 min-contract-sublease-direct-rent-001 gyo-local-water-supply-refusal-001 gyo-act-policy-change-trust-001 gyo-litigation-ikata-review-001 gyo-litigation-popular-vs-agency-suit-001
+  過去問 :: 令和4年問35肢3× 令和4年問22肢2× 令和元年問19肢3× 平成30年問5肢4× 平成20年問19肢2×
+  カード :: gyo-aia-reinvestigation-stay-001 gyo-aia-inaction-examiner-001 gyo-litigation-invalidity-stay-001 gyo-state-comp-facility-budget-001 gyo-local-statutory-entrusted-ordinance-001 min-inheritance-deposit-division-001 con-vote-right-001 con-diet-investigation-001 con-edu-content-001 leg-law-enforcement-date-001 min-contract-sublease-direct-rent-001 gyo-local-water-supply-refusal-001 gyo-act-policy-change-trust-001 gyo-litigation-ikata-review-001 gyo-litigation-popular-vs-agency-suit-001 gyo-state-comp-foreigner-reciprocity-001
 
 - 概念 :: いつまでも争えると、社会が安定しない
   目安 :: 期間制限の問題の背景にある考え方です
@@ -687,10 +687,10 @@
   カード :: gyo-state-comp-regulatory-inaction-001
 
 - 概念 :: 「結果が悪ければ、国家賠償でも違法になる」
-  解説 :: 国家賠償法1条が見るのは、結果ではなく、そのときの公務員の仕事ぶりです。処分が取り消された、無罪が確定した、パトカーに追われた車が第三者にけがをさせた、通達の解釈がまちがっていた、というだけでは、当然に違法とはいえません。必要な注意をしなかった、やりすぎだった、などの事情があるときに違法になります。道路などの事故（2条）は別で、公務員の過失ではなく、その物が安全だったかで決まります。ただし、危険になったのが事故の直前で、直す時間が無かったときなどは、責任を負いません。
+  解説 :: 国家賠償法1条が見るのは、結果ではなく、そのときの公務員の仕事ぶりです。処分が取り消された、無罪が確定した、パトカーに追われた車が第三者にけがをさせた、通達の解釈がまちがっていた、申請の返事が遅れた、というだけでは、当然に違法とはいえません。必要な注意をしなかった、やりすぎだった、などの事情があるときに違法になります。道路などの事故（2条）は別で、公務員の過失ではなく、その物が安全だったかで決まります。ただし、危険になったのが事故の直前で、直す時間が無かったときなどは、責任を負いません。
   具体例 :: 税務署長が、店主に帳簿を見せてもらえなかったので、取引先と銀行を調べて、店主の所得を計算しました。計算が多すぎたので、更正処分は取り消されました。それでも、税務署長が必要な注意をしていたなら、国は店主に国家賠償をしなくてよいです。
-  過去問 :: 令和4年問20肢1× 令和4年問20肢4× 令和4年問20肢5× 平成24年問20肢3× 平成25年問20肢ウ× 平成29年問20肢1× 平成29年問20肢5× 令和2年問21肢5○ 令和2年問20肢イ○
-  カード :: gyo-state-comp-acquittal-001 gyo-state-comp-tax-correction-duty-001 gyo-state-comp-police-chase-001 gyo-state-comp-policy-judgment-001
+  過去問 :: 令和4年問20肢1× 令和4年問20肢4× 令和4年問20肢5× 平成24年問20肢3× 平成25年問20肢ウ× 平成29年問20肢1× 平成29年問20肢5× 令和2年問21肢5○ 令和2年問20肢イ○ 平成30年問20肢ウ○ 令和2年問21肢3×
+  カード :: gyo-state-comp-acquittal-001 gyo-state-comp-tax-correction-duty-001 gyo-state-comp-police-chase-001 gyo-state-comp-policy-judgment-001 gyo-state-comp-delayed-response-001
 
 - 概念 :: 「処分を撤回するには、法律の明文の根拠が要る」
   解説 :: 「国民に義務を課すには法律の根拠が要る」を広げすぎた形です。判例は、処分をした行政庁は、撤回すべき公益上の必要性が高ければ、明文の規定がなくても処分を撤回できるとしました（最判昭63.6.17）。処分を与える権限の中に、事情が変わったときに取りやめる権限も含まれると考えます。ただし、相手方に与えた利益を奪うので、行政庁は相手方の不利益と公益上の必要を比べます。

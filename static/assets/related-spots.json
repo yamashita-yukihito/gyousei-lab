@@ -1105,6 +1105,13 @@
   "goukakudojyo:1771:choice:5": "当該事案における加害行為とそれを行った者を特定しなければならない",
   "goukakudojyo_archive:450:choice:1": "「公権力の行使」には該当しない",
   "goukakudojyo:1290:choice:3": "国家賠償法1条1項の適用上違法と判断されることはない",
-  "goukakudojyo:1471:choice:4": "国家賠償法1条1項の適用上違法の評価を受けることはない"
+  "goukakudojyo:1471:choice:4": "国家賠償法1条1項の適用上違法の評価を受けることはない",
+  "goukakudojyo_archive:449:choice:2": "日本国民と外国人とを区別せずに損害賠償を認めている",
+  "goukakudojyo:1230:choice:2": "その国が当該国の国民に対して国家賠償を認めている場合",
+  "goukakudojyo_archive:203:choice:2": "条理上の作為義務を負うものではない",
+  "goukakudojyo:1471:choice:3": "直ちに国家賠償法1条1項の適用上違法の評価を受ける",
+  "goukakudojyo:1230:choice:5": "Yに対して民法上の損害賠償を求めることができる",
+  "goukakudojyo_archive:449:choice:1": "当該処分が違法であることを確定しておかなければならない",
+  "goukakudojyo_archive:210:choice:1": "失火責任法の適用はない"
  }
 }

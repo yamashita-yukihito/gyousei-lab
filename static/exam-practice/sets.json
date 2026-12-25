@@ -879,7 +879,16 @@
       "1": [
        "gyo-state-comp-cost-bearer-001"
       ],
+      "2": [
+       "gyo-state-comp-foreigner-reciprocity-001"
+      ],
       "3": [
+       "gyo-state-comp-public-official-liability-001"
+      ],
+      "4": [
+       "gyo-state-comp-public-official-liability-001"
+      ],
+      "5": [
        "gyo-state-comp-public-official-liability-001"
       ]
      },
@@ -888,6 +897,10 @@
       {
        "id": "gyo-state-comp-cost-bearer-001",
        "label": "費用負担者の責任（国賠法3条）：管理者と費用負担者の双方が責任を負う"
+      },
+      {
+       "id": "gyo-state-comp-foreigner-reciprocity-001",
+       "label": "外国人が被害者のとき（国賠法6条）：その国が日本人に国家賠償を認めているときだけ。1条にも2条にもかかる"
       },
       {
        "id": "gyo-state-comp-public-official-liability-001",

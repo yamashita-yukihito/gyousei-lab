@@ -148,6 +148,7 @@
   "gyo-state-comp-facility-avoidability-001": "application",
   "gyo-state-comp-public-facility-001": "rule",
   "gyo-state-comp-unidentified-official-001": "rule",
-  "gyo-state-comp-judge-ruling-001": "rule"
+  "gyo-state-comp-judge-ruling-001": "rule",
+  "gyo-state-comp-delayed-response-001": "rule"
  }
 }
