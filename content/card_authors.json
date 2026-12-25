@@ -543,6 +543,16 @@
    "date": "2026-12-25",
    "model": "Claude Opus 5.6",
    "via": "Claude Code"
+  },
+  "con-diet-convocation-001": {
+   "date": "2026-12-25",
+   "model": "Claude Opus 5.6",
+   "via": "Claude Code"
+  },
+  "con-gov-treaty-rank-001": {
+   "date": "2026-12-25",
+   "model": "Claude Opus 5.6",
+   "via": "Claude Code"
   }
  }
 }

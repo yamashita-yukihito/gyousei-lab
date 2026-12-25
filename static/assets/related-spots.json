@@ -1186,6 +1186,10 @@
   "goukakudojyo:1539:choice:5": "被担保債権の弁済期到来の前後を問わず",
   "goukakudojyo_archive:159:choice:3": "Cが甲の所有権を承継取得することを何ら妨げるものではない",
   "goukakudojyo:1299:choice:ウ": "一括して譲渡担保の目的とすることは認められない",
-  "goukakudojyo:1478:choice:オ": "占有改定による引渡しは含まれない"
+  "goukakudojyo:1478:choice:オ": "占有改定による引渡しは含まれない",
+  "goukakudojyo_archive:437:choice:1": "条約が自動執行力をもつ場合に限って",
+  "goukakudojyo_archive:437:choice:4": "違憲審査の対象は国内法に限られるから",
+  "goukakudojyo_archive:437:choice:5": "国会によって国内法に変型されることによってはじめて",
+  "goukakudojyo_archive:76:choice:2": "条約の国内法的効力は、法律に劣る"
  }
 }

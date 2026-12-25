@@ -717,6 +717,16 @@
       ]
     },
     {
+      "id": "con-03b",
+      "group": "憲法",
+      "title": "憲法 追加回　統治（その2）",
+      "description": "自律作業で足した統治のカード（第3回が16枚で埋まったため）。",
+      "cardIds": [
+        "con-diet-convocation-001",
+        "con-gov-treaty-rank-001"
+      ]
+    },
+    {
       "id": "con-04",
       "group": "憲法",
       "title": "憲法 第4回　財政",

@@ -351,7 +351,7 @@
   理由 :: 国会・内閣・裁判所の仕組みは、憲法がそう決めたからそうなっています。理屈で導けないところが多いです。
   使い方 :: 総理は国会議員の中から、決算は会計検査院が先、予算の公布は国事行為ではない、のように条文の形で覚えます。
   過去問 :: 令和7年問6肢2× 令和5年問7肢5× 令和5年問7肢1×
-  カード :: con-diet-member-privilege-001 con-cabinet-power-001 con-pm-status-001 con-emperor-acts-001 con-court-judge-discipline-001 con-court-national-review-001
+  カード :: con-diet-member-privilege-001 con-cabinet-power-001 con-pm-status-001 con-emperor-acts-001 con-court-judge-discipline-001 con-court-national-review-001 con-diet-convocation-001
 
 ## 商法・会社法
 
