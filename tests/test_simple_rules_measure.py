@@ -64,11 +64,32 @@ class WordPatternTest(unittest.TestCase):
         # 離れた「登記」と「必要」を結ぶと、登記が要るという意味の無い肢まで数える（2026-12-25）。
         self.assertMatch("mi-register", "民法", "占有者が登記をしないうちに抵当権が設定され、その後さらに時効取得に必要な期間、占有を継続した。", False)
         self.assertMatch("mi-register", "民法", "登記がなくても対抗することができる。", False)
+        self.assertMatch("mi-register", "民法", "対抗するのに登記を必要としない。", False)
+        self.assertMatch("mi-register", "民法", "対抗するのに登記が必要ではない。", False)
         for text in ("善意であっても登記を備えなければ保護されない。", "登記がなければ対抗できない。", "本登記をしない限り対抗できない。", "対抗するには登記が必要である。"):
             self.assertMatch("mi-register", "民法", text, True)
         for rule in measure.RULES + measure.NO_EFFECT:
             for pattern in (rule[2], rule[4] or ""):
                 self.assertNotRegex(pattern, r"\.[*+]", rule[0])
+
+    def test_words_skip_the_opposite_meaning(self) -> None:
+        # 同じ語でも、否定が付くと画面の見方と逆の意味になる肢は数えない（2026-12-25）。
+        for rule_id, subject, no, yes in (
+            ("all-may", "民法", "代理行為が有効となる余地はない。", "違法とされる余地がある。"),
+            ("ch-may", "基礎知識", "適用される余地はなく、対象外である。", "対象となる余地がある。"),
+            ("all-exists", "行政法", "一定の処分をすべきであるにかかわらずこれがされない。", "到達したかどうかにかかわらず、効力を生ずる。"),
+            ("gy-limit", "行政法", "拘束力が生じるのは主文に限られず、理由中の判断にも及ぶ。", "請求できるのは、その利用者に限られる。"),
+            ("gy-limit", "行政法", "申請者に限られることはなく、第三者もできる。", "行政刑罰に限られ、過料は含まれない。"),
+            ("gy-exists", "行政法", "その申立てについて明文の規定を置いていない。", "執行罰を条例で定めることも明文で許容している。"),
+            ("gy-discretion", "行政法", "判断はその裁量に委ねられるべき性質のものではない。", "判断は管理者の裁量に委ねられている。"),
+            ("mi-solo", "民法", "常務について単独で行うことはできず、過半数の賛成が必要である。", "Bは、単独で登記することができる。"),
+            ("mi-solo", "民法", "甲はCが単独で相続することとなった。", "未成年者である配偶者も、単独で縁組をすることができる。"),
+            ("ke-allow", "憲法", "完全な教授の自由を認めることは、到底許されない。", "条例制定権を認める以上、差異は当然に生じる。"),
+            ("ke-unconst", "憲法", "地域差のゆえに違憲ということはできない。", "14条1項に違反する。"),
+            ("no-only", "民法", "申請をした者だけではなく、第三者もできる。", "理由だけでは違法とならない。"),
+        ):
+            self.assertMatch(rule_id, subject, no, False)
+            self.assertMatch(rule_id, subject, yes, True)
 
     def test_country_words_skip_negation(self) -> None:
         self.assertMatch("ch-country", "基礎知識", "日本は原加盟国ではなく、後から加盟した。", False)
