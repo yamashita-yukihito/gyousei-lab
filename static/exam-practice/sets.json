@@ -1398,7 +1398,8 @@
        "min-property-prescription-registration-001"
       ],
       "4": [
-       "min-property-prescription-registration-001"
+       "min-property-prescription-registration-001",
+       "min-security-mortgage-extinction-001"
       ],
       "5": [
        "min-property-prescription-registration-001"
@@ -1413,6 +1414,10 @@
       {
        "id": "min-property-prescription-registration-001",
        "label": "取得時効と登記"
+      },
+      {
+       "id": "min-security-mortgage-extinction-001",
+       "label": "抵当権が消える場面（時効取得・代価弁済・抵当権消滅請求）"
       }
      ]
     },

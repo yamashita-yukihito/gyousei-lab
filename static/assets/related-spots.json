@@ -1162,6 +1162,9 @@
   "goukakudojyo:1538:choice:4": "失踪の宣告を受けた時に死亡したものとみなされる",
   "goukakudojyo:1717:choice:2": "失踪の宣告が取り消されなければ、損害賠償請求権は発生しない",
   "goukakudojyo:1717:choice:5": "第三者が悪意であっても、甲土地の売買契約による所有権移転の効果に影響しない",
-  "goukakudojyo_archive:98:choice:イ": "単独でDに対してCD間の移転登記の抹消を求めることはできない"
+  "goukakudojyo_archive:98:choice:イ": "単独でDに対してCD間の移転登記の抹消を求めることはできない",
+  "goukakudojyo_archive:399:choice:ア": "根抵当権は確定的に消滅する",
+  "goukakudojyo_archive:399:choice:ウ": "残存元本に加えて、最後の2年分の利息および遅延損害金を支払った場合",
+  "goukakudojyo:1780:choice:3": "Eに先立って優先弁済を受けることができる"
  }
 }

@@ -485,6 +485,7 @@
   "min-general-void-restitution-001": "無効・取消しの返還：**原則は全部**。善意の受贈者と制限行為能力者本人は、残る分だけ。",
   "min-general-prescription-renewal-scope-001": "時効の更新：原則は当事者どうしだけ。債務者の承認は、**保証人・物上保証人にも効く**。",
   "min-property-co-ownership-partition-001": "共有物の分割：原則いつでも。**5年以内の禁止の約束は有効**。もめたら裁判所が選ぶ。",
-  "min-property-co-ownership-management-001": "共有物：大きく変えるのは全員、管理は**持分の過半数**、使う・守るは1人で。"
+  "min-property-co-ownership-management-001": "共有物：大きく変えるのは全員、管理は**持分の過半数**、使う・守るは1人で。",
+  "min-security-mortgage-extinction-001": "時効の完成後に付いた抵当権は、占有者が**さらに時効の期間、使い続ける**と消える。"
  }
 }
