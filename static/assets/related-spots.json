@@ -1256,6 +1256,10 @@
   "goukakudojyo_archive:568:choice:4": "義務付け訴訟のいずれかを選択して提起することができる",
   "goukakudojyo_archive:446:choice:2": "義務付け訴訟も併合して提起しなければならない",
   "goukakudojyo_archive:214:choice:2": "取消訴訟のみを単独で提起することは許されない",
-  "goukakudojyo_archive:85:choice:2": "申請型義務付け訴訟を単独で提起することもでき"
+  "goukakudojyo_archive:85:choice:2": "申請型義務付け訴訟を単独で提起することもでき",
+  "goukakudojyo_archive:568:choice:1": "規制権限の不行使についても認められることになった",
+  "goukakudojyo_archive:507:choice:1": "当該規制権限の不行使につき、不作為違法確認訴訟を提起することができる",
+  "goukakudojyo_archive:446:choice:4": "申請を前提としない規制権限の不行使にまで拡大された",
+  "goukakudojyo_archive:85:choice:1": "申請を認める処分又は審査請求を認容する裁決をすべき"
  }
 }
