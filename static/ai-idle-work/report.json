@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-25",
   "summary": {
-    "sessionCount": 159,
-    "changeCount": 1173,
-    "highlightCount": 67,
+    "sessionCount": 160,
+    "changeCount": 1182,
+    "highlightCount": 68,
     "minorCount": 0,
     "questionCount": 1,
     "resolvedQuestionCount": 8,
@@ -132,6 +132,18 @@
   ],
   "highlights": [
     {
+      "id": "k:5ae54d17b7",
+      "date": "2026-12-25",
+      "title": "カード gyo-aps-hearing-no-review-001 を足した。",
+      "summary": "カード gyo-aps-adverse-definition-001 を足した。カード gyo-aps-hearing-exception-001 の正しい形の説明を、緊急とお金の処分も入る形に広げた（A と正解は同じ）。",
+      "links": [
+        {
+          "label": "3枚をまとめて開く",
+          "href": "../?cardIds=gyo-aps-hearing-no-review-001,gyo-aps-adverse-definition-001,gyo-aps-hearing-exception-001#study"
+        }
+      ]
+    },
+    {
       "id": "k:e2a11df3d0",
       "date": "2026-12-25",
       "title": "カード gyo-state-comp-facility-avoidability-001 を足した。",
@@ -201,9 +213,11 @@
     {
       "id": "cards:2026-12-25",
       "date": "2026-12-25",
-      "title": "AIが足したカード 25枚",
+      "title": "AIが足したカード 27枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "gyo-aps-adverse-definition-001",
+        "gyo-aps-hearing-no-review-001",
         "gyo-state-comp-delayed-response-001",
         "gyo-state-comp-foreigner-reciprocity-001",
         "gyo-state-comp-judge-ruling-001",
@@ -232,8 +246,8 @@
       ],
       "links": [
         {
-          "label": "25枚をまとめて開く",
-          "href": "../?cardIds=gyo-state-comp-delayed-response-001,gyo-state-comp-foreigner-reciprocity-001,gyo-state-comp-judge-ruling-001,gyo-state-comp-unidentified-official-001,gyo-state-comp-facility-scope-001,gyo-state-comp-facility-avoidability-001,gyo-state-comp-police-chase-001,gyo-state-comp-tax-correction-duty-001,gyo-litigation-popular-vs-agency-suit-001,gyo-litigation-guidance-duty-001,gyo-aia-no-injunction-mandamus-001,gyo-aia-factual-act-decision-001,gyo-litigation-ex-officio-evidence-001,gyo-litigation-refund-notice-refusal-001,gyo-litigation-water-rate-ordinance-001,gyo-litigation-filing-period-after-review-001,gyo-litigation-effects-other-suits-001,gyo-litigation-provisional-relief-requirements-001,gyo-aia-correction-order-001,gyo-aia-decision-binding-001,gyo-aia-decision-form-reason-001,gyo-aia-participant-001,gyo-aia-filing-method-001,gyo-aia-standing-001,gyo-aia-scope-exclusion-001#study"
+          "label": "27枚をまとめて開く",
+          "href": "../?cardIds=gyo-aps-adverse-definition-001,gyo-aps-hearing-no-review-001,gyo-state-comp-delayed-response-001,gyo-state-comp-foreigner-reciprocity-001,gyo-state-comp-judge-ruling-001,gyo-state-comp-unidentified-official-001,gyo-state-comp-facility-scope-001,gyo-state-comp-facility-avoidability-001,gyo-state-comp-police-chase-001,gyo-state-comp-tax-correction-duty-001,gyo-litigation-popular-vs-agency-suit-001,gyo-litigation-guidance-duty-001,gyo-aia-no-injunction-mandamus-001,gyo-aia-factual-act-decision-001,gyo-litigation-ex-officio-evidence-001,gyo-litigation-refund-notice-refusal-001,gyo-litigation-water-rate-ordinance-001,gyo-litigation-filing-period-after-review-001,gyo-litigation-effects-other-suits-001,gyo-litigation-provisional-relief-requirements-001,gyo-aia-correction-order-001,gyo-aia-decision-binding-001,gyo-aia-decision-form-reason-001,gyo-aia-participant-001,gyo-aia-filing-method-001,gyo-aia-standing-001,gyo-aia-scope-exclusion-001#study"
         }
       ]
     },
@@ -1182,6 +1196,122 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:22bab8a81a",
+      "date": "2026-12-25",
+      "actor": "Claude Opus 5.6",
+      "title": "148回目：放置用の18回目 行政手続法のカードを2枚足し、聴聞の例外のカードの数え漏れを直した",
+      "startState": "clean（HEAD = 32162ec）。15:36に始めた。",
+      "changes": [
+        {
+          "id": "c:717d8dcf3c",
+          "title": "行政手続法の112問を肢ごとに見て、どのカードの⑤にも無い肢を洗い出した。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:f857ecb28c",
+          "title": "カード gyo-aps-hearing-no-review-001 を足した（474枚目。",
+          "body": "聴聞の途中の決定には審査請求できない。27条。4問で繰り返し出題：平成18年問11・平成19年問11・平成25年問11・令和4年問12）。Aは令和4年問12肢4の原文（×）。4肢とも×だが、向きが2つある（途中の決定に「できる」とする形と、最後の処分に「できない」とする形）ので、両方を書いた。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:cac22b056c",
+          "title": "カード gyo-aps-adverse-definition-001 を足した（475枚目。",
+          "body": "不利益処分に入らない処分。2条4号。4問で繰り返し出題：平成23年問13・平成28年問13・令和5年問11・令和6年問11）。Aは令和5年問11肢2の原文（○、その問の答え）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:d285571357",
+          "title": "カード gyo-aps-hearing-exception-001（聴聞も弁明も要らない場合。",
+          "body": "13条2項）の数え漏れを直した：1問→4問（平成25年問11肢5×、平成26年問11肢3○・肢4×、平成26年問25肢2×を足した）。資格を失ったときの例外だけを書いていたので、見出し・正しい形・一言・わな・ひとことを、緊急とお金の処分も入る形に広げ、⑦の表を足した。Aと正解は変えていない。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:9904b57139",
+          "title": "申請拒否のカード gyo-aps-refusal-hearing-001 の⑤に、もう数えている問の肢を3つ足した（令和4年問12肢1×・平成20年問12肢1×・平成21年問11肢5×。回数は変わらない）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:36ac413971",
+          "title": "⑥で結んだ",
+          "body": "資料の閲覧・審査請求の対象から外れる処分の2枚から27条のカードへ、申請拒否・聴聞の例外の2枚から2条4号のカードへ。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:145a860107",
+          "title": "暗記クイズ「行政手続法」に3問を足した（計28問）。",
+          "body": "新しい2枚から暗記クイズへの入口を付けた（版は 20261225-12）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:d0ca8849e0",
+          "title": "法律家の常識2つ（原則と例外・何のための制度か）、行政法マップ、暗記と思考の仕分け、読みのたすけ（異議申立て・意見陳述のための手続・名あて人の3語）、動画の回（gyo-03b。6枚）、問番号の枠、本試験形式の練習にも入れた。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "法律家の常識",
+              "href": "../simple-rules/"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:fe7bfbb389",
+          "title": "スクリプトは非公開領域の idle_work/a7_20261225/card_gyote_27jo.py（流し終えた。二度と流さない）、控えは canonical・curation・exam_practice の *.pre-gyote-27jo-20261225。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [
+        {
+          "id": "k:5ae54d17b7",
+          "title": "カード gyo-aps-hearing-no-review-001 を足した。",
+          "why": "カード gyo-aps-adverse-definition-001 を足した。カード gyo-aps-hearing-exception-001 の正しい形の説明を、緊急とお金の処分も入る形に広げた（A と正解は同じ）。",
+          "links": [
+            {
+              "label": "3枚をまとめて開く",
+              "href": "../?cardIds=gyo-aps-hearing-no-review-001,gyo-aps-adverse-definition-001,gyo-aps-hearing-exception-001#study"
+            }
+          ]
+        }
+      ],
+      "addedCards": [
+        "gyo-aps-hearing-no-review-001",
+        "gyo-aps-adverse-definition-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. A7 の続き。行政手続法の残り：聴聞の通知（15条。平成19年問11肢2×・平成23年問11肢2×・平成25年問11肢2×の3問）、許認可の権限をちらつかせる行政指導（34条。令和3年問13イ・令和6年問12ア）、行政指導に従わないことを理由とする不利益な取扱い（32条2項。令和3年問13アほか）。先に、いまのカードが数えているかを確かめる。 2. 聴聞の通知の15条3項・4項（所在が分からないときの通知）は、ガイドラインの令和8年5月版と、基準日2026-04-01の条文とで、公示の方法が違う。改正の施行日を e-Gov で確かめ、15条3項に触れているカードを洗う（来年の試験に関わりうる）。 3. そのあと民法の総則と物権、憲法の統治。多肢選択式は、短い語でも引く。科目をまたぐ論点は、ほかの科目の問も語で引いて数える。 4. 国家賠償法の2問以下のもの、ついでのときに⑤へ足す肢、Aが自作の文のカード、古い elaws のリンクは、147回目の「次の回はここから」の2〜5のまま。 5. B5 は返事待ち。返事が来たら、提案書の「入れる手順」のとおりにする。"
+    },
     {
       "id": "s:a0d66eb007",
       "date": "2026-12-25",
