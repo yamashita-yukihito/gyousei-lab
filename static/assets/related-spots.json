@@ -1099,6 +1099,12 @@
   "goukakudojyo:1230:choice:1": "A県に国家賠償を求めることはできず",
   "goukakudojyo_archive:510:choice:5": "費用を負担するに過ぎない公共団体が負うことはない",
   "goukakudojyo:1228:choice:1": "認められない",
-  "goukakudojyo_archive:319:choice:3": "国家賠償法1条1項の「公権力の行使」にはあたらない"
+  "goukakudojyo_archive:319:choice:3": "国家賠償法1条1項の「公権力の行使」にはあたらない",
+  "goukakudojyo_archive:210:choice:5": "損害の直接の原因となった公務員の違法行為を特定する必要がある",
+  "goukakudojyo:1470:choice:ア": "国家賠償法1条1項に基づく損害賠償責任を負うことはない",
+  "goukakudojyo:1771:choice:5": "当該事案における加害行為とそれを行った者を特定しなければならない",
+  "goukakudojyo_archive:450:choice:1": "「公権力の行使」には該当しない",
+  "goukakudojyo:1290:choice:3": "国家賠償法1条1項の適用上違法と判断されることはない",
+  "goukakudojyo:1471:choice:4": "国家賠償法1条1項の適用上違法の評価を受けることはない"
  }
 }
