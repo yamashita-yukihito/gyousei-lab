@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-25",
   "summary": {
-    "sessionCount": 174,
+    "sessionCount": 175,
     "changeCount": 1256,
-    "highlightCount": 76,
+    "highlightCount": 77,
     "minorCount": 0,
     "questionCount": 0,
     "resolvedQuestionCount": 9,
@@ -119,6 +119,18 @@
     }
   ],
   "highlights": [
+    {
+      "id": "k:fe62224b43",
+      "date": "2026-12-25",
+      "title": "カード con-diet-convocation-001 と con-gov-treaty-rank-001 を足した。",
+      "summary": "",
+      "links": [
+        {
+          "label": "2枚をまとめて開く",
+          "href": "../?cardIds=con-diet-convocation-001,con-gov-treaty-rank-001#study"
+        }
+      ]
+    },
     {
       "id": "k:be47033fab",
       "date": "2026-12-25",
@@ -1289,6 +1301,32 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:cf6fc19b7d",
+      "date": "2026-12-25",
+      "actor": "Claude Opus 5.6",
+      "title": "162回目：放置用の32回目 憲法の統治のカード2枚（国会の召集・条約）",
+      "startState": "clean（HEAD = 86f691a）。20:16に始めた。161回目の「次の回はここから」の1（憲法の統治の一覧を肢ごとに見る）。",
+      "changes": [],
+      "confirms": [
+        {
+          "id": "k:fe62224b43",
+          "title": "カード con-diet-convocation-001 と con-gov-treaty-rank-001 を足した。",
+          "why": "",
+          "links": [
+            {
+              "label": "2枚をまとめて開く",
+              "href": "../?cardIds=con-diet-convocation-001,con-gov-treaty-rank-001#study"
+            }
+          ]
+        }
+      ],
+      "addedCards": [],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. A7 の続き。憲法の統治の残り：「唯一の立法機関」（平成22年問41・令和3年問6の2問。令和を含む）を、政令の限界のカード con-gov-cabinet-order-limits-001 に足すか、1枚にするかを見る。違憲審査制の性格（平成18年問41）も一緒に見る。 2. 国家賠償法の2問以下のもの、ついでのときに⑤へ足す肢、Aが自作の文のカード（取得時効と登記も候補）、古い elaws のリンクは、147回目の「次の回はここから」の2〜5のまま。平成19年問30オ（314条）と、平成24年問30の肢1（不動産の譲渡担保の受戻し）・肢4（集合債権）は、どのカードにも載っていない。 3. 動画の min-03b は16枚で満杯。担保物権・債権総論のカードを次に足すときは、新しい回を作る。 4. （小さい直し）本試験の分析ページの、スマホ幅の表 score-table のはみ出し（8px）。"
+    },
     {
       "id": "s:2274b7274e",
       "date": "2026-12-25",
@@ -17157,7 +17195,7 @@
         "一部済 2026-12-25（放置用）：抵当権が消える場面のカード min-security-mortgage-extinction-001 を足した（486枚目。4問）。質権のカードを3問、根抵当権のカードを3問に数え直した。次の候補は LOG の157回目",
         "済 2026-12-25（放置用）：絞り込みテクニックの語を、意味の合う肢だけで数え直した。次の候補は LOG の158回目",
         "一部済 2026-12-25（放置用）：min-property-good-faith-acquisition-scope-001（即時取得の要件と届く範囲。6問）を足し、占有改定を8→4問、盗品を2→3問に数え直した。物権変動の一覧は見終えた。次の候補は LOG の159回目",
-        "一部済 2026-12-25（放置用）：min-security-statutory-lien-priority-001（先取特権の順位。3問）を足し、動産の先取特権のカードを5→7問に数え直した。161回目に min-security-title-retention-001（所有権留保。4問）を足し、集合動産譲渡担保のカードの数える問を入れ替えた（5問のまま）。次の候補は LOG の161回目"
+        "一部済 2026-12-25（放置用）：min-security-statutory-lien-priority-001（先取特権の順位。3問）を足し、動産の先取特権のカードを5→7問に数え直した。161回目に min-security-title-retention-001（所有権留保。4問）を足し、集合動産譲渡担保のカードの数える問を入れ替えた（5問のまま）。162回目に、憲法の統治の con-diet-convocation-001（国会の召集。3問）と con-gov-treaty-rank-001（条約。4問）を足した。次の候補は LOG の162回目"
       ],
       "active": null
     },
