@@ -60,6 +60,20 @@ class WordPatternTest(unittest.TestCase):
         self.assertMatch("all-reason", "民法", "契約が成立した以上、解除できない。", True)
         self.assertMatch("all-reason", "民法", "登記がないため、対抗できない。", True)
 
+    def test_registration_words_must_be_joined(self) -> None:
+        # 離れた「登記」と「必要」を結ぶと、登記が要るという意味の無い肢まで数える（2026-12-25）。
+        self.assertMatch("mi-register", "民法", "占有者が登記をしないうちに抵当権が設定され、その後さらに時効取得に必要な期間、占有を継続した。", False)
+        self.assertMatch("mi-register", "民法", "登記がなくても対抗することができる。", False)
+        for text in ("善意であっても登記を備えなければ保護されない。", "登記がなければ対抗できない。", "本登記をしない限り対抗できない。", "対抗するには登記が必要である。"):
+            self.assertMatch("mi-register", "民法", text, True)
+        for rule in measure.RULES + measure.NO_EFFECT:
+            for pattern in (rule[2], rule[4] or ""):
+                self.assertNotRegex(pattern, r"\.[*+]", rule[0])
+
+    def test_country_words_skip_negation(self) -> None:
+        self.assertMatch("ch-country", "基礎知識", "日本は原加盟国ではなく、後から加盟した。", False)
+        self.assertMatch("ch-country", "基礎知識", "米国では、州ごとに法律が異なる。", True)
+
     def test_no_effect_words_skip_opposite_meanings(self) -> None:
         # 「必ずしも」は「すべて」「必ず」と逆の向き（正しい寄り）なので、断定の語に混ぜない。
         self.assertMatch("no-absolute", "民法", "必ずしも無効とはならない。", False)
