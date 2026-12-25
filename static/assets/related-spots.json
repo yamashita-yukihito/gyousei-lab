@@ -1195,6 +1195,10 @@
   "goukakudojyo:1516:choice:2": "国権の最高機関は国会であり",
   "goukakudojyo:1516:choice:3": "天皇による公布を要しないこと",
   "goukakudojyo:1516:choice:5": "立法権の委任は禁止されること",
-  "goukakudojyo:1215:choice:2": "内閣は、法律案を作成し、国会に提出して"
+  "goukakudojyo:1215:choice:2": "内閣は、法律案を作成し、国会に提出して",
+  "goukakudojyo:1350:choice:ア": "建築主である個人の財産権を保護すべき職務上の法的義務を負うものではないから",
+  "goukakudojyo:1775:choice:5": "国家賠償法の適用上違法となる余地はなく",
+  "goukakudojyo_archive:570:choice:3": "国家賠償法1条に基づく損害賠償を求めることができない",
+  "goukakudojyo_archive:270:choice:ア": "国家賠償責任を負うことはない"
  }
 }
