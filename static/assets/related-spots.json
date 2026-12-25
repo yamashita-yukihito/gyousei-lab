@@ -1260,6 +1260,16 @@
   "goukakudojyo_archive:568:choice:1": "規制権限の不行使についても認められることになった",
   "goukakudojyo_archive:507:choice:1": "当該規制権限の不行使につき、不作為違法確認訴訟を提起することができる",
   "goukakudojyo_archive:446:choice:4": "申請を前提としない規制権限の不行使にまで拡大された",
-  "goukakudojyo_archive:85:choice:1": "申請を認める処分又は審査請求を認容する裁決をすべき"
+  "goukakudojyo_archive:85:choice:1": "申請を認める処分又は審査請求を認容する裁決をすべき",
+  "goukakudojyo_archive:526:choice:ア": "発起設立または募集設立のいずれの方法による場合も",
+  "goukakudojyo_archive:407:choice:1": "発行可能株式総数の定めを置かなくてよい",
+  "goukakudojyo_archive:287:choice:3": "出席した設立時株主の議決権の過半数の賛成により成立する",
+  "goukakudojyo:1247:choice:エ": "発起設立または募集設立のいずれの場合においても",
+  "goukakudojyo:1307:choice:5": "発起設立または募集設立のいずれの手続においても",
+  "goukakudojyo_archive:228:choice:ア": "発起人以外の設立時募集株式の引受人が金銭以外の財産を出資の目的とする場合",
+  "goukakudojyo_archive:228:choice:オ": "定款を変更して、目的となる財産、その価額および譲渡人の氏名または名称を定款に記載または記録しなければ",
+  "goukakudojyo:1427:choice:オ": "設立時募集株式の引受人が金銭以外の財産により出資の履行をする場合",
+  "goukakudojyo:1787:choice:3": "当該現物出資財産を給付した引受人は",
+  "goukakudojyo:1787:choice:4": "発起人の全員の同意または創立総会の決議によって当該事項を決定することができる"
  }
 }
