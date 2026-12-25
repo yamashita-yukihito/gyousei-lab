@@ -486,6 +486,9 @@
       ],
       "4": [
        "gyo-aps-guidance-writing-001"
+      ],
+      "5": [
+       "gyo-aps-public-comment-draft-001"
       ]
      },
      "near": {},
@@ -509,6 +512,10 @@
       {
        "id": "gyo-aps-guidance-writing-001",
        "label": "行政指導の明示と書面交付（35条）：許認可の権限を使えると示すなら、根拠なども示す"
+      },
+      {
+       "id": "gyo-aps-public-comment-draft-001",
+       "label": "意見公募手続と命令等の案の公示"
       }
      ]
     },

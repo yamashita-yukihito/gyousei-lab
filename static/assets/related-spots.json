@@ -1222,6 +1222,10 @@
   "goukakudojyo_archive:329:choice:2": "事前に、当該処分についての取消判決により、その違法性を確定しておく必要がある",
   "goukakudojyo_archive:329:choice:3": "国家賠償を請求する訴訟を提起することはできない",
   "goukakudojyo_archive:507:choice:5": "当該買収処分の取消訴訟または無効確認訴訟を提起して請求認容判決を得なければならない",
-  "goukakudojyo_archive:508:choice:5": "無効確認訴訟についても、それが要件となる"
+  "goukakudojyo_archive:508:choice:5": "無効確認訴訟についても、それが要件となる",
+  "goukakudojyo_archive:503:choice:2": "行政手続法の意見公募手続に関する規定が適用される",
+  "goukakudojyo_archive:441:choice:オ": "どのような内容であっても",
+  "goukakudojyo_archive:378:choice:2": "行政手続法に基づく意見公募手続の対象となっている",
+  "goukakudojyo_archive:262:choice:2": "行政指導の相手方の利害に重大な影響を及ぼす場合に限り"
  }
 }
