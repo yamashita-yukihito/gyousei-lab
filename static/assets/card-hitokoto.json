@@ -483,6 +483,6 @@
   "min-general-subagent-001": "復代理人：**法定代理人はいつでも**選べる。任意代理人は許諾かやむを得ない事由が要る。",
   "min-general-prescription-acquisition-invoker-001": "取得時効の援用は、**直接得をする人**が、**自分の得る分だけ**。",
   "min-general-void-restitution-001": "無効・取消しの返還：**原則は全部**。善意の受贈者と制限行為能力者本人は、残る分だけ。",
-  "min-general-prescription-renewal-scope-001": "時効の更新：原則は当事者どうしだけ。債務者の承認は、**物上保証人も否定できない**。"
+  "min-general-prescription-renewal-scope-001": "時効の更新：原則は当事者どうしだけ。債務者の承認は、**保証人・物上保証人にも効く**。"
  }
 }
