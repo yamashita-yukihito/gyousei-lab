@@ -7,7 +7,7 @@
   ],
   "latestDate": "2026-12-25",
   "summary": {
-    "sessionCount": 161,
+    "sessionCount": 162,
     "changeCount": 1192,
     "highlightCount": 69,
     "minorCount": 0,
@@ -225,9 +225,10 @@
     {
       "id": "cards:2026-12-25",
       "date": "2026-12-25",
-      "title": "AIが足したカード 28枚",
+      "title": "AIが足したカード 29枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "gyo-aps-correction-request-001",
         "gyo-aps-hearing-notice-001",
         "gyo-aps-adverse-definition-001",
         "gyo-aps-hearing-no-review-001",
@@ -259,8 +260,8 @@
       ],
       "links": [
         {
-          "label": "28枚をまとめて開く",
-          "href": "../?cardIds=gyo-aps-hearing-notice-001,gyo-aps-adverse-definition-001,gyo-aps-hearing-no-review-001,gyo-state-comp-delayed-response-001,gyo-state-comp-foreigner-reciprocity-001,gyo-state-comp-judge-ruling-001,gyo-state-comp-unidentified-official-001,gyo-state-comp-facility-scope-001,gyo-state-comp-facility-avoidability-001,gyo-state-comp-police-chase-001,gyo-state-comp-tax-correction-duty-001,gyo-litigation-popular-vs-agency-suit-001,gyo-litigation-guidance-duty-001,gyo-aia-no-injunction-mandamus-001,gyo-aia-factual-act-decision-001,gyo-litigation-ex-officio-evidence-001,gyo-litigation-refund-notice-refusal-001,gyo-litigation-water-rate-ordinance-001,gyo-litigation-filing-period-after-review-001,gyo-litigation-effects-other-suits-001,gyo-litigation-provisional-relief-requirements-001,gyo-aia-correction-order-001,gyo-aia-decision-binding-001,gyo-aia-decision-form-reason-001,gyo-aia-participant-001,gyo-aia-filing-method-001,gyo-aia-standing-001,gyo-aia-scope-exclusion-001#study"
+          "label": "29枚をまとめて開く",
+          "href": "../?cardIds=gyo-aps-correction-request-001,gyo-aps-hearing-notice-001,gyo-aps-adverse-definition-001,gyo-aps-hearing-no-review-001,gyo-state-comp-delayed-response-001,gyo-state-comp-foreigner-reciprocity-001,gyo-state-comp-judge-ruling-001,gyo-state-comp-unidentified-official-001,gyo-state-comp-facility-scope-001,gyo-state-comp-facility-avoidability-001,gyo-state-comp-police-chase-001,gyo-state-comp-tax-correction-duty-001,gyo-litigation-popular-vs-agency-suit-001,gyo-litigation-guidance-duty-001,gyo-aia-no-injunction-mandamus-001,gyo-aia-factual-act-decision-001,gyo-litigation-ex-officio-evidence-001,gyo-litigation-refund-notice-refusal-001,gyo-litigation-water-rate-ordinance-001,gyo-litigation-filing-period-after-review-001,gyo-litigation-effects-other-suits-001,gyo-litigation-provisional-relief-requirements-001,gyo-aia-correction-order-001,gyo-aia-decision-binding-001,gyo-aia-decision-form-reason-001,gyo-aia-participant-001,gyo-aia-filing-method-001,gyo-aia-standing-001,gyo-aia-scope-exclusion-001#study"
         }
       ]
     },
@@ -1209,6 +1210,22 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:92a445deaa",
+      "date": "2026-12-25",
+      "actor": "Claude Opus 5.6",
+      "title": "150回目：放置用の20回目 処分等の求めのカードを1枚足し、どのモデルがやったかを残す仕組みを作った（利用者の依頼）",
+      "startState": "clean（HEAD = f8e8dc8）。16:16に始めた。途中で利用者から、カードの追加とコミットに「だれがやったか」を残し、モデルごとの特徴もメモしてほしいと頼まれたので、あわせて行った。",
+      "changes": [],
+      "confirms": [],
+      "addedCards": [
+        "gyo-aps-correction-request-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. A7 の続き。民法の総則と物権を肢ごとに見る。そのあと憲法の統治。多肢選択式は、短い語でも引く。科目をまたぐ論点は、ほかの科目の問も語で引いて数える。 2. カードを足したら scripts/ai_authors.py add、push 前に scripts/ai_authors.py check。 3. 国家賠償法の2問以下のもの、ついでのときに⑤へ足す肢、Aが自作の文のカード、古い elaws のリンクは、147回目の「次の回はここから」の2〜5のまま。 4. B5 は返事待ち。返事が来たら、提案書の「入れる手順」のとおりにする。"
+    },
     {
       "id": "s:0e3dab4ac0",
       "date": "2026-12-25",
@@ -16165,7 +16182,8 @@
         "一部済 2026-12-25（放置用・146回目）：国家賠償法1条の2枚を足した（どの公務員の行為か特定できないとき gyo-state-comp-unidentified-official-001〔3問〕、裁判官の裁判 gyo-state-comp-judge-ruling-001〔3問〕。470・471枚目）。公務員個人の責任のカードに、求償の連帯を足した。次は国家賠償法の残りの候補（外国人の相互の保証、水俣病の認定の遅れ）、行政手続法の洗い出し、民法の総則と物権、憲法の統治。くわしくは LOG の146回目",
         "一部済 2026-12-25（放置用・147回目）：国家賠償法の2枚を足した（外国人が被害者のとき gyo-state-comp-foreigner-reciprocity-001〔3問〕、水俣病の認定申請の返事が遅れたとき gyo-state-comp-delayed-response-001〔3問〕。472・473枚目）。国家賠償法の3問以上の候補は、これで終わり。次は行政手続法の洗い出し、民法の総則と物権、憲法の統治。くわしくは LOG の147回目",
         "一部済 2026-12-25（放置用・148回目）：行政手続法の2枚を足した（聴聞の途中の決定と審査請求 gyo-aps-hearing-no-review-001〔4問〕、不利益処分に入らない処分 gyo-aps-adverse-definition-001〔4問〕。474・475枚目）。聴聞の例外 gyo-aps-hearing-exception-001 の数え漏れを直した（1問→4問）。次は聴聞の通知（15条）、行政指導の34条・32条2項、民法の総則と物権、憲法の統治。くわしくは LOG の148回目",
-        "一部済 2026-12-25（放置用・149回目）：聴聞の通知 gyo-aps-hearing-notice-001〔15条。3問〕を足した（476枚目）。行政指導の書面 gyo-aps-guidance-writing-001 の数え漏れを直した（7問→8問）。次は処分等の求め（36条の3。3問）、民法の総則と物権、憲法の統治。くわしくは LOG の149回目"
+        "一部済 2026-12-25（放置用・149回目）：聴聞の通知 gyo-aps-hearing-notice-001〔15条。3問〕を足した（476枚目）。行政指導の書面 gyo-aps-guidance-writing-001 の数え漏れを直した（7問→8問）。次は民法の総則と物権、憲法の統治。くわしくは LOG の149回目",
+        "一部済 2026-12-25 Opus 5.6 150回目：行政手続法の処分等の求め（36条の3）のカードを1枚足した。くわしくは LOG の150回目"
       ],
       "active": null
     },

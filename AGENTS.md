@@ -20,6 +20,8 @@
 - **いま進んでいる作業（2026-11-17時点）は、令和8年度の本試験の1問ずつ分析**（決まりは `docs/rules/exam-analysis.md`）。番号順で、どこまで済んだかは `static/exam-analysis-2026/analysis.json` の `questions` で確かめる。利用者が問題の写真を1問ずつ渡すので、その問だけ進める。
 - **「余ったトークンで自律作業（最適化）をして」と頼まれたら `docs/ai-idle-work/README.md` を読む**（2026-12-10に利用者が依頼。作業の一覧は同じフォルダの `TASKS.md`、引き継ぎは `LOG.md`）。
   **「自律作業を止めて」「再開して」と頼まれたら、`docs/ai-idle-work/jiritsu-skill/SKILL.md` のとおりにする**（利用者が打つ `/jiritsu stop`・`/jiritsu start` と同じ。2026-12-25に利用者が依頼）。
+- **だれが（どのモデルが）やったかを残す**（2026-12-25に利用者が依頼）。コミットの末尾に `Co-Authored-By: <モデル名と版>` と `AI-Via: <Claude Code／agy など>` の2行を付け、カードを足したら作成者を記録する。
+  気づいた得意・ミスは `docs/ai-idle-work/AI_TEAM_NOTES.md` の 4.2 へ1行で足す。書き方は `docs/rules/ai-authors.md`。
 - `rg` は `/opt/homebrew/bin/rg` にある（2026-11-17に確認。以前は未導入だった）。見つからない環境では `grep` と `find` を使う。
 
 ## 2. このサービスの目的
@@ -186,6 +188,7 @@
 | §7（追加の手順） | `docs/rules/ops.md` | 全分野データ件数の再生成、launchd plist・nginx設定を触る、画面の撮影 |
 | §7.1 | `docs/rules/study-queue.md` | 「今日の学習」（`study_queue.py`、FSRS、回答後の4評価、`learningType`）、Anki書き出し |
 | §8 | `docs/rules/sqlite.md` | SQLiteのschema・テーブルの作り直し・移行、バックアップ（`scripts/backup-private-data.sh`） |
+| §1（続き） | `docs/rules/ai-authors.md` | コミットの印、カードの作成者の記録（`content/card_authors.json`）、モデルごとの特徴のメモ（`AI_TEAM_NOTES.md`） |
 | §9 | `docs/rules/ai-handoff.md` | 別環境のAIへの依頼・レビュー・受け渡し（`*_REQUEST.md`／`*_RESPONSE.md`、`static/docs/`） |
 
 ### カードを足す・直すときの確認表
@@ -193,6 +196,7 @@
 カードを足したら、同じ作業で次も直す（「テスト」＝漏れをテストが落とす。「手」＝テストでは分からないので自分で確かめる）。詳しい決まりは各節にある（§5 は AGENTS.md と `docs/rules/cards.md`、ほかは上の表のファイル）。
 
 - 頻出度監査 `curation/card_frequency_2006_2025.json`（§4。テスト）
+- 作成者（モデル名と版・経路）`content/card_authors.json`（`scripts/ai_authors.py add`。`docs/rules/ai-authors.md`。テスト）
 - ひとこと `static/assets/card-hitokoto.json`（§5。テスト）
 - その科目のマップ `static/<科目>-map/content.md`（§5.8。テスト）。頻出以上なら `static/memorize-map/content.md` にも（§5.6。テスト）
 - カード動画の回 `scripts/card_video/episodes.json`（§5.7。テスト。回へ足すだけで、動画の書き出しは頼まれたときだけ）
