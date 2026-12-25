@@ -123,6 +123,7 @@
 - [暗★] 処分性の結論：用途地域の指定は×、水道料金を改定する条例は×、土地区画整理事業計画の決定は○、保育所廃止条例は○、病院開設中止の勧告は○、登録免許税の還付通知を断る通知は○。{gyo-litigation-zoning-001} {gyo-litigation-water-rate-ordinance-001} {gyo-litigation-land-readjustment-plan-001} {gyo-litigation-nursery-ordinance-001} {gyo-litigation-medical-recommendation-001} {gyo-litigation-refund-notice-refusal-001}
 - [暗★] 取消訴訟では、**自分の法律上の利益に関係のない違法**は主張できない（10条1項）。それしか言えなければ却下でなく**棄却**。{gyo-litigation-claim-restriction-001}
 - [暗★] 処分と裁決の両方を争えるとき、裁決の取消訴訟で言えるのは**裁決固有の瑕疵だけ**（10条2項）。{gyo-written-r7-decision-defect-001}
+- [暗★] **選挙の効力・当選の効力を争う訴訟**と**住民訴訟**は、**民衆訴訟**（5条）。**機関訴訟**は、国や自治体の**機関どうしの、権限の争い**（6条。大臣が知事を訴える代執行訴訟など）。役所どうしの裁判でも、建物の持ち主として争うものや、賠償金の分担を求めるものは、機関訴訟ではない。{gyo-litigation-popular-vs-agency-suit-001}
 - [暗] 民衆訴訟・機関訴訟は、**法律に定める場合に、法律に定める者だけ**が起こせる（42条）。{gyo-litigation-objective-suits-001}
 - [考★] 却下と棄却：訴えが不適法（処分性・原告適格・期間）なら却下、適法だが理由が無ければ棄却。{gyo-litigation-dismissal-rejection-001}
 - [考★] 事情判決（31条）は「違法だが取り消すと公益を著しく害する」ときの逃げ道。だから主文で違法を宣言する。{gyo-litigation-special-circumstances-001}

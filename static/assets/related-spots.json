@@ -1041,6 +1041,21 @@
   "goukakudojyo:1296:choice:イ": "X県知事である",
   "goukakudojyo:1296:choice:エ": "取消訴訟を提起することはできない",
   "goukakudojyo:1296:choice:オ": "審査請求の裁決を経てからでなければ、取消訴訟が提起できない",
-  "goukakudojyo:1225:choice:4": "審査庁のなすべき裁決に関する意見の記載はなされない"
+  "goukakudojyo:1225:choice:4": "審査庁のなすべき裁決に関する意見の記載はなされない",
+  "goukakudojyo:1709:choice:4": "機関訴訟の一例である",
+  "goukakudojyo:1709:choice:1": "特に個別の法律の定めがなくとも",
+  "goukakudojyo:1709:choice:5": "民衆訴訟および機関訴訟を除くとする限定が付されている",
+  "goukakudojyo:1348:choice:2": "民衆訴訟である",
+  "goukakudojyo:1348:choice:3": "機関訴訟である",
+  "goukakudojyo:1348:choice:4": "機関訴訟である",
+  "goukakudojyo:1348:choice:5": "機関訴訟である",
+  "goukakudojyo_archive:257:choice:4": "機関訴訟の1形態と位置づけられる",
+  "goukakudojyo_archive:388:choice:5": "当事者訴訟である",
+  "goukakudojyo_archive:388:choice:2": "当事者訴訟である",
+  "goukakudojyo_archive:388:choice:3": "当事者訴訟である",
+  "goukakudojyo_archive:509:choice:イ": "選挙の効力に関する訴え",
+  "goukakudojyo_archive:631:choice:エ": "行政事件訴訟法の定める機関訴訟であり",
+  "goukakudojyo:1227:choice:オ": "国または公共団体の機関相互間における権限の存否またはその行使に関する訴訟であり",
+  "goukakudojyo_archive:211:choice:5": "地方自治法に機関訴訟が法定されている"
  }
 }

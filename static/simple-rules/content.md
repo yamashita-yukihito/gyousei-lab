@@ -39,8 +39,8 @@
   目安 :: 法律の問題は、ほとんどが「誰が、誰に、何を言えるか」です
   理由 :: 法律は、ぶつかった2人のどちらを勝たせるかを決める道具です。争っている2人が決まらないと、どの条文を使うかも決まりません。
   使い方 :: 肢を読む前に、主語と相手に印を付けます。「原告か被告か」「賃貸人か転借人か」が入れ替わっていないかを確かめます。
-  過去問 :: 令和3年問18肢2× 令和元年問32肢イ× 平成24年問33肢3×
-  カード :: gyo-litigation-defendant-001
+  過去問 :: 令和3年問18肢2× 令和元年問32肢イ× 平成24年問33肢3× 令和6年問19肢4×
+  カード :: gyo-litigation-defendant-001 gyo-litigation-popular-vs-agency-suit-001
 
 - 概念 :: 法律は「原則と例外」でできている
   目安 :: 原則を例外に、例外を原則にひっくり返した肢が定番です
@@ -96,7 +96,7 @@
   理由 :: 法律の結論は、条文と判例から決まります。一般論として正しい理由が付いていても、結論が正しいとは限りません。誤りの肢は、もっともな理屈を足して誤った結論を自然に見せます。
   使い方 :: 理由に納得しても、理由を手で隠して結論だけを判定します。
   過去問 :: 令和4年問35肢3× 令和4年問22肢2× 令和元年問19肢3× 平成30年問5肢4×
-  カード :: gyo-aia-reinvestigation-stay-001 gyo-aia-inaction-examiner-001 gyo-litigation-invalidity-stay-001 gyo-state-comp-facility-budget-001 gyo-local-statutory-entrusted-ordinance-001 min-inheritance-deposit-division-001 con-vote-right-001 con-diet-investigation-001 con-edu-content-001 leg-law-enforcement-date-001 min-contract-sublease-direct-rent-001 gyo-local-water-supply-refusal-001 gyo-act-policy-change-trust-001 gyo-litigation-ikata-review-001
+  カード :: gyo-aia-reinvestigation-stay-001 gyo-aia-inaction-examiner-001 gyo-litigation-invalidity-stay-001 gyo-state-comp-facility-budget-001 gyo-local-statutory-entrusted-ordinance-001 min-inheritance-deposit-division-001 con-vote-right-001 con-diet-investigation-001 con-edu-content-001 leg-law-enforcement-date-001 min-contract-sublease-direct-rent-001 gyo-local-water-supply-refusal-001 gyo-act-policy-change-trust-001 gyo-litigation-ikata-review-001 gyo-litigation-popular-vs-agency-suit-001
 
 - 概念 :: いつまでも争えると、社会が安定しない
   目安 :: 期間制限の問題の背景にある考え方です
@@ -143,7 +143,7 @@
 
 - 概念 :: 裁判で争えるのは、自分の権利に関わることだけ
   目安 :: 過去問の例 4肢
-  理由 :: 裁判所は、具体的な権利の争いを解決する場所です。他人の利益や、社会をよくしたいという理由では、原則として訴えられません。
+  理由 :: 裁判所は、具体的な権利の争いを解決する場所です。他人の利益や、社会をよくしたいという理由では、原則として訴えられません。例外は、法律が特に認めた民衆訴訟（選挙の訴訟・住民訴訟）と機関訴訟です。
   使い方 :: 「関係のない違法も主張できる」「申請していない人も不作為を争える」「住民でなくても監査請求できる」は誤りです。
   過去問 :: 令和元年問19肢3× 平成28年問17肢エ× 平成20年問16肢1× 令和4年問23肢4×
   カード :: gyo-aia-inaction-applicant-001 gyo-litigation-standing-001 gyo-litigation-claim-restriction-001
