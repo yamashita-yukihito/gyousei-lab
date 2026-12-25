@@ -163,13 +163,13 @@
   "gyo-state-comp-no-prior-cancel-001"
  ],
  "9": [
+  "gyo-act-defect-001",
   "gyo-act-public-private-law-001",
   "gyo-act-tax-seizure-registration-001",
   "gyo-discretion-judicial-review-001",
   "min-contract-leased-land-act-scope-001",
   "gyo-act-administrative-contract-001",
   "gyo-act-cabinet-office-001",
-  "gyo-act-defect-001",
   "gyo-act-designated-bidding-001",
   "gyo-act-discretion-standard-001",
   "gyo-act-legal-reservation-001",
@@ -195,6 +195,7 @@
   "gyo-local-water-supply-refusal-001"
  ],
  "10": [
+  "gyo-act-defect-001",
   "gyo-enforcement-immediate-compulsion-001",
   "gyo-enforcement-ordinance-direct-coercion-001",
   "gyo-state-comp-no-prior-cancel-001",

@@ -994,6 +994,7 @@
        "gyo-legislation-circular-nature-001"
       ],
       "5": [
+       "gyo-act-defect-001",
        "gyo-act-discretion-standard-001"
       ]
      },
@@ -1010,6 +1011,10 @@
       {
        "id": "gyo-legislation-circular-nature-001",
        "label": "通達の法的性質と処分性"
+      },
+      {
+       "id": "gyo-act-defect-001",
+       "label": "行政行為の無効"
       },
       {
        "id": "gyo-act-discretion-standard-001",
