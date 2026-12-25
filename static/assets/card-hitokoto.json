@@ -461,6 +461,8 @@
   "gyo-litigation-filing-period-after-review-001": "役所の返事を待つ間に時間切れ、は無し。**返事から6か月**。",
   "gyo-litigation-water-rate-ordinance-001": "水道の値上げは、**町のみんな**に来る。狙い撃ちじゃない。",
   "gyo-litigation-refund-notice-refusal-001": "**「通知しません」**のひとことで、簡単に返してもらう道が消える。",
-  "gyo-litigation-ex-officio-evidence-001": "証拠は裁判所が**自分からも調べる**。処分を止めるのは、**頼まれてから**。"
+  "gyo-litigation-ex-officio-evidence-001": "証拠は裁判所が**自分からも調べる**。処分を止めるのは、**頼まれてから**。",
+  "gyo-aia-factual-act-decision-001": "取り上げた**本人**なら自分で返す。**上司**なら「返しなさい」と命じる。",
+  "gyo-aia-no-injunction-mandamus-001": "まだ出ていない処分を「**出さないで**」と頼む先は、**裁判所**。"
  }
 }

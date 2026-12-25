@@ -1017,6 +1017,19 @@
   "goukakudojyo:1407:choice:2": "裁判所が職権で行うことができる",
   "goukakudojyo_archive:627:choice:3": "職権で処分の執行停止をすることができる",
   "goukakudojyo:1528:choice:2": "原告の普通裁判籍の所在地",
-  "goukakudojyo_archive:85:choice:3": "仮の義務付けの規定の準用により、仮の義務付けを申し立てることができる"
+  "goukakudojyo_archive:85:choice:3": "仮の義務付けの規定の準用により、仮の義務付けを申し立てることができる",
+  "goukakudojyo_archive:325:choice:3": "処分庁の処分を変更する旨の裁決をすることができず",
+  "goukakudojyo_archive:565:choice:3": "「仮の義務付け」と「仮の差止め」の制度が明文化された",
+  "goukakudojyo_archive:624:choice:3": "審査請求人の不利益に処分の変更を命ずることもできる",
+  "goukakudojyo_archive:504:choice:4": "審査請求人の不利益に当該処分を変更することを命じることもできる",
+  "goukakudojyo_archive:624:choice:1": "または審査請求に理由がないとき",
+  "goukakudojyo_archive:624:choice:2": "すみやかに申請を認める処分をすべき旨を命ずる",
+  "goukakudojyo_archive:624:choice:5": "処分が不当である場合には行われない",
+  "goukakudojyo_archive:325:choice:1": "審理員の同意がなければ",
+  "goukakudojyo:1706:choice:ア": "行訴法のようなただし書きは置いていない",
+  "goukakudojyo:1526:choice:ア": "処分の無効の確認を求める審査請求ができる旨が規定されている",
+  "goukakudojyo_archive:565:choice:4": "審査庁は、執行停止を取消さなければならない",
+  "goukakudojyo_archive:565:choice:1": "「重大な損害」が必要とされていたが、平成16年の法改正により、「回復困難な損害」で足りる",
+  "goukakudojyo:1584:choice:4": "行政不服審査法に基づく審査請求によって"
  }
 }
