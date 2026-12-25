@@ -1233,6 +1233,14 @@
   "goukakudojyo_archive:87:choice:5": "当該選挙の効力が将来に向かって失われたときでも失われない",
   "goukakudojyo_archive:626:choice:5": "訴えの利益を失って却下され、事情判決の余地はない",
   "goukakudojyo:1467:choice:ア": "当該処分の取消しを求める訴えの利益は失われない",
-  "goukakudojyo:1707:choice:4": "原告の名誉・感情・信用等の回復可能性がある場合には、消滅しない"
+  "goukakudojyo:1707:choice:4": "原告の名誉・感情・信用等の回復可能性がある場合には、消滅しない",
+  "goukakudojyo_archive:442:choice:4": "申請拒否処分がなされたものとみなされる",
+  "goukakudojyo_archive:322:choice:4": "受理されてから",
+  "goukakudojyo_archive:322:choice:5": "法的な義務である",
+  "goukakudojyo_archive:142:choice:5": "標準処理期間を徒過した理由を通知しなければならない",
+  "goukakudojyo:1402:choice:イ": "通常要すべき標準的な期間を定め、これを当該聴聞の当事者*に通知するよう努めなければならない",
+  "goukakudojyo:1403:choice:イ": "そのことを理由として直ちに",
+  "goukakudojyo:1463:choice:オ": "拒否処分がなされたものとみなされる",
+  "goukakudojyo:1643:choice:エ": "公にしておくこと"
  }
 }

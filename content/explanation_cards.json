@@ -5089,9 +5089,9 @@
       },
       "correct": true,
       "correction": "@@行政手続法6条@@は、**標準処理期間**を__定めるよう努める__ものとしており、設定は==努力義務にとどまります==。ただし__定めた場合__は、__申請の提出先の事務所への備付けその他の適当な方法により__!!公にしておかなければなりません!!。「設定は努力義務、公表は義務」という組み合わせで覚えます。",
-      "memoryPoint": "決めるまでは==努力==、決めた後は==公表==。",
+      "memoryPoint": "決めるまでは==努力==、決めた後は==公表==。目安なので、過ぎても拒否とみなされず、直ちに違法とも決まらない",
       "explanations": {
-        "normal": "@@行政手続法6条@@は、申請が到達してから処分までに通常必要な**標準処理期間**を定めるよう努めるものとしています。設定自体は==義務ではありません==が、設定した場合は==公にしておかなければなりません==。",
+        "normal": "@@行政手続法6条@@は、申請が到達してから処分までに通常必要な**標準処理期間**を定めるよう努めるものとしています。設定自体は==義務ではありません==が、設定した場合は==公にしておかなければなりません==。\n\n**期間を過ぎたときの肢が、よく出ます。** 標準処理期間は目安なので、過ぎても、法律の結論は自動では決まりません。\n\n・拒否処分があったとは、==みなされません==。\n・過ぎただけで、直ちに違法とは決まりません。不作為が違法になるのは、**相当の期間**を過ぎたときです@@（行政事件訴訟法3条5項）@@。\n・%%行政庁%%が、遅れた理由や見通しを知らせる義務もありません。%%申請者%%から求められたら、審査の進行状況と時期の見通しを示すよう努めます@@（9条1項）@@。\n\n**数え始め**は、申請が事務所に==到達==したときです。「受理」ではありません。標準処理期間があるのは、**申請に対する処分だけ**です。届出と不利益処分には、この決まりはありません。",
         "deepDive": {
           "background": "%%申請者%%が待ち時間の見当をつけられるようにする制度ですが、__申請の種類や役所の事情が違うため__、期間の設定までは==一律の義務にしていません==。",
           "trap": "!!「努める」!!と!!「しなければならない」!!が同じ条文に出ます。__設定と公表のどちらを聞かれているか__を切り分けます。",
@@ -5101,8 +5101,12 @@
       },
       "legalBasis": [
         {
-          "label": "行政手続法6条（合格道場の解説を編集基準に使用）",
-          "url": "https://elaws.e-gov.go.jp/document?lawid=405AC0000000088"
+          "label": "行政手続法6条・9条1項（2026年4月1日基準）",
+          "url": "https://laws.e-gov.go.jp/law/405AC0000000088?occasion_date=20260401"
+        },
+        {
+          "label": "行政事件訴訟法3条5項（不作為の違法確認の訴え。2026年4月1日基準）",
+          "url": "https://laws.e-gov.go.jp/law/337AC0000000139?occasion_date=20260401"
         }
       ],
       "sourceRefs": [
@@ -5115,31 +5119,93 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo:1222:choice:1",
-          "relation": "same_rule"
+          "relation": "same_rule",
+          "note": "平成28年問12肢1（○）。このカードのAそのもの。"
         },
         {
           "choiceId": "goukakudojyo:1341:choice:4",
-          "relation": "wording_variant"
+          "relation": "wording_variant",
+          "note": "平成30年問11肢4（○。この問の答え）。標準処理期間があるのは、申請に対する処分だけ。不利益処分には決まりが無い。"
         },
         {
           "choiceId": "goukakudojyo:1581:choice:1",
-          "relation": "wording_variant"
+          "relation": "wording_variant",
+          "note": "令和4年問11肢1（○。この問の答え）。6条のとおり。定めるのは努力義務、定めたら公にする義務。"
         },
         {
           "choiceId": "goukakudojyo:1223:choice:3",
-          "relation": "contrast"
+          "relation": "contrast",
+          "note": "平成28年問13肢3（○）。こちらは9条1項。見通しを示すのは、申請者の求めがあったときの努力義務。"
         },
         {
           "choiceId": "goukakudojyo:1341:choice:1",
-          "relation": "contrast"
+          "relation": "contrast",
+          "note": "平成30年問11肢1（×）。逆に書いてある。審査基準を定めるのは義務（5条1項）、処分基準を定めるのは努力義務（12条1項）。"
         },
         {
           "choiceId": "goukakudojyo:1763:choice:2",
-          "relation": "contrast"
+          "relation": "contrast",
+          "note": "令和7年問13肢2（○。この問の答え）。見通しは、申請者から求められたときに示すよう努めればよい（9条1項）。"
         },
         {
           "choiceId": "goukakudojyo:1763:choice:3",
-          "relation": "contrast"
+          "relation": "contrast",
+          "note": "令和7年問13肢3（×）。申請に対する処分の基準は「審査基準」。処分基準は、不利益処分の基準（12条）。"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:322:choice:5",
+          "relation": "opposite_claim",
+          "note": "平成22年問12肢5（×）。定めるのは努力義務なので、「法的な義務」が誤り。"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:623:choice:3",
+          "relation": "wording_variant",
+          "note": "平成27年問13肢3（○）。定めるのは努力義務、定めたら公にする義務。Q&Aの形で聞かれた。"
+        },
+        {
+          "choiceId": "goukakudojyo:1643:choice:エ",
+          "relation": "parallel_rule",
+          "note": "令和5年問13エ（×。答えの組合せはア・ウ）。定めた標準処理期間を公にするのは、努力義務ではなく、義務（6条）。"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:322:choice:4",
+          "relation": "condition",
+          "note": "平成22年問12肢4（×）。数え始めは「受理」ではなく、申請が事務所に「到達」したとき（6条）。"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:442:choice:4",
+          "relation": "parallel_rule",
+          "note": "平成20年問12肢4（×）。標準処理期間は目安。過ぎても、拒否処分があったことにはならない。"
+        },
+        {
+          "choiceId": "goukakudojyo:1463:choice:オ",
+          "relation": "parallel_rule",
+          "note": "令和2年問13オ（×。答えの組合せはイ・エ）。平成20年問12肢4と同じ論点。過ぎても、拒否とはみなされない。"
+        },
+        {
+          "choiceId": "goukakudojyo:1403:choice:イ",
+          "relation": "parallel_rule",
+          "note": "令和元年問13イ（×。答えの組合せはア・オ）。不作為が違法になるのは「相当の期間」を過ぎたとき（行訴法3条5項）。標準処理期間を過ぎただけで、直ちに違法とは決まらない。"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:142:choice:5",
+          "relation": "parallel_rule",
+          "note": "平成25年問12肢5（×。この問の答え）。遅れた理由を知らせる義務は無い。申請者の求めに応じて示すよう努めるのは、審査の進行状況と、処分の時期の見通し（9条1項）。"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:261:choice:5",
+          "relation": "parallel_rule",
+          "note": "平成23年問11肢5（×）。標準処理期間を過ぎたら書面で通知する、という義務は無い。見通しを示すのは、申請者の求めがあったときの努力義務（9条1項）。"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:322:choice:2",
+          "relation": "contrast",
+          "note": "平成22年問12肢2（○。この問の答え）。標準処理期間は、申請に対する処分のための決まり。届出には、処分をするかどうかの返事が無い。"
+        },
+        {
+          "choiceId": "goukakudojyo:1402:choice:イ",
+          "relation": "contrast",
+          "note": "令和元年問12イ（×。答えの組合せはウ・オ）。不利益処分には、標準処理期間の決まりが無い。申請の決まりを、聴聞に持ち込んだ肢。"
         }
       ],
       "review": {
@@ -5148,9 +5214,9 @@
       },
       "frequency": {
         "label": "最頻出",
-        "occurrences": 11,
+        "occurrences": 12,
         "yearCount": 11,
-        "recentOccurrences": 6,
+        "recentOccurrences": 7,
         "archiveOccurrences": 5,
         "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
