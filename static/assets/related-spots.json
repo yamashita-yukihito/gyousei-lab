@@ -706,7 +706,7 @@
   "goukakudojyo:1285:choice:5": "審査請求の取下げを含め",
   "goukakudojyo:1286:choice:3": "速やかに執行停止をしなければならない",
   "goukakudojyo:1287:choice:3": "出訴期間の制限はなく",
-  "goukakudojyo:1287:choice:4": "請求は棄却されることとなる",
+  "goukakudojyo:1287:choice:4": "請求は棄却される",
   "goukakudojyo:1288:choice:2": "裁決の相手方である審査請求人に限られ",
   "goukakudojyo:1288:choice:3": "「処分の取消しの訴え」の提起が許されない場合に限り",
   "goukakudojyo:1289:choice:1": "内閣総理大臣の異議の規定は準用されていない",
@@ -1226,6 +1226,13 @@
   "goukakudojyo_archive:503:choice:2": "行政手続法の意見公募手続に関する規定が適用される",
   "goukakudojyo_archive:441:choice:オ": "どのような内容であっても",
   "goukakudojyo_archive:378:choice:2": "行政手続法に基づく意見公募手続の対象となっている",
-  "goukakudojyo_archive:262:choice:2": "行政指導の相手方の利害に重大な影響を及ぼす場合に限り"
+  "goukakudojyo_archive:262:choice:2": "行政指導の相手方の利害に重大な影響を及ぼす場合に限り",
+  "goukakudojyo_archive:500:choice:5": "違反点数が残っていたとしても訴えの利益は消滅する",
+  "goukakudojyo_archive:147:choice:5": "工事が完了して原子炉が稼働すれば、許可取消訴訟の訴えの利益は失われる",
+  "goukakudojyo_archive:87:choice:4": "代執行の完了によっても失われない",
+  "goukakudojyo_archive:87:choice:5": "当該選挙の効力が将来に向かって失われたときでも失われない",
+  "goukakudojyo_archive:626:choice:5": "訴えの利益を失って却下され、事情判決の余地はない",
+  "goukakudojyo:1467:choice:ア": "当該処分の取消しを求める訴えの利益は失われない",
+  "goukakudojyo:1707:choice:4": "原告の名誉・感情・信用等の回復可能性がある場合には、消滅しない"
  }
 }
