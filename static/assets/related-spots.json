@@ -1176,6 +1176,12 @@
   "goukakudojyo_archive:519:choice:1": "買取りの日から2年以内であれば",
   "goukakudojyo_archive:519:choice:2": "買取りの日から2年以内であれば",
   "goukakudojyo_archive:519:choice:4": "保管に要した費用を支払って",
-  "goukakudojyo_archive:519:choice:5": "オークションの日から2年を超えても"
+  "goukakudojyo_archive:519:choice:5": "オークションの日から2年を超えても",
+  "goukakudojyo:1240:choice:5": "その債権額の割合に応じて弁済を受ける",
+  "goukakudojyo_archive:520:choice:イ": "Cの先取特権がBの先取特権よりも優先する",
+  "goukakudojyo:1780:choice:2": "Dに先立って優先弁済を受けることができる",
+  "goukakudojyo:1303:choice:3": "動産保存の先取特権を行使することができる",
+  "goukakudojyo_archive:99:choice:3": "当該転売代金債権を差し押さえて物上代位権を行使することができる",
+  "goukakudojyo_archive:159:choice:1": "甲につき先取特権を行使することができる"
  }
 }
