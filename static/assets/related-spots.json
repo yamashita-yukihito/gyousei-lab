@@ -1190,6 +1190,11 @@
   "goukakudojyo_archive:437:choice:1": "条約が自動執行力をもつ場合に限って",
   "goukakudojyo_archive:437:choice:4": "違憲審査の対象は国内法に限られるから",
   "goukakudojyo_archive:437:choice:5": "国会によって国内法に変型されることによってはじめて",
-  "goukakudojyo_archive:76:choice:2": "条約の国内法的効力は、法律に劣る"
+  "goukakudojyo_archive:76:choice:2": "条約の国内法的効力は、法律に劣る",
+  "goukakudojyo:1516:choice:1": "内閣の法案提出権を否定し",
+  "goukakudojyo:1516:choice:2": "国権の最高機関は国会であり",
+  "goukakudojyo:1516:choice:3": "天皇による公布を要しないこと",
+  "goukakudojyo:1516:choice:5": "立法権の委任は禁止されること",
+  "goukakudojyo:1215:choice:2": "内閣は、法律案を作成し、国会に提出して"
  }
 }
