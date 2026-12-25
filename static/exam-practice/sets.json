@@ -104,6 +104,9 @@
       }
      },
      "links": {
+      "ア": [
+       "gyo-aps-guidance-writing-001"
+      ],
       "イ": [
        "gyo-aps-scope-001"
       ],
@@ -111,12 +114,12 @@
        "gyo-aps-public-comment-scope-001"
       ]
      },
-     "near": {
-      "ア": [
-       "gyo-aps-guidance-writing-001"
-      ]
-     },
+     "near": {},
      "cards": [
+      {
+       "id": "gyo-aps-guidance-writing-001",
+       "label": "行政指導の明示と書面交付（35条）：許認可の権限を使えると示すなら、根拠なども示す"
+      },
       {
        "id": "gyo-aps-scope-001",
        "label": "地方公共団体への適用"
@@ -1096,15 +1099,14 @@
       "3": [
        "gyo-state-comp-public-facility-001"
       ],
+      "4": [
+       "gyo-state-comp-facility-use-related-001"
+      ],
       "5": [
        "gyo-state-comp-public-facility-001"
       ]
      },
-     "near": {
-      "4": [
-       "gyo-state-comp-facility-use-related-001"
-      ]
-     },
+     "near": {},
      "cards": [
       {
        "id": "gyo-state-comp-facility-budget-001",
@@ -1336,6 +1338,9 @@
       }
      },
      "links": {
+      "1": [
+       "min-general-assistance-consent-agency-001"
+      ],
       "4": [
        "min-general-capacity-fraud-001"
       ],
@@ -1343,12 +1348,12 @@
        "min-general-capacity-demand-001"
       ]
      },
-     "near": {
-      "1": [
-       "min-general-assistance-consent-agency-001"
-      ]
-     },
+     "near": {},
      "cards": [
+      {
+       "id": "min-general-assistance-consent-agency-001",
+       "label": "保佐・補助の同意権と代理権（審判で付け足す・本人以外の請求には本人の同意）"
+      },
       {
        "id": "min-general-capacity-fraud-001",
        "label": "制限行為能力者の詐術"
@@ -1356,10 +1361,6 @@
       {
        "id": "min-general-capacity-demand-001",
        "label": "制限行為能力者の相手方の催告権"
-      },
-      {
-       "id": "min-general-assistance-consent-agency-001",
-       "label": "保佐・補助の同意権と代理権（審判で付け足す・本人以外の請求には本人の同意）"
       }
      ]
     },
@@ -1728,6 +1729,9 @@
        "min-contract-termination-minor-breach-001",
        "min-contract-lease-trust-termination-001"
       ],
+      "2": [
+       "min-contract-risk-bearing-001"
+      ],
       "3": [
        "min-contract-lease-trust-termination-001"
       ],
@@ -1738,11 +1742,7 @@
        "min-contract-termination-minor-breach-001"
       ]
      },
-     "near": {
-      "2": [
-       "min-contract-risk-bearing-001"
-      ]
-     },
+     "near": {},
      "cards": [
       {
        "id": "min-contract-termination-minor-breach-001",
@@ -1751,6 +1751,10 @@
       {
        "id": "min-contract-lease-trust-termination-001",
        "label": "賃貸借の解除と信頼関係（信頼関係破壊の法理）：賃貸借は当事者どうしの信頼関係を土台にして続く契約なので、賃借人に信頼関係を裏切って賃貸借の継続を著しく困難にする不信行為（ひどい用法違反など）があれば、賃貸人は催告なしで解除できる（最判昭27.4.25）。逆に、賃料の不払いや無断転貸があっても、信頼関係を壊すとまではいえない特段の事情があれば、賃貸人は解除できない（判例。無断転貸について最判昭30.9.22）"
+      },
+      {
+       "id": "min-contract-risk-bearing-001",
+       "label": "危険負担（536条1項）：当事者双方の責めに帰することができない事由によって債務を履行できなくなったときは、債権者は反対給付の履行を拒むことができる。売買の目的物が引渡し前に震災などで滅失すれば、買主は代金の支払を拒め、催告なしに契約を解除することもできる（542条1項1号）。改正前の債権者主義（旧534条）は削除された"
       },
       {
        "id": "min-contract-termination-use-benefit-001",
@@ -2138,7 +2142,8 @@
        "con-diet-member-privilege-001"
       ],
       "4": [
-       "con-diet-member-privilege-001"
+       "con-diet-member-privilege-001",
+       "con-diet-convocation-001"
       ],
       "5": [
        "con-diet-autonomy-discipline-001"
@@ -2156,6 +2161,10 @@
       {
        "id": "con-diet-member-privilege-001",
        "label": "国会議員の不逮捕特権と免責特権"
+      },
+      {
+       "id": "con-diet-convocation-001",
+       "label": "国会の召集（常会・臨時会・特別会）と参議院の緊急集会（だれが求め、だれが決めるか）"
       },
       {
        "id": "con-diet-autonomy-discipline-001",

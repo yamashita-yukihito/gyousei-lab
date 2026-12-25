@@ -2580,12 +2580,12 @@
         },
         {
           "choiceId": "goukakudojyo:1340:choice:3",
-          "relation": "same_topic",
+          "relation": "condition",
           "note": "平成30年問10肢3（×）。職権取消しに期間の制限は無い。争訟手続で効力を争えなくなった処分でも、処分をした行政庁などは、自ら違法・不当を認めて取り消せる（判例）。授益的処分では、信頼保護との比較衡量で制限されることがある。"
         },
         {
           "choiceId": "goukakudojyo:1698:choice:1",
-          "relation": "same_topic",
+          "relation": "condition",
           "note": "令和6年問8肢1（×）。処分の取消しは、取消訴訟の判決や不服申立ての裁決・決定だけではない。行政庁が自ら行う職権取消しもあり、取消しについての個別の法律の根拠は要らない。"
         }
       ],
@@ -3218,7 +3218,7 @@
         },
         {
           "choiceId": "goukakudojyo_archive:214:choice:1",
-          "relation": "same_topic",
+          "relation": "application",
           "note": "平成24年問24肢1（×）。河川敷の占用許可は、名前は「許可」でも講学上は「特許」で、河川管理者に裁量がある。"
         }
       ],
@@ -4157,19 +4157,19 @@
         },
         {
           "choiceId": "goukakudojyo:1704:choice:1",
-          "relation": "same_topic"
+          "relation": "parallel_rule"
         },
         {
           "choiceId": "goukakudojyo:1704:choice:3",
-          "relation": "same_topic"
+          "relation": "parallel_rule"
         },
         {
           "choiceId": "goukakudojyo:1646:choice:3",
-          "relation": "same_topic"
+          "relation": "parallel_rule"
         },
         {
           "choiceId": "goukakudojyo_archive:325:choice:1",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "平成22年問15肢1（×。法改正に合わせた改題版）。審査請求人は、裁決があるまで、いつでも審査請求を取り下げられる。審理員の同意は要らない（27条1項）。"
         },
         {
@@ -4383,11 +4383,11 @@
         },
         {
           "choiceId": "goukakudojyo:1713:choice:1",
-          "relation": "same_topic"
+          "relation": "parallel_rule"
         },
         {
           "choiceId": "goukakudojyo:1713:choice:3",
-          "relation": "same_topic"
+          "relation": "parallel_rule"
         }
       ],
       "review": {
@@ -4579,7 +4579,7 @@
         },
         {
           "choiceId": "goukakudojyo_archive:453:choice:4",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "平成20年問23肢4（×）。議会の議決があれば、財産を適正な対価なくして譲渡できる（96条1項6号・237条2項）。"
         }
       ],
@@ -4698,7 +4698,7 @@
         },
         {
           "choiceId": "goukakudojyo:1518:choice:4",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "令和3年問8の答え（○）。地方自治法が時効の援用を要しないとしているのは、適正かつ画一的な処理のため。だから、時効の主張が信義則に反して許されないとされる場合は、極めて限定される。"
         },
         {
@@ -4718,7 +4718,7 @@
         },
         {
           "choiceId": "goukakudojyo:1700:choice:5",
-          "relation": "same_topic",
+          "relation": "exception",
           "note": "令和6年問10の肢5（×）。通達に従って手当を打ち切った地方公共団体が、通達の廃止後に消滅時効を主張することは、信義則に反して許されない。時効の主張が信義則に反する例。"
         }
       ],
@@ -5036,7 +5036,7 @@
         },
         {
           "choiceId": "goukakudojyo:1655:choice:3",
-          "relation": "same_topic",
+          "relation": "related_case",
           "note": "令和5年問25肢3（○）。厚木基地の自衛隊機の運航差止めも、抗告訴訟としての差止めの訴えとして適法とされた（最判平28.12.8。ただし請求は棄却）。"
         }
       ],
@@ -5115,7 +5115,7 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo:1222:choice:1",
-          "relation": "wording_variant"
+          "relation": "same_rule"
         },
         {
           "choiceId": "goukakudojyo:1341:choice:4",
@@ -5232,7 +5232,7 @@
         },
         {
           "choiceId": "goukakudojyo:1763:choice:5",
-          "relation": "wording_variant"
+          "relation": "same_rule"
         },
         {
           "choiceId": "goukakudojyo:1522:choice:2",
@@ -5353,7 +5353,7 @@
         },
         {
           "choiceId": "goukakudojyo:1763:choice:2",
-          "relation": "wording_variant"
+          "relation": "same_rule"
         },
         {
           "choiceId": "goukakudojyo:1581:choice:4",
@@ -5548,7 +5548,7 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo:1413:choice:3",
-          "relation": "wording_variant"
+          "relation": "same_rule"
         },
         {
           "choiceId": "goukakudojyo:1232:choice:4",
@@ -5677,15 +5677,15 @@
         },
         {
           "choiceId": "goukakudojyo:1596:choice:3",
-          "relation": "same_topic"
+          "relation": "condition"
         },
         {
           "choiceId": "goukakudojyo_archive:331:choice:3",
-          "relation": "same_topic"
+          "relation": "condition"
         },
         {
           "choiceId": "goukakudojyo:1413:choice:1",
-          "relation": "same_topic"
+          "relation": "parallel_rule"
         },
         {
           "choiceId": "goukakudojyo:1292:choice:4",
@@ -5772,7 +5772,7 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo:1293:choice:5",
-          "relation": "wording_variant"
+          "relation": "same_rule"
         },
         {
           "choiceId": "goukakudojyo:1473:choice:3",
@@ -5889,7 +5889,7 @@
         },
         {
           "choiceId": "goukakudojyo:1763:choice:4",
-          "relation": "wording_variant"
+          "relation": "same_rule"
         },
         {
           "choiceId": "goukakudojyo:1582:choice:3",
@@ -6018,7 +6018,7 @@
         },
         {
           "choiceId": "goukakudojyo:1764:choice:5",
-          "relation": "wording_variant"
+          "relation": "same_rule"
         },
         {
           "choiceId": "goukakudojyo:1225:choice:1",
@@ -6166,7 +6166,7 @@
         },
         {
           "choiceId": "goukakudojyo:1594:choice:2",
-          "relation": "wording_variant"
+          "relation": "same_rule"
         },
         {
           "choiceId": "goukakudojyo:1354:choice:2",
@@ -6189,7 +6189,7 @@
         },
         {
           "choiceId": "goukakudojyo:1712:choice:5",
-          "relation": "same_topic",
+          "relation": "contrast",
           "note": "令和6年問22肢5（×）。機関委任事務の仕組みが無くなっても、すべてが自治事務になったわけではない。法定受託事務もある。"
         }
       ],
@@ -6278,7 +6278,7 @@
         },
         {
           "choiceId": "goukakudojyo:1705:choice:2",
-          "relation": "wording_variant"
+          "relation": "same_rule"
         },
         {
           "choiceId": "goukakudojyo:1284:choice:1",
@@ -6581,7 +6581,7 @@
         },
         {
           "choiceId": "goukakudojyo:1642:choice:2",
-          "relation": "wording_variant"
+          "relation": "same_rule"
         },
         {
           "choiceId": "goukakudojyo:1283:choice:3",
@@ -6813,7 +6813,7 @@
         },
         {
           "choiceId": "goukakudojyo_archive:381:choice:4",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "平成21年問11肢4（×）。参加を決めるのは主宰者で、聴聞の節の規定に基づく処分には審査請求できない（27条）。"
         },
         {
@@ -6915,11 +6915,11 @@
         },
         {
           "choiceId": "goukakudojyo_archive:80:choice:5",
-          "relation": "same_topic"
+          "relation": "parallel_rule"
         },
         {
           "choiceId": "goukakudojyo:1582:choice:5",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "令和4年問12肢5（×）。主宰できない者は、法律（19条2項）が自ら定めている。政令に委任しているのは、主宰者になれる者（19条1項の「その他政令で定める者」）のほう。"
         },
         {
@@ -7146,7 +7146,7 @@
         },
         {
           "choiceId": "goukakudojyo:1642:choice:1",
-          "relation": "same_topic"
+          "relation": "parallel_rule"
         },
         {
           "choiceId": "goukakudojyo:1761:choice:4",
@@ -7434,7 +7434,7 @@
         },
         {
           "choiceId": "goukakudojyo_archive:141:choice:3",
-          "relation": "same_topic",
+          "relation": "condition",
           "note": "平成25年問11肢3（○。この問の答え。法改正に合わせた改題版）。当事者は代理人を選べる（16条）。期日に出る代わりに、期日までに陳述書と証拠書類等を主宰者に出せる（21条1項）。"
         }
       ],
@@ -7518,7 +7518,7 @@
         },
         {
           "choiceId": "goukakudojyo:1342:choice:4",
-          "relation": "wording_variant"
+          "relation": "same_rule"
         },
         {
           "choiceId": "goukakudojyo:1401:choice:1",
@@ -7555,7 +7555,7 @@
         },
         {
           "choiceId": "goukakudojyo:1762:choice:ウ",
-          "relation": "same_topic",
+          "relation": "contrast",
           "note": "令和7年問12ウ（×）。中止などを求められるのは、法律に根拠のある行政指導（36条の2）。それに続く命令（処分）をしないよう求める手続は、行政手続法に無い。"
         },
         {
@@ -7826,7 +7826,7 @@
         },
         {
           "choiceId": "goukakudojyo:1284:choice:5",
-          "relation": "wording_variant"
+          "relation": "same_rule"
         },
         {
           "choiceId": "goukakudojyo:1584:choice:1",
@@ -7931,7 +7931,7 @@
         },
         {
           "choiceId": "goukakudojyo:1525:choice:3",
-          "relation": "wording_variant"
+          "relation": "same_rule"
         },
         {
           "choiceId": "goukakudojyo:1224:choice:1",
@@ -8054,7 +8054,7 @@
         },
         {
           "choiceId": "goukakudojyo_archive:504:choice:3",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "平成19年問14肢3（×）。再審査請求は手続に参加できなかった第三者のための制度ではなく、再審査請求期間の定めもある（62条）。"
         },
         {
@@ -8382,7 +8382,7 @@
         },
         {
           "choiceId": "goukakudojyo:1524:choice:4",
-          "relation": "wording_variant"
+          "relation": "same_rule"
         },
         {
           "choiceId": "goukakudojyo:1525:choice:1",
@@ -8462,7 +8462,7 @@
         },
         {
           "choiceId": "goukakudojyo:1644:choice:5",
-          "relation": "wording_variant"
+          "relation": "same_rule"
         },
         {
           "choiceId": "goukakudojyo:1344:choice:5",
@@ -8538,7 +8538,7 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo:1585:choice:1",
-          "relation": "wording_variant"
+          "relation": "same_rule"
         },
         {
           "choiceId": "goukakudojyo:1225:choice:2",
@@ -8550,7 +8550,7 @@
         },
         {
           "choiceId": "goukakudojyo:1344:choice:5",
-          "relation": "same_topic"
+          "relation": "opposite_claim"
         },
         {
           "choiceId": "goukakudojyo:1406:choice:2",
@@ -8683,7 +8683,7 @@
         },
         {
           "choiceId": "goukakudojyo:1406:choice:2",
-          "relation": "same_topic"
+          "relation": "parallel_rule"
         }
       ],
       "review": {
@@ -8764,7 +8764,7 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo:1524:choice:3",
-          "relation": "wording_variant"
+          "relation": "same_rule"
         },
         {
           "choiceId": "goukakudojyo:1225:choice:3",
@@ -9027,12 +9027,12 @@
         },
         {
           "choiceId": "goukakudojyo:1407:choice:5",
-          "relation": "same_topic",
+          "relation": "opposite_claim",
           "note": "令和元年問17肢5（○）。取消訴訟の執行停止でも、効力の停止は、執行や続行の停止で目的を達することができるときはできない（行政事件訴訟法25条2項ただし書）。"
         },
         {
           "choiceId": "goukakudojyo_archive:627:choice:4",
-          "relation": "same_topic",
+          "relation": "contrast",
           "note": "平成27年問17肢4（×）。執行の停止と効力の停止を入れ替えた形。最後の手段は効力の停止（行政事件訴訟法25条2項ただし書）。"
         }
       ],
@@ -9105,7 +9105,7 @@
         },
         {
           "choiceId": "goukakudojyo:1588:choice:5",
-          "relation": "wording_variant"
+          "relation": "same_rule"
         },
         {
           "choiceId": "goukakudojyo_archive:208:choice:5",
@@ -9312,7 +9312,7 @@
         },
         {
           "choiceId": "goukakudojyo:1588:choice:3",
-          "relation": "wording_variant"
+          "relation": "same_rule"
         }
       ],
       "review": {
@@ -9381,7 +9381,7 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo:1229:choice:5",
-          "relation": "wording_variant"
+          "relation": "same_rule"
         },
         {
           "choiceId": "goukakudojyo:1588:choice:2",
@@ -9567,7 +9567,7 @@
         },
         {
           "choiceId": "goukakudojyo:1474:choice:3",
-          "relation": "wording_variant"
+          "relation": "same_rule"
         },
         {
           "choiceId": "goukakudojyo:1294:choice:5",
@@ -9664,7 +9664,7 @@
         },
         {
           "choiceId": "goukakudojyo:1763:choice:1",
-          "relation": "wording_variant"
+          "relation": "same_rule"
         },
         {
           "choiceId": "goukakudojyo:1223:choice:2",
@@ -9707,12 +9707,12 @@
         },
         {
           "choiceId": "goukakudojyo_archive:261:choice:1",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "平成23年問11肢1（○）。拒否処分も不利益処分も、書面でするときは理由も書面で示す。"
         },
         {
           "choiceId": "goukakudojyo_archive:623:choice:5",
-          "relation": "same_topic",
+          "relation": "opposite_claim",
           "note": "平成27年問13肢5（○）。不許可のときは、処分と同時に（書面でするときは書面で）理由を示す。"
         }
       ],
@@ -9890,7 +9890,7 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo:1641:choice:5",
-          "relation": "wording_variant"
+          "relation": "same_rule"
         },
         {
           "choiceId": "goukakudojyo:1342:choice:3",
@@ -10005,7 +10005,7 @@
         },
         {
           "choiceId": "goukakudojyo:1656:choice:4",
-          "relation": "wording_variant"
+          "relation": "same_rule"
         }
       ],
       "review": {
@@ -10105,7 +10105,7 @@
         },
         {
           "choiceId": "goukakudojyo:1280:choice:4",
-          "relation": "same_topic",
+          "relation": "wording_variant",
           "note": "平成29年問10肢4（×）。行政代執行法が執行罰を条例で定めることを許している、とする誤り。そうした規定は無い。"
         },
         {
@@ -10213,7 +10213,7 @@
         },
         {
           "choiceId": "goukakudojyo:1528:choice:1",
-          "relation": "wording_variant"
+          "relation": "same_rule"
         },
         {
           "choiceId": "goukakudojyo:1408:choice:1",
@@ -10727,7 +10727,7 @@
         },
         {
           "choiceId": "goukakudojyo:1762:choice:イ",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "令和7年問12イ（○）。勧告（行政指導）に携わる者は、相手方に、趣旨・内容・責任者を明確に示さなければならない（行政手続法35条1項）。"
         },
         {
@@ -10737,7 +10737,7 @@
         },
         {
           "choiceId": "goukakudojyo:1702:choice:ア",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "令和6年問12ア（○）。許認可の権限を使えると示すときは、趣旨・内容・責任者に加えて、根拠となる法令の条項なども示す（35条2項）。"
         }
       ],
@@ -11034,7 +11034,7 @@
         },
         {
           "choiceId": "goukakudojyo:1526:choice:ア",
-          "relation": "same_topic",
+          "relation": "condition",
           "note": "令和3年問16ア（×。「誤っているもの」の組合せを選ぶ問で、答えの1つ）。期間を過ぎたあとに処分の無効の確認を求める審査請求、という定めは無い。"
         },
         {
@@ -11203,7 +11203,7 @@
         },
         {
           "choiceId": "goukakudojyo:1405:choice:1",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "令和元年問15肢1（○）。経由のときに処分庁がすることまで書いた形。処分庁は、審査請求書を直ちに審査庁へ送る（21条2項）。"
         },
         {
@@ -13302,12 +13302,12 @@
         },
         {
           "choiceId": "goukakudojyo:1769:choice:エ",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "令和7年問19エ（○。答えに入る）。第三者効（32条1項）は、差止めの訴えにも準用されていない。"
         },
         {
           "choiceId": "goukakudojyo_archive:206:choice:2",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "平成24年問16肢2（○。この問の答え）。取消判決の第三者効（32条1項）は、無効確認訴訟に準用されていない。執行停止の決定の第三者効（32条2項）は、準用されている（38条3項）。"
         },
         {
@@ -14748,7 +14748,7 @@
         },
         {
           "choiceId": "goukakudojyo_archive:450:choice:1",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "平成20年問20肢1（×）。裁判官の裁判も「公権力の行使」に当たる。司法作用だから当たらない、という理由は誤り。同じ問の肢2は、国会議員の立法で同じ形の誤りを作っている。"
         }
       ],
@@ -15588,7 +15588,7 @@
         },
         {
           "choiceId": "goukakudojyo:1650:choice:4",
-          "relation": "same_topic"
+          "relation": "condition"
         },
         {
           "choiceId": "goukakudojyo_archive:330:choice:1",
@@ -17606,7 +17606,7 @@
         },
         {
           "choiceId": "goukakudojyo:1777:choice:1",
-          "relation": "same_topic"
+          "relation": "parallel_rule"
         }
       ],
       "review": {
@@ -18069,7 +18069,7 @@
         },
         {
           "choiceId": "goukakudojyo:1598:choice:1",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "令和4年問28肢1（○）。平穏・公然・善意は186条1項で推定される。無過失も、188条を根拠に推定される（最判昭41.6.9）。"
         },
         {
@@ -19159,7 +19159,7 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo_archive:463:choice:ウ",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "平成20年問33ウ（○）。使い方の決まり。各共有者は、共有物の「全部」を、持分に応じて使える（249条1項）。"
         },
         {
@@ -19400,12 +19400,12 @@
         },
         {
           "choiceId": "goukakudojyo_archive:220:choice:1",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "平成24年問29肢1（×）。公道に通じない土地の所有者が通行権（210条）を主張するのに、所有権の登記は要らない。"
         },
         {
           "choiceId": "goukakudojyo_archive:220:choice:2",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "平成24年問29肢2（○。答え）。分筆で生じた袋地の無償の通行権（213条）は、囲んでいる土地が売られても、買った人に主張できる。"
         },
         {
@@ -19530,7 +19530,7 @@
         },
         {
           "choiceId": "goukakudojyo_archive:98:choice:ウ",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "平成26年問29ウ（×）。土地の共有者の1人は、自分の持分についてだけ地役権を消すこともできない（282条1項）。"
         },
         {
@@ -19711,7 +19711,7 @@
         },
         {
           "choiceId": "goukakudojyo_archive:99:choice:1",
-          "relation": "same_topic",
+          "relation": "application",
           "note": "平成26年問30肢1（○）。目的債権が譲渡され対抗要件が備えられた後でも、第三債務者が弁済する前なら、抵当権者は自ら差し押さえて物上代位できる（最判平10.1.30）。"
         }
       ],
@@ -20094,12 +20094,12 @@
         },
         {
           "choiceId": "goukakudojyo_archive:159:choice:3",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "平成25年問29肢3（×）。代金が未払いなら、所有権はAに残っている。Cは、Bから所有権を承継取得できない。"
         },
         {
           "choiceId": "goukakudojyo:1659:choice:5",
-          "relation": "same_topic",
+          "relation": "application",
           "note": "令和5年問29肢5（×。この問の答え）。占有改定を受けていても、代金が未払いの所有権留保の商品には、売主に譲渡担保権を主張できない（最判平30.12.7）。"
         },
         {
@@ -20809,7 +20809,7 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo_archive:462:choice:4",
-          "relation": "same_topic",
+          "relation": "application",
           "note": "平成20年問32肢4（○）。価格の騰貴という特別の事情があれば、騰貴した現在の価格を特別損害として賠償を請求できる（416条2項・最判昭37.11.16・最判昭47.4.20）。"
         }
       ],
@@ -21029,11 +21029,11 @@
         },
         {
           "choiceId": "goukakudojyo:1781:choice:4",
-          "relation": "same_topic"
+          "relation": "parallel_rule"
         },
         {
           "choiceId": "goukakudojyo:1781:choice:5",
-          "relation": "same_topic"
+          "relation": "parallel_rule"
         }
       ],
       "review": {
@@ -21563,9 +21563,9 @@
       },
       "frequency": {
         "label": "重要論点",
-        "occurrences": 2,
-        "yearCount": 2,
-        "recentOccurrences": 2,
+        "occurrences": 1,
+        "yearCount": 1,
+        "recentOccurrences": 1,
         "archiveOccurrences": 0,
         "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
@@ -22040,9 +22040,9 @@
       },
       "frequency": {
         "label": "繰り返し出題",
-        "occurrences": 4,
-        "yearCount": 4,
-        "recentOccurrences": 3,
+        "occurrences": 3,
+        "yearCount": 3,
+        "recentOccurrences": 2,
         "archiveOccurrences": 1,
         "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
         "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
@@ -22684,7 +22684,7 @@
         },
         {
           "choiceId": "goukakudojyo:1601:choice:2",
-          "relation": "same_topic",
+          "relation": "contrast",
           "note": "令和4年問31肢2（×）。不可抗力で滅失しても、買主は履行不能を理由に、催告なしで契約を解除できる（542条1項1号）。解除に売主の帰責事由は要らない。"
         },
         {
@@ -23510,17 +23510,17 @@
         },
         {
           "choiceId": "goukakudojyo:1357:choice:3",
-          "relation": "same_topic",
+          "relation": "condition",
           "note": "平成30年問27肢3（×）。やむを得ない事由があっても脱退を許さない約定は無効（678条のその部分は強行法規。判例）。"
         },
         {
           "choiceId": "goukakudojyo_archive:163:choice:3",
-          "relation": "same_topic",
+          "relation": "condition",
           "note": "平成25年問33肢3（×）。存続期間を定めないときでも、やむを得ない事由があれば組合に不利な時期に脱退できる（678条1項ただし書）。"
         },
         {
           "choiceId": "goukakudojyo_archive:163:choice:4",
-          "relation": "same_topic",
+          "relation": "application",
           "note": "平成25年問33肢4（×）。任意の脱退を許さない約定は無効なので、やむを得ない事由があれば脱退できる（判例）。"
         }
       ],
@@ -24149,7 +24149,7 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo:1718:choice:3",
-          "relation": "same_topic"
+          "relation": "contrast"
         },
         {
           "choiceId": "goukakudojyo:1665:choice:イ",
@@ -24757,7 +24757,7 @@
         },
         {
           "choiceId": "goukakudojyo:1507:choice:5",
-          "relation": "same_topic"
+          "relation": "parallel_rule"
         }
       ],
       "review": {
@@ -26734,7 +26734,7 @@
         },
         {
           "choiceId": "goukakudojyo:1427:choice:ア",
-          "relation": "same_topic"
+          "relation": "opposite_claim"
         }
       ],
       "evidenceHighlights": [
@@ -26811,7 +26811,7 @@
         },
         {
           "choiceId": "goukakudojyo:1487:choice:ウ",
-          "relation": "same_topic"
+          "relation": "exception"
         }
       ],
       "evidenceHighlights": [
@@ -26882,19 +26882,19 @@
         },
         {
           "choiceId": "goukakudojyo:1427:choice:ウ",
-          "relation": "same_topic"
+          "relation": "parallel_rule"
         },
         {
           "choiceId": "goukakudojyo:1247:choice:イ",
-          "relation": "same_topic"
+          "relation": "parallel_rule"
         },
         {
           "choiceId": "goukakudojyo:1247:choice:ウ",
-          "relation": "same_topic"
+          "relation": "parallel_rule"
         },
         {
           "choiceId": "goukakudojyo:1547:choice:2",
-          "relation": "same_topic"
+          "relation": "parallel_rule"
         }
       ],
       "evidenceHighlights": [
@@ -26985,7 +26985,7 @@
         },
         {
           "choiceId": "goukakudojyo:1487:choice:エ",
-          "relation": "same_topic"
+          "relation": "parallel_rule"
         }
       ],
       "evidenceHighlights": [
@@ -27077,11 +27077,11 @@
         },
         {
           "choiceId": "goukakudojyo:1667:choice:ア",
-          "relation": "same_topic"
+          "relation": "parallel_rule"
         },
         {
           "choiceId": "goukakudojyo:1667:choice:イ",
-          "relation": "same_topic"
+          "relation": "parallel_rule"
         },
         {
           "choiceId": "goukakudojyo:1667:choice:オ",
@@ -27089,7 +27089,7 @@
         },
         {
           "choiceId": "goukakudojyo:1787:choice:5",
-          "relation": "same_topic"
+          "relation": "parallel_rule"
         }
       ],
       "evidenceHighlights": [
@@ -27372,7 +27372,7 @@
         },
         {
           "choiceId": "goukakudojyo:1394:choice:1",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "令和元年問4肢1（×）。結論の違憲は合っているが、理由が違う。決定は、補充的であることは重要でないとし、法律婚の制度自体は定着しているとしたうえで、社会の変化などを総合して合理的な根拠が失われたとした。立法目的が不合理だとはしていない。",
           "role": "application"
         }
@@ -27565,7 +27565,7 @@
         },
         {
           "choiceId": "goukakudojyo:1753:choice:3",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "令和7年問3肢3（×）。判決は、性別による区別だから厳格な基準、とはしていない。国会の立法裁量を前提に、婚姻をする自由が十分尊重に値することを考慮して、立法目的の合理的な根拠と区別の合理性を見た。",
           "role": "rule"
         }
@@ -27671,7 +27671,7 @@
         },
         {
           "choiceId": "goukakudojyo:1514:choice:1",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "role": "rule"
         }
       ],
@@ -28169,13 +28169,13 @@
         },
         {
           "choiceId": "goukakudojyo_archive:254:choice:4",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "判決の1段目。93条2項の「住民」は日本国民のことなので、憲法は外国人に地方選挙権を保障していない（○）。",
           "role": "rule"
         },
         {
           "choiceId": "goukakudojyo_archive:254:choice:5",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "判決の3段目。与えるかどうかは国会の立法裁量で、与えていなくても違憲ではない（○）。「仮に…としても」の言い回しは、判決の傍論の性格をそのまま映している。",
           "role": "rule"
         },
@@ -29248,7 +29248,7 @@
         },
         {
           "choiceId": "goukakudojyo:1753:choice:5",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "令和7年問3肢5（×）。法の下の平等の問題の中の肢。判例（堀木訴訟）は、25条の具体化を立法府の広い裁量にゆだね、著しく合理性を欠き明らかに裁量の逸脱・濫用と見ざるを得ない場合を除いて、裁判所の審査に適さないとした。「厳格かつ慎重に審査」が誤り。",
           "role": "rule"
         }
@@ -29362,7 +29362,7 @@
         },
         {
           "choiceId": "goukakudojyo:1696:choice:1",
-          "relation": "same_topic",
+          "relation": "contrast",
           "role": "application"
         },
         {
@@ -29576,7 +29576,7 @@
         },
         {
           "choiceId": "goukakudojyo:1697:choice:4",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "令和6年問7肢4（○。この問の答え）。緊急集会は衆議院の解散中に開かれる。その間も、参議院議員には不逮捕特権と免責特権が及ぶ。"
         }
       ],
@@ -29736,7 +29736,7 @@
         },
         {
           "choiceId": "goukakudojyo:1215:choice:2",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "平成28年問5肢2（×＝憲法に明文が無い、という意味。この問の答え）。内閣の法律案の提出は、内閣法5条に書かれている。"
         },
         {
@@ -29993,7 +29993,7 @@
         },
         {
           "choiceId": "goukakudojyo:1635:choice:2",
-          "relation": "same_topic"
+          "relation": "parallel_rule"
         }
       ],
       "review": {
@@ -30154,7 +30154,7 @@
         },
         {
           "choiceId": "goukakudojyo_archive:76:choice:2",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "平成26年問7肢2（×）。承認に衆議院の優越があるのは正しい（61条・60条2項）。だから法律に劣る、という結論が誤り。条約は法律より上。"
         },
         {
@@ -30179,7 +30179,7 @@
         },
         {
           "choiceId": "goukakudojyo:1576:choice:1",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "令和4年問6肢1（×）。条約の締結には、事前か、時宜によっては事後に、国会の承認が要る（73条3号）。承認なしでよい例外は無い。"
         }
       ],
@@ -31036,15 +31036,15 @@
         },
         {
           "choiceId": "goukakudojyo:1397:choice:1",
-          "relation": "same_topic"
+          "relation": "parallel_rule"
         },
         {
           "choiceId": "goukakudojyo:1635:choice:5",
-          "relation": "same_topic"
+          "relation": "wording_variant"
         },
         {
           "choiceId": "goukakudojyo:1577:choice:5",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "role": "rule"
         }
       ],
@@ -31543,7 +31543,7 @@
         },
         {
           "choiceId": "goukakudojyo:1772:choice:4",
-          "relation": "same_topic",
+          "relation": "application",
           "role": "application",
           "note": "○（妥当でないものを選ぶ問題の正しい側）。この事件の結論。条例で算定の基準を定めていれば、料率の決定・公示を市長に任せても84条の趣旨に反しない。"
         },
@@ -31686,12 +31686,12 @@
         },
         {
           "choiceId": "goukakudojyo:1576:choice:5",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "令和4年問6の肢5（×）。予算も暫定予算も成立しない場面でも、内閣は自分の判断で予備費を設けて使えない。国会の議決なしに使う道は無い。"
         },
         {
           "choiceId": "exam2026:q7:choice:4",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "令和8年度問7の肢4（×）。予備費は「国会の議決に基づいて」設ける。国会の議決に基づかない支出は認められない、という同じ筋。"
         }
       ],
@@ -31805,7 +31805,7 @@
         },
         {
           "choiceId": "goukakudojyo_archive:195:choice:2",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "平成24年問5の肢2（○）。憲法86条そのまま。予算を作って出すのは内閣、審議して議決するのは国会。"
         },
         {
@@ -32036,7 +32036,7 @@
         },
         {
           "choiceId": "goukakudojyo:1276:choice:1",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "平成29年問6の答え（○）。宮澤俊義の文章の空欄補充で、予算は「法律」とは別の「予算」という形式（予算法形式説）。予算が法律と別物であることの根拠。"
         },
         {
@@ -32344,7 +32344,7 @@
         },
         {
           "choiceId": "goukakudojyo:1396:choice:1",
-          "relation": "same_topic",
+          "relation": "opposite_claim",
           "role": "rule"
         }
       ],
@@ -32742,7 +32742,7 @@
         },
         {
           "choiceId": "goukakudojyo:1332:choice:ウ",
-          "relation": "same_topic"
+          "relation": "parallel_rule"
         },
         {
           "choiceId": "goukakudojyo:1332:choice:ア",
@@ -34528,7 +34528,7 @@
         },
         {
           "choiceId": "goukakudojyo:1741:choice:5",
-          "relation": "same_topic"
+          "relation": "contrast"
         },
         {
           "choiceId": "goukakudojyo:1741:choice:3",
@@ -36098,7 +36098,7 @@
       "correction": "当期純利益が出ていても、株主に交付する金銭等の帳簿価額の総額は、配当の効力発生日における**分配可能額を超えることができません**@@（会社法461条1項8号）@@。純利益の額ではなく、分配可能額が法定の上限です。",
       "memoryPoint": "黒字でも、配当の絶対上限は==効力発生日の分配可能額==",
       "explanations": {
-        "normal": "@@会社法461条1項@@は、剰余金の配当により株主へ交付する金銭等の帳簿価額の総額を、__配当の効力発生日における分配可能額以下__に制限します。当期純利益を計上したことだけでは、この上限を超えられません。また、純資産額が300万円を下回る場合は配当自体ができません@@（同法458条）@@。",
+        "normal": "@@会社法461条1項@@は、剰余金の配当により株主へ交付する金銭等の帳簿価額の総額を、__配当の効力発生日における分配可能額以下__に制限します。当期純利益を計上したことだけでは、この上限を超えられません。また、純資産額が300万円を下回る場合は配当自体ができません@@（同法458条）@@。\n\n上限を超えて配ってしまったときは、金銭等の交付を受けた**株主**は、会社に対して、交付を受けた金銭等の帳簿価額に相当する金銭を支払う義務を負います@@（462条1項）@@。株主が、上限を超えていたことを知らなくても（善意でも）、==会社に対するこの義務はなくなりません==。",
         "deepDive": {
           "background": "決算上の利益が出ていても、その後の損失や自己株式などを踏まえると、株主へ回してよい財産が十分とは限りません。会社に残すべき財産を守り、債権者への支払いに穴をあけないための上限です。",
           "trap": "**当期純利益**と**分配可能額**を同じものとして扱う肢に注意します。黒字かどうかではなく、配当が効力を生じる日の分配可能額を確認します。",
@@ -36108,7 +36108,7 @@
       },
       "legalBasis": [
         {
-          "label": "会社法458条・461条（2026年4月1日基準）",
+          "label": "会社法458条・461条・462条1項・463条1項（2026年4月1日基準）",
           "url": "https://laws.e-gov.go.jp/law/417AC0000000086"
         }
       ],
@@ -36130,7 +36130,8 @@
         },
         {
           "choiceId": "goukakudojyo:1370:choice:3",
-          "relation": "same_topic"
+          "relation": "parallel_rule",
+          "note": "平成30年問40肢3（×）。善意の株主も、会社に対しては支払う義務を負う（462条1項）。善意の株主が断れるのは、会社に支払った業務執行者などからの求償（463条1項）。"
         },
         {
           "choiceId": "goukakudojyo:1488:choice:5",
@@ -37397,12 +37398,12 @@
         },
         {
           "choiceId": "goukakudojyo_archive:321:choice:3",
-          "relation": "same_topic",
+          "relation": "condition",
           "note": "平成22年問11肢3（○）。意見を出せる者に制限は無く、利害関係と関わりなく何人でも出せる。"
         },
         {
           "choiceId": "goukakudojyo_archive:621:choice:3",
-          "relation": "same_topic",
+          "relation": "condition",
           "note": "平成27年問11肢3（×）。特別の利害関係を有する者に個別に意見を求める義務は無い。"
         }
       ],
@@ -37635,11 +37636,11 @@
         },
         {
           "choiceId": "goukakudojyo:1521:choice:4",
-          "relation": "same_topic"
+          "relation": "parallel_rule"
         },
         {
           "choiceId": "goukakudojyo:1521:choice:5",
-          "relation": "same_topic"
+          "relation": "parallel_rule"
         },
         {
           "choiceId": "exam2026:q12:choice:3",
@@ -37658,17 +37659,17 @@
         },
         {
           "choiceId": "goukakudojyo_archive:202:choice:4",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "平成24年問12肢4（×）。意見を公募しても、命令等を定めないことにしてよい。そのときは、その旨などを公示する（43条4項）。"
         },
         {
           "choiceId": "goukakudojyo:1343:choice:2",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "平成30年問13肢2（×）。提出意見は、整理・要約したものを公示してもよい（43条2項）。"
         },
         {
           "choiceId": "goukakudojyo_archive:202:choice:3",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "平成24年問12肢3（×）。同じ意見が一定数を超えたものだけ考慮するという決まりは無い。考慮した結果とその理由を公示する（43条1項4号）。"
         }
       ],
@@ -37851,7 +37852,7 @@
         },
         {
           "choiceId": "goukakudojyo_archive:89:choice:1",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "平成26年問20肢1（×）。土地収用の補償は完全な補償で（最判昭48.10.18）、額を収用委員会の広い裁量に委ねてはいない。"
         },
         {
@@ -38612,7 +38613,7 @@
         },
         {
           "choiceId": "goukakudojyo:1296:choice:ア",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "平成29年問26ア（○。答えの組合せはア・ウ）。教示をしなかったことを理由に、処分そのものが取り消されることはない。救われるのは、不服申立書の出し先。"
         },
         {
@@ -39059,12 +39060,12 @@
         },
         {
           "choiceId": "goukakudojyo:1711:choice:1",
-          "relation": "same_topic",
+          "relation": "wording_variant",
           "note": "令和6年問21肢1（×）。建築主事を置く地方公共団体は責任を負う。"
         },
         {
           "choiceId": "goukakudojyo:1775:choice:4",
-          "relation": "same_topic",
+          "relation": "application",
           "note": "令和7年問25肢4（×）。取消訴訟を損害賠償の訴えに変更したら、被告は建築主事を置く地方公共団体。"
         },
         {
@@ -40507,7 +40508,7 @@
         },
         {
           "choiceId": "goukakudojyo_archive:517:choice:2",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "平成19年問27肢2（○）。悪意でも、過失があっても、20年占有を続ければ取得できる（162条1項）。"
         }
       ],
@@ -41544,7 +41545,7 @@
         },
         {
           "choiceId": "goukakudojyo_archive:628:choice:ウ",
-          "relation": "same_topic"
+          "relation": "parallel_rule"
         }
       ],
       "review": {
@@ -41960,7 +41961,7 @@
         },
         {
           "choiceId": "goukakudojyo:1759:choice:ア",
-          "relation": "same_topic",
+          "relation": "application",
           "note": "令和7年問9ア（○）。法律違反の過料は非訟事件手続法で裁判所が科す。当事者の陳述を聴き、即時抗告もできるので、憲法31条の適正手続に反しない（最大決昭41.12.27）。"
         }
       ],
@@ -42150,7 +42151,7 @@
         },
         {
           "choiceId": "goukakudojyo:1458:choice:3",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "令和2年問8肢3（判決文の内容に合う肢）。制裁を目的としない情報提供型の公表は、権利を制限したり義務を課したりしないので、行政行為ではなく非権力的事実行為に当たる。"
         }
       ],
@@ -44238,12 +44239,12 @@
         },
         {
           "choiceId": "goukakudojyo_archive:397:choice:4",
-          "relation": "same_topic",
+          "relation": "application",
           "note": "平成21年問27肢4（○）。Aに頼まれた代理人B（任意代理）が未成年者でも、Aは未成年を理由に取り消せない（102条本文）。"
         },
         {
           "choiceId": "goukakudojyo_archive:219:choice:2",
-          "relation": "same_topic",
+          "relation": "contrast",
           "note": "平成24年問28肢2（×）。代理人に行為能力は要らない（102条本文）。"
         }
       ],
@@ -44405,7 +44406,7 @@
         },
         {
           "choiceId": "goukakudojyo:1418:choice:エ",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "令和元年問28エ（×。答えの肢）。復代理人は、特別の事情がないかぎり、本人だけでなく代理人にも引き渡す義務を負う（最判昭51.4.9）。"
         }
       ],
@@ -44672,7 +44673,7 @@
         },
         {
           "choiceId": "goukakudojyo_archive:525:choice:オ",
-          "relation": "same_topic"
+          "relation": "parallel_rule"
         }
       ],
       "frequency": {
@@ -44765,7 +44766,7 @@
         },
         {
           "choiceId": "goukakudojyo_archive:580:choice:1",
-          "relation": "same_topic"
+          "relation": "parallel_rule"
         },
         {
           "choiceId": "exam2026:q9:choice:2",
@@ -45144,7 +45145,7 @@
         },
         {
           "choiceId": "goukakudojyo_archive:320:choice:3",
-          "relation": "same_topic",
+          "relation": "contrast",
           "note": "平成22年問10肢3（×）。長が市と関連団体の両方を代表しても「行政内部の行為」だから双方代理の禁止は及ばない、とする誤り。判例は民法108条を類推適用する（最判平成16年7月13日）。"
         },
         {
@@ -45154,7 +45155,7 @@
         },
         {
           "choiceId": "goukakudojyo:1639:choice:ウ",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "令和5年問9ウ（○）。食品衛生法の営業の許可を受けずに食品を売っても、その売買契約は当然には無効にならない（判例）。食品衛生法は、無許可の営業を罰して取り締まるための決まり（取締法規）だから。"
         },
         {
@@ -45898,37 +45899,37 @@
         },
         {
           "choiceId": "goukakudojyo:1578:choice:ア",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "令和4年問8の空欄Aの候補ア（○）。朝日訴訟は、生活保護を受けるのを反射的利益ではなく法的権利（保護受給権）とした。"
         },
         {
           "choiceId": "goukakudojyo:1578:choice:エ",
-          "relation": "same_topic",
+          "relation": "contrast",
           "note": "令和4年問8の空欄Bの候補エ（○）。じん肺の労災保険給付と被爆者の健康管理手当は、一身専属ではないとして訴訟の承継が認められた。"
         },
         {
           "choiceId": "goukakudojyo:1578:choice:オ",
-          "relation": "same_topic",
+          "relation": "contrast",
           "note": "令和4年問8の空欄Cの候補オ（×）。健康管理手当が一身専属でない理由の一つは、社会保障的性質ではなく国家補償的性質（候補カ）。"
         },
         {
           "choiceId": "goukakudojyo:1339:choice:5",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "平成30年問9肢5（×）。公営住宅の使用権は、入居者の相続人が当然に承継するものではない（最判平2.10.18）。"
         },
         {
           "choiceId": "goukakudojyo:1474:choice:1",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "令和2年問24肢1（×）。住民訴訟は原告が死亡すると当然に終了し、相続人は住民であっても承継できない（最判昭55.2.22）。"
         },
         {
           "choiceId": "goukakudojyo_archive:558:choice:4",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "平成18年問8肢4（×）。公営住宅の入居者が死亡しても、相続人は使用権を当然には承継しない（判例）。相続人が低所得者でも同じ。同居していた人が住み続けるには、事業主体の承認が要る（公営住宅法27条6項）。"
         },
         {
           "choiceId": "goukakudojyo_archive:576:choice:4",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "平成18年問26肢4（×）。情報公開の開示請求権は、請求した本人だけの権利（一身専属）で相続されない。請求した人が死亡すると、非公開決定の取消訴訟は終わり、相続人は引き継げない（判例）。"
         }
       ],
@@ -46551,17 +46552,17 @@
         },
         {
           "choiceId": "goukakudojyo_archive:213:choice:2",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "平成24年問23肢2（○）。議会が長の不信任の議決をしたときは、長は、通知を受けた日から10日以内に議会を解散できる（地方自治法178条1項）。"
         },
         {
           "choiceId": "goukakudojyo_archive:90:choice:イ",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "平成26年問21イ（×）。解散後初めて招集された議会でも、再び不信任の議決はできる。そのときは、長は職を失う（178条2項）。"
         },
         {
           "choiceId": "goukakudojyo:1353:choice:ウ",
-          "relation": "same_topic",
+          "relation": "wording_variant",
           "note": "平成30年問23ウ（○）。長は、条例の制定に関する議決についても、異議があれば再議に付せる（176条1項）。"
         }
       ],
@@ -46655,7 +46656,7 @@
         },
         {
           "choiceId": "goukakudojyo_archive:272:choice:5",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "平成23年問22肢5（×）。専決処分ができるのは長だけで、委員会や委員はできない（179条・180条）。"
         },
         {
@@ -47118,7 +47119,7 @@
         },
         {
           "choiceId": "goukakudojyo:1460:choice:2",
-          "relation": "same_topic"
+          "relation": "parallel_rule"
         },
         {
           "choiceId": "goukakudojyo:1579:choice:エ",
@@ -47136,7 +47137,7 @@
         },
         {
           "choiceId": "goukakudojyo_archive:514:choice:1",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "平成19年問24肢1（×）。地方公共団体が契約を結ぶ方法は一般競争入札が原則で、指名競争入札・随意契約・せり売りは政令で定める場合に限って使える（地方自治法234条2項）。指名競争入札を原則のように書いたのが誤り。令和2年問10肢2（○）と同じ条文。"
         },
         {
@@ -48657,7 +48658,7 @@
         },
         {
           "choiceId": "goukakudojyo_archive:185:choice:1",
-          "relation": "same_topic"
+          "relation": "contrast"
         },
         {
           "choiceId": "goukakudojyo:1776:choice:1",
@@ -48981,7 +48982,7 @@
         },
         {
           "choiceId": "goukakudojyo:1293:choice:1",
-          "relation": "same_topic",
+          "relation": "condition",
           "note": "平成29年問23肢1（×）。町村総会は条例で設ける。住民投票は要らない。"
         },
         {
@@ -49070,7 +49071,7 @@
         },
         {
           "choiceId": "goukakudojyo_archive:455:choice:2",
-          "relation": "same_topic",
+          "relation": "contrast",
           "note": "平成20年問25肢2（×）。指定都市の区は行政区。特別区は都の区（281条）。"
         },
         {
@@ -49165,7 +49166,7 @@
         },
         {
           "choiceId": "goukakudojyo:1652:choice:4",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "令和5年問22肢4（×）。市の人口要件（5万以上）は地方自治法8条1項にある。"
         },
         {
@@ -49683,7 +49684,7 @@
         },
         {
           "choiceId": "goukakudojyo_archive:397:choice:2",
-          "relation": "same_topic",
+          "relation": "application",
           "note": "平成21年問27肢2（×）。母が自分の借入れのため子の建物に抵当権を設定するのは利益相反行為（826条）なので、特別代理人を選ばなければ効果は子に帰属しない。"
         },
         {
@@ -50946,7 +50947,7 @@
         },
         {
           "choiceId": "goukakudojyo_archive:97:choice:2",
-          "relation": "same_topic",
+          "relation": "application",
           "note": "平成26年問28肢2（×）。取消し前の第三者Cは96条3項の善意無過失で守られ、対抗要件（登記）までは要らない（最判昭49.9.26）。出題当時は善意だけで足りた（平成29年改正前）が、対抗要件を要求する点で今も×。"
         },
         {
@@ -53916,7 +53917,7 @@
         },
         {
           "choiceId": "goukakudojyo_archive:83:choice:3",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "平成26年問14肢3（×）。理由の足りない裁決は、裁決固有の瑕疵があって違法。審査請求人は、それを理由に裁決の取消しを求めることができる（最判昭49.7.19）。"
         },
         {
@@ -53931,7 +53932,7 @@
         },
         {
           "choiceId": "goukakudojyo:1586:choice:5",
-          "relation": "same_topic",
+          "relation": "parallel_rule",
           "note": "令和4年問16肢5（○）。再審査請求ができる裁決なら、審査庁は、そのこと・出す先・期間を裁決書に書いて知らせる（50条3項）。"
         },
         {

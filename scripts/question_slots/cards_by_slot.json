@@ -725,7 +725,6 @@
   "min-contract-termination-minor-breach-001",
   "min-contract-termination-use-benefit-001",
   "min-obligation-assignment-perfection-001",
-  "min-obligation-assignment-restriction-001",
   "min-obligation-assumption-cumulative-001",
   "min-obligation-creditor-subrogation-specific-001",
   "min-obligation-guarantee-prescription-001",
@@ -743,7 +742,6 @@
  ],
  "32": [
   "min-contract-sublease-direct-rent-001",
-  "min-obligation-creditor-subrogation-001",
   "min-obligation-creditor-subrogation-before-due-001",
   "min-obligation-joint-liability-effects-001",
   "min-obligation-joint-notice-001",
@@ -760,6 +758,7 @@
   "min-general-mistake-gross-negligence-001",
   "min-general-prescription-renewal-scope-001",
   "min-general-unauthorized-agency-liability-001",
+  "min-obligation-creditor-subrogation-001",
   "min-obligation-fraudulent-act-specific-claim-001",
   "min-obligation-oral-tender-001",
   "min-obligation-setoff-attachment-001",
