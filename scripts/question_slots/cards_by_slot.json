@@ -221,6 +221,7 @@
   "gyo-state-comp-tax-correction-duty-001"
  ],
  "11": [
+  "gyo-aps-disposition-standard-001",
   "gyo-aps-hearing-file-access-001",
   "gyo-aps-adverse-definition-001",
   "gyo-aps-guidance-definition-001",
@@ -234,7 +235,6 @@
   "gyo-aps-standard-period-001",
   "gyo-aps-third-party-hearing-001",
   "gyo-aps-correction-request-001",
-  "gyo-aps-disposition-standard-001",
   "gyo-aps-formal-defect-001",
   "gyo-aps-grant-no-reason-001",
   "gyo-aps-hearing-001",
@@ -903,6 +903,7 @@
   "gyo-litigation-legal-dispute-001",
   "gyo-act-policy-change-trust-001",
   "gyo-aps-adverse-reason-timing-001",
+  "gyo-aps-disposition-standard-001",
   "gyo-aps-reason-degree-001",
   "gyo-litigation-dismissal-rejection-001",
   "gyo-litigation-popular-vs-agency-suit-001",

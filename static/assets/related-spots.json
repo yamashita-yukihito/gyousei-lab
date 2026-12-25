@@ -1291,6 +1291,10 @@
   "goukakudojyo_archive:199:choice:5": "法律上の争訟に該当せず、不適法である",
   "goukakudojyo_archive:150:choice:ア": "法律上の争訟に当たらず、不適法な訴えとして却下される",
   "goukakudojyo_archive:323:choice:5": "公聴会を開催しなければならない",
-  "goukakudojyo_archive:202:choice:1": "行政指導の指針は含まれない"
+  "goukakudojyo_archive:202:choice:1": "行政指導の指針は含まれない",
+  "goukakudojyo_archive:441:choice:ア": "不利益処分をするか否かについて",
+  "goukakudojyo_archive:80:choice:1": "相手方の求めにより開示しなければならない",
+  "goukakudojyo:1403:choice:ウ": "公にしておかなければならない",
+  "goukakudojyo:1703:choice:2": "求めに応じ、当該名あて人に対してこれを示せば足りる"
  }
 }

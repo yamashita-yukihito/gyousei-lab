@@ -301,7 +301,8 @@
        "gyo-aps-scope-001"
       ],
       "4": [
-       "gyo-aps-review-criteria-001"
+       "gyo-aps-review-criteria-001",
+       "gyo-aps-disposition-standard-001"
       ],
       "5": [
        "gyo-aps-hearing-exception-001"
@@ -320,6 +321,10 @@
       {
        "id": "gyo-aps-review-criteria-001",
        "label": "審査基準の設定・公表"
+      },
+      {
+       "id": "gyo-aps-disposition-standard-001",
+       "label": "処分基準の設定・公表"
       },
       {
        "id": "gyo-aps-hearing-exception-001",
