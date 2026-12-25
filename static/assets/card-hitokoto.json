@@ -232,7 +232,7 @@
   "min-general-unauthorized-agency-demand-001": "本人が**返事しない**＝追認拒絶。",
   "min-general-unauthorized-agency-rescission-001": "取り消せるのは、本人が**OKする前**まで。",
   "min-general-unauthorized-agency-liability-001": "無権代理人が**ウソと知ってた**なら、相手に過失があっても責任。",
-  "min-property-stolen-goods-recovery-001": "代金を返してもらうまで**使っててOK**。使用料はいらない。",
+  "min-property-stolen-goods-recovery-001": "お店で買った盗品は、代金を返してもらうまで**使っててOK**。使用料はいらない。",
   "min-inheritance-joint-will-001": "夫婦**連名の遺言**はNG。",
   "min-inheritance-will-revocation-001": "遺言の撤回は、**どの方式でもOK**。",
   "min-inheritance-ward-will-001": "成年被後見人でも、**正気に戻った時**なら遺言できる。",
