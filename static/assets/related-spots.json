@@ -1218,6 +1218,9 @@
   "goukakudojyo_archive:512:choice:2": "あらゆる条例について",
   "goukakudojyo_archive:92:choice:2": "明文の制約はない",
   "goukakudojyo:1472:choice:エ": "すべての条例について、その内容にかかわらず",
-  "goukakudojyo_archive:154:choice:2": "日本国籍を有しない者であっても、そこに住所を有していれば、こうした権利を有する"
+  "goukakudojyo_archive:154:choice:2": "日本国籍を有しない者であっても、そこに住所を有していれば、こうした権利を有する",
+  "goukakudojyo_archive:329:choice:2": "事前に、当該処分についての取消判決により、その違法性を確定しておく必要がある",
+  "goukakudojyo_archive:329:choice:3": "国家賠償を請求する訴訟を提起することはできない",
+  "goukakudojyo_archive:507:choice:5": "当該買収処分の取消訴訟または無効確認訴訟を提起して請求認容判決を得なければならない"
  }
 }
