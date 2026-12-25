@@ -32,13 +32,15 @@
       "description": "令和8年度の本試験の分析で足した総則のカード（第1回が16枚で埋まったため）。",
       "cardIds": [
         "min-general-declaration-arrival-001",
+        "min-general-void-restitution-001",
         "min-general-incapacitated-agent-001",
         "min-general-agency-defect-001",
         "min-general-subagent-001",
         "min-general-apparent-agency-beyond-authority-001",
         "min-general-prescription-ownership-intent-001",
         "min-general-prescription-acquisition-period-001",
-        "min-general-prescription-acquisition-invoker-001"
+        "min-general-prescription-acquisition-invoker-001",
+        "min-general-prescription-renewal-scope-001"
       ]
     },
     {

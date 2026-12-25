@@ -1598,6 +1598,7 @@
      },
      "links": {
       "3": [
+       "min-general-prescription-renewal-scope-001",
        "min-obligation-guarantee-prescription-001"
       ],
       "4": [
@@ -1609,6 +1610,10 @@
      },
      "near": {},
      "cards": [
+      {
+       "id": "min-general-prescription-renewal-scope-001",
+       "label": "時効の更新が及ぶ人（153条）：原則は当事者と承継人の間だけ。債務者の承認による更新は、物上保証人も否定できない"
+      },
       {
        "id": "min-obligation-guarantee-prescription-001",
        "label": "保証の付従性と時効の完成猶予・更新"

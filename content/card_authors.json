@@ -503,6 +503,16 @@
    "date": "2026-12-25",
    "model": "Claude Opus 5.6",
    "via": "Claude Code"
+  },
+  "min-general-void-restitution-001": {
+   "date": "2026-12-25",
+   "model": "Claude Opus 5.6",
+   "via": "Claude Code"
+  },
+  "min-general-prescription-renewal-scope-001": {
+   "date": "2026-12-25",
+   "model": "Claude Opus 5.6",
+   "via": "Claude Code"
   }
  }
 }

@@ -1149,6 +1149,9 @@
   "goukakudojyo_archive:219:choice:5": "本人に無断で復代理人を選任することは認められない",
   "goukakudojyo:1418:choice:エ": "これを代理人に対してではなく、本人に対して引き渡す義務を負う",
   "goukakudojyo_archive:162:choice:ア": "Cは、Bに対して甲土地にかかるAの取得時効を援用することができる",
-  "goukakudojyo_archive:278:choice:5": "Bもその時効を援用することができる"
+  "goukakudojyo_archive:278:choice:5": "Bもその時効を援用することができる",
+  "goukakudojyo:1718:choice:1": "その目的物の現存利益の返還では足りない",
+  "goukakudojyo_archive:577:choice:1": "相手方は、制限行為能力を理由とする取消しであることを理由に、現に利益を受けている限度で返還をすれば足りる",
+  "goukakudojyo:1302:choice:3": "Bは、Cに対して消滅時効を援用することはできない"
  }
 }

@@ -481,6 +481,8 @@
   "min-property-easement-001": "**時効で取るなら**、見て分かる形で使い続ける。**通行**は自分で通路も作る。",
   "min-general-prescription-acquisition-period-001": "取得時効：前の人の年数は足さなくてもよい。足すなら**最初の人が始めた時**で判定。",
   "min-general-subagent-001": "復代理人：**法定代理人はいつでも**選べる。任意代理人は許諾かやむを得ない事由が要る。",
-  "min-general-prescription-acquisition-invoker-001": "取得時効の援用は、**直接得をする人**が、**自分の得る分だけ**。"
+  "min-general-prescription-acquisition-invoker-001": "取得時効の援用は、**直接得をする人**が、**自分の得る分だけ**。",
+  "min-general-void-restitution-001": "無効・取消しの返還：**原則は全部**。善意の受贈者と制限行為能力者本人は、残る分だけ。",
+  "min-general-prescription-renewal-scope-001": "時効の更新：原則は当事者どうしだけ。債務者の承認は、**物上保証人も否定できない**。"
  }
 }

@@ -30,6 +30,10 @@ class CardHitokotoTest(unittest.TestCase):
             self.assertLessEqual(len(plain), 40, card_id)
             for mark in ("**", "==", "!!", "__", "%%", "@@"):
                 self.assertNotIn(mark, plain, card_id)
+            # 太字などは途中で折り返さない（styles.css の nowrap）。全角20字でスマホ幅からはみ出した（2026-12-25）
+            for part in MARKUP.findall(text):
+                width = sum(0.5 if char.isascii() else 1 for char in part[2:-2])
+                self.assertLessEqual(width, 18, card_id)
 
     def test_shown_only_when_answer_is_visible(self) -> None:
         app = (ROOT / "static/app.js").read_text(encoding="utf-8")

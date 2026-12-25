@@ -151,6 +151,7 @@
   "gyo-state-comp-judge-ruling-001": "rule",
   "gyo-state-comp-delayed-response-001": "rule",
   "min-general-prescription-acquisition-period-001": "rule",
-  "min-general-prescription-acquisition-invoker-001": "rule"
+  "min-general-prescription-acquisition-invoker-001": "rule",
+  "min-general-prescription-renewal-scope-001": "rule"
  }
 }
