@@ -111,6 +111,7 @@
        "gyo-aps-scope-001"
       ],
       "エ": [
+       "gyo-aps-guidance-guideline-001",
        "gyo-aps-public-comment-scope-001"
       ]
      },
@@ -123,6 +124,10 @@
       {
        "id": "gyo-aps-scope-001",
        "label": "地方公共団体への適用"
+      },
+      {
+       "id": "gyo-aps-guidance-guideline-001",
+       "label": "行政指導指針の作成・公表"
       },
       {
        "id": "gyo-aps-public-comment-scope-001",
