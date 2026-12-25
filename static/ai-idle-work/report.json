@@ -7,9 +7,9 @@
   ],
   "latestDate": "2026-12-25",
   "summary": {
-    "sessionCount": 178,
-    "changeCount": 1258,
-    "highlightCount": 79,
+    "sessionCount": 179,
+    "changeCount": 1259,
+    "highlightCount": 80,
     "minorCount": 0,
     "questionCount": 0,
     "resolvedQuestionCount": 9,
@@ -119,6 +119,18 @@
     }
   ],
   "highlights": [
+    {
+      "id": "k:58bcd91da8",
+      "date": "2026-12-25",
+      "title": "gyo-aia-no-adverse-change-001 のAを平成27年問14肢3の原文に、min-property-prescription-registration-001 のAを平成25年問28肢2の原文に替えた（どちらも×のまま）。取得時効のほうは、Aから「登記を備えた」という条件が無くなった。",
+      "summary": "",
+      "links": [
+        {
+          "label": "2枚をまとめて開く",
+          "href": "../?cardIds=gyo-aia-no-adverse-change-001,min-property-prescription-registration-001#study"
+        }
+      ]
+    },
     {
       "id": "k:905e67ee4d",
       "date": "2026-12-25",
@@ -1327,6 +1339,42 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:10b2bda285",
+      "date": "2026-12-25",
+      "actor": "Claude Opus 5.6",
+      "title": "166回目：放置用の36回目 カード2枚のAを、自作の文から過去問の原文に替える",
+      "startState": "clean（HEAD = bdacc55）。21:36に始めた。165回目の「次の回はここから」の1。新しいカードは無い。",
+      "changes": [
+        {
+          "id": "c:27ff196b43",
+          "title": "追記",
+          "body": "スクリプトは非公開領域の idle_work/a7_20261225/swap_a_genbun.py と fix_swap_a_genbun.py（流し終えた。二度と流さない。Aを替えるときのひな形）、控えは canonical・curation・exam_practice の *.pre-agenbun-20261225。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [
+        {
+          "id": "k:58bcd91da8",
+          "title": "gyo-aia-no-adverse-change-001 のAを平成27年問14肢3の原文に、min-property-prescription-registration-001 のAを平成25年問28肢2の原文に替えた（どちらも×のまま）。取得時効のほうは、Aから「登記を備えた」という条件が無くなった。",
+          "why": "",
+          "links": [
+            {
+              "label": "2枚をまとめて開く",
+              "href": "../?cardIds=gyo-aia-no-adverse-change-001,min-property-prescription-registration-001#study"
+            }
+          ]
+        }
+      ],
+      "addedCards": [],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. A7 の続き。平成24年問30の肢1（不動産の譲渡担保の受戻し）・肢4（集合債権）と、平成19年問30オ（314条）は、どのカードにも載っていない。譲渡担保のカードの⑤に足すか、1枚にするかを見る。 2. Aが自作の文のカード（残り84枚ほど）のうち、⑤か、数えている問に、同じ論点の原文の肢があるものを洗い出す。166回目の2枚は、記録に残っていた候補を直しただけで、全部は見ていない。 3. 動画の min-03b は16枚で満杯。担保物権・債権総論のカードを次に足すときは、新しい回を作る。 4. （小さい直し）本試験の分析ページの、スマホ幅の表 score-table のはみ出し（8px）。"
+    },
     {
       "id": "s:e183bd1cb1",
       "date": "2026-12-25",
@@ -17313,7 +17361,7 @@
         "一部済 2026-12-25（放置用）：抵当権が消える場面のカード min-security-mortgage-extinction-001 を足した（486枚目。4問）。質権のカードを3問、根抵当権のカードを3問に数え直した。次の候補は LOG の157回目",
         "済 2026-12-25（放置用）：絞り込みテクニックの語を、意味の合う肢だけで数え直した。次の候補は LOG の158回目",
         "一部済 2026-12-25（放置用）：min-property-good-faith-acquisition-scope-001（即時取得の要件と届く範囲。6問）を足し、占有改定を8→4問、盗品を2→3問に数え直した。物権変動の一覧は見終えた。次の候補は LOG の159回目",
-        "一部済 2026-12-25（放置用）：min-security-statutory-lien-priority-001（先取特権の順位。3問）を足し、動産の先取特権のカードを5→7問に数え直した。161回目に min-security-title-retention-001（所有権留保。4問）を足し、集合動産譲渡担保のカードの数える問を入れ替えた（5問のまま）。162回目に、憲法の統治の con-diet-convocation-001（国会の召集。3問）と con-gov-treaty-rank-001（条約。4問）を足した。163回目に con-diet-sole-legislature-001（唯一の立法機関。2問）を足し、憲法の統治は見終えた。164回目に、国家賠償法の gyo-state-comp-building-check-duty-001（建築主事の建築確認。2問）を足し、国家賠償法の2問以下の論点も見終えた。165回目に、あと回しにしていた肢12を、行政法の既存カード5枚の⑤へ足した。次の候補は LOG の165回目"
+        "一部済 2026-12-25（放置用）：min-security-statutory-lien-priority-001（先取特権の順位。3問）を足し、動産の先取特権のカードを5→7問に数え直した。161回目に min-security-title-retention-001（所有権留保。4問）を足し、集合動産譲渡担保のカードの数える問を入れ替えた（5問のまま）。162回目に、憲法の統治の con-diet-convocation-001（国会の召集。3問）と con-gov-treaty-rank-001（条約。4問）を足した。163回目に con-diet-sole-legislature-001（唯一の立法機関。2問）を足し、憲法の統治は見終えた。164回目に、国家賠償法の gyo-state-comp-building-check-duty-001（建築主事の建築確認。2問）を足し、国家賠償法の2問以下の論点も見終えた。165回目に、あと回しにしていた肢12を、行政法の既存カード5枚の⑤へ足した。166回目に、不利益変更の禁止と、取得時効と登記のカードのAを、過去問の原文に替えた。次の候補は LOG の166回目"
       ],
       "active": null
     },
