@@ -8,7 +8,7 @@
   "latestDate": "2026-12-25",
   "summary": {
     "sessionCount": 153,
-    "changeCount": 1094,
+    "changeCount": 1097,
     "highlightCount": 65,
     "minorCount": 0,
     "questionCount": 1,
@@ -1251,8 +1251,35 @@
           "proposals": []
         },
         {
-          "id": "c:728dc24345",
-          "title": "スクリプトは非公開領域の idle_work/a7_20261225/card_aia_factual.py（流し終えた。二度と流さない）、控えは canonical・curation・exam_practice の *.pre-aia-factual-20261225。",
+          "id": "c:a1ebb016ff",
+          "title": "記録を push したあとの見直しで、次の2つを直した。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:a50bf0c79a",
+          "title": "「審査庁は、処分庁に『処分をしなさい』と命じられます」のような文は、受け身にも読めて、命ずる側と命じられる側が逆になる。「命ずることができます」「命じます」に直した。前からあるカード・演習D案・マップ・常識・ひとこと・質問ノートの図・練習にも同じ形があったので、合わせて35か所を直した。文の意味は変えていない。これからカードを書くときも、「命じられる」は使わない。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:c5aead00fd",
+          "title": "1枚目の覚え方の一言が「事実上の行為を認める裁決」となっていて、その行為を正しいと認めるように読めた。",
+          "body": "「事実上の行為への審査請求を認める裁決」にした。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:aaa0c1bb76",
+          "title": "スクリプトは非公開領域の idle_work/a7_20261225/card_aia_factual.py と fix_meijirareru.py（どちらも流し終えた。二度と流さない）、控えは canonical・curation・exam_practice の *.pre-aia-factual-20261225。",
           "body": "",
           "taskTags": [],
           "commits": [],
