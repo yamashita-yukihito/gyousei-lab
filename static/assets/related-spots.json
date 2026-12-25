@@ -1317,6 +1317,9 @@
   "goukakudojyo_archive:217:choice:1": "建築主事に委ねられた都市計画上の合理的な裁量に基づいて",
   "goukakudojyo_archive:138:choice:ウ": "行政庁の専門技術的な知識経験や公益上の判断を必要としない",
   "goukakudojyo_archive:378:choice:3": "重大な事実誤認の有無の審査に限られる",
-  "goukakudojyo:1519:choice:エ": "厚生労働大臣に政策的な見地からの裁量権は認められない"
+  "goukakudojyo:1519:choice:エ": "厚生労働大臣に政策的な見地からの裁量権は認められない",
+  "goukakudojyo_archive:378:choice:4": "当然に受忍すべきとはいえない特別の犠牲である",
+  "goukakudojyo:1351:choice:1": "収用裁決を行った収用委員会が所属する都道府県",
+  "goukakudojyo_archive:89:choice:5": "代替地の提供によって金銭による補償を免れるといった方法は認められない"
  }
 }
