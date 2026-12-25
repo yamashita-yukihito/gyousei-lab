@@ -7,13 +7,15 @@
   ],
   "latestDate": "2026-12-25",
   "summary": {
-    "sessionCount": 160,
-    "changeCount": 1183,
-    "highlightCount": 68,
+    "sessionCount": 161,
+    "changeCount": 1191,
+    "highlightCount": 69,
     "minorCount": 0,
     "questionCount": 1,
     "resolvedQuestionCount": 8,
-    "activeTasks": []
+    "activeTasks": [
+      "A7（作業中 Opus 5.6 2026-12-25 16:05…）"
+    ]
   },
   "openQuestions": [
     {
@@ -132,6 +134,18 @@
   ],
   "highlights": [
     {
+      "id": "k:2705135c7b",
+      "date": "2026-12-25",
+      "title": "カード gyo-aps-hearing-notice-001 を足した（3問とも平成19〜25年度の出題。",
+      "summary": "2026年5月の改正があるので作った）。",
+      "links": [
+        {
+          "label": "カードを開く",
+          "href": "../?cardIds=gyo-aps-hearing-notice-001#study"
+        }
+      ]
+    },
+    {
       "id": "k:5ae54d17b7",
       "date": "2026-12-25",
       "title": "カード gyo-aps-hearing-no-review-001 を足した。",
@@ -213,9 +227,10 @@
     {
       "id": "cards:2026-12-25",
       "date": "2026-12-25",
-      "title": "AIが足したカード 27枚",
+      "title": "AIが足したカード 28枚",
       "summary": "まとめて開いて、問題文と解説に違和感が無いかをざっと見てください（新しい順に出ます。全部を解く必要はありません）。",
       "cardIds": [
+        "gyo-aps-hearing-notice-001",
         "gyo-aps-adverse-definition-001",
         "gyo-aps-hearing-no-review-001",
         "gyo-state-comp-delayed-response-001",
@@ -246,8 +261,8 @@
       ],
       "links": [
         {
-          "label": "27枚をまとめて開く",
-          "href": "../?cardIds=gyo-aps-adverse-definition-001,gyo-aps-hearing-no-review-001,gyo-state-comp-delayed-response-001,gyo-state-comp-foreigner-reciprocity-001,gyo-state-comp-judge-ruling-001,gyo-state-comp-unidentified-official-001,gyo-state-comp-facility-scope-001,gyo-state-comp-facility-avoidability-001,gyo-state-comp-police-chase-001,gyo-state-comp-tax-correction-duty-001,gyo-litigation-popular-vs-agency-suit-001,gyo-litigation-guidance-duty-001,gyo-aia-no-injunction-mandamus-001,gyo-aia-factual-act-decision-001,gyo-litigation-ex-officio-evidence-001,gyo-litigation-refund-notice-refusal-001,gyo-litigation-water-rate-ordinance-001,gyo-litigation-filing-period-after-review-001,gyo-litigation-effects-other-suits-001,gyo-litigation-provisional-relief-requirements-001,gyo-aia-correction-order-001,gyo-aia-decision-binding-001,gyo-aia-decision-form-reason-001,gyo-aia-participant-001,gyo-aia-filing-method-001,gyo-aia-standing-001,gyo-aia-scope-exclusion-001#study"
+          "label": "28枚をまとめて開く",
+          "href": "../?cardIds=gyo-aps-hearing-notice-001,gyo-aps-adverse-definition-001,gyo-aps-hearing-no-review-001,gyo-state-comp-delayed-response-001,gyo-state-comp-foreigner-reciprocity-001,gyo-state-comp-judge-ruling-001,gyo-state-comp-unidentified-official-001,gyo-state-comp-facility-scope-001,gyo-state-comp-facility-avoidability-001,gyo-state-comp-police-chase-001,gyo-state-comp-tax-correction-duty-001,gyo-litigation-popular-vs-agency-suit-001,gyo-litigation-guidance-duty-001,gyo-aia-no-injunction-mandamus-001,gyo-aia-factual-act-decision-001,gyo-litigation-ex-officio-evidence-001,gyo-litigation-refund-notice-refusal-001,gyo-litigation-water-rate-ordinance-001,gyo-litigation-filing-period-after-review-001,gyo-litigation-effects-other-suits-001,gyo-litigation-provisional-relief-requirements-001,gyo-aia-correction-order-001,gyo-aia-decision-binding-001,gyo-aia-decision-form-reason-001,gyo-aia-participant-001,gyo-aia-filing-method-001,gyo-aia-standing-001,gyo-aia-scope-exclusion-001#study"
         }
       ]
     },
@@ -1196,6 +1211,112 @@
     }
   ],
   "sessions": [
+    {
+      "id": "s:0e3dab4ac0",
+      "date": "2026-12-25",
+      "actor": "Claude Opus 5.6",
+      "title": "149回目：放置用の19回目 聴聞の通知のカードを1枚足し、行政指導の書面のカードの数え漏れを直した",
+      "startState": "clean（HEAD = bd6a0c4）。15:56に始めた。",
+      "changes": [
+        {
+          "id": "c:016d9c7429",
+          "title": "カード gyo-aps-hearing-notice-001 を足した（476枚目。",
+          "body": "聴聞の通知。行政手続法15条。3問で繰り返し出題：平成19年・平成23年・平成25年の各問11肢2）。Aは平成23年問11肢2の原文（×）。3問とも旧10年で、平成28年度以降には出ていない。それでも作ったのは、誤らせ方が3つとも違い（居場所不明なら省略・急ぎなら口頭・原因となる事実を知らせない）、15条だけで全部判定できるからと、15条3項の公示の方法が2026年5月21日に変わり、来年の試験で聞かれるかもしれないから。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:6469a533a2",
+          "title": "行政指導の書面のカード gyo-aps-guidance-writing-001 の数え漏れを直した：7問→8問（令和6年問12アを足した）。許認可の権限を使えると示すときは、根拠の条項・要件・理由も示す（35条2項）ことを、見出し・一言・解説・わな・ひとことに足した。③の古いリンクも替えた。Aと正解は変えていない。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:95c72ed862",
+          "title": "もう数えている問の肢を⑤に足した（回数は変わらない）",
+          "body": "地方公共団体への適用に令和3年問13エ×・令和6年問12イ×、調書・報告書に平成19年問11肢4×、聴聞と弁明の振り分けに平成23年問11肢4×・平成25年問11肢1×、欠席・陳述書に平成25年問11肢3○、審査基準に平成23年問11肢3×、審査の進行状況に平成23年問11肢5×。申請に関連する行政指導のカードには、令和3年問13ア×（32条2項）を、数えずに⑤だけに足した。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:5d33a03f84",
+          "title": "地方公共団体への適用のカードのひとことを直した。",
+          "body": "「国の法律が根拠なら行手法がかかる」だけだと、行政指導も根拠しだいと読めて、足した2肢（×）を○と答えやすいため。「処分は根拠しだい、行政指導はいつも行手法の外」にした。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:fd4414b739",
+          "title": "理由の提示・聴聞の例外の2枚から、新しいカードへ⑥で結んだ（「急ぎ」と「居場所不明」の扱いの違い）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:0ccf555de8",
+          "title": "暗記クイズ「行政手続法」に2問を足した（計30問）。",
+          "body": "新しいカードから暗記クイズへの入口を付けた（版は 20261225-13）。",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        },
+        {
+          "id": "c:b01a712e75",
+          "title": "法律家の常識1つ（重い結果には重い手続）、行政法マップ、暗記と思考の仕分け、読みのたすけ（公示の方法）、動画の回（gyo-03b。7枚）、本試験形式の練習にも入れた。問番号の枠には入れない（旧10年の問11だけで、番号がずれた枠のため。check_card_sync.py に理由を書いた）。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [
+            {
+              "label": "法律家の常識",
+              "href": "../simple-rules/"
+            }
+          ],
+          "proposals": []
+        },
+        {
+          "id": "c:892318a19a",
+          "title": "スクリプトは非公開領域の idle_work/a7_20261225/card_gyote_15jo.py（流し終えた。二度と流さない）、控えは canonical・curation・exam_practice の *.pre-gyote-15jo-20261225。",
+          "body": "",
+          "taskTags": [],
+          "commits": [],
+          "links": [],
+          "proposals": []
+        }
+      ],
+      "confirms": [
+        {
+          "id": "k:2705135c7b",
+          "title": "カード gyo-aps-hearing-notice-001 を足した（3問とも平成19〜25年度の出題。",
+          "why": "2026年5月の改正があるので作った）。",
+          "links": [
+            {
+              "label": "カードを開く",
+              "href": "../?cardIds=gyo-aps-hearing-notice-001#study"
+            }
+          ]
+        }
+      ],
+      "addedCards": [
+        "gyo-aps-hearing-notice-001"
+      ],
+      "verified": [],
+      "notFound": [],
+      "notes": [],
+      "nextFrom": "1. A7 の続き。行政手続法は、3問以上で未収録の論点はこれで終わり。次は民法の総則と物権を肢ごとに見る。そのあと憲法の統治。多肢選択式は、短い語でも引く。科目をまたぐ論点は、ほかの科目の問も語で引いて数える。 2. 国家賠償法の2問以下のもの、ついでのときに⑤へ足す肢、Aが自作の文のカード、古い elaws のリンクは、147回目の「次の回はここから」の2〜5のまま。 3. B5 は返事待ち。返事が来たら、提案書の「入れる手順」のとおりにする。"
+    },
     {
       "id": "s:22bab8a81a",
       "date": "2026-12-25",
@@ -15953,7 +16074,7 @@
       "group": "A",
       "code": "A7",
       "name": "来年のカード追加（作業ツリーが clean のときだけ）",
-      "status": "一部済",
+      "status": "作業中",
       "badges": [
         "一部済 2026-12-11：利用者が頼んだ2枚（併存的債務引受・種類債権の特定）を足した。遺留分は作らない（記述式を数えても1回。AGENTS.md §5.3、2026-12-11に数え直した）。次は優先1（憲法の人権・民法の債権・行政法総論）から、20年で2回以上出ている論点",
         "一部済 2026-12-12（放置用）：過失相殺（722条2項）のカード min-tort-comparative-negligence-001 を足した（378枚目。平成27年問34・令和3年問34）。次の候補は LOG の21回目",
@@ -16036,9 +16157,11 @@
         "一部済 2026-12-25（放置用・145回目）：国家賠償法2条の2枚を足した（道路が危険になってから、直す時間があったか gyo-state-comp-facility-avoidability-001〔6問〕、公の営造物に入る物 gyo-state-comp-facility-scope-001〔5問〕。468・469枚目）。営造物の瑕疵のカードのAを、平成21年問19肢2の原文に替えた。既存カード5枚の数え漏れも足した。暗記クイズ「国家賠償法」に8問を足した。次は国家賠償法の残りの候補（公務員への求償の連帯、加害公務員の特定、裁判官の裁判、外国人の相互の保証、水俣病の認定の遅れ）、行政手続法の洗い出し、民法の総則と物権、憲法の統治。くわしくは LOG の145回目",
         "一部済 2026-12-25（放置用・146回目）：国家賠償法1条の2枚を足した（どの公務員の行為か特定できないとき gyo-state-comp-unidentified-official-001〔3問〕、裁判官の裁判 gyo-state-comp-judge-ruling-001〔3問〕。470・471枚目）。公務員個人の責任のカードに、求償の連帯を足した。次は国家賠償法の残りの候補（外国人の相互の保証、水俣病の認定の遅れ）、行政手続法の洗い出し、民法の総則と物権、憲法の統治。くわしくは LOG の146回目",
         "一部済 2026-12-25（放置用・147回目）：国家賠償法の2枚を足した（外国人が被害者のとき gyo-state-comp-foreigner-reciprocity-001〔3問〕、水俣病の認定申請の返事が遅れたとき gyo-state-comp-delayed-response-001〔3問〕。472・473枚目）。国家賠償法の3問以上の候補は、これで終わり。次は行政手続法の洗い出し、民法の総則と物権、憲法の統治。くわしくは LOG の147回目",
-        "一部済 2026-12-25（放置用・148回目）：行政手続法の2枚を足した（聴聞の途中の決定と審査請求 gyo-aps-hearing-no-review-001〔4問〕、不利益処分に入らない処分 gyo-aps-adverse-definition-001〔4問〕。474・475枚目）。聴聞の例外 gyo-aps-hearing-exception-001 の数え漏れを直した（1問→4問）。次は聴聞の通知（15条）、行政指導の34条・32条2項、民法の総則と物権、憲法の統治。くわしくは LOG の148回目"
+        "一部済 2026-12-25（放置用・148回目）：行政手続法の2枚を足した（聴聞の途中の決定と審査請求 gyo-aps-hearing-no-review-001〔4問〕、不利益処分に入らない処分 gyo-aps-adverse-definition-001〔4問〕。474・475枚目）。聴聞の例外 gyo-aps-hearing-exception-001 の数え漏れを直した（1問→4問）。次は聴聞の通知（15条）、行政指導の34条・32条2項、民法の総則と物権、憲法の統治。くわしくは LOG の148回目",
+        "一部済 2026-12-25（放置用・149回目）：聴聞の通知 gyo-aps-hearing-notice-001〔15条。3問〕を足した（476枚目）。行政指導の書面 gyo-aps-guidance-writing-001 の数え漏れを直した（7問→8問）。行政手続法の3問以上の候補は、これで終わり。次は民法の総則と物権、憲法の統治。くわしくは LOG の149回目",
+        "作業中 Opus 5.6 2026-12-25 16:05（放置用）：行政手続法のカード1枚〔聴聞の通知（15条）〕と、行政指導の書面のカードの数え漏れ、もう数えている問の⑤の補充。控えは *.pre-gyote-15jo-20261225"
       ],
-      "active": null
+      "active": "作業中 Opus 5.6 2026-12-25 16:05（放置用）：行政手続法のカード1枚〔聴聞の通知（15条）〕と、行政指導の書面のカードの数え漏れ、もう数えている問の⑤の補充。控えは *.pre-gyote-15jo-20261225"
     },
     {
       "group": "A",
