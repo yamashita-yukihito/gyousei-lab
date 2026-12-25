@@ -313,7 +313,7 @@
     - 本案の係属 :: 義務付け・差止めの訴えを出していることが前提 {gyo-litigation-provisional-mandate-main-action-001}
     - 申立てが必要 [抑えめ] :: 職権ではできない {gyo-litigation-provisional-injunction-application-001}
     - 公共の福祉に重大な影響 [抑えめ] :: あればできない {gyo-litigation-provisional-injunction-public-001}
-  - 教示（46条） [重点] :: 書面でする処分には、被告・出訴期間・前置の有無を教示する
+  - 教示（46条） [抑えめ] :: 処分や裁決を書面でするとき、相手方に、被告・出訴期間・審査請求前置の定めを書面で教える。利害関係人に聞かれたら教える決まりと、教示をしなかったときの救済の決まりは無い {gyo-litigation-guidance-duty-001}
 - 訴訟の終了 [重要] @gyosei-d/suit-procedure
   - 判決によらない終了 [抑えめ] :: 訴えの取下げ・原告の死亡（一身専属なら終了）。和解は争いあり
   - 却下と棄却 [ひっかけ] :: 訴訟要件を欠く→却下、要件はあるが理由がない→棄却 {gyo-litigation-dismissal-rejection-001}

@@ -119,6 +119,7 @@
   - 被告は**起業者**（起業者が訴えるときは土地所有者）で、収用委員会の都道府県ではない。期間は裁決書の送達から**6か月**（土地収用法133条・行訴法14条は不準用）。
 - [暗★] 訴訟参加は、第三者（22条）も行政庁（23条）も、**申立てでも職権でも**できる。{gyo-litigation-intervention-001}
 - [暗★] 審査請求を先にするかは**原則自由**（8条）。前置を定めた法律があるときだけ必要。{gyo-litigation-review-prerequisite-001}
+- [暗] 処分や裁決を**書面で**するとき、行政庁は**相手方に**、取消訴訟の**被告・出訴期間・審査請求前置の定め**を書面で教える（46条）。**利害関係人**に聞かれたら教える決まりと、教えなかったときの**救済**の決まりは**無い**（あるのは行政不服審査法）。{gyo-litigation-guidance-duty-001}
 - [暗★] 処分性の結論：用途地域の指定は×、水道料金を改定する条例は×、土地区画整理事業計画の決定は○、保育所廃止条例は○、病院開設中止の勧告は○、登録免許税の還付通知を断る通知は○。{gyo-litigation-zoning-001} {gyo-litigation-water-rate-ordinance-001} {gyo-litigation-land-readjustment-plan-001} {gyo-litigation-nursery-ordinance-001} {gyo-litigation-medical-recommendation-001} {gyo-litigation-refund-notice-refusal-001}
 - [暗★] 取消訴訟では、**自分の法律上の利益に関係のない違法**は主張できない（10条1項）。それしか言えなければ却下でなく**棄却**。{gyo-litigation-claim-restriction-001}
 - [暗★] 処分と裁決の両方を争えるとき、裁決の取消訴訟で言えるのは**裁決固有の瑕疵だけ**（10条2項）。{gyo-written-r7-decision-defect-001}

@@ -1030,6 +1030,17 @@
   "goukakudojyo:1526:choice:ア": "処分の無効の確認を求める審査請求ができる旨が規定されている",
   "goukakudojyo_archive:565:choice:4": "審査庁は、執行停止を取消さなければならない",
   "goukakudojyo_archive:565:choice:1": "「重大な損害」が必要とされていたが、平成16年の法改正により、「回復困難な損害」で足りる",
-  "goukakudojyo:1584:choice:4": "行政不服審査法に基づく審査請求によって"
+  "goukakudojyo:1584:choice:4": "行政不服審査法に基づく審査請求によって",
+  "goukakudojyo:1706:choice:イ": "被告とすべき者や出訴期間を教示すべき旨を定めた明文の規定は置いていない",
+  "goukakudojyo_archive:628:choice:オ": "取消訴訟に関する教示の必要はない",
+  "goukakudojyo_archive:569:choice:1": "行政不服審査法においても教示の規定が創設されることとなった",
+  "goukakudojyo_archive:569:choice:2": "書面で教示しなければならない",
+  "goukakudojyo_archive:569:choice:4": "当該行政庁は教示をなすべき義務がある",
+  "goukakudojyo_archive:569:choice:5": "救済措置の規定がおかれている",
+  "goukakudojyo_archive:449:choice:4": "国家賠償訴訟を提起することができる旨教示する義務を規定している",
+  "goukakudojyo:1296:choice:イ": "X県知事である",
+  "goukakudojyo:1296:choice:エ": "取消訴訟を提起することはできない",
+  "goukakudojyo:1296:choice:オ": "審査請求の裁決を経てからでなければ、取消訴訟が提起できない",
+  "goukakudojyo:1225:choice:4": "審査庁のなすべき裁決に関する意見の記載はなされない"
  }
 }
