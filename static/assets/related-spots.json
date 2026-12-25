@@ -1056,6 +1056,25 @@
   "goukakudojyo_archive:509:choice:イ": "選挙の効力に関する訴え",
   "goukakudojyo_archive:631:choice:エ": "行政事件訴訟法の定める機関訴訟であり",
   "goukakudojyo:1227:choice:オ": "国または公共団体の機関相互間における権限の存否またはその行使に関する訴訟であり",
-  "goukakudojyo_archive:211:choice:5": "地方自治法に機関訴訟が法定されている"
+  "goukakudojyo_archive:211:choice:5": "地方自治法に機関訴訟が法定されている",
+  "goukakudojyo_archive:210:choice:3": "直ちに国家賠償法1条1項にいう違法があったとの評価を受ける",
+  "goukakudojyo:1590:choice:4": "当然に違法の評価を受ける",
+  "goukakudojyo:1350:choice:エ": "直ちに国家賠償法1条1項の適用上違法の評価を受ける",
+  "goukakudojyo:1290:choice:1": "当然に違法なものと評価される",
+  "goukakudojyo:1590:choice:5": "当然に違法の評価を受ける",
+  "goukakudojyo:1350:choice:イ": "当該第三者が被った損害の内容および性質ならびにその態様および程度などの諸要素を総合的に勘案して",
+  "goukakudojyo_archive:570:choice:5": "もっぱら憲法29条に基づく損失補償による",
+  "goukakudojyo_archive:629:choice:3": "裁量の余地が認められるから、かかる措置をとらなかったことにつき国家賠償法1条1項の違法性は認められない",
+  "goukakudojyo_archive:629:choice:4": "裁量の余地が認められるから、かかる措置をとらなかったことにつき国家賠償法1条1項の違法性は認められない",
+  "goukakudojyo_archive:390:choice:4": "国家賠償法1条1項の適用上違法となるものではない",
+  "goukakudojyo:1531:choice:ウ": "国家賠償法1条1項の適用上違法である",
+  "goukakudojyo_archive:150:choice:ウ": "直ちに違法と評価される",
+  "goukakudojyo:1590:choice:1": "当然に違法の評価を受ける",
+  "goukakudojyo_archive:150:choice:オ": "公定力や不可争力を実質的に否定することになるので棄却される",
+  "goukakudojyo:1590:choice:3": "「公権力の行使」に当たらない",
+  "goukakudojyo_archive:570:choice:1": "「行政庁の処分その他公権力の行使に当たる行為」を意味する",
+  "goukakudojyo_archive:210:choice:2": "「公権力の行使」には当たらない",
+  "goukakudojyo_archive:450:choice:4": "「公権力の行使」には該当しない",
+  "goukakudojyo_archive:450:choice:5": "「公権力の行使」には該当しない"
  }
 }

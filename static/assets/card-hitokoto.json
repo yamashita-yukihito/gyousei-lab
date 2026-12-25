@@ -465,6 +465,8 @@
   "gyo-aia-factual-act-decision-001": "取り上げた**本人**なら自分で返す。**上司**なら「返しなさい」と命じる。",
   "gyo-aia-no-injunction-mandamus-001": "まだ出ていない処分を「**出さないで**」と頼む先は、**裁判所**。",
   "gyo-litigation-guidance-duty-001": "訴える**相手**と**締切**は、役所が紙に書いて教える。",
-  "gyo-litigation-popular-vs-agency-suit-001": "**自分の損と関係なく**違法を正すのが民衆訴訟。**機関どうし**の権限争いが機関訴訟。"
+  "gyo-litigation-popular-vs-agency-suit-001": "**自分の損と関係なく**違法を正すのが民衆訴訟。**機関どうし**の権限争いが機関訴訟。",
+  "gyo-state-comp-tax-correction-duty-001": "処分が**まちがい**なら取消し。**いいかげん**だったら国家賠償。",
+  "gyo-state-comp-police-chase-001": "パトカーの追跡は**必要か・やりすぎか**を見る。実際のけがの重さじゃない。"
  }
 }

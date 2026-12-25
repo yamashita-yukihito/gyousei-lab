@@ -210,7 +210,8 @@
   "gyo-litigation-issue-suit-001",
   "gyo-litigation-legal-dispute-001",
   "gyo-litigation-takarazuka-duty-suit-001",
-  "gyo-local-money-claim-prescription-001"
+  "gyo-local-money-claim-prescription-001",
+  "gyo-state-comp-tax-correction-duty-001"
  ],
  "11": [
   "gyo-aps-hearing-file-access-001",
@@ -457,9 +458,11 @@
   "gyo-state-comp-acquittal-001",
   "gyo-state-comp-policy-judgment-001",
   "gyo-state-comp-public-official-liability-001",
+  "gyo-state-comp-tax-correction-duty-001",
   "gyo-state-comp-designated-inspection-001",
   "gyo-state-comp-legislative-act-001",
   "gyo-state-comp-objective-appearance-001",
+  "gyo-state-comp-police-chase-001",
   "gyo-litigation-dismissal-rejection-001",
   "gyo-loss-compensation-project-restriction-value-001",
   "gyo-state-comp-facility-budget-001",

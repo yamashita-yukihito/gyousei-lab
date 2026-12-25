@@ -335,10 +335,12 @@
     - 指定確認検査機関 [重点] :: 民間の建築確認も公権力の行使。責任は建築主事を置く地方公共団体（最決平17.6.24） {gyo-state-comp-designated-inspection-001}
     - 民間児童養護施設 [重点] :: 国賠1条の「公務員」は公務員法上の公務員に限られない。社会福祉法人の職員の養育監護でも都道府県が国賠責任を負い、職員（709条）も法人（715条）も責任を負わない（最判平19.1.25） {gyo-state-comp-private-delegation-001}
     - 都道府県警察 :: 警察官の捜査の損害は都道府県が賠償（最判昭54.7.10） {gyo-state-comp-prefectural-police-001}
-  - 違法の判断 :: 無罪が確定しても逮捕・起訴が直ちに違法ではない（芦別事件）。政策の判断の誤りは政治的責任にとどまる {gyo-state-comp-acquittal-001} {gyo-state-comp-policy-judgment-001}
+  - 違法の判断 :: 結果が悪かっただけでは、当然に違法とはいえない。無罪が確定しても逮捕・起訴が直ちに違法ではない（芦別事件）。政策の判断の誤りは政治的責任にとどまる {gyo-state-comp-acquittal-001} {gyo-state-comp-policy-judgment-001}
+    - 取り消された処分 [重点] :: 所得税の更正が取消訴訟で取り消されても、税務署長が必要な注意をしていたなら、国家賠償法上は違法ではない（最判平5.3.11） {gyo-state-comp-tax-correction-duty-001}
+    - パトカーの追跡 [抑えめ] :: 第三者がけがをしても、当然には違法でない。違法になるのは、不必要か、予測できた危険に照らして不相当なときだけ（最判昭61.2.27） {gyo-state-comp-police-chase-001}
   - 国会議員の立法行為 :: 立法（不作為も）も公権力の行使に当たる。違法になるのは、権利の侵害が明白・必要な立法を正当な理由なく長期間怠るなどの例外だけ（在外日本人選挙権事件で賠償） {gyo-state-comp-legislative-act-001}
   - 職務を行うについて [抑えめ] :: 客観的な外形で判断（非番の警察官の強盗殺人） {gyo-state-comp-objective-appearance-001}
-  - 規制権限の不行使 [抑えめ] :: 著しく合理性を欠くときは違法（筑豊じん肺・泉南アスベスト） {gyo-state-comp-regulatory-inaction-001}
+  - 規制権限の不行使 [抑えめ] :: 著しく合理性を欠くときは違法（筑豊じん肺・泉南アスベスト）。警察官がナイフを預からないで帰した・海岸の砲弾を回収しなかったのも違法 {gyo-state-comp-regulatory-inaction-001}
   - 公務員個人の責任 [重点] :: 被害者に直接は負わない。国は故意・重過失のときだけ求償 {gyo-state-comp-public-official-liability-001}
   - 取消訴訟との関係 :: 先に取消判決は要らない {gyo-state-comp-no-prior-cancel-001}
 - 国賠法2条（営造物） [重要] @gyosei-d/state-comp-facility
