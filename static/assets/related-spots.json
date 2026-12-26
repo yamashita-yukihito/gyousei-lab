@@ -1426,6 +1426,20 @@
   "goukakudojyo:1307:choice:3": "全部を給付した時に、設立時発行株式の株主となる",
   "goukakudojyo:1307:choice:4": "訴えの方法により当該株式会社の設立の取消しを請求することができる",
   "goukakudojyo:1427:choice:エ": "その期日までに当該出資の履行をしなければならない旨を通知しなければならない",
-  "goukakudojyo:1787:choice:1": "会社の設立事務を行う義務と権限を有する発起人とみなされる"
+  "goukakudojyo:1787:choice:1": "会社の設立事務を行う義務と権限を有する発起人とみなされる",
+  "goukakudojyo_archive:193:choice:1": "参議院に対しては「責任」を負っていない",
+  "goukakudojyo_archive:193:choice:2": "特定の国務大臣に対して単独の「責任」を負わせることは認めていない",
+  "goukakudojyo_archive:193:choice:3": "君主に対する内閣の「連帯責任」のみが規定されており",
+  "goukakudojyo_archive:193:choice:4": "総辞職が必要的に要求されることはない",
+  "goukakudojyo_archive:194:choice:4": "国務大臣は、議院で行った演説、討論又は表決について",
+  "goukakudojyo_archive:194:choice:5": "問責決議によらなければ罷免されない",
+  "goukakudojyo_archive:75:choice:1": "衆議院議員の中から",
+  "goukakudojyo_archive:75:choice:3": "直ちに総辞職しなければならない",
+  "goukakudojyo_archive:75:choice:4": "総選挙の結果が確定すると同時に",
+  "goukakudojyo:1275:choice:1": "国会の同意を得て国務大臣を任命する",
+  "goukakudojyo:1275:choice:2": "憲法は明文で、閣議により内閣が職務を行うべきことを定めている",
+  "goukakudojyo:1275:choice:3": "その在任中逮捕されず",
+  "goukakudojyo:1275:choice:5": "参議院に対しては連帯責任を負わない",
+  "goukakudojyo:1756:choice:4": "内閣総理大臣の同意がなければ、国会の会期中逮捕されず"
  }
 }
