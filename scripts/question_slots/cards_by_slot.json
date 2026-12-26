@@ -157,6 +157,7 @@
   "gyo-enforcement-order-fine-001",
   "gyo-enforcement-periodic-penalty-001",
   "gyo-enforcement-publication-001",
+  "gyo-litigation-cancel-judgment-effects-001",
   "gyo-litigation-filing-period-001",
   "gyo-litigation-invalidity-subsidiarity-001",
   "gyo-litigation-issue-suit-001",
@@ -452,7 +453,6 @@
  "19": [
   "gyo-litigation-provisional-mandate-main-action-001",
   "gyo-written-h30-duty-inaction-001",
-  "gyo-litigation-cancel-judgment-effects-001",
   "gyo-litigation-effects-other-suits-001",
   "gyo-litigation-injunction-serious-damage-001",
   "gyo-litigation-nonapplication-mandamus-001",
@@ -635,6 +635,7 @@
   "gyo-aps-immigration-exemption-001",
   "gyo-aps-scope-001",
   "gyo-enforcement-ordinance-substitution-001",
+  "gyo-litigation-cancel-judgment-effects-001",
   "gyo-litigation-defendant-001",
   "gyo-litigation-filing-period-001",
   "gyo-litigation-guidance-duty-001",
