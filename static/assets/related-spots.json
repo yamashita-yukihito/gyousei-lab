@@ -1496,6 +1496,14 @@
   "goukakudojyo:1393:choice:オ": "国会議員と同様に免責特権が認められ",
   "goukakudojyo_archive:646:choice:3": "注意を怠らなかったことを証明すれば",
   "goukakudojyo_archive:530:choice:5": "損害賠償の責任を負うことはない",
-  "goukakudojyo:1487:choice:イ": "設立の取消しを請求することができる"
+  "goukakudojyo:1487:choice:イ": "設立の取消しを請求することができる",
+  "goukakudojyo_archive:468:choice:イ": "当該会社の株式、新株予約権または社債を配当財産とすることができる",
+  "goukakudojyo_archive:468:choice:オ": "当該会社も剰余金の配当を受けることができる",
+  "goukakudojyo_archive:527:choice:オ": "取締役はその超過額について責任を負う",
+  "goukakudojyo_archive:231:choice:4": "取得対価につき支払義務を負う",
+  "goukakudojyo:1370:choice:2": "分配可能額の全部につき",
+  "goukakudojyo:1370:choice:4": "および当該株式会社に対し",
+  "goukakudojyo:1550:choice:イ": "当該株式会社の子会社の株式等および当該株式会社の親会社の株式等を配当財産とすることはできない",
+  "goukakudojyo:1550:choice:エ": "取締役会の権限とすることはできない"
  }
 }
