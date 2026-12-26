@@ -1385,6 +1385,7 @@
   "goukakudojyo:1423:choice:5": "事前にその費用の支払を請求することはできない",
   "goukakudojyo_archive:283:choice:2": "Bは、Aに対して損害賠償を請求することができる",
   "goukakudojyo_archive:283:choice:5": "Bは、Aに対してその費用の支払いを請求することができない",
-  "goukakudojyo_archive:342:choice:オ": "Bの請求がない限り、事務処理の結果を報告する義務を負わない"
+  "goukakudojyo_archive:342:choice:オ": "Bの請求がない限り、事務処理の結果を報告する義務を負わない",
+  "goukakudojyo_archive:583:choice:エ": "AはCにその旨を通知しなくても、それをCに対抗することができる"
  }
 }
