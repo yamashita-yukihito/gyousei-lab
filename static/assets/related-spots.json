@@ -1361,6 +1361,10 @@
   "goukakudojyo:1596:choice:1": "日本国籍を有しない住民にも認められている",
   "goukakudojyo:1596:choice:2": "日本国籍を有する住民にのみ認められている",
   "goukakudojyo:1596:choice:4": "選挙権を有する",
-  "goukakudojyo:1653:choice:1": "日本国民であるか否か、また選挙権を有するか否かにかかわらず"
+  "goukakudojyo:1653:choice:1": "日本国民であるか否か、また選挙権を有するか否かにかかわらず",
+  "goukakudojyo_archive:74:choice:2": "事情判決の法理により選挙を有効とすることも許される",
+  "goukakudojyo_archive:74:choice:3": "国会がそれ以外の要素を考慮することは許されない",
+  "goukakudojyo_archive:74:choice:4": "参議院議員に都道府県代表としての地位を付与したものである",
+  "goukakudojyo_archive:74:choice:5": "人口比例が基本的な基準として適用されるわけではない"
  }
 }
