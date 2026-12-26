@@ -1401,6 +1401,8 @@
   "goukakudojyo_archive:321:choice:1": "行政処分の基準に限られ、行政指導の基準は含まれない",
   "goukakudojyo_archive:321:choice:2": "意見公募手続が義務付けられている",
   "goukakudojyo_archive:202:choice:5": "再度の意見公募手続を実施しなければならない",
-  "goukakudojyo_archive:621:choice:4": "その理由が意見の提出者に個別に通知される"
+  "goukakudojyo_archive:621:choice:4": "その理由が意見の提出者に個別に通知される",
+  "goukakudojyo:1399:choice:1": "内閣総理大臣が自ら各省大臣に当たることはできない",
+  "goukakudojyo:1399:choice:5": "内閣総理大臣が行政各部を指揮監督することはできない"
  }
 }
