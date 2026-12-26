@@ -2371,6 +2371,7 @@
      },
      "links": {
       "ア": [
+       "com-inc-articles-required-001",
        "com-inc-founder-vs-meeting-001"
       ],
       "ウ": [
@@ -2389,6 +2390,10 @@
       ]
      },
      "cards": [
+      {
+       "id": "com-inc-articles-required-001",
+       "label": "定款の絶対的記載事項"
+      },
       {
        "id": "com-inc-founder-vs-meeting-001",
        "label": "発起設立と募集設立で決め方が変わるもの"
