@@ -1371,6 +1371,16 @@
   "goukakudojyo:1394:choice:3": "不合理な差別的取扱いを定めたものであり、憲法に違反する",
   "goukakudojyo:1394:choice:5": "実質的に法の下の平等に違反する状態といいうる",
   "goukakudojyo_archive:572:choice:3": "他の地方公共団体との関係で平等原則違反が問題になる",
-  "goukakudojyo_archive:137:choice:1": "法の下の平等との関係で慎重な審査を必要とする"
+  "goukakudojyo_archive:137:choice:1": "法の下の平等との関係で慎重な審査を必要とする",
+  "goukakudojyo:1529:choice:2": "特に文化財の学術研究者の学問研究上の利益の保護について特段の配慮をしている規定を置いている",
+  "goukakudojyo:1529:choice:3": "個々の消費者の利益の保護を同時に目的とするものである",
+  "goukakudojyo:1529:choice:5": "都市計画事業認可の取消しを求める原告適格は認められない",
+  "goukakudojyo:1655:choice:5": "建設予定地付近に居住する住民に原告適格が認められるとされた",
+  "goukakudojyo_archive:86:choice:ア": "既存業者には、他業者への営業許可に対する取消訴訟の原告適格は認められない",
+  "goukakudojyo_archive:86:choice:イ": "解除処分に対する取消しの訴えを提起する原告適格は認められない",
+  "goukakudojyo_archive:86:choice:エ": "位置基準を根拠として当該設置許可の取消しを求める原告適格は認められない",
+  "goukakudojyo_archive:94:choice:4": "Xの法的地位が侵害されるわけではない",
+  "goukakudojyo_archive:147:choice:2": "そうした事故発生の具体的な蓋然性が立証されなければ",
+  "goukakudojyo_archive:276:choice:ア": "原告適格が認められる余地はない"
  }
 }
