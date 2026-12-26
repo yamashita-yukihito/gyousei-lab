@@ -1365,6 +1365,12 @@
   "goukakudojyo_archive:74:choice:2": "事情判決の法理により選挙を有効とすることも許される",
   "goukakudojyo_archive:74:choice:3": "国会がそれ以外の要素を考慮することは許されない",
   "goukakudojyo_archive:74:choice:4": "参議院議員に都道府県代表としての地位を付与したものである",
-  "goukakudojyo_archive:74:choice:5": "人口比例が基本的な基準として適用されるわけではない"
+  "goukakudojyo_archive:74:choice:5": "人口比例が基本的な基準として適用されるわけではない",
+  "goukakudojyo:1753:choice:1": "通常よりも厳格な基準でその合憲性が審査されなければならない",
+  "goukakudojyo:1753:choice:2": "列挙する事由による差別に該当しないので",
+  "goukakudojyo:1394:choice:3": "不合理な差別的取扱いを定めたものであり、憲法に違反する",
+  "goukakudojyo:1394:choice:5": "実質的に法の下の平等に違反する状態といいうる",
+  "goukakudojyo_archive:572:choice:3": "他の地方公共団体との関係で平等原則違反が問題になる",
+  "goukakudojyo_archive:137:choice:1": "法の下の平等との関係で慎重な審査を必要とする"
  }
 }
