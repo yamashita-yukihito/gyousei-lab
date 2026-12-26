@@ -1341,6 +1341,17 @@
   "goukakudojyo:1592:choice:4": "A市長の定める規則で罰金を定めることもできる",
   "goukakudojyo:1714:choice:5": "行政上の秩序罰である過料については、長が定める規則によらなければならない",
   "goukakudojyo_archive:633:choice:4": "過料を科す旨の規定は、設けることができない",
-  "goukakudojyo_archive:152:choice:2": "非訟事件手続法の定めに基づき裁判所がこれを科する"
+  "goukakudojyo_archive:152:choice:2": "非訟事件手続法の定めに基づき裁判所がこれを科する",
+  "goukakudojyo_archive:76:choice:1": "その都度、法律による個別具体的な授権が必要である",
+  "goukakudojyo_archive:497:choice:1": "許されていない",
+  "goukakudojyo_archive:152:choice:3": "本条例に基づき処罰することはできない",
+  "goukakudojyo_archive:633:choice:1": "法律の委任に基づかない条例を定める場合には、設けることができない",
+  "goukakudojyo_archive:633:choice:2": "行政上の強制執行が許される場合には、設けることができない",
+  "goukakudojyo_archive:633:choice:3": "罰金および科料に限られ、拘禁刑は、設けることができない",
+  "goukakudojyo:1353:choice:イ": "罰金などの刑罰の規定を設けることができる",
+  "goukakudojyo:1533:choice:3": "規則で刑罰を規定することもできる",
+  "goukakudojyo:1592:choice:5": "あらかじめ総務大臣に協議しなければならない",
+  "goukakudojyo_archive:496:choice:5": "再入国する自由も認められる",
+  "goukakudojyo:1640:choice:オ": "政治活動の自由に関する憲法の保障は外国人には及ばず"
  }
 }

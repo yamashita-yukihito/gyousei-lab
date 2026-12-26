@@ -1183,6 +1183,7 @@
      },
      "links": {
       "1": [
+       "con-hr-holder-001",
        "gyo-discretion-judicial-review-001"
       ],
       "2": [
@@ -1197,6 +1198,10 @@
      },
      "near": {},
      "cards": [
+      {
+       "id": "con-hr-holder-001",
+       "label": "人権の享有主体性"
+      },
       {
        "id": "gyo-discretion-judicial-review-001",
        "label": "行政裁量と司法審査"
