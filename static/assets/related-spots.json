@@ -1403,6 +1403,11 @@
   "goukakudojyo_archive:202:choice:5": "再度の意見公募手続を実施しなければならない",
   "goukakudojyo_archive:621:choice:4": "その理由が意見の提出者に個別に通知される",
   "goukakudojyo:1399:choice:1": "内閣総理大臣が自ら各省大臣に当たることはできない",
-  "goukakudojyo:1399:choice:5": "内閣総理大臣が行政各部を指揮監督することはできない"
+  "goukakudojyo:1399:choice:5": "内閣総理大臣が行政各部を指揮監督することはできない",
+  "goukakudojyo_archive:581:choice:ウ": "履行不能を理由として売買契約を解除することができる",
+  "goukakudojyo_archive:161:choice:ア": "引渡し期日が到来した後でなければ",
+  "goukakudojyo_archive:161:choice:イ": "改めて相当の期間を定めて催告をしなければ",
+  "goukakudojyo_archive:643:choice:4": "Aは本件贈与を解除することができない",
+  "goukakudojyo:1663:choice:オ": "直ちに契約の解除をすることができる"
  }
 }
