@@ -1481,6 +1481,13 @@
   "goukakudojyo_archive:280:choice:1": "土地とその上の建物を一括して競売しなければならない",
   "goukakudojyo_archive:280:choice:2": "この建物のために法定地上権は成立しない",
   "goukakudojyo_archive:280:choice:3": "この建物のために法定地上権は成立しない",
-  "goukakudojyo_archive:280:choice:5": "この建物のために法定地上権は成立しない"
+  "goukakudojyo_archive:280:choice:5": "この建物のために法定地上権は成立しない",
+  "goukakudojyo_archive:253:choice:1": "犯人以外の第三者の容貌が含まれない限度で許される",
+  "goukakudojyo_archive:253:choice:2": "事件当事者の実名を明らかにすることは許されない",
+  "goukakudojyo_archive:253:choice:3": "プライバシーとして保護されるものではない",
+  "goukakudojyo_archive:253:choice:4": "特段の事情がない限り、不法行為が成立する",
+  "goukakudojyo:1514:choice:4": "同乗者の容ぼうまで撮影することは許されない",
+  "goukakudojyo:1514:choice:5": "本質的に異ならず、憲法が保障する私的領域を侵害するものではない",
+  "goukakudojyo:1694:choice:2": "検索事業者自身による表現行為とはいえない"
  }
 }
