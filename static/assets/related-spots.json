@@ -1418,6 +1418,14 @@
   "goukakudojyo:1425:choice:オ": "太郎および花子は養親の氏である丙谷を称する",
   "goukakudojyo:1485:choice:ア": "合意を家庭裁判所に届け出ることによって成立する",
   "goukakudojyo:1485:choice:ウ": "すべての特別養子縁組の成立には",
-  "goukakudojyo:1485:choice:オ": "または、実父母が相当の監護をすることができる場合"
+  "goukakudojyo:1485:choice:オ": "または、実父母が相当の監護をすることができる場合",
+  "goukakudojyo_archive:526:choice:ウ": "発起人は、自らその株式を引き受けなければならない",
+  "goukakudojyo_archive:106:choice:ウ": "当然に設立時発行株式の株主となる権利を失う",
+  "goukakudojyo_archive:106:choice:エ": "その不足額を払い込む義務を負う",
+  "goukakudojyo_archive:647:choice:オ": "発起設立または募集設立のいずれの方法による場合であっても",
+  "goukakudojyo:1307:choice:3": "全部を給付した時に、設立時発行株式の株主となる",
+  "goukakudojyo:1307:choice:4": "訴えの方法により当該株式会社の設立の取消しを請求することができる",
+  "goukakudojyo:1427:choice:エ": "その期日までに当該出資の履行をしなければならない旨を通知しなければならない",
+  "goukakudojyo:1787:choice:1": "会社の設立事務を行う義務と権限を有する発起人とみなされる"
  }
 }
