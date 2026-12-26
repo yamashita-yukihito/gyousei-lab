@@ -1463,6 +1463,9 @@
   "goukakudojyo_archive:319:choice:5": "職務上の義務違反との間には、直接の関係はない",
   "goukakudojyo:1535:choice:2": "法規の性質を有することとなり",
   "goukakudojyo:1535:choice:4": "新たに埋葬の受忍義務を課すものである",
-  "goukakudojyo:1535:choice:5": "棄却されるべき"
+  "goukakudojyo:1535:choice:5": "棄却されるべき",
+  "goukakudojyo_archive:224:choice:5": "FはBに対して本件敷金の返還義務を負わない",
+  "goukakudojyo_archive:101:choice:オ": "賃借人の承諾を必要とし、新旧所有者間の契約ですることはできない",
+  "goukakudojyo:1483:choice:2": "Bと同居する妻Dの名義であっても"
  }
 }

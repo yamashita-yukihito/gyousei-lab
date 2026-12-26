@@ -274,7 +274,7 @@
 - [考★] 不履行が軽微なら催告解除できない（541条ただし書）。{min-contract-termination-minor-breach-001}
 - [考★] 使用者から被用者への求償は全額ではなく、**信義則上相当な限度**まで（最判昭51.7.8）。会社は従業員の働きで利益を得ているから。{min-tort-employer-liability-recourse-001}
 - [考] 工作物責任は、まず占有者（注意していれば免責）、次に所有者（**無過失でも**負う）（717条）。{min-tort-structure-owner-001}
-- [考] 賃貸人の地位が移れば敷金返還債務も新しい賃貸人へ移る（605条の2第4項）。{min-contract-lessor-transfer-deposit-001}
+- [考★] 賃貸人の地位が移れば敷金返還債務も新しい賃貸人へ移る（605条の2第4項）。{min-contract-lessor-transfer-deposit-001}
 
 ## 親族・相続
 > 決まりごとの暗記がほとんど。考えて出る論点は少ない。
