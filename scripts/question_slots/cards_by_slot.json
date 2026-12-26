@@ -81,6 +81,7 @@
  ],
  "6": [
   "con-vote-right-001",
+  "con-finance-settlement-001",
   "con-academic-freedom-001",
   "con-cabinet-power-001",
   "con-court-internal-dispute-001",
@@ -94,7 +95,6 @@
   "con-finance-budget-law-gap-001",
   "con-finance-debt-burden-001",
   "con-finance-reserve-fund-001",
-  "con-finance-settlement-001",
   "con-gov-cabinet-order-limits-001",
   "con-gov-treaty-rank-001",
   "con-hr-holder-001",
@@ -105,11 +105,11 @@
  ],
  "7": [
   "con-finance-audit-board-001",
+  "con-finance-settlement-001",
   "con-court-judge-discipline-001",
   "con-emperor-acts-001",
   "con-finance-budget-amendment-001",
   "con-finance-budget-law-gap-001",
-  "con-finance-settlement-001",
   "con-cabinet-power-001",
   "con-civil-servant-political-act-001",
   "con-court-open-001",
