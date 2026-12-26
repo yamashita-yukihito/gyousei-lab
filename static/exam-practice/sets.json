@@ -845,6 +845,7 @@
        "gyo-enforcement-immediate-compulsion-001"
       ],
       "2": [
+       "gyo-enforcement-ordinance-direct-coercion-001",
        "gyo-enforcement-immediate-compulsion-001"
       ],
       "3": [
@@ -864,6 +865,10 @@
       {
        "id": "gyo-enforcement-immediate-compulsion-001",
        "label": "即時強制と義務履行確保の区別"
+      },
+      {
+       "id": "gyo-enforcement-ordinance-direct-coercion-001",
+       "label": "直接強制・執行罰は法律でしか作れない（行政代執行法1条の「別に法律で」に条例は入らない。代執行は条例の義務にも使える）"
       },
       {
        "id": "gyo-enforcement-ordinance-substitution-001",
