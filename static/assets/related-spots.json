@@ -1504,6 +1504,14 @@
   "goukakudojyo:1370:choice:2": "分配可能額の全部につき",
   "goukakudojyo:1370:choice:4": "および当該株式会社に対し",
   "goukakudojyo:1550:choice:イ": "当該株式会社の子会社の株式等および当該株式会社の親会社の株式等を配当財産とすることはできない",
-  "goukakudojyo:1550:choice:エ": "取締役会の権限とすることはできない"
+  "goukakudojyo:1550:choice:エ": "取締役会の権限とすることはできない",
+  "goukakudojyo_archive:590:choice:1": "1株に複数の議決権を有する種類株式を発行する旨",
+  "goukakudojyo_archive:290:choice:5": "剰余金配当請求権を付与しない旨の定款の定めを置くことは許されない",
+  "goukakudojyo:1248:choice:ア": "全部の株式の内容として",
+  "goukakudojyo:1248:choice:イ": "全部の株式の内容として",
+  "goukakudojyo:1248:choice:オ": "取締役または監査役を選任する旨の定款の定めがある種類株式を発行することができる",
+  "goukakudojyo:1668:choice:2": "1つの株式につき2個以上の議決権を有すること",
+  "goukakudojyo:1370:choice:1": "剰余金の配当請求権および残余財産分配請求権の全部を株主に与えない旨",
+  "goukakudojyo_archive:527:choice:イ": "株式買取請求権を行使することができる"
  }
 }
