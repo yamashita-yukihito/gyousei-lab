@@ -1458,6 +1458,11 @@
   "goukakudojyo:1583:choice:3": "こととされているものを除く",
   "goukakudojyo:1583:choice:5": "義務自体は履行されたものとされる",
   "goukakudojyo:1463:choice:ウ": "弁明書の提出による意見陳述の機会を与えなければならない",
-  "goukakudojyo_archive:442:choice:2": "事前の聴聞が義務付けられている"
+  "goukakudojyo_archive:442:choice:2": "事前の聴聞が義務付けられている",
+  "goukakudojyo_archive:319:choice:4": "当該通達で示された法令解釈に拘束される",
+  "goukakudojyo_archive:319:choice:5": "職務上の義務違反との間には、直接の関係はない",
+  "goukakudojyo:1535:choice:2": "法規の性質を有することとなり",
+  "goukakudojyo:1535:choice:4": "新たに埋葬の受忍義務を課すものである",
+  "goukakudojyo:1535:choice:5": "棄却されるべき"
  }
 }
