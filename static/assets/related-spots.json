@@ -1391,6 +1391,8 @@
   "goukakudojyo:1589:choice:5": "目的を達することができる場合にも、提起することができる",
   "goukakudojyo:1279:choice:4": "何人でも、無効確認訴訟を提起して、これを争うことができる",
   "goukakudojyo_archive:206:choice:5": "処分により重大な損害を生じた場合に限り提起することができる",
-  "goukakudojyo:1708:choice:イ": "速やかに申請を認める処分をしなければならない"
+  "goukakudojyo:1708:choice:イ": "速やかに申請を認める処分をしなければならない",
+  "goukakudojyo_archive:564:choice:2": "とくに審理員が必要と認めた場合に限り",
+  "goukakudojyo:1345:choice:ウ": "審理の進行のため必要と認めるときに限り"
  }
 }
