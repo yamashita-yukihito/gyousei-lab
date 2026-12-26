@@ -1393,6 +1393,10 @@
   "goukakudojyo_archive:206:choice:5": "処分により重大な損害を生じた場合に限り提起することができる",
   "goukakudojyo:1708:choice:イ": "速やかに申請を認める処分をしなければならない",
   "goukakudojyo_archive:564:choice:2": "とくに審理員が必要と認めた場合に限り",
-  "goukakudojyo:1345:choice:ウ": "審理の進行のため必要と認めるときに限り"
+  "goukakudojyo:1345:choice:ウ": "審理の進行のため必要と認めるときに限り",
+  "goukakudojyo_archive:561:choice:3": "申請者の重大な利益に関わる許認可等を拒否する処分をなす場合にも与えられる",
+  "goukakudojyo_archive:381:choice:1": "書面ですることを認めたときを除き、指定された日時及び場所において、口頭で行う",
+  "goukakudojyo_archive:201:choice:4": "申請者に弁明の機会を付与すべきこととされる",
+  "goukakudojyo_archive:94:choice:1": "聴聞を実施しなければならない"
  }
 }
