@@ -1468,6 +1468,12 @@
   "goukakudojyo_archive:101:choice:オ": "賃借人の承諾を必要とし、新旧所有者間の契約ですることはできない",
   "goukakudojyo:1483:choice:2": "Bと同居する妻Dの名義であっても",
   "goukakudojyo_archive:585:choice:5": "甲建物内に存する動産について先取特権を有する",
-  "goukakudojyo_archive:160:choice:3": "特段の事情がない限り、詐害行為取消権の対象となる"
+  "goukakudojyo_archive:160:choice:3": "特段の事情がない限り、詐害行為取消権の対象となる",
+  "goukakudojyo_archive:226:choice:オ": "全員で家庭裁判所に対し遺産分割を申し立てなければならない",
+  "goukakudojyo_archive:160:choice:1": "詐害行為取消権の対象となる財産権を目的とする法律行為にはあたらない",
+  "goukakudojyo:1605:choice:4": "当該財産は遺産分割の対象となる相続財産ではなくなる",
+  "goukakudojyo:1605:choice:5": "相続の開始後3ヵ月を経過した場合",
+  "goukakudojyo:1725:choice:3": "遺産分割時に現存する相続財産のみである",
+  "goukakudojyo:1725:choice:4": "家庭裁判所に対して調停または審判の申立てを行うことができない"
  }
 }
