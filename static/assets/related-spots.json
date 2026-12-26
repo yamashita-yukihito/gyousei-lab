@@ -1514,6 +1514,10 @@
   "goukakudojyo:1370:choice:1": "剰余金の配当請求権および残余財産分配請求権の全部を株主に与えない旨",
   "goukakudojyo_archive:527:choice:イ": "株式買取請求権を行使することができる",
   "goukakudojyo_archive:346:choice:2": "検査役の選任を監査役または監査委員に請求することができる",
-  "goukakudojyo_archive:229:choice:5": "裁判所の許可を得て"
+  "goukakudojyo_archive:229:choice:5": "裁判所の許可を得て",
+  "goukakudojyo_archive:169:choice:エ": "会計参与が会社を代表する",
+  "goukakudojyo:1610:choice:ア": "会計参与を置いてはならない",
+  "goukakudojyo:1610:choice:イ": "会計監査人に代えて、会計参与を置くことができる",
+  "goukakudojyo:1610:choice:オ": "すべての取締役会に出席し"
  }
 }
