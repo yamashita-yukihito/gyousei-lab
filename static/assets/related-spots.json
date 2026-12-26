@@ -1477,6 +1477,10 @@
   "goukakudojyo:1725:choice:4": "家庭裁判所に対して調停または審判の申立てを行うことができない",
   "goukakudojyo_archive:580:choice:3": "登記を経由していない限り、Dに対し、Aの甲土地についての地上権を対抗することはできない",
   "goukakudojyo_archive:640:choice:2": "留置権を行使することができる",
-  "goukakudojyo:1359:choice:ウ": "甲土地の全部について所有権を取得する"
+  "goukakudojyo:1359:choice:ウ": "甲土地の全部について所有権を取得する",
+  "goukakudojyo_archive:280:choice:1": "土地とその上の建物を一括して競売しなければならない",
+  "goukakudojyo_archive:280:choice:2": "この建物のために法定地上権は成立しない",
+  "goukakudojyo_archive:280:choice:3": "この建物のために法定地上権は成立しない",
+  "goukakudojyo_archive:280:choice:5": "この建物のために法定地上権は成立しない"
  }
 }
