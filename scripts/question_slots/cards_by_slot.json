@@ -198,7 +198,8 @@
   "gyo-litigation-issue-suit-001",
   "gyo-litigation-review-prerequisite-001",
   "gyo-litigation-substantive-party-action-001",
-  "gyo-local-water-supply-refusal-001"
+  "gyo-local-water-supply-refusal-001",
+  "min-contract-negotiorum-gestio-useful-expenses-001"
  ],
  "10": [
   "gyo-act-defect-001",
@@ -763,7 +764,6 @@
   "min-contract-lease-deposit-surrender-order-001",
   "min-contract-lessor-transfer-deposit-001",
   "min-contract-loan-for-use-rescission-001",
-  "min-contract-negotiorum-gestio-no-agency-001",
   "min-contract-receipt-refusal-risk-001",
   "min-contract-sale-earnest-money-001",
   "min-contract-simultaneous-performance-001",

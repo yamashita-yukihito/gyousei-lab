@@ -267,7 +267,7 @@
 - [暗] 適法な転貸なら、転借人は賃貸人に**直接**賃料を払う義務を負う（613条1項）。{min-contract-sublease-direct-rent-001}
 - [暗] 原賃貸借を**合意で解除**しても転借人に対抗できない（613条3項）。債務不履行の解除なら対抗できる。{min-contract-sublease-mutual-termination-001}
 - [暗] 使用貸借は、**借主からはいつでも**解除できる。貸主は期間も目的も定めなかったときだけ（598条）。{min-contract-loan-for-use-rescission-001}
-- [暗] 事務管理で本人のために有益な費用を出したら、本人に償還を請求できる（702条）。本人の意思に反したときは現に利益を受けている限度。{min-contract-negotiorum-gestio-useful-expenses-001}
+- [暗★] 事務管理で本人のために有益な費用を出したら、本人に償還を請求できる（702条）。本人の意思に反したときは現に利益を受けている限度。{min-contract-negotiorum-gestio-useful-expenses-001}
 - [暗] 不法原因給付は返還請求できない（708条）。不法な原因が受け取った側にだけあるなら返還請求できる。{min-contract-illegal-cause-performance-001}
 - [考] 差押え**前**に取得した債権なら、弁済期の前後を問わず相殺で対抗できる。後に取得した債権でも、**原因が差押え前**ならよい。ただし、差押え後に**他人の債権**を取得したときは×（511条）。{min-obligation-setoff-attachment-001}
 - [考] 債権者代位に着手しても、債務者は自分の権利を処分できる（423条の5）。債務者の財産は債務者のもの、が出発点。{min-obligation-creditor-subrogation-001}

@@ -1381,6 +1381,10 @@
   "goukakudojyo_archive:86:choice:エ": "位置基準を根拠として当該設置許可の取消しを求める原告適格は認められない",
   "goukakudojyo_archive:94:choice:4": "Xの法的地位が侵害されるわけではない",
   "goukakudojyo_archive:147:choice:2": "そうした事故発生の具体的な蓋然性が立証されなければ",
-  "goukakudojyo_archive:276:choice:ア": "原告適格が認められる余地はない"
+  "goukakudojyo_archive:276:choice:ア": "原告適格が認められる余地はない",
+  "goukakudojyo:1423:choice:5": "事前にその費用の支払を請求することはできない",
+  "goukakudojyo_archive:283:choice:2": "Bは、Aに対して損害賠償を請求することができる",
+  "goukakudojyo_archive:283:choice:5": "Bは、Aに対してその費用の支払いを請求することができない",
+  "goukakudojyo_archive:342:choice:オ": "Bの請求がない限り、事務処理の結果を報告する義務を負わない"
  }
 }
