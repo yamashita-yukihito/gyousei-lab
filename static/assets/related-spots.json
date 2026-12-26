@@ -1440,6 +1440,11 @@
   "goukakudojyo:1275:choice:2": "憲法は明文で、閣議により内閣が職務を行うべきことを定めている",
   "goukakudojyo:1275:choice:3": "その在任中逮捕されず",
   "goukakudojyo:1275:choice:5": "参議院に対しては連帯責任を負わない",
-  "goukakudojyo:1756:choice:4": "内閣総理大臣の同意がなければ、国会の会期中逮捕されず"
+  "goukakudojyo:1756:choice:4": "内閣総理大臣の同意がなければ、国会の会期中逮捕されず",
+  "goukakudojyo_archive:376:choice:4": "優遇することは許されない",
+  "goukakudojyo_archive:556:choice:4": "固有権としての自治権を保障したもの",
+  "goukakudojyo_archive:495:choice:4": "裁判所の判断すべき法的問題である",
+  "goukakudojyo_archive:257:choice:1": "衆議院での内閣不信任決議案の可決が必要的だ",
+  "goukakudojyo_archive:257:choice:3": "本件のような事案で内閣が解散権を行使しても総選挙は適法だ"
  }
 }
