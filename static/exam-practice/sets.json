@@ -45,12 +45,18 @@
       "1": [
        "gyo-litigation-dismissal-rejection-001"
       ],
+      "2": [
+       "gyo-litigation-invalidity-subsidiarity-001"
+      ],
       "3": [
        "gyo-litigation-review-prerequisite-001"
       ],
       "4": [
        "gyo-litigation-stay-001",
        "gyo-litigation-invalidity-stay-001"
+      ],
+      "5": [
+       "gyo-litigation-invalidity-subsidiarity-001"
       ]
      },
      "near": {},
@@ -58,6 +64,10 @@
       {
        "id": "gyo-litigation-dismissal-rejection-001",
        "label": "訴えの却下と請求の棄却の区別（不適法→却下／理由なし→棄却）"
+      },
+      {
+       "id": "gyo-litigation-invalidity-subsidiarity-001",
+       "label": "無効等確認訴訟の原告適格・補充性"
       },
       {
        "id": "gyo-litigation-review-prerequisite-001",
@@ -70,10 +80,6 @@
       {
        "id": "gyo-litigation-invalidity-stay-001",
        "label": "無効等確認訴訟にも執行停止が準用される（38条3項）"
-      },
-      {
-       "id": "gyo-litigation-invalidity-subsidiarity-001",
-       "label": "無効等確認訴訟の原告適格・補充性"
       }
      ]
     },
