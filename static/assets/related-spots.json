@@ -1449,6 +1449,15 @@
   "goukakudojyo_archive:157:choice:ア": "一般取引の通念にかかわりなく、当該表意者のみにとって",
   "goukakudojyo_archive:157:choice:イ": "売買においては法律行為の要素の錯誤となるが、賃貸借や委任においては法律行為の要素の錯誤とはならない",
   "goukakudojyo_archive:157:choice:ウ": "動機が黙示的に表示されるにとどまるときは法律行為の要素の錯誤となることはない",
-  "goukakudojyo_archive:277:choice:ウ": "無効は誰からでも主張することができる"
+  "goukakudojyo_archive:277:choice:ウ": "無効は誰からでも主張することができる",
+  "goukakudojyo_archive:443:choice:イ": "自己に対して何らかの利益を付与する行政庁の応答を求める行為",
+  "goukakudojyo_archive:443:choice:ウ": "不備がある場合であっても、届出がなされた以上は届出義務は尽くされた",
+  "goukakudojyo_archive:263:choice:3": "行政庁が諾否の応答をすべきこととされているもの",
+  "goukakudojyo_archive:82:choice:3": "届出の手続に関する規定が適用される",
+  "goukakudojyo:1583:choice:2": "「事前になされるものに限る」という限定",
+  "goukakudojyo:1583:choice:3": "こととされているものを除く",
+  "goukakudojyo:1583:choice:5": "義務自体は履行されたものとされる",
+  "goukakudojyo:1463:choice:ウ": "弁明書の提出による意見陳述の機会を与えなければならない",
+  "goukakudojyo_archive:442:choice:2": "事前の聴聞が義務付けられている"
  }
 }
