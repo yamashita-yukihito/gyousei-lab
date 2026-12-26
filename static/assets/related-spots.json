@@ -1408,6 +1408,16 @@
   "goukakudojyo_archive:161:choice:ア": "引渡し期日が到来した後でなければ",
   "goukakudojyo_archive:161:choice:イ": "改めて相当の期間を定めて催告をしなければ",
   "goukakudojyo_archive:643:choice:4": "Aは本件贈与を解除することができない",
-  "goukakudojyo:1663:choice:オ": "直ちに契約の解除をすることができる"
+  "goukakudojyo:1663:choice:オ": "直ちに契約の解除をすることができる",
+  "goukakudojyo_archive:465:choice:ウ": "配偶者もまた未成年者である場合には、単独で縁組をすることができる",
+  "goukakudojyo_archive:465:choice:エ": "その出生の届出を養子縁組の届出とみなすことができる",
+  "goukakudojyo_archive:165:choice:ウ": "婚姻をすることができる",
+  "goukakudojyo:1245:choice:2": "Bの法定代理人が養子縁組の承諾をしなければならない",
+  "goukakudojyo:1245:choice:4": "この養子縁組の効力は無効である",
+  "goukakudojyo:1298:choice:3": "その婚姻あるいは養子縁組は無効とならない",
+  "goukakudojyo:1425:choice:オ": "太郎および花子は養親の氏である丙谷を称する",
+  "goukakudojyo:1485:choice:ア": "合意を家庭裁判所に届け出ることによって成立する",
+  "goukakudojyo:1485:choice:ウ": "すべての特別養子縁組の成立には",
+  "goukakudojyo:1485:choice:オ": "または、実父母が相当の監護をすることができる場合"
  }
 }
