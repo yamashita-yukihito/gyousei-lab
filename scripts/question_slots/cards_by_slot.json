@@ -126,7 +126,8 @@
   "con-gen-rigid-constitution-001",
   "con-gen-substantive-meaning-001",
   "con-gov-treaty-rank-001",
-  "con-soc-public-worker-strike-001"
+  "con-soc-public-worker-strike-001",
+  "gyo-enforcement-order-fine-001"
  ],
  "8": [
   "gyo-act-defect-001",
@@ -215,6 +216,7 @@
   "gyo-discretion-judicial-review-001",
   "gyo-enforcement-collection-basis-001",
   "gyo-enforcement-immediate-compulsion-001",
+  "gyo-enforcement-order-fine-001",
   "gyo-enforcement-periodic-penalty-001",
   "gyo-legislation-delegation-limit-001",
   "gyo-litigation-issue-suit-001",

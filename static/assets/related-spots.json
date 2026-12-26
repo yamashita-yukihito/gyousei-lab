@@ -1335,6 +1335,12 @@
   "goukakudojyo_archive:318:choice:4": "市の職員が当該建築物の敷地を封鎖して、建築資材の搬入を中止させる",
   "goukakudojyo_archive:152:choice:1": "行政上の義務履行確保のための執行罰に当たる",
   "goukakudojyo_archive:379:choice:ウ": "訓令権については認められていない",
-  "goukakudojyo_archive:319:choice:1": "国民に対して公にしなければならない"
+  "goukakudojyo_archive:319:choice:1": "国民に対して公にしなければならない",
+  "goukakudojyo:1280:choice:5": "各種の届出義務などの軽微な手続上の義務への違反に科される",
+  "goukakudojyo:1592:choice:1": "非訟事件手続法に基づき裁判所が科する",
+  "goukakudojyo:1592:choice:4": "A市長の定める規則で罰金を定めることもできる",
+  "goukakudojyo:1714:choice:5": "行政上の秩序罰である過料については、長が定める規則によらなければならない",
+  "goukakudojyo_archive:633:choice:4": "過料を科す旨の規定は、設けることができない",
+  "goukakudojyo_archive:152:choice:2": "非訟事件手続法の定めに基づき裁判所がこれを科する"
  }
 }

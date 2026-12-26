@@ -126,7 +126,7 @@
   - 行政代執行 [重点] :: 一般法は行政代執行法。代替的作為義務だけが対象 {gyo-enforcement-ordinance-substitution-001}
     - 条例で課した義務 :: 法律の委任に基づく条例なら代執行できる（自主条例は見解が分かれる）
   - 強制徴収 :: 金銭債務を国税滞納処分の例で取り立てる（個別法の根拠が要る。国税徴収法は一般法ではない。強制徴収できるお金は民事訴訟で取り立てない） {gyo-enforcement-collection-basis-001}
-  - 執行罰 [抑えめ] :: 過料を予告して促す。刑罰ではないので繰り返し科せる。今は砂防法だけ {gyo-enforcement-periodic-penalty-001}
+  - 執行罰 [重点] :: 過料を予告して促す。刑罰ではないので繰り返し科せる。今は砂防法だけ {gyo-enforcement-periodic-penalty-001}
   - 直接強制 :: 義務者の身体・財産に直接力を加える。個別の法律がなければできず、条例では作れない（行政代執行法1条。執行罰も同じ） {gyo-enforcement-ordinance-direct-coercion-001}
   - 即時強制 :: 義務を課す暇がないときに、いきなり実力を使う（義務を前提にしない点が上と違う） {gyo-enforcement-immediate-compulsion-001}
   - 民事訴訟で守らせる :: できない。行政権の主体として義務の履行を求める訴えは法律上の争訟でない（宝塚市パチンコ条例事件） {gyo-litigation-takarazuka-duty-suit-001}
