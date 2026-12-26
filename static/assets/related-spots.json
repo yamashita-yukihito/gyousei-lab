@@ -1489,6 +1489,10 @@
   "goukakudojyo:1514:choice:4": "同乗者の容ぼうまで撮影することは許されない",
   "goukakudojyo:1514:choice:5": "本質的に異ならず、憲法が保障する私的領域を侵害するものではない",
   "goukakudojyo:1694:choice:2": "検索事業者自身による表現行為とはいえない",
-  "goukakudojyo:1634:choice:5": "純然たる訴訟事件であっても公開の法廷における対審および判決によらない柔軟な処理が許される"
+  "goukakudojyo:1634:choice:5": "純然たる訴訟事件であっても公開の法廷における対審および判決によらない柔軟な処理が許される",
+  "goukakudojyo_archive:194:choice:2": "開会後直ちにこれを釈放しなければならない",
+  "goukakudojyo_archive:194:choice:3": "この報酬は、在任中、これを減額することができない",
+  "goukakudojyo:1393:choice:イ": "院外における現行犯の場合でも逮捕されない",
+  "goukakudojyo:1393:choice:オ": "国会議員と同様に免責特権が認められ"
  }
 }
