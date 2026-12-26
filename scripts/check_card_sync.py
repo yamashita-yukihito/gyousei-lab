@@ -79,7 +79,7 @@ REVIEWED_NOT_APPLICABLE: dict[tuple[str, str], str] = {
     ("constitutional_rpq_role", "con-exp-vagueness-001"):
         "2026-12-10 令和2年問4肢1〜3は表現規制の学説（内容規制・内容中立規制・低価値表現）の説明で、判例の肢ではない",
     ("constitutional_rpq_role", "con-hr-foreigner-local-vote-001"):
-        "2026-12-10 role の無い肢は、法令を問う問題（令和8年問2・平成18年問2）と地方自治法の直接請求・監査請求（平成19年問22・平成21年問22）の肢",
+        "2026-12-10 role の無い肢は、法令を問う問題（令和8年問2・平成18年問2）と地方自治法の直接請求・監査請求（平成19年問22・平成21年問22）の肢。2026-12-26 に足した地方自治法の11肢（平成18年問24〜令和5年問23）も同じ",
     ("constitutional_rpq_role", "con-hr-foreigner-social-security-001"):
         "2026-12-10 role の無い肢は、法令を問う問題（令和8年問2・平成18年問2）、一般知識（令和6年問50）、国家賠償法・情報公開法の条文の肢",
     ("constitutional_rpq_role", "con-detainee-reading-001"):

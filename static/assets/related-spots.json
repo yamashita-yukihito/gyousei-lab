@@ -1352,6 +1352,15 @@
   "goukakudojyo:1533:choice:3": "規則で刑罰を規定することもできる",
   "goukakudojyo:1592:choice:5": "あらかじめ総務大臣に協議しなければならない",
   "goukakudojyo_archive:496:choice:5": "再入国する自由も認められる",
-  "goukakudojyo:1640:choice:オ": "政治活動の自由に関する憲法の保障は外国人には及ばず"
+  "goukakudojyo:1640:choice:オ": "政治活動の自由に関する憲法の保障は外国人には及ばず",
+  "goukakudojyo_archive:574:choice:2": "選挙権を有する者に限られる",
+  "goukakudojyo_archive:91:choice:2": "A市でもB市でも、住民訴訟を提起する資格がない",
+  "goukakudojyo_archive:91:choice:4": "B市ではその資格がある",
+  "goukakudojyo:1353:choice:オ": "当該普通地方公共団体の条例の定めるところにより",
+  "goukakudojyo:1472:choice:イ": "日本国籍の有無にかかわらず",
+  "goukakudojyo:1596:choice:1": "日本国籍を有しない住民にも認められている",
+  "goukakudojyo:1596:choice:2": "日本国籍を有する住民にのみ認められている",
+  "goukakudojyo:1596:choice:4": "選挙権を有する",
+  "goukakudojyo:1653:choice:1": "日本国民であるか否か、また選挙権を有するか否かにかかわらず"
  }
 }
