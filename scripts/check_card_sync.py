@@ -100,6 +100,8 @@ REVIEWED_NOT_APPLICABLE: dict[tuple[str, str], str] = {
         "2026-12-12 平成26年問24肢3と平成27年問26肢5は、行政法の公務員法の問（国家公務員法・地方公務員法の条文）の肢で、判例の肢ではない",
     ("constitutional_rpq_role", "con-priv-self-info-001"):
         "2026-12-27 平成26年問3肢3は、プライバシーの権利の学説（自己に関する情報をコントロールする権利）を聞く肢で、判例の肢ではない",
+    ("constitutional_rpq_role", "con-court-open-001"):
+        "2026-12-27 令和5年問4肢3は、裁判を受ける権利（32条）の性質を聞く肢で、判例の肢ではない",
     ("constitutional_rpq_role", "con-soc-public-worker-strike-001"):
         "2026-12-12 平成26年問24肢2は、行政法の公務員法の問（地方公務員法37条・地方公営企業等の労働関係に関する法律11条）の肢で、判例の肢ではない",
     ("cards_by_slot", "gyo-aps-civil-servant-exemption-001"):
