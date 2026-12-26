@@ -1493,6 +1493,8 @@
   "goukakudojyo_archive:194:choice:2": "開会後直ちにこれを釈放しなければならない",
   "goukakudojyo_archive:194:choice:3": "この報酬は、在任中、これを減額することができない",
   "goukakudojyo:1393:choice:イ": "院外における現行犯の場合でも逮捕されない",
-  "goukakudojyo:1393:choice:オ": "国会議員と同様に免責特権が認められ"
+  "goukakudojyo:1393:choice:オ": "国会議員と同様に免責特権が認められ",
+  "goukakudojyo_archive:646:choice:3": "注意を怠らなかったことを証明すれば",
+  "goukakudojyo_archive:530:choice:5": "損害賠償の責任を負うことはない"
  }
 }
