@@ -1512,6 +1512,8 @@
   "goukakudojyo:1248:choice:オ": "取締役または監査役を選任する旨の定款の定めがある種類株式を発行することができる",
   "goukakudojyo:1668:choice:2": "1つの株式につき2個以上の議決権を有すること",
   "goukakudojyo:1370:choice:1": "剰余金の配当請求権および残余財産分配請求権の全部を株主に与えない旨",
-  "goukakudojyo_archive:527:choice:イ": "株式買取請求権を行使することができる"
+  "goukakudojyo_archive:527:choice:イ": "株式買取請求権を行使することができる",
+  "goukakudojyo_archive:346:choice:2": "検査役の選任を監査役または監査委員に請求することができる",
+  "goukakudojyo_archive:229:choice:5": "裁判所の許可を得て"
  }
 }
