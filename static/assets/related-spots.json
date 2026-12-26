@@ -1397,6 +1397,10 @@
   "goukakudojyo_archive:561:choice:3": "申請者の重大な利益に関わる許認可等を拒否する処分をなす場合にも与えられる",
   "goukakudojyo_archive:381:choice:1": "書面ですることを認めたときを除き、指定された日時及び場所において、口頭で行う",
   "goukakudojyo_archive:201:choice:4": "申請者に弁明の機会を付与すべきこととされる",
-  "goukakudojyo_archive:94:choice:1": "聴聞を実施しなければならない"
+  "goukakudojyo_archive:94:choice:1": "聴聞を実施しなければならない",
+  "goukakudojyo_archive:321:choice:1": "行政処分の基準に限られ、行政指導の基準は含まれない",
+  "goukakudojyo_archive:321:choice:2": "意見公募手続が義務付けられている",
+  "goukakudojyo_archive:202:choice:5": "再度の意見公募手続を実施しなければならない",
+  "goukakudojyo_archive:621:choice:4": "その理由が意見の提出者に個別に通知される"
  }
 }
