@@ -1445,6 +1445,10 @@
   "goukakudojyo_archive:556:choice:4": "固有権としての自治権を保障したもの",
   "goukakudojyo_archive:495:choice:4": "裁判所の判断すべき法的問題である",
   "goukakudojyo_archive:257:choice:1": "衆議院での内閣不信任決議案の可決が必要的だ",
-  "goukakudojyo_archive:257:choice:3": "本件のような事案で内閣が解散権を行使しても総選挙は適法だ"
+  "goukakudojyo_archive:257:choice:3": "本件のような事案で内閣が解散権を行使しても総選挙は適法だ",
+  "goukakudojyo_archive:157:choice:ア": "一般取引の通念にかかわりなく、当該表意者のみにとって",
+  "goukakudojyo_archive:157:choice:イ": "売買においては法律行為の要素の錯誤となるが、賃貸借や委任においては法律行為の要素の錯誤とはならない",
+  "goukakudojyo_archive:157:choice:ウ": "動機が黙示的に表示されるにとどまるときは法律行為の要素の錯誤となることはない",
+  "goukakudojyo_archive:277:choice:ウ": "無効は誰からでも主張することができる"
  }
 }
