@@ -1474,6 +1474,9 @@
   "goukakudojyo:1605:choice:4": "当該財産は遺産分割の対象となる相続財産ではなくなる",
   "goukakudojyo:1605:choice:5": "相続の開始後3ヵ月を経過した場合",
   "goukakudojyo:1725:choice:3": "遺産分割時に現存する相続財産のみである",
-  "goukakudojyo:1725:choice:4": "家庭裁判所に対して調停または審判の申立てを行うことができない"
+  "goukakudojyo:1725:choice:4": "家庭裁判所に対して調停または審判の申立てを行うことができない",
+  "goukakudojyo_archive:580:choice:3": "登記を経由していない限り、Dに対し、Aの甲土地についての地上権を対抗することはできない",
+  "goukakudojyo_archive:640:choice:2": "留置権を行使することができる",
+  "goukakudojyo:1359:choice:ウ": "甲土地の全部について所有権を取得する"
  }
 }
