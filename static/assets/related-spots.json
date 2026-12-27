@@ -1526,6 +1526,13 @@
   "goukakudojyo_archive:322:choice:3": "その理由と処分の時期を通知しなければならない",
   "goukakudojyo_archive:87:choice:2": "すべて満了したとしても失われない",
   "goukakudojyo:1707:choice:5": "当該条例が廃止されない限り、消滅しない",
-  "goukakudojyo:1536:choice:ウ": "保護者には特定の小学校で教育を受けさせる権利が認められることから、その処分性が肯定される"
+  "goukakudojyo:1536:choice:ウ": "保護者には特定の小学校で教育を受けさせる権利が認められることから、その処分性が肯定される",
+  "goukakudojyo_archive:508:choice:3": "無効確認訴訟が提起されると、原則として、処分の執行は停止される",
+  "goukakudojyo_archive:387:choice:3": "当該申請が認められたのと同じ状態をもたらすことになる",
+  "goukakudojyo_archive:627:choice:1": "それに対して差止訴訟を提起した者もなすことができる",
+  "goukakudojyo_archive:627:choice:2": "本案訴訟の提起と同時になさなければならず、それ以前あるいはそれ以後になすことは認められない",
+  "goukakudojyo:1287:choice:2": "申請された許認可の効果を仮に発生させるため、当該申請拒否処分の効力の停止を申し立てることができる",
+  "goukakudojyo:1288:choice:5": "執行停止の規定は準用されていないから、裁決について、執行停止を求めることはできない",
+  "goukakudojyo:1356:choice:1": "当該条例の効力の停止の申立てのみを、それに対する抗告訴訟の提起の前に行うことができる"
  }
 }
