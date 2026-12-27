@@ -1549,6 +1549,8 @@
   "goukakudojyo_archive:457:choice:オ": "Fの甲土地に対する差押えの前であっても、A・B間の売買の無効を対抗することができない",
   "goukakudojyo_archive:638:choice:3": "建物からの退去および土地の明渡しを求めることができない",
   "goukakudojyo_archive:638:choice:4": "債権の譲受人は第三者にあたらないため",
-  "goukakudojyo_archive:458:choice:1": "Aが追認した後であっても"
+  "goukakudojyo_archive:458:choice:1": "Aが追認した後であっても",
+  "goukakudojyo_archive:458:choice:4": "共同相続人の有無にかかわらず、この売買契約は当然に有効となる",
+  "goukakudojyo_archive:345:choice:エ": "BがCと共同して追認をしないときでも、当該無権代理行為は有効となる"
  }
 }
