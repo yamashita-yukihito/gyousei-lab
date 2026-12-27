@@ -7942,3 +7942,31 @@
   3. A7 の優先1（憲法の人権・民法の債権・行政法総論）で、まだ見ていない一覧があれば `gap.py uncounted` で探す。
   4. 動画の `min-03b` は16枚で満杯。担保物権・債権総論のカードを次に足すときは、新しい回を作る。
   5. （小さい直し）40枚の頻出度の説明（`frequency.basis`）にある「平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない」を、いまの実態に合わせる。
+
+## 2026-12-28（Gemini 4 Neon）253回目：「政策判断の誤りと国家賠償」のカードに⑤2肢・③最判URL・⑥2件を足す
+
+- 開始時の状態：clean（`HEAD = 13d4be9c`）。252回目の「次の回はここから」の1の続き。新しいカードは無い。A・B・C・正解・correction・explanations は変えていない。
+- 対象：`gyo-state-comp-policy-judgment-001`（本体コミット `758637da`）。
+- 出題回数：4問のまま（ラベルは「繰り返し出題」のまま）。数えている4問（平成25年問20ア×・平成29年問20肢5×・令和6年問20イ×・令和8年度問20肢4×）のすべてが⑤に揃った。
+- 直したこと：
+  - ⑤：2件→4件。未収載だった平成25年問20ア（×：法律上の争訟に当たるため却下ではなく請求棄却）と令和6年問20イ（×：政治的責任にとどまり国賠責任は生じない）を追加し、令和6年問20イを⑤出典へ追加して赤い印を付けた（全4件にひとこと完備）。
+  - ③：最判昭和57年7月15日（庶民貯金減価損害賠償・`70418`）の裁判所URLを独立項目として追加。
+  - ⑥：`gyo-state-comp-legislative-act-001`（国会議員の立法行為との対比）と `gyo-litigation-legal-dispute-001`（法律上の争訟に当たり却下ではなく棄却される点）の2件を追加した（⑦は兄弟カード `gyo-state-comp-tax-correction-duty-001` に国賠違法性の4類型表が既にあるため重複を避けて新設しない）。
+- 見た範囲：行政法の20年分と令和8年度収録済み（問1〜30）で「経済政策・物価・政策目標・政治責任・郵便貯金」に当たる5問すべてを確認した。
+- 確かめ方：最判昭和57年7月15日（`70418`）を裁判所サイトで確認した。
+- 「⑤に肢が無い」所：択一209→207（行政法93→91）、多肢・記述は156のまま。
+- スクリプトは非公開領域の `idle_work/a7_20261225/policy253.py`（流し終えた。二度と流さない）、控えは canonical・curation の `*.pre-policy253-20261228`。
+- 検証結果：validate 493枚・問題0、`tests/` 405件 OK、`check_card_sync --strict` エラー0・警告0、`measure.py --check` 食い違い0（確かめた肢400）、`ship.sh 493`（cards=493、evidence=2608、api=493、authoring 173 OK）。`prepush.py` は最判昭57.7.15の裁判要旨と共通する語句に要確認1件が出たため `git diff` を目視確認し、令和6年問20イの説明であることを確かめて push した。本番の画面でカードを PC 幅とスマホ幅で開き、スクショも目視確認した（はみ出しなし、JSエラーなし、GET 以外は0件。回答565件・印306件で変化なし）。
+- 確認してほしいこと：なし
+- 利用者に聞きたいこと：なし
+- 次の回はここから：
+  1. 数えているのに⑤に肢が無い所の続き。`miss_count.py` で多い順に見る。
+     - `topic.py` の結果はファイルに出し、途中で切らずに令和8年度まで読む（235回目と237回目に、切ったまま数を決めかけた）。
+     - 済み扱い（残りは穴埋めや⑤18肢満杯で解説対応済み）：`gyo-act-classification-permit-001`・`gyo-discretion-judicial-review-001`・`gyo-litigation-invalidity-subsidiarity-001`・`gyo-litigation-standing-001`・`gyo-litigation-substantive-party-action-001`・`gyo-aia-review-period-001`・`gyo-state-comp-fire-liability-001`・`gyo-state-comp-public-facility-001`・`gyo-legislation-circular-nature-001`。
+     - 行政法の残り2問のもの（地方自治法と済み扱いを除く）：`gyo-litigation-intervention-001`・`gyo-litigation-special-circumstances-001`・`gyo-litigation-nonapplication-mandamus-001`・`gyo-aia-noncorporate-group-001` など。その後は民法（`min-contract-loan-for-use-rescission-001`・`min-general-capacity-fraud-001` など）・憲法（`con-diet-autonomy-discipline-001` など）の2問組へ進む。
+     肢を足す前に、監査の `basis`、⑤の空き（上限18）、そのカードに当たる `docs/rules/` を見る。言葉が出るだけで論点を聞いていない問は、理由を書いて外す。⑤に載せない肢も、解説だけで解けるかを1つずつ見る。
+     ⑤へ肢を足したら、`ship.sh` のあとに `check_card_sync.py` をもう一度流す。練習に出ている問なら、`exam_practice/assemble.py` で `sets.json` を組み立て直す。
+  2. 監査の `basis` が広いカードの見直しは、挙げていた分は全部済んだ（事務管理は210回目、転貸は211回目）。
+  3. A7 の優先1（憲法の人権・民法の債権・行政法総論）で、まだ見ていない一覧があれば `gap.py uncounted` で探す。
+  4. 動画の `min-03b` は16枚で満杯。担保物権・債権総論のカードを次に足すときは、新しい回を作る。
+  5. （小さい直し）40枚の頻出度の説明（`frequency.basis`）にある「平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない」を、いまの実態に合わせる。
