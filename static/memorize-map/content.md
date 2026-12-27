@@ -125,7 +125,7 @@
 - [暗★] 訴訟参加は、第三者（22条）も行政庁（23条）も、**申立てでも職権でも**できる。{gyo-litigation-intervention-001}
 - [暗★] 審査請求を先にするかは**原則自由**（8条）。前置を定めた法律があるときだけ必要。{gyo-litigation-review-prerequisite-001}
 - [暗] 処分や裁決を**書面で**するとき、行政庁は**相手方に**、取消訴訟の**被告・出訴期間・審査請求前置の定め**を書面で教える（46条）。**利害関係人**に聞かれたら教える決まりと、教えなかったときの**救済**の決まりは**無い**（あるのは行政不服審査法）。{gyo-litigation-guidance-duty-001}
-- [暗★] 処分性の結論：用途地域の指定は×、水道料金を改定する条例は×、土地区画整理事業計画の決定は○、保育所廃止条例は○、病院開設中止の勧告は○、登録免許税の還付通知を断る通知は○。{gyo-litigation-zoning-001} {gyo-litigation-water-rate-ordinance-001} {gyo-litigation-land-readjustment-plan-001} {gyo-litigation-nursery-ordinance-001} {gyo-litigation-medical-recommendation-001} {gyo-litigation-refund-notice-refusal-001}
+- [暗] 処分性の結論：用途地域の指定は×、水道料金を改定する条例は×、土地区画整理事業計画の決定は○、保育所廃止条例は○、病院開設中止の勧告は○、登録免許税の還付通知を断る通知は○。{gyo-litigation-zoning-001} {gyo-litigation-water-rate-ordinance-001} {gyo-litigation-land-readjustment-plan-001} {gyo-litigation-nursery-ordinance-001} {gyo-litigation-medical-recommendation-001} {gyo-litigation-refund-notice-refusal-001}
 - [暗★] 取消訴訟では、**自分の法律上の利益に関係のない違法**は主張できない（10条1項）。それしか言えなければ却下でなく**棄却**。{gyo-litigation-claim-restriction-001}
 - [暗★] 処分と裁決の両方を争えるとき、裁決の取消訴訟で言えるのは**裁決固有の瑕疵だけ**（10条2項）。{gyo-written-r7-decision-defect-001}
 - [暗★] **選挙の効力・当選の効力を争う訴訟**と**住民訴訟**は、**民衆訴訟**（5条）。**機関訴訟**は、国や自治体の**機関どうしの、権限の争い**（6条。大臣が知事を訴える代執行訴訟など）。役所どうしの裁判でも、国が県の情報公開の決定を争うものや、県が市に賠償金の分担を求めるものは、機関訴訟ではない。{gyo-litigation-popular-vs-agency-suit-001}

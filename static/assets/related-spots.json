@@ -1523,6 +1523,9 @@
   "goukakudojyo:1639:choice:エ": "租税法律関係には適用される余地はない",
   "goukakudojyo_archive:440:choice:1": "民法の請負契約の規定は適用されない",
   "goukakudojyo_archive:619:choice:3": "これに民法の規定を適用する余地はない",
-  "goukakudojyo_archive:322:choice:3": "その理由と処分の時期を通知しなければならない"
+  "goukakudojyo_archive:322:choice:3": "その理由と処分の時期を通知しなければならない",
+  "goukakudojyo_archive:87:choice:2": "すべて満了したとしても失われない",
+  "goukakudojyo:1707:choice:5": "当該条例が廃止されない限り、消滅しない",
+  "goukakudojyo:1536:choice:ウ": "保護者には特定の小学校で教育を受けさせる権利が認められることから、その処分性が肯定される"
  }
 }
