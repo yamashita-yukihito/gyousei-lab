@@ -1564,6 +1564,7 @@
   "goukakudojyo_archive:73:choice:5": "消極的に、かような弊害を除去ないし緩和するために必要かつ合理的な規制である限りにおいてのみ",
   "goukakudojyo:1385:choice:ア": "欧州経済領域*2内に本社を置く企業に限り",
   "goukakudojyo:1385:choice:ウ": "欧州各国政府の保有する各国民の個人データに限られる",
-  "goukakudojyo:1385:choice:オ": "域外にデータを移転しても制裁はない"
+  "goukakudojyo:1385:choice:オ": "域外にデータを移転しても制裁はない",
+  "goukakudojyo_archive:606:choice:オ": "弁護士会"
  }
 }
