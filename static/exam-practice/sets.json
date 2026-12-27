@@ -1586,6 +1586,9 @@
       }
      },
      "links": {
+      "1": [
+       "min-security-mortgage-interference-001"
+      ],
       "2": [
        "min-security-mortgage-lessee-grace-001"
       ],
@@ -1602,16 +1605,16 @@
      "near": {},
      "cards": [
       {
+       "id": "min-security-mortgage-interference-001",
+       "label": "抵当権に基づく妨害排除請求"
+      },
+      {
        "id": "min-security-mortgage-lessee-grace-001",
        "label": "抵当建物使用者の明渡猶予（395条）"
       },
       {
        "id": "min-security-subrogation-attachment-001",
        "label": "抵当権の物上代位と払渡し前の差押え"
-      },
-      {
-       "id": "min-security-mortgage-interference-001",
-       "label": "抵当権に基づく妨害排除請求"
       }
      ]
     },
