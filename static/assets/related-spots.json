@@ -1544,6 +1544,10 @@
   "goukakudojyo_archive:223:choice:3": "貸主の請求により裁判所は相当の期限を許与することはできない",
   "goukakudojyo:1362:choice:イ": "目的物の使用および収益に必要な修繕費を負担しなければならない",
   "goukakudojyo:1362:choice:エ": "借主の死亡によって、その効力を失う",
-  "goukakudojyo_archive:97:choice:5": "制限行為能力者であることの黙秘は詐術にあたるため"
+  "goukakudojyo_archive:97:choice:5": "制限行為能力者であることの黙秘は詐術にあたるため",
+  "goukakudojyo_archive:457:choice:イ": "Bはこれを対抗することができる",
+  "goukakudojyo_archive:457:choice:オ": "Fの甲土地に対する差押えの前であっても、A・B間の売買の無効を対抗することができない",
+  "goukakudojyo_archive:638:choice:3": "建物からの退去および土地の明渡しを求めることができない",
+  "goukakudojyo_archive:638:choice:4": "債権の譲受人は第三者にあたらないため"
  }
 }
