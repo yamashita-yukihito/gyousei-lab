@@ -1518,6 +1518,8 @@
   "goukakudojyo_archive:169:choice:エ": "会計参与が会社を代表する",
   "goukakudojyo:1610:choice:ア": "会計参与を置いてはならない",
   "goukakudojyo:1610:choice:イ": "会計監査人に代えて、会計参与を置くことができる",
-  "goukakudojyo:1610:choice:オ": "すべての取締役会に出席し"
+  "goukakudojyo:1610:choice:オ": "すべての取締役会に出席し",
+  "goukakudojyo_archive:198:choice:4": "考慮の対象とならない",
+  "goukakudojyo:1639:choice:エ": "租税法律関係には適用される余地はない"
  }
 }
