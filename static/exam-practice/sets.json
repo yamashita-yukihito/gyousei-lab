@@ -658,6 +658,9 @@
       "イ": [
        "gyo-litigation-cancel-judgment-effects-001"
       ],
+      "エ": [
+       "gyo-litigation-nonapplication-mandamus-001"
+      ],
       "オ": [
        "gyo-litigation-effects-other-suits-001"
       ]
@@ -675,6 +678,10 @@
       {
        "id": "gyo-litigation-cancel-judgment-effects-001",
        "label": "取消判決の第三者効・拘束力"
+      },
+      {
+       "id": "gyo-litigation-nonapplication-mandamus-001",
+       "label": "非申請型義務付け訴訟の要件（訴訟要件＝重大な損害＋他に適当な方法がない＋法律上の利益。本案＝根拠法令から明らか「又は」しないことが裁量の逸脱・濫用。37条の2）と、申請型との違い"
       },
       {
        "id": "gyo-litigation-effects-other-suits-001",
