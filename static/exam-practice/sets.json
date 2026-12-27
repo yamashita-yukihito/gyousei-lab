@@ -443,7 +443,8 @@
       "3": [
        "gyo-litigation-filing-period-001",
        "gyo-litigation-substantive-party-action-001",
-       "gyo-litigation-formal-party-action-001"
+       "gyo-litigation-formal-party-action-001",
+       "gyo-litigation-no-filing-period-001"
       ],
       "4": [
        "gyo-litigation-filing-period-001",
@@ -468,12 +469,12 @@
        "label": "形式的当事者訴訟（4条前段）：収用委員会の裁決の補償額を争う訴えは、起業者と土地所有者の間で、相手方の当事者を被告にして起こす（土地収用法133条3項）。収用委員会の所属する都道府県を被告とする取消訴訟ではない。期間は裁決書の送達から6か月（同条2項）"
       },
       {
-       "id": "gyo-litigation-filing-period-after-review-001",
-       "label": "審査請求をした人の取消訴訟の出訴期間：処分ではなく裁決から数える（裁決があったことを知った日から6か月・裁決の日から1年）。審査請求の前置がある処分でも、ない処分でも同じ（行政事件訴訟法14条3項）"
-      },
-      {
        "id": "gyo-litigation-no-filing-period-001",
        "label": "義務付け訴訟・差止訴訟に出訴期間はない"
+      },
+      {
+       "id": "gyo-litigation-filing-period-after-review-001",
+       "label": "審査請求をした人の取消訴訟の出訴期間：処分ではなく裁決から数える（裁決があったことを知った日から6か月・裁決の日から1年）。審査請求の前置がある処分でも、ない処分でも同じ（行政事件訴訟法14条3項）"
       }
      ]
     },

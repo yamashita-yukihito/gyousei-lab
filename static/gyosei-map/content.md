@@ -265,7 +265,7 @@
     - 義務付け訴訟 :: 非申請型は重大な損害と補充性。申請型は取消訴訟などを併合して出す {gyo-written-h30-duty-inaction-001}
       - 非申請型の要件 [重点] :: 重大な損害＋他に適当な方法がない＋法律上の利益。勝つのは「法令から明らか」又は「しないことが裁量の逸脱・濫用」（37条の2） {gyo-litigation-nonapplication-mandamus-001}
     - 差止め訴訟 [重点] :: 処分がされようとしているとき。重大な損害と補充性。重大な損害＝処分のあと取消訴訟＋執行停止では容易に救済されない損害（最判平24.2.9）。入口を通っても本案で負けることがある {gyo-litigation-injunction-serious-damage-001}
-    - 義務付け・差止めの出訴期間 [重点] :: ない {gyo-litigation-no-filing-period-001}
+    - 義務付け・差止め・無効等確認の出訴期間 [重点] :: ない（14条は準用なし） {gyo-litigation-no-filing-period-001}
   - 当事者訴訟
     - 形式的当事者訴訟 [重点] :: 処分を争うが、当事者どうしで争う（収用の補償金の増減） {gyo-litigation-formal-party-action-001} @gyosei-d/suit-other
     - 実質的当事者訴訟 :: 公法上の法律関係の確認など（在外日本人選挙権） {gyo-litigation-substantive-party-action-001}
