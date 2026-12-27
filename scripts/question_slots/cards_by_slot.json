@@ -688,7 +688,8 @@
   "min-security-collective-movables-001",
   "min-security-mortgage-extinction-001",
   "min-security-movables-sale-preference-third-party-001",
-  "min-security-pledge-001"
+  "min-security-pledge-001",
+  "min-security-retention-lien-001"
  ],
  "29": [
   "min-security-collective-movables-001",
