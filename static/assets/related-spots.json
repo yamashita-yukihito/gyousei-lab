@@ -1561,6 +1561,9 @@
   "goukakudojyo:1457:choice:オ": "第三者の所有権は侵害されていない",
   "goukakudojyo_archive:374:choice:ア": "医薬品の供給を資格制にすることについては",
   "goukakudojyo_archive:374:choice:オ": "適用違憲の判決が下された例があります",
-  "goukakudojyo_archive:73:choice:5": "消極的に、かような弊害を除去ないし緩和するために必要かつ合理的な規制である限りにおいてのみ"
+  "goukakudojyo_archive:73:choice:5": "消極的に、かような弊害を除去ないし緩和するために必要かつ合理的な規制である限りにおいてのみ",
+  "goukakudojyo:1385:choice:ア": "欧州経済領域*2内に本社を置く企業に限り",
+  "goukakudojyo:1385:choice:ウ": "欧州各国政府の保有する各国民の個人データに限られる",
+  "goukakudojyo:1385:choice:オ": "域外にデータを移転しても制裁はない"
  }
 }

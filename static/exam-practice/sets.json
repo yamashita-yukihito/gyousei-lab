@@ -2556,6 +2556,9 @@
       "ア": [
        "gk-pip-mosaic-approach-001"
       ],
+      "イ": [
+       "gk-info-gdpr-001"
+      ],
       "エ": [
        "gk-pip-public-private-001"
       ]
@@ -2565,6 +2568,10 @@
       {
        "id": "gk-pip-mosaic-approach-001",
        "label": "モザイク・アプローチ"
+      },
+      {
+       "id": "gk-info-gdpr-001",
+       "label": "GDPRが個人に与える権利"
       },
       {
        "id": "gk-pip-public-private-001",
