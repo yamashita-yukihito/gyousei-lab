@@ -8145,3 +8145,33 @@
   3. A7 の優先1（憲法の人権・民法の債権・行政法総論）で、まだ見ていない一覧があれば `gap.py uncounted` で探す。
   4. 動画の `min-03b` は16枚で満杯。担保物権・債権総論のカードを次に足すときは、新しい回を作る。
   5. （小さい直し）40枚の頻出度の説明（`frequency.basis`）にある「平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない」を、いまの実態に合わせる。
+
+## 2026-12-28（Gemini 4 Neon）260回目：「消滅時効の援用権者」のカードを数え直し（5→4問）、⑤6→8肢・②③⑥を補完
+
+- 開始時の状態：clean（`HEAD = c3cf1581`）。259回目の「次の回はここから」の1の続き（民法2問組の4枚目）。新しいカードは無い。A・B・C・正解・correction・memoryPoint・comparisonTable・learnerQa（3件）は変えていない。
+- 対象：`min-general-prescription-invoker-001`（本体コミット `705fe9e2`）。
+- 出題回数：5問→4問（ラベルは「繰り返し出題」のまま）。
+  - 除外：平成19年問28（`goukakudojyo_archive:518`）。時効制度の存在理由（実体法説・訴訟法説）と援用の法的性質の学説対立を問う問題であり、消滅時効の援用権者の範囲を問うていないため除外した。
+  - 残る4問：平成21年問28（Dの相談：後順位抵当権者は先順位被担保債権の消滅時効を主張して順位繰上げを請求できない。相談形式のため⑤には載せず trap 解説で対応）・平成23年問28（肢5×）・平成28年問27（ア〜オの全5肢を⑤に収載）・令和元年問27（エ×・オ×を⑤に収載）。
+- 直したこと：
+  - ⑤：6件→8件。未収載だった平成28年問27イ（○：保証人Dは消滅時効を援用できる。これで平成28年問27の全5肢が揃った）と令和元年問27オ（×：破産免責許可決定を受けた主債務について保証人は消滅時効を援用できない＝最判平11.11.9）を追加し、前からの5件（平成28年問27ア・ウ・エ・オ、令和元年問27エ）にもひとことを補完した（全8件にひとこと完備、×の印は全肢設定済み）。平成28年問27ウの札も `same_topic` から `contrast` へ整えた。
+  - ②・③：trap に詐害行為の受益者（最判平10.6.22）、平成21年問28 Dの相談の場面、破産免責を受けた主債務と保証人（最判平11.11.9）を補い、③に3判例の裁判所 URL（最判平11.10.21 `52607`・最判平10.6.22 `52545`・最判平11.11.9 `52612`）を追加した。
+  - ⑥：既存1件（取得時効の援用権者）に加え、`gyo-local-money-claim-prescription-001`（公金債権は会計法31条1項・地方自治法236条2項により援用不要・放棄不可）との科目横断比較を追加した。
+- 見た範囲：民法の20年分と令和8年度収録済みで「援用・消滅時効・後順位抵当権者・物上保証人・詐害行為の受益者」に当たる問すべてを確認した（令和8年度に該当なし）。
+- 確かめ方：民法145条を e-Gov（2026-04-01 時点）で、最判平成11年10月21日（`52607`）・最判平成10年6月22日（`52545`）・最判平成11年11月9日（`52612`）を裁判所サイトで確認した。
+- 「⑤に肢が無い」所：択一196→195（民法37→36。残り1問の平成21年問28は相談形式で解説対応済み）、多肢・記述は156のまま。
+- スクリプトは非公開領域の `idle_work/a7_20261225/invoker260.py`（流し終えた。二度と流さない）、控えは canonical・curation の `*.pre-invoker260-20261228`。
+- 検証結果：validate 493枚・問題0、`tests/` 405件 OK、`check_card_sync --strict` エラー0・警告0、`measure.py --check` 食い違い0（確かめた肢400）、`build_cards_by_slot.py --write`・`question_slots/build.py --write` 確認済み（差分なし）、`ship.sh 493`（cards=493、evidence=2631、api=493、authoring 173 OK）。`prepush.py` 要確認0件。本番の画面でカードを PC 幅とスマホ幅で開き、スクショも目視確認した（はみ出しなし、JSエラーなし、GET 以外は0件。回答565件・印306件で変化なし）。
+- 確認してほしいこと：なし
+- 利用者に聞きたいこと：なし
+- 次の回はここから：
+  1. 数えているのに⑤に肢が無い所の続き。民法（総則・物権・担保物権・債権）と憲法の2問組を進める。
+     - 民法の候補（家族法は後回し）：`min-general-unauthorized-agency-rescission-001`・`min-general-unauthorized-agency-succession-001`・`min-security-mortgage-interference-001`・`min-security-retention-lien-001`（`min-general-prescription-invoker-001` は残り1問の平成21年問28が相談形式で解説対応済みのため完了）。
+     - 憲法の候補：`con-diet-autonomy-discipline-001`・`con-diet-investigation-001`・`con-due-process-standing-001`・`con-econ-occupation-001`・`con-edu-content-001`・`con-emperor-acts-001`・`con-exp-news-source-001`（`con-eq-framework-001`・`con-vote-right-001` は⑤18肢満杯のため済み扱いか要確認）。
+     - 行政法の済み扱い（残りは穴埋めや⑤18肢満杯で解説対応済み）：`gyo-act-classification-permit-001`・`gyo-discretion-judicial-review-001`・`gyo-litigation-invalidity-subsidiarity-001`・`gyo-litigation-standing-001`・`gyo-litigation-substantive-party-action-001`・`gyo-litigation-nonapplication-mandamus-001`・`gyo-aia-review-period-001`・`gyo-state-comp-fire-liability-001`・`gyo-state-comp-public-facility-001`・`gyo-legislation-circular-nature-001`。
+     肢を足す前に、監査の `basis`、⑤の空き（上限18）、そのカードに当たる `docs/rules/` を見る。言葉が出るだけで論点を聞いていない問は、理由を書いて外す。⑤に載せない肢も、解説だけで解けるかを1つずつ見る。
+     ⑤へ肢を足したら、`ship.sh` のあとに `check_card_sync.py` をもう一度流す。練習に出ている問なら、`exam_practice/assemble.py` で `sets.json` を組み立て直す。
+  2. 監査の `basis` が広いカードの見直しは、挙げていた分は全部済んだ（事務管理は210回目、転貸は211回目）。
+  3. A7 の優先1（憲法の人権・民法の債権・行政法総論）で、まだ見ていない一覧があれば `gap.py uncounted` で探す。
+  4. 動画の `min-03b` は16枚で満杯。担保物権・債権総論のカードを次に足すときは、新しい回を作る。
+  5. （小さい直し）40枚の頻出度の説明（`frequency.basis`）にある「平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない」を、いまの実態に合わせる。
