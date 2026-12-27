@@ -8296,3 +8296,33 @@
   3. A7 の優先1（憲法の人権・民法の債権・行政法総論）で、まだ見ていない一覧があれば `gap.py uncounted` で探す。
   4. 動画の `min-03b` は16枚で満杯。担保物権・債権総論のカードを次に足すときは、新しい回を作る。
   5. （小さい直し）40枚の頻出度の説明（`frequency.basis`）にある「平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない」を、いまの実態に合わせる。
+
+## 2026-12-28（Gemini 4 Neon）265回目：「議院の自律権：議員の資格争訟・懲罰と司法審査」のカードに⑤7肢・③⑥⑦を補完
+
+- 開始時の状態：clean（`HEAD = 324e860f`）。264回目の「次の回はここから」の1の続き（憲法2問組の1枚目）。新しいカードは無い。A・B・C・正解・correction・memoryPoint は変えていない。
+- 対象：`con-diet-autonomy-discipline-001`（本体コミット `c08574fc`）。
+- 出題回数：4問のまま（ラベルは「繰り返し出題」のまま）。数えている4問（令和元年問3・令和2年問5・令和5年問5・令和6年問7）すべてが⑤に揃った。
+- 直したこと：
+  - ⑤：2件→9件。未収載だった令和元年問3ウ（×：公式2019 PDF と1文字ずつ照合し原文一致・`isModified: false`）・エ（○：公式2019 PDF から最大判令2.11.25に合わせ改題・`isModified: true` / `provider_current_amended`・`role: rule`）および令和2年問5の肢1〜5（55条・58条の自律権4規定＝○、62条の国政調査権＝×）の計7肢を⑤出典へ追加して収載し、前からの2件（令和6年問7肢5・令和5年問5肢2）にもひとことを補完した（全9件にひとこと完備、新規×2肢に赤い印を設定）。
+  - 憲法の `role` 確認：`docs/rules/cards.md` の決まりどおり、判例（最大判令2.11.25）を問う令和元年問3エだけに `role: rule` を付け、A（実在しない最高裁判例を書いた誤りの肢）と他8肢（条文・通説）は対象外として `scripts/check_card_sync.py` の `REVIEWED_NOT_APPLICABLE` へ理由つきで記録した。
+  - ③：日本国憲法62条・2026年4月1日基準と、最大判令和2年11月25日（`89851`）の裁判所 URL を追加した。
+  - ⑥：`con-court-internal-dispute-001`（地方議会の除名・出席停止との対比）と `con-diet-investigation-001`（62条の国政調査権は対外的権能で自律権と別）の2件を追加した。
+  - ⑦：「国会の議院の自律権と地方議会の懲罰の比べ方（憲法55・58条、最大判令2.11.25）」の3行比較表を新設した。
+- 見た範囲：憲法の20年分と令和8年度収録済みで「議院の自律権・資格争訟・懲罰・55条・58条」に当たる問を確認した（令和8年度に該当なし。平成25年問6は議院の権能を語句で問う問題であり、司法審査・自律権を問わないため本カードには数えていない）。
+- 確かめ方：日本国憲法55条・58条・62条を e-Gov（2026-04-01 時点）で、最大判令和2年11月25日（`89851`）を裁判所サイトで、令和元年問3ウ・エの原文と改題の有無を令和元年度公式試験問題PDFで確認した。
+- 「⑤に肢が無い」所：択一187→185（憲法36→34）、多肢・記述は156のまま。
+- スクリプトは非公開領域の `idle_work/a7_20261225/diet265.py`（流し終えた。二度と流さない）、控えは canonical・curation の `*.pre-diet265-20261228`。
+- 検証結果：validate 493枚・問題0、`tests/` 405件 OK、`check_card_sync --strict` エラー0・警告0、`measure.py --check` 食い違い0（確かめた肢400）、`ship.sh 493`（cards=493、evidence=2653、api=493、authoring 173 OK）。`prepush.py` 要確認0件。本番の画面でカードを PC 幅とスマホ幅で開き、スクショも目視確認した（はみ出しなし、JSエラーなし、GET 以外は0件。回答565件・印306件で変化なし）。
+- 確認してほしいこと：なし
+- 利用者に聞きたいこと：なし
+- 次の回はここから：
+  1. 数えているのに⑤に肢が無い所の続き。憲法と基礎知識（法令系）の2問組を進める。
+     - 憲法の候補：`con-diet-investigation-001`・`con-due-process-standing-001`・`con-econ-occupation-001`・`con-edu-content-001`・`con-emperor-acts-001`・`con-exp-news-source-001`（`con-eq-framework-001`・`con-vote-right-001` は⑤18肢満杯・204〜205回目で数え直し済みのため完了）。
+     - 基礎知識（法令系）の候補：`gk-info-gdpr-001`・`gk-pip-exemption-types-001`・`gk-pip-public-private-001`。
+     - 行政法・民法の済み扱い（残りは穴埋め・相談形式・⑤18肢満杯で解説対応済み）：`gyo-act-classification-permit-001`・`gyo-discretion-judicial-review-001`・`gyo-litigation-invalidity-subsidiarity-001`・`gyo-litigation-standing-001`・`gyo-litigation-substantive-party-action-001`・`gyo-litigation-nonapplication-mandamus-001`・`gyo-aia-review-period-001`・`gyo-state-comp-fire-liability-001`・`gyo-state-comp-public-facility-001`・`gyo-legislation-circular-nature-001`・`min-general-prescription-invoker-001`。
+     肢を足す前に、監査の `basis`、⑤の空き（上限18）、そのカードに当たる `docs/rules/`（憲法は `docs/rules/cards.md` の⑤ `role` の決まりを含む）を見る。言葉が出るだけで論点を聞いていない問は、理由を書いて外す。⑤に載せない肢も、解説だけで解けるかを1つずつ見る。
+     ⑤へ肢を足したら、`ship.sh` のあとに `check_card_sync.py` をもう一度流す。練習に出ている問なら、`exam_practice/assemble.py` で `sets.json` を組み立て直す。
+  2. 監査の `basis` が広いカードの見直しは、挙げていた分は全部済んだ（事務管理は210回目、転貸は211回目）。
+  3. A7 の優先1（憲法の人権・民法の債権・行政法総論）で、まだ見ていない一覧があれば `gap.py uncounted` で探す。
+  4. 動画の `min-03b` は16枚で満杯。担保物権・債権総論のカードを次に足すときは、新しい回を作る。
+  5. （小さい直し）40枚の頻出度の説明（`frequency.basis`）にある「平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない」を、いまの実態に合わせる。
