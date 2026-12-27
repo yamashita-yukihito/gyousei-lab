@@ -110,6 +110,8 @@ REVIEWED_NOT_APPLICABLE: dict[tuple[str, str], str] = {
         "2026-12-27 role の無い肢は、憲法と国会法の条文を聞く肢。令和6年問7肢5は、実在しない判例を書いた肢（con-diet-autonomy-discipline-001 でも付けていない）",
     ("constitutional_rpq_role", "con-diet-autonomy-discipline-001"):
         "2026-12-28 判例（最大判令2.11.25）を問う令和元年問3エだけに role=rule を付けた。ほかの肢は憲法55・58・62条の条文・学説（令和2年問5・令和5年問5肢2・令和元年問3ウ）や実在しない判例（令和6年問7肢5）の肢",
+    ("constitutional_rpq_role", "con-due-process-standing-001"):
+        "2026-12-28 判例を問う令和2年問7ア〜オ・令和4年問5肢1〜5の10肢には role を付けた。role の無い平成19年問7肢3・4は憲法31条の一般的な説明を聞く問題の肢",
     ("constitutional_rpq_role", "con-soc-public-worker-strike-001"):
         "2026-12-12 平成26年問24肢2は、行政法の公務員法の問（地方公務員法37条・地方公営企業等の労働関係に関する法律11条）の肢で、判例の肢ではない",
     ("cards_by_slot", "gyo-aps-civil-servant-exemption-001"):
