@@ -8204,3 +8204,32 @@
   3. A7 の優先1（憲法の人権・民法の債権・行政法総論）で、まだ見ていない一覧があれば `gap.py uncounted` で探す。
   4. 動画の `min-03b` は16枚で満杯。担保物権・債権総論のカードを次に足すときは、新しい回を作る。
   5. （小さい直し）40枚の頻出度の説明（`frequency.basis`）にある「平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない」を、いまの実態に合わせる。
+
+## 2026-12-28（Gemini 4 Neon）262回目：「無権代理人と本人の相続」のカードに⑤5肢・②③⑥⑦を補完
+
+- 開始時の状態：clean（`HEAD = e9053e52`）。261回目の「次の回はここから」の1の続き（民法2問組の6枚目）。新しいカードは無い。A・B・C・正解・correction・memoryPoint・learnerQa（2件）は変えていない。
+- 対象：`min-general-unauthorized-agency-succession-001`（本体コミット `6fc42865`）。
+- 出題回数：5問のまま（ラベルは「繰り返し出題」のまま）。数えている択一4問（平成20年問28・平成22年問35・平成28年問28・平成30年問29）すべてが⑤に揃った（令和4年問45は記述式のため数のみ）。
+- 直したこと：
+  - ⑤：4件→9件。未収載だった平成20年問28（肢3○：追認拒絶後に単独相続、肢4×：共同相続）、平成22年問35（エ×：共同相続）、平成28年問28（肢2○：再転相続＝最判昭63.3.1、肢5○：共同相続＝最判平5.1.21。これで平成28年問28の全5肢が揃った）の5肢を⑤出典へ追加して収載し、前からの4件（平成28年問28肢1・3・4、平成30年問29イ）にもひとことを補完した（全9件にひとこと完備、新規×2肢に赤い印を設定）。
+  - ②・③：trap に共同相続（最判平5.1.21）と再転相続（最判昭63.3.1）を補い、③の古い URL（`elaws.e-gov.go.jp`）を現行 e-Gov（`20260401`・民法113条・117条・896条）へ更新し、6判例の裁判所 URL（最判昭40.6.18 `56288`・最判昭37.4.20 `57723`・最判昭48.7.3 `52032`・最判平5.1.21 `56365`・最判平10.7.17 `52792`・最判昭63.3.1 `62296`）を追加した。
+  - ⑥：`min-general-unauthorized-agency-liability-001`（117条の要件と本人の責任承継の限界）と `min-general-unauthorized-agency-rescission-001`（相続前の相手方の取消権115条）の2件を追加した。
+  - ⑦：「無権代理と相続の主要パターン（判例の結論一覧）」の4行比較表を新設した。
+- 見た範囲：民法の20年分と令和8年度収録済みで「無権代理・相続」に当たる5問すべてを確認した（令和8年度に該当なし）。
+- 確かめ方：民法113条・117条を e-Gov（2026-04-01 時点）で、上記6判例すべてを裁判所サイトで確認した。
+- 「⑤に肢が無い」所：択一193→191（民法34→32）、多肢・記述は156のまま。
+- スクリプトは非公開領域の `idle_work/a7_20261225/uasucc262.py`（流し終えた。二度と流さない）、控えは canonical・curation の `*.pre-uasucc262-20261228`。
+- 検証結果：validate 493枚・問題0、`tests/` 405件 OK、`check_card_sync --strict` エラー0・警告0、`measure.py --check` 食い違い0（確かめた肢400）、`exam_practice/assemble.py` 確認済み（差分なし）、`ship.sh 493`（cards=493、evidence=2638、api=493、authoring 173 OK）。`prepush.py` 要確認0件。本番の画面でカードを PC 幅とスマホ幅で開き、スクショも目視確認した（はみ出しなし、JSエラーなし、GET 以外は0件。回答565件・印306件で変化なし）。
+- 確認してほしいこと：なし
+- 利用者に聞きたいこと：なし
+- 次の回はここから：
+  1. 数えているのに⑤に肢が無い所の続き。民法（総則・物権・担保物権・債権）と憲法の2問組を進める。
+     - 民法の候補（家族法は後回し）：`min-security-mortgage-interference-001`・`min-security-retention-lien-001`（`min-general-prescription-invoker-001` は残り1問の平成21年問28が相談形式で解説対応済みのため完了）。
+     - 憲法の候補：`con-diet-autonomy-discipline-001`・`con-diet-investigation-001`・`con-due-process-standing-001`・`con-econ-occupation-001`・`con-edu-content-001`・`con-emperor-acts-001`・`con-exp-news-source-001`（`con-eq-framework-001`・`con-vote-right-001` は⑤18肢満杯のため済み扱いか要確認）。
+     - 行政法の済み扱い（残りは穴埋めや⑤18肢満杯で解説対応済み）：`gyo-act-classification-permit-001`・`gyo-discretion-judicial-review-001`・`gyo-litigation-invalidity-subsidiarity-001`・`gyo-litigation-standing-001`・`gyo-litigation-substantive-party-action-001`・`gyo-litigation-nonapplication-mandamus-001`・`gyo-aia-review-period-001`・`gyo-state-comp-fire-liability-001`・`gyo-state-comp-public-facility-001`・`gyo-legislation-circular-nature-001`。
+     肢を足す前に、監査の `basis`、⑤の空き（上限18）、そのカードに当たる `docs/rules/` を見る。言葉が出るだけで論点を聞いていない問は、理由を書いて外す。⑤に載せない肢も、解説だけで解けるかを1つずつ見る。
+     ⑤へ肢を足したら、`ship.sh` のあとに `check_card_sync.py` をもう一度流す。練習に出ている問なら、`exam_practice/assemble.py` で `sets.json` を組み立て直す。
+  2. 監査の `basis` が広いカードの見直しは、挙げていた分は全部済んだ（事務管理は210回目、転貸は211回目）。
+  3. A7 の優先1（憲法の人権・民法の債権・行政法総論）で、まだ見ていない一覧があれば `gap.py uncounted` で探す。
+  4. 動画の `min-03b` は16枚で満杯。担保物権・債権総論のカードを次に足すときは、新しい回を作る。
+  5. （小さい直し）40枚の頻出度の説明（`frequency.basis`）にある「平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない」を、いまの実態に合わせる。
