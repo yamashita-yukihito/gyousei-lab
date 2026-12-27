@@ -32538,8 +32538,24 @@
       },
       "legalBasis": [
         {
-          "label": "憲法22条・29条（2026年4月1日基準）",
-          "url": "https://laws.e-gov.go.jp/law/321CONSTITUTION"
+          "label": "日本国憲法22条1項・29条（2026年4月1日基準）",
+          "url": "https://laws.e-gov.go.jp/law/321CONSTITUTION?occasion_date=20260401"
+        },
+        {
+          "label": "最大判昭和50年4月30日（薬事法距離制限違憲判決）",
+          "url": "https://www.courts.go.jp/hanrei/51936/detail2/index.html"
+        },
+        {
+          "label": "最大判昭和47年11月22日（小売市場事件：積極目的規制と明白の原則）",
+          "url": "https://www.courts.go.jp/hanrei/50995/detail2/index.html"
+        },
+        {
+          "label": "最判平成4年12月15日（酒類販売免許制事件：財政目的の許可制は合憲）",
+          "url": "https://www.courts.go.jp/hanrei/54281/detail2/index.html"
+        },
+        {
+          "label": "最大判昭和62年4月22日（森林法共有林分割制限違憲判決）",
+          "url": "https://www.courts.go.jp/hanrei/55203/detail2/index.html"
         }
       ],
       "sourceRefs": [
@@ -32565,27 +32581,86 @@
         {
           "choiceId": "goukakudojyo:1574:choice:2",
           "relation": "same_rule",
-          "role": "rule"
+          "role": "rule",
+          "note": "令和4年問4肢2（○。この問の答え）。このカードのAそのもの。規制の必要性・合理性の比較考量は第一次的に立法府の権限と責務であり、合理的裁量の範囲なら裁判所は尊重する。"
         },
         {
           "choiceId": "goukakudojyo:1574:choice:1",
           "relation": "opposite_claim",
-          "role": "rule"
+          "role": "rule",
+          "note": "令和4年問4肢1（×）。憲法22条1項が保障するのは「職業選択の自由のみ」ではなく、選択した職業を遂行する「職業活動の自由」も含まれる（最大判昭50.4.30）。"
         },
         {
           "choiceId": "goukakudojyo:1574:choice:4",
           "relation": "same_topic",
-          "role": "application"
+          "role": "application",
+          "note": "令和4年問4肢4（×）。薬局の距離制限のような許可制（狭義の職業選択の制限）とは異なり、対面販売義務は職業活動の内容・態様の規制であり、より緩やかな他の手段で達成できないことまで一律に要求するものではない。"
         },
         {
           "choiceId": "goukakudojyo:1574:choice:5",
           "relation": "same_topic",
-          "role": "application"
+          "role": "application",
+          "note": "令和4年問4肢5（×）。医薬品の対面販売規制は国民の生命・健康に対する危険防止を目的とするものであり、社会経済の調和的発展を目的とする積極目的規制ではない。"
         },
         {
           "choiceId": "goukakudojyo:1574:choice:3",
           "relation": "same_topic",
+          "role": "application",
+          "note": "令和4年問4肢3（×）。ネット販売規制は販売方法（職業活動の内容・態様）に関する規制であり、職業選択の自由そのものを制限する許可制と同列に厳格審査するものではない。"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:374:choice:ア",
+          "relation": "contrast",
+          "note": "平成21年問4ア（×）。薬事法違憲判決（最大判昭50.4.30）が違憲としたのは薬局の「距離制限（適正配置規制）」であり、医薬品の供給を資格制・許可制にすること自体は合憲としている。",
           "role": "application"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:374:choice:イ",
+          "relation": "parallel_rule",
+          "note": "平成21年問4イ（○）。小売市場の開設経営を都道府県知事の許可制とする規制は、中小企業保護（積極目的）のため著しく不合理であることが明白でないとして合憲とされた（最大判昭47.11.22）。",
+          "role": "application"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:374:choice:ウ",
+          "relation": "application",
+          "note": "平成21年問4ウ（○）。司法書士の業務独占規定は、登記制度が社会生活上の利益に重大な影響を及ぼすことなどから公共の福祉に適合し合憲とされている（最判平12.2.8）。",
+          "role": "application"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:374:choice:エ",
+          "relation": "application",
+          "note": "平成21年問4エ（○）。公衆浴場を開業する際の適正配置（距離）規制は、健全で安定した浴場経営による国民の保健福祉の維持という積極目的も踏まえ合憲とされている（最判平元.1.20）。",
+          "role": "application"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:374:choice:オ",
+          "relation": "contrast",
+          "note": "平成21年問4オ（×）。酒類販売業免許制は租税の適正かつ確実な賦課徴収という財政目的のための許可制であり、最高裁は合憲としている（最判平4.12.15。適用違憲ではない）。",
+          "role": "application"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:73:choice:2",
+          "relation": "parallel_rule",
+          "note": "平成26年問4肢2（○）。小売市場事件（最大判昭47.11.22）の判旨どおり。憲法22条1項の職業選択の自由には、広く「営業の自由」が包含される。",
+          "role": "rule"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:73:choice:3",
+          "relation": "parallel_rule",
+          "note": "平成26年問4肢3（○）。小売市場事件の判旨どおり。経済活動の自由は絶対無制限ではなく、「公共の福祉に反しない限り」という制約に服する（憲法22条1項）。",
+          "role": "rule"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:73:choice:4",
+          "relation": "parallel_rule",
+          "note": "平成26年問4肢4（○）。小売市場事件の判旨どおり。憲法は福祉国家的理想のもと、社会経済の均衡のとれた調和的発展と経済的劣位に立つ者の保護政策を要請している。",
+          "role": "rule"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:73:choice:5",
+          "relation": "opposite_claim",
+          "note": "平成26年問4肢5（×。この問の答え）。経済活動への規制は消極目的（弊害の除去・緩和）の限りにおいて「のみ」許されるのではなく、社会経済政策の積極目的規制も許される（最大判昭47.11.22）。",
+          "role": "rule"
         }
       ],
       "evidenceHighlights": [
@@ -32602,7 +32677,7 @@
         "recentOccurrences": 1,
         "archiveOccurrences": 2,
         "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
-        "basis": "憲法120問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
+        "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "crossFieldComparisons": [
         {
@@ -32624,7 +32699,37 @@
           "relatedCardId": "con-detainee-reading-001"
         }
       ],
-      "learningType": "understand"
+      "learningType": "understand",
+      "comparisonTable": {
+        "title": "職業の自由・経済的自由の主要判例（合憲・違憲の振り分け）",
+        "rows": [
+          {
+            "label": "薬事法距離制限（薬局の適正配置規制）",
+            "article": "最大判昭50.4.30",
+            "rule": "国民の生命・健康の危険防止という消極目的。資格制・許可制自体は合憲だが、距離制限はより緩やかな規制で目的達成可能。",
+            "conclusion": "距離制限のみ違憲（許可制自体は合憲）"
+          },
+          {
+            "label": "小売市場の距離制限（中小企業保護）",
+            "article": "最大判昭47.11.22",
+            "rule": "社会経済の調和的発展を図る積極目的規制。著しく不合理であることが明白でない限り合憲（明白の原則）。",
+            "conclusion": "合憲"
+          },
+          {
+            "label": "酒類販売免許制・公衆浴場適正配置・司法書士独占",
+            "article": "最判平4.12.15ほか",
+            "rule": "租税確保（財政目的）の酒販免許制、国民保健福祉の公衆浴場配置規制、登記制度の信頼を守る司法書士業務独占。",
+            "conclusion": "いずれも合憲"
+          },
+          {
+            "label": "森林法共有林の分割制限（財産権29条）",
+            "article": "最大判昭62.4.22",
+            "rule": "持分価額2分の1以下の共有者による分割請求を一切認めない規定は、立法目的との関連で必要・合理性を欠く。",
+            "conclusion": "違憲"
+          }
+        ],
+        "memoryCue": "経済的自由で違憲になった定番は「薬事法の距離制限（許可制自体は合憲）」と「森林法の共有林分割制限」の2つ。小売市場・酒販免許制・公衆浴場距離制限・司法書士独占はいずれも合憲。"
+      }
     },
     {
       "category": "憲法",

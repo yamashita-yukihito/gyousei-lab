@@ -1558,6 +1558,9 @@
   "goukakudojyo:1393:choice:ウ": "除名処分については、一般市民法秩序と関連するため、裁判所は審査を行うことができる",
   "goukakudojyo:1455:choice:2": "国政に関する調査を行い、これに関して、証人の出頭および証言並びに記録の提出を要求することができる",
   "goukakudojyo:1457:choice:エ": "現実の具体的不利益をこうむってはいないから",
-  "goukakudojyo:1457:choice:オ": "第三者の所有権は侵害されていない"
+  "goukakudojyo:1457:choice:オ": "第三者の所有権は侵害されていない",
+  "goukakudojyo_archive:374:choice:ア": "医薬品の供給を資格制にすることについては",
+  "goukakudojyo_archive:374:choice:オ": "適用違憲の判決が下された例があります",
+  "goukakudojyo_archive:73:choice:5": "消極的に、かような弊害を除去ないし緩和するために必要かつ合理的な規制である限りにおいてのみ"
  }
 }
