@@ -33713,8 +33713,8 @@
       },
       "legalBasis": [
         {
-          "label": "憲法62条・76条3項（2026年4月1日基準）",
-          "url": "https://laws.e-gov.go.jp/law/321CONSTITUTION"
+          "label": "日本国憲法38条1項・62条・76条3項（2026年4月1日基準）",
+          "url": "https://laws.e-gov.go.jp/law/321CONSTITUTION?occasion_date=20260401"
         }
       ],
       "sourceRefs": [
@@ -33727,23 +33727,38 @@
       "relatedPastQuestions": [
         {
           "choiceId": "goukakudojyo:1636:choice:2",
-          "relation": "same_rule"
+          "relation": "same_rule",
+          "note": "令和5年問6肢2（×。この問の答え）。このカードのAそのもの。司法権の独立は法的命令だけでなく事実上の圧力も排斥するため、法的効果がなくても裁判の調査・批判は許されない。"
         },
         {
           "choiceId": "goukakudojyo:1636:choice:3",
-          "relation": "contrast"
+          "relation": "contrast",
+          "note": "令和5年問6肢3（○）。裁判の内容の当否につき批判自体を目的とする調査は、裁判官の独立した判断に事実上の影響を及ぼすため、司法権の独立を侵害する（浦和事件の考え方）。"
         },
         {
           "choiceId": "goukakudojyo:1636:choice:4",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "note": "令和5年問6肢4（○）。係属中の刑事事件であっても、議院が立法や行政監督など裁判所とは異なる目的から同一事実を調べる「並行調査」は、司法権の独立を侵害しない。"
         },
         {
           "choiceId": "goukakudojyo:1636:choice:5",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "note": "令和5年問6肢5（○）。係属中の事件について、裁判官の法廷指揮など訴訟手続自体を議院が国政調査権で調査することは、司法権の独立を害するため許されない。"
         },
         {
           "choiceId": "goukakudojyo:1636:choice:1",
-          "relation": "same_topic"
+          "relation": "same_topic",
+          "note": "令和5年問6肢1（○）。議院が刑事事件について調査する際は、裁判の採点ではなく、経済的・社会的・政治的意義を明らかにして立法や行政監督に資する目的で行うべきである。"
+        },
+        {
+          "choiceId": "goukakudojyo:1455:choice:2",
+          "relation": "contrast",
+          "note": "令和2年問5肢2（×：「議院の自律権を指示する規定」に最も適合しない・この問の答え）。文自体は憲法62条の条文どおりだが、国政調査権は対外的な権能であり内部の自律権ではない。"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:136:choice:オ",
+          "relation": "application",
+          "note": "平成25年問6オ（○）。国政に関する調査は「国会」の権能ではなく、衆議院・参議院の「各議院」に認められた権能である（憲法62条）。"
         }
       ],
       "evidenceHighlights": [
@@ -33760,7 +33775,7 @@
         "recentOccurrences": 2,
         "archiveOccurrences": 1,
         "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
-        "basis": "憲法120問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
+        "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "learningType": "understand",
       "learnerQa": [
@@ -33783,7 +33798,51 @@
             }
           ]
         }
-      ]
+      ],
+      "crossFieldComparisons": [
+        {
+          "id": "investigation-vs-autonomy",
+          "comparedCategory": "憲法",
+          "comparedTopic": "議院の自律権（55条・58条）",
+          "title": "役員選任・規則・資格争訟・懲罰は内部の自律権、国政調査権は対外的な権能（どちらも各議院の権能）",
+          "explanation": "憲法62条の国政調査権は、55条（資格争訟）・58条（役員選任・議院規則・懲罰）と同じく「国会」ではなく「各議院」の権能です（平成25年問6オ）。ただし55条・58条が議院内部の規律に関わる自律権であるのに対し、62条の国政調査権は証人喚問や記録提出要求など政府や国民へ向けた対外的な権能である点が異なります（令和2年問5肢2）。",
+          "memoryCue": "共通点＝どちらも「各議院」の権能。違い＝55・58条は内部の自律権、62条の国政調査権は対外的な調査権能。",
+          "relatedCardId": "con-diet-autonomy-discipline-001"
+        },
+        {
+          "id": "investigation-vs-judicial-independence",
+          "comparedCategory": "憲法",
+          "comparedTopic": "司法権の独立と裁判官の身分保障（76〜78条）",
+          "title": "裁判官は憲法と法律のみに拘束されるため、法的効果のない批判でも司法権の独立を害する",
+          "explanation": "憲法76条3項はすべての裁判官がその良心に従い独立して職権を行い、憲法と法律のみに拘束されると定め、78条で身分保障も設けています。この実質を守るため、議院の国政調査権であっても、法的な命令でなくても裁判内容への批判や係属中手続の調査は許されません（令和5年問6）。",
+          "memoryCue": "76条3項の独立＝法的命令だけでなく、議院からの事実上の圧力・裁判批判も許さない。",
+          "relatedCardId": "con-court-judge-discipline-001"
+        }
+      ],
+      "comparisonTable": {
+        "title": "国政調査権で「できる調査」と「できない調査」（憲法62条・76条3項・38条1項）",
+        "rows": [
+          {
+            "label": "裁判と別目的の並行調査",
+            "article": "憲法62条",
+            "rule": "係属中の刑事事件でも、経済的・社会的・政治的意義を明らかにして立法や行政監督に資する目的で同一事実を調べる。",
+            "conclusion": "許される（並行調査）"
+          },
+          {
+            "label": "裁判内容の批判・係属中手続の調査",
+            "article": "憲法76条3項（浦和事件）",
+            "rule": "判決の事実認定・量刑の当否を批判する目的の調査や、係属中事件の法廷指揮など訴訟手続自体の調査。",
+            "conclusion": "許されない（法的効果がなくてもNG）"
+          },
+          {
+            "label": "強制処分の範囲・検察権との関係",
+            "article": "憲法62条・38条1項",
+            "rule": "証人の出頭・証言・記録提出は要求できるが、逮捕・捜索・押収は不可。証人に黙秘権が及ぶ。検察の起訴・不起訴への圧力も自制すべき。",
+            "conclusion": "刑事手続の強制力は含まない"
+          }
+        ],
+        "memoryCue": "分かれ目は「目的」。立法・行政監督のための並行調査は○、裁判の採点・批判や係属中手続の調査は法的効果がなくても×。"
+      }
     },
     {
       "category": "憲法",
