@@ -8326,3 +8326,32 @@
   3. A7 の優先1（憲法の人権・民法の債権・行政法総論）で、まだ見ていない一覧があれば `gap.py uncounted` で探す。
   4. 動画の `min-03b` は16枚で満杯。担保物権・債権総論のカードを次に足すときは、新しい回を作る。
   5. （小さい直し）40枚の頻出度の説明（`frequency.basis`）にある「平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない」を、いまの実態に合わせる。
+
+## 2026-12-28（Gemini 4 Neon）266回目：「国政調査権と司法権の独立」のカードに⑤2肢・③⑥⑦を補完
+
+- 開始時の状態：clean（`HEAD = f84f3061`）。265回目の「次の回はここから」の1の続き（憲法2問組の2枚目）。新しいカードは無い。A・B・C・正解・correction・memoryPoint・learnerQa（1件）は変えていない。
+- 対象：`con-diet-investigation-001`（本体コミット `bfc21c30`）。
+- 出題回数：3問のまま（ラベルは「繰り返し出題」のまま）。数えている3問（平成25年問6・令和2年問5・令和5年問6）すべてが⑤に揃った。
+- 直したこと：
+  - ⑤：5件→7件。未収載だった平成25年問6オ（○：国政に関する調査は各議院の権能＝憲法62条、⑤出典へ追加）と令和2年問5肢2（×：議院自律権の規定に最も適合しない＝対外的な権能）を収載し、前からの5件（令和5年問6肢1〜5）にもひとことを補完した（全7件にひとこと完備、×の印は全肢設定済み）。
+  - ③・頻出度の説明：③に憲法38条1項と `?occasion_date=20260401` を補い、`frequency.basis` の古い文言（「平成18〜27年度は非公開の頻度判定専用…」）を今の標準文言へ更新した。
+  - ⑥：`con-diet-autonomy-discipline-001`（55・58条の内部自律権と62条の対外権能の対比）と `con-court-judge-discipline-001`（76条3項・78条の司法権の独立との接続）の2件を追加した。
+  - ⑦：「国政調査権で『できる調査』と『できない調査』（憲法62条・76条3項・38条1項）」の3行比較表を新設した。
+- 見た範囲：憲法の20年分と令和8年度収録済みで「国政調査権・国政に関する調査・62条」に当たる3問すべてを確認した（令和8年度に該当なし）。
+- 確かめ方：日本国憲法38条1項・62条・76条3項を e-Gov（2026-04-01 時点）で確認した。
+- 「⑤に肢が無い」所：択一185→183（憲法34→32）、多肢・記述は156のまま。
+- スクリプトは非公開領域の `idle_work/a7_20261225/inv266.py`（流し終えた。二度と流さない）、控えは canonical・curation の `*.pre-inv266-20261228`。
+- 検証結果：validate 493枚・問題0、`tests/` 405件 OK、`check_card_sync --strict` エラー0・警告0、`measure.py --check` 食い違い0（確かめた肢400）、`ship.sh 493`（cards=493、evidence=2654、api=493、authoring 173 OK）。`prepush.py` 要確認0件。本番の画面でカードを PC 幅とスマホ幅で開き、スクショも目視確認した（はみ出しなし、JSエラーなし、GET 以外は0件。回答565件・印306件で変化なし）。
+- 確認してほしいこと：なし
+- 利用者に聞きたいこと：なし
+- 次の回はここから：
+  1. 数えているのに⑤に肢が無い所の続き。憲法と基礎知識（法令系）の2問組を進める。
+     - 憲法の候補：`con-due-process-standing-001`・`con-econ-occupation-001`・`con-edu-content-001`・`con-emperor-acts-001`・`con-exp-news-source-001`（`con-eq-framework-001`・`con-vote-right-001` は⑤18肢満杯・204〜205回目で数え直し済みのため完了）。
+     - 基礎知識（法令系）の候補：`gk-info-gdpr-001`・`gk-pip-exemption-types-001`・`gk-pip-public-private-001`。
+     - 行政法・民法の済み扱い（残りは穴埋め・相談形式・⑤18肢満杯で解説対応済み）：`gyo-act-classification-permit-001`・`gyo-discretion-judicial-review-001`・`gyo-litigation-invalidity-subsidiarity-001`・`gyo-litigation-standing-001`・`gyo-litigation-substantive-party-action-001`・`gyo-litigation-nonapplication-mandamus-001`・`gyo-aia-review-period-001`・`gyo-state-comp-fire-liability-001`・`gyo-state-comp-public-facility-001`・`gyo-legislation-circular-nature-001`・`min-general-prescription-invoker-001`。
+     肢を足す前に、監査の `basis`、⑤の空き（上限18）、そのカードに当たる `docs/rules/`（憲法は `docs/rules/cards.md` の⑤ `role` の決まりを含む）を見る。言葉が出るだけで論点を聞いていない問は、理由を書いて外す。⑤に載せない肢も、解説だけで解けるかを1つずつ見る。
+     ⑤へ肢を足したら、`ship.sh` のあとに `check_card_sync.py` をもう一度流す。練習に出ている問なら、`exam_practice/assemble.py` で `sets.json` を組み立て直す。
+  2. 監査の `basis` が広いカードの見直しは、挙げていた分は全部済んだ（事務管理は210回目、転貸は211回目）。
+  3. A7 の優先1（憲法の人権・民法の債権・行政法総論）で、まだ見ていない一覧があれば `gap.py uncounted` で探す。
+  4. 動画の `min-03b` は16枚で満杯。担保物権・債権総論のカードを次に足すときは、新しい回を作る。
+  5. （小さい直し）残りのカードの頻出度の説明（`frequency.basis`）にある「平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない」を、いまの実態に合わせる。
