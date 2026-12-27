@@ -36950,8 +36950,20 @@
       },
       "legalBasis": [
         {
-          "label": "憲法23条・26条（2026年4月1日基準）",
-          "url": "https://laws.e-gov.go.jp/law/321CONSTITUTION"
+          "label": "日本国憲法21条2項・23条・26条（2026年4月1日基準）",
+          "url": "https://laws.e-gov.go.jp/law/321CONSTITUTION?occasion_date=20260401"
+        },
+        {
+          "label": "最大判昭和51年5月21日（旭川学力テスト事件：学習権・教育内容の決定権・教師の教授の自由）",
+          "url": "https://www.courts.go.jp/hanrei/57016/detail2/index.html"
+        },
+        {
+          "label": "最大判昭和39年2月26日（義務教育の無償は授業料不徴収を意味する）",
+          "url": "https://www.courts.go.jp/hanrei/53124/detail2/index.html"
+        },
+        {
+          "label": "最判平成5年3月16日（第一次家永教科書訴訟：教科書検定は検閲・学問の自由違反に当たらない）",
+          "url": "https://www.courts.go.jp/hanrei/56358/detail2/index.html"
         }
       ],
       "sourceRefs": [
@@ -36965,31 +36977,73 @@
         {
           "choiceId": "goukakudojyo:1695:choice:3",
           "relation": "same_rule",
-          "role": "rule"
+          "role": "rule",
+          "note": "令和6年問5肢3（×。この問の答え）。このカードのAそのもの。旭川学テ事件は「もっぱら法律により定められ広く決定権限を有する」とする国家教育権説を採らず、国は必要かつ相当な範囲で決定権能を有するとした（最大判昭51.5.21）。"
         },
         {
           "choiceId": "goukakudojyo:1695:choice:4",
           "relation": "same_topic",
-          "role": "rule"
+          "role": "rule",
+          "note": "令和6年問5肢4（○）。憲法26条の背後には、自ら学習できない子どもが大人一般へ教育を要求する「学習権」の観念がある（最大判昭51.5.21）。"
         },
         {
           "choiceId": "goukakudojyo:1695:choice:5",
           "relation": "same_topic",
-          "role": "rule"
+          "role": "rule",
+          "note": "令和6年問5肢5（○）。普通教育では児童生徒の判断能力が十分でなく全国的教育水準の確保も要るため、教師に完全な教授の自由は認められない（最大判昭51.5.21）。"
         },
         {
           "choiceId": "goukakudojyo:1695:choice:1",
           "relation": "same_topic",
-          "role": "rule"
+          "role": "rule",
+          "note": "令和6年問5肢1（○）。憲法26条2項の「義務教育は無償」は授業料の不徴収を意味し、教科書や学用品まで憲法上無償とすることまでは定めていない（最大判昭39.2.26）。"
         },
         {
           "choiceId": "goukakudojyo:1695:choice:2",
           "relation": "same_topic",
-          "role": "application"
+          "role": "application",
+          "note": "令和6年問5肢2（○）。教科書検定は教科書の形態での研究結果発表を制限するにすぎないため、学問の自由（23条）に違反しない（最判平5.3.16・第一次家永訴訟）。"
         },
         {
           "choiceId": "goukakudojyo:1396:choice:1",
           "relation": "opposite_claim",
+          "role": "rule",
+          "note": "令和元年問6肢1（○）。旭川学テ事件の正確な立場。国は必要かつ相当な範囲で教育内容を決定する権能を有する（最大判昭51.5.21・最判平5.3.16）。"
+        },
+        {
+          "choiceId": "goukakudojyo:1396:choice:2",
+          "relation": "contrast",
+          "note": "令和元年問6肢2（×。この問の答え）。教科書検定は不合格となっても一般図書としての発行を妨げないため「検閲」にあたらない（思想内容の禁止が目的でないからではない。最判平5.3.16）。",
+          "role": "application"
+        },
+        {
+          "choiceId": "goukakudojyo:1396:choice:3",
+          "relation": "application",
+          "note": "令和元年問6肢3（○）。教育の中立・公正や水準確保の必要性と、教科書という特殊形態での発行制限にとどまることから、教科書検定は表現の自由の合理的で必要やむを得ない制限である（最判平5.3.16）。",
+          "role": "application"
+        },
+        {
+          "choiceId": "goukakudojyo:1396:choice:4",
+          "relation": "application",
+          "note": "令和元年問6肢4（○）。教科書は学術研究結果の発表を目的とせず、検定は教科書の形態での発表を制限するにすぎないため、学問の自由（23条）に違反しない（最判平5.3.16）。",
+          "role": "application"
+        },
+        {
+          "choiceId": "goukakudojyo:1273:choice:5",
+          "relation": "wording_variant",
+          "note": "平成29年問3肢5（○）。憲法26条の教育を受ける権利の背後には、子どもが学習要求を充足するための教育を大人一般へ要求する権利（学習権）がある（最大判昭51.5.21）。",
+          "role": "rule"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:434:choice:2",
+          "relation": "opposite_claim",
+          "note": "平成20年問4肢2（○）。国は子ども自身の利益や子どもの成長に対する社会公共の利益・関心にこたえるため、必要かつ相当な範囲で教育内容を決定する権能を有する（最大判昭51.5.21）。",
+          "role": "rule"
+        },
+        {
+          "choiceId": "goukakudojyo_archive:434:choice:5",
+          "relation": "parallel_rule",
+          "note": "平成20年問4肢5（○）。義務教育の無償（26条2項）は授業料不徴収を意味し、義務教育に要する一切の費用を当然に国が負担しなければならないとは言えない（最大判昭39.2.26）。",
           "role": "rule"
         }
       ],
@@ -37007,7 +37061,7 @@
         "recentOccurrences": 3,
         "archiveOccurrences": 2,
         "scope": "平成18年度〜令和8年度（令和8年度は分析を終えた問まで）",
-        "basis": "憲法120問を1問ずつ突き合わせて集計（平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない）"
+        "basis": "同一・逆向き・条件・例外・比較を問題単位で集計"
       },
       "learningType": "understand",
       "learnerQa": [
@@ -37046,7 +37100,57 @@
             }
           ]
         }
-      ]
+      ],
+      "crossFieldComparisons": [
+        {
+          "id": "edu-content-vs-academic-freedom",
+          "comparedCategory": "憲法",
+          "comparedTopic": "学問の自由と大学の自治（23条）",
+          "title": "大学では広い教授の自由と大学の自治が認められるが、普通教育の教師に「完全な教授の自由」は許されない",
+          "explanation": "大学などの高等教育では憲法23条により教授の自由が広く保障されます。これに対して小中学校などの普通教育では、児童生徒に十分な判断能力がなく全国的に一定の教育水準を確保する必要があるため、一定の範囲で教授の自由は認められても、完全な教授の自由は許されません（最大判昭51.5.21・令和6年問5肢5）。",
+          "memoryCue": "大学＝教授の自由・大学の自治を広く保障。普通教育の教師＝一定範囲は保障、完全な自由は不可。",
+          "relatedCardId": "con-academic-freedom-001"
+        },
+        {
+          "id": "edu-textbook-vs-censorship",
+          "comparedCategory": "憲法",
+          "comparedTopic": "検閲の定義と事前抑制（21条2項）",
+          "title": "教科書検定は「一般図書としての発行を妨げない」から検閲に当たらない（思想内容の禁止が目的でないからではない）",
+          "explanation": "第一次家永教科書訴訟（最判平5.3.16）は、教科書検定で不合格になっても一般図書として発行できるため「発表の禁止」に当たらず、憲法21条2項の検閲には該当しないとしました。令和元年問6肢2は「一般図書としての発行を制限する」と事実関係を逆に書いたうえで「思想内容の禁止が目的でないから検閲でない」とすり替えて×にした定番のひっかけです。",
+          "memoryCue": "教科書検定が検閲に当たらない理由＝一般図書としての発行を妨げないから（発表の禁止がない）。",
+          "relatedCardId": "con-exp-censorship-prior-restraint-001"
+        }
+      ],
+      "comparisonTable": {
+        "title": "教育をめぐる憲法判例（旭川学テ・義務教育無償・家永教科書訴訟）",
+        "rows": [
+          {
+            "label": "教育内容の決定権（26条）",
+            "article": "最大判昭51.5.21（旭川学テ）",
+            "rule": "国家教育権説・国民教育権説のどちらも極端として退け、国も「必要かつ相当な範囲」で決定権能を有する。",
+            "conclusion": "限定的承認（一方的刷り込みは不可）"
+          },
+          {
+            "label": "普通教育の教師の教授の自由（23条）",
+            "article": "最大判昭51.5.21（旭川学テ）",
+            "rule": "一定の範囲で教授の自由は保障されるが、児童生徒の判断能力・全国水準確保の要請から完全な自由は許されない。",
+            "conclusion": "一定範囲で保障（完全な自由は×）"
+          },
+          {
+            "label": "義務教育の無償（26条2項後段）",
+            "article": "最大判昭39.2.26",
+            "rule": "授業料の不徴収を意味するにとどまり、教科書・学用品など一切の費用の無償まで憲法上要請するものではない。",
+            "conclusion": "授業料不徴収のみ（教科書無償は法律）"
+          },
+          {
+            "label": "教科書検定と検閲・学問の自由（21条2項・23条）",
+            "article": "最判平5.3.16（家永教科書）",
+            "rule": "一般図書としての発行を妨げないため検閲に当たらない。教科書の形態での制限にとどまり学問の自由にも反しない。",
+            "conclusion": "検閲に該当せず合憲"
+          }
+        ],
+        "memoryCue": "①国は必要かつ相当な範囲で決定権能あり、②普通教育の教師に完全な教授の自由なし、③無償＝授業料のみ、④教科書検定＝一般図書発行を妨げないので検閲ではない。"
+      }
     },
     {
       "id": "con-soc-labor-union-control-001",
