@@ -8116,3 +8116,32 @@
   3. A7 の優先1（憲法の人権・民法の債権・行政法総論）で、まだ見ていない一覧があれば `gap.py uncounted` で探す。
   4. 動画の `min-03b` は16枚で満杯。担保物権・債権総論のカードを次に足すときは、新しい回を作る。
   5. （小さい直し）40枚の頻出度の説明（`frequency.basis`）にある「平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない」を、いまの実態に合わせる。
+
+## 2026-12-28（Gemini 4 Neon）259回目：「虚偽表示と94条2項の『第三者』」のカードに⑤8肢・②③⑥⑦を足す
+
+- 開始時の状態：clean（`HEAD = a7322a34`）。258回目の「次の回はここから」の1の続き（民法2問組の3枚目）。新しいカードは無い。A・B・C・正解・correction・memoryPoint・learnerQa（1件）は変えていない。
+- 対象：`min-general-false-representation-third-party-001`（本体コミット `1387573d`）。
+- 出題回数：4問のまま（ラベルは「繰り返し出題」のまま）。数えている4問（平成20年問27・平成27年問28・令和4年問27・令和8年度問27）すべてが⑤に揃った。
+- 直したこと：
+  - ⑤：6件→14件。未収載だった平成20年問27（ア○・イ×・ウ○・エ○・オ×）と平成27年問28（肢3×・肢4×・肢5○）の8肢を⑤出典へ追加して収載し、前からの令和4年問27の5肢（肢1〜5）にもひとことを補完した（全14件にひとこと完備、新規×4肢に赤い印を設定）。
+  - ②・③：trap に善意の転得者・仮装の相手方Bからの対抗不可・善意の第三者からの無効主張・仮装譲渡人の一般債権者による返還請求を補い、③の古い URL（`elaws.e-gov.go.jp`）を現行 e-Gov（`20260401`）へ更新し、最判昭和57年6月8日（`70440`）の裁判所 URL を追加した。
+  - ⑥：既存1件（動産の即時取得192条）に加え、`min-general-fraud-rescission-third-party-001`（詐欺取消し96条3項との「善意」vs「善意無過失」の対比）を追加。
+  - ⑦：「94条2項の『第三者』にあたるか・あたらないか（判例の振り分け）」の4行比較表を新設した。
+- 見た範囲：民法の20年分と令和8年度収録済みで「虚偽表示・94条2項・第三者」に当たる4問すべてを確認した。
+- 確かめ方：民法94条を e-Gov（2026-04-01 時点）で、最判昭和57年6月8日（`70440`）を裁判所サイトで確認し、2020年改正前の2問についても現行法で正誤が変わらないことを確認した。
+- 「⑤に肢が無い」所：択一198→196（民法39→37）、多肢・記述は156のまま。
+- スクリプトは非公開領域の `idle_work/a7_20261225/false259.py`（流し終えた。二度と流さない）、控えは canonical・curation の `*.pre-false259-20261228`。
+- 検証結果：validate 493枚・問題0、`tests/` 405件 OK、`check_card_sync --strict` エラー0・警告0、`measure.py --check` 食い違い0（確かめた肢400）、`ship.sh 493`（cards=493、evidence=2631、api=493、authoring 173 OK）。`prepush.py` 要確認0件。本番の画面でカードを PC 幅とスマホ幅で開き、スクショも目視確認した（はみ出しなし、JSエラーなし、GET 以外は0件。回答565件・印306件で変化なし）。
+- 確認してほしいこと：なし
+- 利用者に聞きたいこと：なし
+- 次の回はここから：
+  1. 数えているのに⑤に肢が無い所の続き。民法（総則・物権・担保物権・債権）と憲法の2問組を進める。
+     - 民法の候補（家族法は後回し）：`min-general-prescription-invoker-001`・`min-general-unauthorized-agency-rescission-001`・`min-general-unauthorized-agency-succession-001`・`min-security-mortgage-interference-001`・`min-security-retention-lien-001`。
+     - 憲法の候補：`con-diet-autonomy-discipline-001`・`con-diet-investigation-001`・`con-due-process-standing-001`・`con-econ-occupation-001`・`con-edu-content-001`・`con-emperor-acts-001`・`con-exp-news-source-001`（`con-eq-framework-001`・`con-vote-right-001` は⑤18肢満杯のため済み扱いか要確認）。
+     - 行政法の済み扱い（残りは穴埋めや⑤18肢満杯で解説対応済み）：`gyo-act-classification-permit-001`・`gyo-discretion-judicial-review-001`・`gyo-litigation-invalidity-subsidiarity-001`・`gyo-litigation-standing-001`・`gyo-litigation-substantive-party-action-001`・`gyo-litigation-nonapplication-mandamus-001`・`gyo-aia-review-period-001`・`gyo-state-comp-fire-liability-001`・`gyo-state-comp-public-facility-001`・`gyo-legislation-circular-nature-001`。
+     肢を足す前に、監査の `basis`、⑤の空き（上限18）、そのカードに当たる `docs/rules/` を見る。言葉が出るだけで論点を聞いていない問は、理由を書いて外す。⑤に載せない肢も、解説だけで解けるかを1つずつ見る。
+     ⑤へ肢を足したら、`ship.sh` のあとに `check_card_sync.py` をもう一度流す。練習に出ている問なら、`exam_practice/assemble.py` で `sets.json` を組み立て直す。
+  2. 監査の `basis` が広いカードの見直しは、挙げていた分は全部済んだ（事務管理は210回目、転貸は211回目）。
+  3. A7 の優先1（憲法の人権・民法の債権・行政法総論）で、まだ見ていない一覧があれば `gap.py uncounted` で探す。
+  4. 動画の `min-03b` は16枚で満杯。担保物権・債権総論のカードを次に足すときは、新しい回を作る。
+  5. （小さい直し）40枚の頻出度の説明（`frequency.basis`）にある「平成18〜27年度は非公開の頻度判定専用のため問題文を表示しない」を、いまの実態に合わせる。
