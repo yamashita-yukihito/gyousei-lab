@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 600" role="img" aria-labelledby="t d">
+  <title id="t">尊属殺の規定が違憲になってから消えるまで</title>
+  <desc id="d">昭和48年に違憲判決が出て検察が使うのをやめ、削除の法案は与党の了承が得られず出せず、昭和49年に尊属傷害致死は合憲とされ、平成7年に尊属の加重規定が全部削除された流れ。</desc>
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; fill: #1d2a26; }
+    .h { font-size: 24px; font-weight: 800; fill: #183a34; }
+    .y { font-size: 18px; font-weight: 800; fill: #ffffff; }
+    .b { font-size: 19px; font-weight: 700; }
+    .s { font-size: 16px; fill: #55635d; }
+    .sum { font-size: 19px; font-weight: 800; }
+  </style>
+  <rect width="640" height="600" fill="#ffffff"/>
+  <text class="h" x="320" y="42" text-anchor="middle">違憲判決から削除まで22年</text>
+  <path d="M84 80 L84 480" stroke="#b9c6c0" stroke-width="4"/>
+
+  <rect x="24" y="68" width="120" height="36" rx="18" fill="#b23a2e"/>
+  <text class="y" x="84" y="92" text-anchor="middle">昭和48年</text>
+  <text class="b" x="164" y="92">最高裁：刑法200条は重すぎて違憲</text>
+  <text class="s" x="164" y="118">最高検はその日に「今後は199条（普通殺人）で」と指示</text>
+
+  <rect x="24" y="156" width="120" height="36" rx="18" fill="#8a6d1f"/>
+  <text class="y" x="84" y="180" text-anchor="middle">同じ年</text>
+  <text class="b" x="164" y="180">法務省：尊属の規定を全部消したい</text>
+  <text class="s" x="164" y="206">与党の了承が得られず、法案を国会へ出せなかった</text>
+
+  <rect x="24" y="244" width="120" height="36" rx="18" fill="#1f6b45"/>
+  <text class="y" x="84" y="268" text-anchor="middle">昭和49年</text>
+  <text class="b" x="164" y="268">最高裁：尊属傷害致死の加重は合憲</text>
+  <text class="s" x="164" y="294">「無期または3年以上」と、刑の幅が広かったから</text>
+
+  <rect x="24" y="332" width="120" height="36" rx="18" fill="#7a8a84"/>
+  <text class="y" x="84" y="356" text-anchor="middle">その間</text>
+  <text class="b" x="164" y="356">200条は、条文はあるのに使われない</text>
+  <text class="s" x="164" y="382">六法には載ったまま、親殺しも199条で裁かれた</text>
+
+  <rect x="24" y="420" width="120" height="36" rx="18" fill="#183a34"/>
+  <text class="y" x="84" y="444" text-anchor="middle">平成7年</text>
+  <text class="b" x="164" y="444">国会：尊属の加重規定を4つとも削除</text>
+  <text class="s" x="164" y="470">刑法を今の言葉に書き直すのに合わせた</text>
+
+  <rect x="24" y="500" width="592" height="82" rx="14" fill="#fff8e6" stroke="#e2c27a" stroke-width="2"/>
+  <text class="sum" x="320" y="534" text-anchor="middle">違憲と言ったのは裁判所（重すぎた程度だけ）</text>
+  <text class="sum" x="320" y="564" text-anchor="middle">全部消したのは国会（要らないと決めた）</text>
+</svg>
