@@ -1565,6 +1565,8 @@
   "goukakudojyo:1385:choice:ア": "欧州経済領域*2内に本社を置く企業に限り",
   "goukakudojyo:1385:choice:ウ": "欧州各国政府の保有する各国民の個人データに限られる",
   "goukakudojyo:1385:choice:オ": "域外にデータを移転しても制裁はない",
-  "goukakudojyo_archive:606:choice:オ": "弁護士会"
+  "goukakudojyo_archive:606:choice:オ": "弁護士会",
+  "goukakudojyo:1403:choice:エ": "申請を全部拒否するときに限られ、一部拒否のときはその限りでない",
+  "goukakudojyo:1282:choice:1": "申請に対する拒否処分に関する理由の提示の定めはない"
  }
 }
