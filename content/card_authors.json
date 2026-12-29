@@ -563,6 +563,11 @@
    "date": "2026-12-25",
    "model": "Claude Opus 5.6",
    "via": "Claude Code"
+  },
+  "gyo-local-resident-suit-claim-types-001": {
+   "date": "2026-12-30",
+   "model": "Claude Opus 5.6",
+   "via": "Claude Code"
   }
  }
 }
