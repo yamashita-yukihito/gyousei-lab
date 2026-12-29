@@ -551,18 +551,19 @@
   "gyo-local-ordinance-direct-request-001",
   "gyo-local-ordinance-penalty-001",
   "gyo-local-reconsideration-001",
+  "gyo-local-resident-suit-neglect-001",
   "gyo-local-residents-audit-001",
   "gyo-local-special-disposition-001",
   "gyo-local-designated-manager-001",
   "gyo-local-involvement-types-001",
   "gyo-local-public-facility-use-001",
-  "gyo-local-resident-suit-neglect-001",
   "gyo-local-statutory-entrusted-ordinance-001",
   "gyo-local-town-assembly-001"
  ],
  "24": [
   "gyo-local-audit-one-resident-001",
   "gyo-local-autonomous-affairs-001",
+  "gyo-local-resident-suit-neglect-001",
   "con-finance-tax-legality-001",
   "gyo-act-administrative-contract-001",
   "gyo-act-public-right-succession-001",
@@ -618,6 +619,7 @@
  "26": [
   "gyo-discretion-judicial-review-001",
   "gyo-act-school-discipline-review-001",
+  "gyo-local-resident-suit-neglect-001",
   "con-court-internal-dispute-001",
   "con-hr-foreigner-local-vote-001",
   "con-hr-holder-001",
