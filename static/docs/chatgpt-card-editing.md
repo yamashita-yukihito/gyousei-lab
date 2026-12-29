@@ -240,7 +240,7 @@ A は原則として過去問の肢そのものです。**言い回しを整え�
     "variants": { "a": "...", "b": "...", "bCasual": "...", "bCasualStyle": "条件を並べる", "c": "..." },
     "correction": "...", "memoryPoint": "...",
     "explanations": { "normal": "...", "deepDive": { "background": "...", "trap": "...", "example": "..." }, "commonSense": "..." },
-    "legalBasis": [ { "label": "憲法96条（2026年4月1日基準）", "url": "https://laws.e-gov.go.jp/law/321CONSTITUTION" } ],
+    "legalBasis": [ { "label": "憲法96条（2026年4月1日基準）", "url": "https://laws.e-gov.go.jp/law/321CONSTITUTION?occasion_date=20260401" } ],
     "evidenceHighlights": ["目立たせたい語", "..."],
     "crossFieldComparisons": []
   },
