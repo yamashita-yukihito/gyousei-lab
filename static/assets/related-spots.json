@@ -602,6 +602,8 @@
   "goukakudojyo:1711:choice:2": "公務員個人が被害者に対して直接に賠償責任を負う",
   "goukakudojyo:1711:choice:4": "たとえ客観的に職務執行の外形をそなえる行為をした場合であったとしても、この要件には該当しない",
   "goukakudojyo:1712:choice:2": "都道府県知事が国の機関として処理することとされている",
+  "goukakudojyo_archive:571:choice:2": "国の法令の特別の委任がなければ条例を制定できない",
+  "goukakudojyo_archive:92:choice:3": "自治事務に関する事項に限られており、法定受託事務に関する事項については、及ばない",
   "goukakudojyo:1712:choice:3": "これにつき市町村が条例を定めることはできない",
   "goukakudojyo:1712:choice:4": "地方自治法上の自治事務に含まれる",
   "goukakudojyo:1714:choice:2": "その旨を委任する個別の法令の定めが必要である",
