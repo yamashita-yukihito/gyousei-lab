@@ -534,6 +534,7 @@
   "gyo-local-designated-manager-001",
   "gyo-local-ordinance-penalty-001",
   "gyo-local-public-facility-use-001",
+  "gyo-local-special-ward-001",
   "con-finance-tax-legality-001",
   "con-hr-foreigner-local-vote-001",
   "gyo-enforcement-order-fine-001",
@@ -541,7 +542,6 @@
   "gyo-local-municipality-type-001",
   "gyo-local-ordinance-direct-request-001",
   "gyo-local-settlement-flow-001",
-  "gyo-local-special-ward-001",
   "gyo-local-statutory-entrusted-ordinance-001"
  ],
  "23": [
@@ -985,7 +985,8 @@
  "47": [
   "gk-gen-foreigner-001",
   "gk-gen-party-fund-001",
-  "gk-gen-referendum-001"
+  "gk-gen-referendum-001",
+  "gyo-local-special-ward-001"
  ],
  "48": [
   "gk-gen-party-fund-001",
