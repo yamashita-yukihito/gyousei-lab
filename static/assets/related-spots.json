@@ -695,6 +695,8 @@
   "goukakudojyo:1231:choice:1": "損害を受けた者は、消防法による損失補償を請求することができない",
   "goukakudojyo:1231:choice:2": "通常生ずべき損害の補償を求めることができる旨が同法に規定されているため",
   "goukakudojyo:1231:choice:5": "移転に必要な費用につき道路法による損失補償を求めることができる",
+  "goukakudojyo_archive:500:choice:2": "「国の機関委任事務」に該当する",
+  "goukakudojyo:1233:choice:\u30a2": "自らの条例またはこれに基づく規則により都道府県、市町村または特別区が処理することとした事務",
   "goukakudojyo:1233:choice:オ": "地方裁判所に対し",
   "goukakudojyo:1280:choice:1": "罰金を科すことにより",
   "goukakudojyo:1280:choice:2": "非訟事件手続法の定める手続に従って、裁判所の決定によって科される",
