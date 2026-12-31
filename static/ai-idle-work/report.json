@@ -9,7 +9,7 @@
   "summary": {
     "sessionCount": 319,
     "changeCount": 1465,
-    "highlightCount": 115,
+    "highlightCount": 114,
     "minorCount": 0,
     "questionCount": 0,
     "resolvedQuestionCount": 9,
@@ -119,13 +119,6 @@
     }
   ],
   "highlights": [
-    {
-      "id": "k:c9d3a1ddca",
-      "date": "2026-12-31",
-      "title": "土地の工作物責任のカードを4問から6問に数え直し、「頻出」にした。",
-      "summary": "行政法の平成25年問19を数えなければ5問で「繰り返し出題」のまま",
-      "links": []
-    },
     {
       "id": "k:539d986a21",
       "date": "2026-12-30",
@@ -1714,14 +1707,7 @@
           "proposals": []
         }
       ],
-      "confirms": [
-        {
-          "id": "k:c9d3a1ddca",
-          "title": "土地の工作物責任のカードを4問から6問に数え直し、「頻出」にした。",
-          "why": "行政法の平成25年問19を数えなければ5問で「繰り返し出題」のまま",
-          "links": []
-        }
-      ],
+      "confirms": [],
       "addedCards": [],
       "verified": [],
       "notFound": [],

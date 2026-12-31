@@ -9339,7 +9339,8 @@
 - 「⑤に肢が無い」所：択一140→139、民法25→24、多肢・記述160のまま。
 - スクリプトは非公開領域の `idle_work/a7_20261225/kosakubutsu304.py`（流し終えた。二度と流さない）、控えは canonical・curation の `*.pre-kosakubutsu304-20261231`。
 - 検証結果：validate 494枚・問題0、`tests/` 406件 OK、`check_card_sync --strict` エラー0・警告0、`measure.py --check` 食い違い0（確かめた肢400）、`ship.sh 494`（cards=494、evidence=2791、api=494、authoring 173 OK）。本試験形式の練習は組み立て直して変化なし。本番の画面で、カード・暗記マップ・民法マップを PC 幅とスマホ幅で開いた（はみ出しなし、JSエラーなし、GET 以外は0件。回答566件・印307件で変化なし）。スクショで見たのはカードの PC 幅の「一言で覚える」〜③と、④〜⑦。
-- 確認してほしいこと：土地の工作物責任のカードを4問から6問に数え直し、「頻出」にした。行政法の平成25年問19を数えなければ5問で「繰り返し出題」のまま
+- 確認してほしいこと：なし（土地の工作物責任のカードを4問から6問に数え直して「頻出」にしたことは、下の返事で済んだ）
+- 利用者の返事（2026-12-31。「行政法の平成25年問19を数えなければ5問で『繰り返し出題』のまま」と伝えたことへ）：「数えていい」。6問・「頻出」のままにし、`docs/rules/card-selection.md` の数え方と、監査の `notes` に書いた。
 - 利用者に聞きたいこと：なし
 - 次の回はここから：
   1. ⑤のひとことが1件も無いカード（残り120枚。ほかに⑤が0件のカードが5枚）を、出題回数の多いものから、数え直しと一緒に1枚ずつ。5問以上は済んだ。次は4問の `min-inheritance-holograph-will-001`、`leg-general-special-001`、`gyo-local-involvement-types-001`、`gyo-litigation-no-provisional-disposition-001`、`gyo-litigation-invalidity-stay-001`、`gyo-aps-reason-degree-001`、`gyo-act-withdrawal-001` など。
