@@ -160,7 +160,7 @@ CHAPTER["questions"] = [
        "代執行＝法定受託事務だけ（高等裁判所の判決を経る）",
        "長と議会が対立し、議会が長の不信任を議決したら。"),
       [E("地方自治法245条の8")],
-      ["平成18年問21肢5", "令和7年問24肢ウ"], card="gyo-local-involvement-types-001",
+      ["平成18年問21肢5", "平成28年問23肢オ", "平成20年問22肢3"], card="gyo-local-involvement-types-001",
       hidden=["suneo", "nobita", "council"], labels={"gian": "県知事", "doraemon": "大臣"}),
 
     Q("gyosei-d-ls-007", "不信任と解散、再度の不信任", "straight",

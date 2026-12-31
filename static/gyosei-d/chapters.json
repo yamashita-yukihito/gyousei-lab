@@ -9334,9 +9334,9 @@
      "cardId": "gyo-local-involvement-types-001",
      "examRefs": [
       "平成18年問21肢5",
-      "令和7年問24肢ウ"
-     ],
-     "skipNote": "地方自治法は超頻出（20年で6問以上）だけやる"
+      "平成28年問23肢オ",
+      "平成20年問22肢3"
+     ]
     },
     {
      "id": "gyosei-d-ls-007",
@@ -9515,6 +9515,7 @@
   "2008-q16": "https://www.pro.goukakudojyo.com/worksheet2/w_mainarch.php?queID=446",
   "2008-q18": "https://www.pro.goukakudojyo.com/worksheet2/w_mainarch.php?queID=448",
   "2008-q19": "https://www.pro.goukakudojyo.com/worksheet2/w_mainarch.php?queID=449",
+  "2008-q22": "https://www.pro.goukakudojyo.com/worksheet2/w_mainarch.php?queID=452",
   "2009-q10": "https://www.pro.goukakudojyo.com/worksheet2/w_mainarch.php?queID=380",
   "2009-q11": "https://www.pro.goukakudojyo.com/worksheet2/w_mainarch.php?queID=381",
   "2009-q14": "https://www.pro.goukakudojyo.com/worksheet2/w_mainarch.php?queID=384",
@@ -9580,6 +9581,7 @@
   "2016-q19": "https://www.pro.goukakudojyo.com/worksheet2/w_mainnendo.php?queID=1229",
   "2016-q20": "https://www.pro.goukakudojyo.com/worksheet2/w_mainnendo.php?queID=1230",
   "2016-q21": "https://www.pro.goukakudojyo.com/worksheet2/w_mainnendo.php?queID=1231",
+  "2016-q23": "https://www.pro.goukakudojyo.com/worksheet2/w_mainnendo.php?queID=1233",
   "2016-q24": "https://www.pro.goukakudojyo.com/worksheet2/w_mainnendo.php?queID=1234",
   "2016-q9": "https://www.pro.goukakudojyo.com/worksheet2/w_mainnendo.php?queID=1219",
   "2017-q10": "https://www.pro.goukakudojyo.com/worksheet2/w_mainnendo.php?queID=1280",
@@ -9678,7 +9680,6 @@
   "2025-q20": "https://www.pro.goukakudojyo.com/worksheet2/w_mainnendo.php?queID=1770",
   "2025-q21": "https://www.pro.goukakudojyo.com/worksheet2/w_mainnendo.php?queID=1771",
   "2025-q23": "https://www.pro.goukakudojyo.com/worksheet2/w_mainnendo.php?queID=1773",
-  "2025-q24": "https://www.pro.goukakudojyo.com/worksheet2/w_mainnendo.php?queID=1774",
   "2025-q25": "https://www.pro.goukakudojyo.com/worksheet2/w_mainnendo.php?queID=1775",
   "2025-q8": "https://www.pro.goukakudojyo.com/worksheet2/w_mainnendo.php?queID=1758"
  }
